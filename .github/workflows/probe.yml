@@ -1,0 +1,35 @@
+name: probe
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/probe.yml']
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+    steps:
+      - name: Report which secrets are configured
+        env:
+          A: ${{ secrets.ANTHROPIC_API_KEY }}
+          E: ${{ secrets.ELEVENLABS_API_KEY }}
+          Y: ${{ secrets.YOUTUBE_API_KEY }}
+          T: ${{ secrets.THREADS_ACCESS_TOKEN }}
+          R: ${{ secrets.REDDIT_USER_AGENT }}
+        run: |
+          for n in A E Y T R; do
+            if [ -n "${!n}" ]; then echo "::notice title=secret-$n::set"; else echo "::warning title=secret-$n::missing"; fi
+          done
+      - name: Placeholder page
+        run: |
+          mkdir -p _site
+          echo '<!doctype html><meta charset="utf-8"><title>The Context Window</title><p>The Context Window is being set up.</p>' > _site/index.html
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v4
