@@ -1,0 +1,68 @@
+---
+import Base from '../../layouts/Base.astro';
+import EditionView from '../../components/EditionView.astro';
+import Verification from '../../components/Verification.astro';
+import Sources from '../../components/Sources.astro';
+import { editions, type Edition } from '../../lib/data';
+import { longDate, shortDate, plural } from '../../lib/format';
+import { url } from '../../lib/url';
+
+export function getStaticPaths() {
+  // editions is newest first, so "newer" is the previous index.
+  return editions.map((edition, i) => ({
+    params: { id: edition.id },
+    props: { edition, newer: editions[i - 1] ?? null, older: editions[i + 1] ?? null },
+  }));
+}
+
+interface Props {
+  edition: Edition;
+  newer: Edition | null;
+  older: Edition | null;
+}
+const { edition, newer, older } = Astro.props;
+const pageTitle = `${edition.headline} (${edition.label}, ${longDate(edition.date)})`;
+---
+
+<Base
+  title={pageTitle}
+  description={edition.sixtySecondRead[0] ?? edition.headline}
+  path={`editions/${edition.id}/`}
+  section="archive"
+  index
+>
+  <span hidden data-pagefind-meta={`edition:${edition.label}, ${shortDate(edition.date)}`} data-pagefind-sort={`date:${edition.date}`}></span>
+  <EditionView edition={edition} />
+
+  <Verification edition={edition} />
+
+  <nav aria-label="Other editions" class="mt-14 grid gap-5 border-y border-rule py-5 sm:grid-cols-2" data-pagefind-ignore>
+    <div>
+      {
+        older && (
+          <a href={url(`editions/${older.id}`)} class="group block no-underline" rel="prev">
+            <span class="meta block"><span aria-hidden="true">← </span>Older edition</span>
+            <span class="mt-1 block font-serif text-lg leading-snug font-semibold group-hover:underline">{older.headline}</span>
+            <span class="fine mt-1 block">{older.label}, {shortDate(older.date)}</span>
+          </a>
+        )
+      }
+    </div>
+    <div class="sm:text-right">
+      {
+        newer && (
+          <a href={url(`editions/${newer.id}`)} class="group block no-underline" rel="next">
+            <span class="meta block">Newer edition<span aria-hidden="true"> →</span></span>
+            <span class="mt-1 block font-serif text-lg leading-snug font-semibold group-hover:underline">{newer.headline}</span>
+            <span class="fine mt-1 block">{newer.label}, {shortDate(newer.date)}</span>
+          </a>
+        )
+      }
+    </div>
+  </nav>
+
+  <Sources
+    sources={edition.sources}
+    note={`The full source list for this edition: ${plural(edition.sources.length, 'link')}.`}
+  />
+</Base>

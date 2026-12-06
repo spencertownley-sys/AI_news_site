@@ -1,0 +1,60 @@
+# Press, newsletter and policy feeds. Edit by hand; reloaded on every run.
+#
+#   name:      publisher name shown in source lists
+#   url:       RSS/Atom feed
+#   filter:    true  = general feed; keep only entries that match the keywords
+#                      or orgs watchlists
+#              false = AI-focused feed; keep everything in the window
+#   paywalled: true  = headlines only (the summary is dropped)
+#   tier:      press (default) | primary
+
+press:
+  - {name: TechCrunch, url: "https://techcrunch.com/category/artificial-intelligence/feed/", filter: false}
+  - {name: The Verge, url: "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", filter: false}
+  - {name: Ars Technica, url: "https://arstechnica.com/ai/feed/", filter: false}
+  - {name: VentureBeat, url: "https://venturebeat.com/category/ai/feed/", filter: false}
+  - {name: Semafor, url: "https://www.semafor.com/rss.xml", filter: true}
+  - {name: MIT Technology Review, url: "https://www.technologyreview.com/topic/artificial-intelligence/feed", filter: false}
+  - {name: WIRED, url: "https://www.wired.com/feed/tag/ai/latest/rss", filter: false}
+  - {name: The Decoder, url: "https://the-decoder.com/feed/", filter: false}
+  - {name: The Register, url: "https://www.theregister.com/software/ai_ml/headlines.atom", filter: false}
+  - {name: IEEE Spectrum, url: "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss", filter: false}
+  - {name: ZDNET, url: "https://www.zdnet.com/topic/artificial-intelligence/rss.xml", filter: false}
+  - {name: SiliconANGLE, url: "https://siliconangle.com/category/ai/feed/", filter: false}
+  - {name: MarkTechPost, url: "https://www.marktechpost.com/feed/", filter: false}
+  - {name: 404 Media, url: "https://www.404media.co/rss/", filter: true}
+  - {name: Bloomberg Technology, url: "https://feeds.bloomberg.com/technology/news.rss", filter: true, paywalled: true}
+  - {name: Financial Times, url: "https://www.ft.com/artificial-intelligence?format=rss", filter: false, paywalled: true}
+  - {name: The Information, url: "https://www.theinformation.com/feed", filter: true, paywalled: true}
+  - {name: Stratechery, url: "https://stratechery.com/feed/", filter: true, paywalled: true}
+  - {name: Platformer, url: "https://www.platformer.news/rss/", filter: true}
+  - {name: Nature Machine Intelligence, url: "https://www.nature.com/natmachintell.rss", filter: false}
+
+newsletters:
+  - {name: Import AI, url: "https://importai.substack.com/feed", filter: false}
+  - {name: Simon Willison's Weblog, url: "https://simonwillison.net/atom/everything/", filter: true}
+  - {name: Latent Space, url: "https://www.latent.space/feed", filter: false}
+  - {name: Interconnects, url: "https://www.interconnects.ai/feed", filter: false}
+  - {name: One Useful Thing, url: "https://www.oneusefulthing.org/feed", filter: false}
+  - {name: Don't Worry About the Vase, url: "https://thezvi.substack.com/feed", filter: false}
+  - {name: AI Snake Oil, url: "https://www.aisnakeoil.com/feed", filter: false}
+  - {name: Understanding AI, url: "https://www.understandingai.org/feed", filter: false}
+  - {name: Exponential View, url: "https://www.exponentialview.co/feed", filter: true}
+  - {name: The Pragmatic Engineer, url: "https://newsletter.pragmaticengineer.com/feed", filter: true, paywalled: true}
+
+# Policy feeds read by collectors/policy.py (in addition to the Federal Register API).
+policy:
+  - {name: European Commission Digital Strategy, url: "https://digital-strategy.ec.europa.eu/en/rss.xml", filter: true, tier: primary}
+  - {name: EU AI Act (Future of Life Institute tracker), url: "https://artificialintelligenceact.eu/feed/", filter: false}
+  - {name: UK AI Security Institute, url: "https://www.gov.uk/government/organisations/ai-security-institute.atom", filter: false, tier: primary}
+  - {name: UK Department for Science, Innovation and Technology, url: "https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology.atom", filter: true, tier: primary}
+  - {name: NIST, url: "https://www.nist.gov/news-events/news/rss.xml", filter: true, tier: primary}
+  - {name: MultiState AI Legislation Tracker, url: "https://www.multistate.ai/updates?format=rss", filter: false}
+  - {name: Transparency Coalition, url: "https://www.transparencycoalition.ai/news?format=rss", filter: false}
+  - {name: Tech Policy Press, url: "https://www.techpolicy.press/rss/feed.xml", filter: true}
+  - {name: CSET, url: "https://cset.georgetown.edu/feed/", filter: false}
+  - {name: Future of Privacy Forum, url: "https://fpf.org/feed/", filter: true}
+  - {name: Electronic Frontier Foundation, url: "https://www.eff.org/rss/updates.xml", filter: true}
+
+# Subreddits read by collectors/reddit.py.
+subreddits: [LocalLLaMA, MachineLearning, OpenAI, ClaudeAI, singularity]

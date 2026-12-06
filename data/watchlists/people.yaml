@@ -1,0 +1,149 @@
+# People watchlist. Edit by hand; reloaded on every run.
+#
+#   name:     canonical name used as the entity tag and matched in titles/abstracts
+#   role:     researcher | builder | executive | policy | journalist | commentator
+#   org:      affiliation (informational)
+#   bluesky:  handle, or null if the person has no verified Bluesky account.
+#             The author feed of every non-null handle is pulled each run.
+#   threads:  Threads handle where known, else null.
+#
+# Bluesky handles below were matched by display name and bio on 2026-12-05.
+# Null means no account was found or the match could not be trusted
+# (parody, mirror or same-name accounts are deliberately left out).
+
+people:
+  - {name: "Andrej Karpathy", role: researcher, org: "Eureka Labs", bluesky: null, threads: null}
+  - {name: "Yann LeCun", role: researcher, org: "AMI Labs / NYU", bluesky: yann-lecun.bsky.social, threads: yannlecun}
+  - {name: "Geoffrey Hinton", role: researcher, org: "University of Toronto", bluesky: null, threads: null}
+  - {name: "Yoshua Bengio", role: researcher, org: "Mila", bluesky: yoshuabengio.bsky.social, threads: null}
+  - {name: "Fei-Fei Li", role: researcher, org: "World Labs / Stanford", bluesky: drfeifei.bsky.social, threads: null}
+  - {name: "Andrew Ng", role: researcher, org: "DeepLearning.AI", bluesky: null, threads: null}
+  - {name: "Demis Hassabis", role: executive, org: "Google DeepMind", bluesky: null, threads: null}
+  - {name: "Sam Altman", role: executive, org: "OpenAI", bluesky: null, threads: null}
+  - {name: "Dario Amodei", role: executive, org: "Anthropic", bluesky: null, threads: null}
+  - {name: "Ilya Sutskever", role: researcher, org: "Safe Superintelligence", bluesky: null, threads: null}
+  - {name: "Mira Murati", role: executive, org: "Thinking Machines Lab", bluesky: null, threads: null}
+  - {name: "Greg Brockman", role: executive, org: "OpenAI", bluesky: null, threads: null}
+  - {name: "Jeff Dean", role: researcher, bluesky: jeffdean.bsky.social, threads: null}
+  - {name: "Oriol Vinyals", role: researcher, org: "Google DeepMind", bluesky: null, threads: null}
+  - {name: "Chris Olah", role: researcher, org: "Anthropic", bluesky: colah.bsky.social, threads: null}
+  - {name: "Jan Leike", role: researcher, org: "Anthropic", bluesky: janleike.bsky.social, threads: null}
+  - {name: "Paul Christiano", role: researcher, bluesky: null, threads: null}
+  - {name: "Percy Liang", role: researcher, bluesky: null, threads: null}
+  - {name: "Christopher Manning", role: researcher, bluesky: chrmanning.bsky.social, threads: null}
+  - {name: "Sebastian Raschka", role: researcher, bluesky: rasbt.bsky.social, threads: null}
+  - {name: "Jeremy Howard", role: builder, org: "Answer.AI", bluesky: howard.fm, threads: null}
+  - {name: "Simon Willison", role: builder, org: "Datasette", bluesky: simonwillison.net, threads: null}
+  - {name: "François Chollet", role: researcher, bluesky: null, threads: null}
+  - {name: "Soumith Chintala", role: builder, bluesky: soumithchintala.bsky.social, threads: null}
+  - {name: "Ethan Mollick", role: commentator, org: "Wharton", bluesky: emollick.bsky.social, threads: null}
+  - {name: "Gary Marcus", role: commentator, bluesky: garymarcus.bsky.social, threads: null}
+  - {name: "Emily M. Bender", role: researcher, bluesky: emilymbender.bsky.social, threads: null}
+  - {name: "Timnit Gebru", role: researcher, bluesky: timnitgebru.blacksky.app, threads: null}
+  - {name: "Margaret Mitchell", role: researcher, bluesky: mmitchell.bsky.social, threads: null}
+  - {name: "Melanie Mitchell", role: researcher, bluesky: melaniemitchell.bsky.social, threads: null}
+  - {name: "Arvind Narayanan", role: researcher, bluesky: randomwalker.bsky.social, threads: null}
+  - {name: "Sayash Kapoor", role: researcher, bluesky: sayash.bsky.social, threads: null}
+  - {name: "Zvi Mowshowitz", role: commentator, org: "Don't Worry About the Vase", bluesky: thezvi.bsky.social, threads: null}
+  - {name: "Jack Clark", role: executive, org: "Anthropic", bluesky: null, threads: null}
+  - {name: "Helen Toner", role: policy, bluesky: hlntnr.bsky.social, threads: null}
+  - {name: "Miles Brundage", role: policy, bluesky: milesbrundage.bsky.social, threads: null}
+  - {name: "Nathan Lambert", role: researcher, org: "Interconnects", bluesky: natolambert.bsky.social, threads: null}
+  - {name: "Shawn Wang", role: builder, org: "Latent Space", bluesky: null, threads: null}
+  - {name: "Hamel Husain", role: builder, bluesky: hamel.bsky.social, threads: null}
+  - {name: "Eugene Yan", role: builder, bluesky: eugeneyan.com, threads: null}
+  - {name: "Chip Huyen", role: builder, bluesky: chiphuyen.bsky.social, threads: null}
+  - {name: "Lilian Weng", role: researcher, bluesky: null, threads: null}
+  - {name: "Jim Fan", role: researcher, bluesky: null, threads: null}
+  - {name: "Sasha Rush", role: researcher, bluesky: srushnlp.bsky.social, threads: null}
+  - {name: "Yoav Goldberg", role: researcher, bluesky: yoavgo.bsky.social, threads: null}
+  - {name: "Kyunghyun Cho", role: researcher, bluesky: null, threads: null}
+  - {name: "Jonathan Frankle", role: researcher, org: "Databricks", bluesky: jfrankle.com, threads: null}
+  - {name: "Clement Delangue", role: executive, org: "Hugging Face", bluesky: null, threads: null}
+  - {name: "Thomas Wolf", role: builder, org: "Hugging Face", bluesky: thomwolf.bsky.social, threads: null}
+  - {name: "Julien Chaumond", role: builder, org: "Hugging Face", bluesky: julien-c.hf.co, threads: null}
+  - {name: "Harrison Chase", role: builder, org: "LangChain", bluesky: null, threads: null}
+  - {name: "Jerry Liu", role: builder, org: "LlamaIndex", bluesky: null, threads: null}
+  - {name: "Georgi Gerganov", role: builder, org: "llama.cpp", bluesky: null, threads: null}
+  - {name: "Tom Goldstein", role: researcher, bluesky: null, threads: null}
+  - {name: "Sara Hooker", role: researcher, bluesky: sarahooker.bsky.social, threads: null}
+  - {name: "Aidan Gomez", role: executive, bluesky: aidangomez.bsky.social, threads: null}
+  - {name: "Arthur Mensch", role: executive, org: "Mistral AI", bluesky: arthurmensch.bsky.social, threads: null}
+  - {name: "Mustafa Suleyman", role: executive, org: "Microsoft", bluesky: mustafasuleymanai.bsky.social, threads: null}
+  - {name: "Kevin Scott", role: executive, org: "Microsoft", bluesky: null, threads: null}
+  - {name: "Satya Nadella", role: executive, org: "Microsoft", bluesky: null, threads: null}
+  - {name: "Sundar Pichai", role: executive, org: "Google", bluesky: null, threads: null}
+  - {name: "Jensen Huang", role: executive, org: "NVIDIA", bluesky: null, threads: null}
+  - {name: "Mark Zuckerberg", role: executive, org: "Meta", bluesky: null, threads: zuck}
+  - {name: "Alexandr Wang", role: executive, bluesky: null, threads: null}
+  - {name: "Noam Brown", role: researcher, org: "OpenAI", bluesky: polynoamial.bsky.social, threads: null}
+  - {name: "Logan Kilpatrick", role: builder, bluesky: null, threads: null}
+  - {name: "Amanda Askell", role: researcher, org: "Anthropic", bluesky: null, threads: null}
+  - {name: "Neel Nanda", role: researcher, org: "Google DeepMind", bluesky: null, threads: null}
+  - {name: "Ethan Perez", role: researcher, bluesky: null, threads: null}
+  - {name: "Dan Hendrycks", role: researcher, bluesky: null, threads: null}
+  - {name: "Eliezer Yudkowsky", role: commentator, bluesky: null, threads: null}
+  - {name: "Stuart Russell", role: researcher, bluesky: null, threads: null}
+  - {name: "Max Tegmark", role: researcher, bluesky: null, threads: null}
+  - {name: "Kate Crawford", role: researcher, bluesky: katecrawford.bsky.social, threads: null}
+  - {name: "Meredith Whittaker", role: policy, org: "Signal / AI Now", bluesky: meredithmeredith.bsky.social, threads: null}
+  - {name: "Joy Buolamwini", role: researcher, bluesky: poetofcode.bsky.social, threads: null}
+  - {name: "Rumman Chowdhury", role: policy, bluesky: ruchowdh.bsky.social, threads: null}
+  - {name: "Casey Newton", role: journalist, org: "Platformer", bluesky: caseynewton.bsky.social, threads: null}
+  - {name: "Kevin Roose", role: journalist, org: "The New York Times", bluesky: kevinroose.com, threads: null}
+  - {name: "Benedict Evans", role: commentator, bluesky: null, threads: null}
+  - {name: "Ben Thompson", role: commentator, bluesky: null, threads: null}
+  - {name: "Azeem Azhar", role: commentator, bluesky: null, threads: null}
+  - {name: "Timothy B. Lee", role: journalist, org: "Understanding AI", bluesky: binarybits.bsky.social, threads: null}
+  - {name: "Kylie Robison", role: journalist, bluesky: kylierobison.com, threads: null}
+  - {name: "Alex Heath", role: journalist, bluesky: alexeheath.com, threads: null}
+  - {name: "Dwarkesh Patel", role: commentator, bluesky: null, threads: null}
+  - {name: "Lex Fridman", role: commentator, bluesky: lexfridman.bsky.social, threads: null}
+  - {name: "Nat Friedman", role: builder, bluesky: null, threads: null}
+  - {name: "Riley Goodside", role: builder, bluesky: null, threads: null}
+  - {name: "Chelsea Finn", role: researcher, bluesky: null, threads: null}
+  - {name: "Sergey Levine", role: researcher, bluesky: null, threads: null}
+  - {name: "Pieter Abbeel", role: researcher, bluesky: null, threads: null}
+  - {name: "Raia Hadsell", role: researcher, org: "Google DeepMind", bluesky: null, threads: null}
+  - {name: "Shane Legg", role: researcher, org: "Google DeepMind", bluesky: null, threads: null}
+  - {name: "Koray Kavukcuoglu", role: researcher, org: "Google DeepMind", bluesky: null, threads: null}
+  - {name: "David Silver", role: researcher, org: "Google DeepMind", bluesky: null, threads: null}
+  - {name: "John Schulman", role: researcher, bluesky: null, threads: null}
+  - {name: "Wojciech Zaremba", role: researcher, bluesky: null, threads: null}
+  - {name: "Ian Goodfellow", role: researcher, bluesky: ian-goodfellow.bsky.social, threads: null}
+  - {name: "Daphne Koller", role: researcher, bluesky: null, threads: null}
+  - {name: "Been Kim", role: researcher, bluesky: null, threads: null}
+  - {name: "Yejin Choi", role: researcher, bluesky: null, threads: null}
+  - {name: "Luke Zettlemoyer", role: researcher, bluesky: lukezettlemoyer.bsky.social, threads: null}
+  - {name: "Graham Neubig", role: researcher, bluesky: gneubig.bsky.social, threads: null}
+  - {name: "Jacob Andreas", role: researcher, bluesky: null, threads: null}
+  - {name: "Tal Linzen", role: researcher, bluesky: tallinzen.bsky.social, threads: null}
+  - {name: "Ellie Pavlick", role: researcher, bluesky: null, threads: null}
+  - {name: "Rachel Thomas", role: researcher, bluesky: math-rachel.bsky.social, threads: null}
+  - {name: "Vicki Boykis", role: builder, bluesky: null, threads: null}
+  - {name: "Charles Frye", role: builder, bluesky: charles-irl.bsky.social, threads: null}
+  - {name: "Jay Alammar", role: builder, bluesky: jayalammar.bsky.social, threads: null}
+  - {name: "Maxime Labonne", role: builder, bluesky: maximelabonne.bsky.social, threads: null}
+  - {name: "Philipp Schmid", role: builder, bluesky: philschmid.bsky.social, threads: null}
+  - {name: "Omar Sanseviero", role: builder, bluesky: osanseviero.bsky.social, threads: null}
+  - {name: "Delip Rao", role: commentator, bluesky: deliprao.bsky.social, threads: null}
+  - {name: "Will Knight", role: journalist, org: "WIRED", bluesky: willknight.bsky.social, threads: null}
+  - {name: "Karen Hao", role: journalist, org: "Independent journalist", bluesky: karenhao.bsky.social, threads: null}
+  - {name: "Cade Metz", role: journalist, bluesky: null, threads: null}
+  - {name: "Steven Levy", role: journalist, org: "WIRED", bluesky: stevenlevy.bsky.social, threads: null}
+  - {name: "Ed Zitron", role: commentator, bluesky: edzitron.com, threads: null}
+  - {name: "Molly White", role: commentator, bluesky: molly.wiki, threads: null}
+  - {name: "Thomas G. Dietterich", role: researcher, bluesky: null, threads: null}
+  - {name: "Subbarao Kambhampati", role: researcher, bluesky: rao2z.bsky.social, threads: null}
+  - {name: "Kenneth Stanley", role: researcher, bluesky: kennethstanley.bsky.social, threads: null}
+  - {name: "Jeff Clune", role: researcher, bluesky: jeffclune.com, threads: null}
+  - {name: "David Ha", role: researcher, bluesky: null, threads: null}
+  - {name: "Andrew Gordon Wilson", role: researcher, bluesky: andrewgwils.bsky.social, threads: null}
+  - {name: "Ted Underwood", role: researcher, bluesky: tedunderwood.com, threads: null}
+  - {name: "Dylan Hadfield-Menell", role: researcher, bluesky: dhadfieldmenell.bsky.social, threads: null}
+  - {name: "Alex Hanna", role: researcher, bluesky: alexhanna.bsky.social, threads: null}
+  - {name: "Abeba Birhane", role: researcher, bluesky: abeba.blacksky.app, threads: null}
+  - {name: "Deb Raji", role: researcher, bluesky: rajiinio.bsky.social, threads: null}
+  - {name: "Suresh Venkatasubramanian", role: policy, bluesky: geomblog.bsky.social, threads: null}
+  - {name: "Alondra Nelson", role: policy, bluesky: null, threads: null}
+  - {name: "Brian Merchant", role: journalist, bluesky: bcmerchant.bsky.social, threads: null}

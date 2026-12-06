@@ -1,0 +1,78 @@
+---
+import Base from '../layouts/Base.astro';
+import { repoUrl } from '../lib/config';
+import { url } from '../lib/url';
+---
+
+<Base
+  title="About"
+  description="The Context Window is a free, no-login AI news briefing published twice a day, with a podcast episode for each edition."
+  path="about/"
+  index
+>
+  <header>
+    <p class="kicker">About</p>
+    <h1 class="mt-3 font-serif text-4xl leading-tight font-semibold tracking-tight sm:text-5xl">
+      A free AI news briefing, twice a day
+    </h1>
+  </header>
+
+  <div class="prose mt-7">
+    <p>
+      The Context Window is a free, no-login briefing on artificial intelligence. It is published twice a day, with a
+      longer roll-up on Sundays, and every edition comes with a podcast episode.
+    </p>
+
+    <h2>When it publishes</h2>
+    <ul>
+      <li><strong>Morning Brief:</strong> every day by 6:00 AM Pacific.</li>
+      <li><strong>Evening Edition:</strong> every day by 5:00 PM Pacific.</li>
+      <li><strong>Weekly Roll-up:</strong> Sundays at 8:00 AM Pacific.</li>
+    </ul>
+    <p>
+      Each edition opens with a 60-second read, followed by top stories, releases and models, research, projects and
+      open source, policy, money and markets, a Social Pulse section, and quick hits. Every item links to its sources.
+    </p>
+
+    <h2>What it does not have</h2>
+    <p>
+      No ads. No tracking. No newsletter. No comments. No paid tier. There is no account to create and nothing to sign
+      up for. The pages load no third-party scripts, fonts or embeds.
+    </p>
+
+    <h2>How it is made</h2>
+    <p>
+      The Context Window is produced by an automated pipeline, and it says so. Scripts collect items from public
+      sources, group and rank them, and an AI model drafts each edition. A second, separate AI pass checks the draft
+      against the linked sources before it is published. The podcast script is also written by AI and is read by two
+      synthetic voices.
+    </p>
+    <p>
+      Automation makes mistakes. When one is found it is fixed and logged on the
+      <a href={url('corrections')}>corrections page</a>. The full process, including its limits, is described on the
+      <a href={url('methodology')}>methodology page</a>.
+    </p>
+
+    <h2>Ways to read and listen</h2>
+    <ul>
+      <li>On this site: <a href={url()}>today's edition</a> and the <a href={url('archive')}>archive</a>.</li>
+      <li>
+        By feed: <a href={url('feed.xml')}>RSS</a>, <a href={url('atom.xml')}>Atom</a> or
+        <a href={url('feed.json')}>JSON Feed</a>.
+      </li>
+      <li>By ear: the <a href={url('podcast')}>podcast page</a> has a player and a feed address for podcast apps.</li>
+    </ul>
+
+    {
+      repoUrl && (
+        <>
+          <h2>Open source</h2>
+          <p>
+            The code, source watchlists and scoring weights are public in the
+            <a href={repoUrl} rel="noopener noreferrer">GitHub repository</a>.
+          </p>
+        </>
+      )
+    }
+  </div>
+</Base>

@@ -1,0 +1,23 @@
+---
+import type { Confidence } from '../lib/data';
+
+interface Props {
+  confidence: Confidence | null;
+}
+const { confidence } = Astro.props;
+
+const HELP: Record<Confidence, string> = {
+  confirmed: 'Confirmed: backed by a primary source or official statement.',
+  reported: 'Reported: credible press reporting, not officially confirmed.',
+  unconfirmed: 'Unconfirmed: circulating on social media or single-sourced. Treat with caution.',
+};
+---
+
+{
+  confidence && (
+    <span class={`badge badge-${confidence}`} title={HELP[confidence]}>
+      <span class="sr-only">Confidence: </span>
+      {confidence}
+    </span>
+  )
+}

@@ -1,0 +1,237 @@
+# Keywords watchlist. Edit by hand; reloaded on every run.
+#
+# Every term is matched case-insensitively on word boundaries in titles and
+# summaries. A match (a) marks an item as AI-relevant for general feeds,
+# Hacker News and arXiv pre-filtering, and (b) tags the item with the topic
+# of the group the term sits in. Terms listed under `search` are also used as
+# live search queries on Bluesky and Threads (keep that list short: each term
+# is one API call per run).
+
+topics:
+  models:
+    - large language model
+    - LLM
+    - foundation model
+    - frontier model
+    - open-weight
+    - open weights
+    - multimodal
+    - vision-language model
+    - small language model
+    - reasoning model
+    - diffusion model
+    - world model
+    - text-to-video
+    - text-to-image
+    - speech model
+    - embedding model
+  model families:
+    - GPT-5
+    - Claude
+    - Gemini
+    - Llama
+    - Mistral
+    - Grok
+    - DeepSeek
+    - Qwen
+    - Gemma
+    - Phi-4
+    - Kimi
+    - Sora
+    - Veo
+  agents:
+    - AI agent
+    - AI agents
+    - agentic
+    - computer use
+    - coding agent
+    - Model Context Protocol
+    - MCP server
+    - tool use
+    - multi-agent
+    - browser agent
+  developer tools:
+    - Claude Code
+    - Codex
+    - Cursor
+    - GitHub Copilot
+    - vibe coding
+    - LangChain
+    - LlamaIndex
+    - vLLM
+    - llama.cpp
+    - Ollama
+    - PyTorch
+    - JAX
+    - Transformers
+  training and inference:
+    - fine-tuning
+    - LoRA
+    - quantization
+    - distillation
+    - reinforcement learning
+    - RLHF
+    - synthetic data
+    - inference
+    - context window
+    - prompt caching
+    - retrieval-augmented generation
+    - RAG
+    - tokenizer
+    - mixture of experts
+  research:
+    - transformer
+    - attention mechanism
+    - interpretability
+    - mechanistic interpretability
+    - sparse autoencoder
+    - chain-of-thought
+    - in-context learning
+    - benchmark
+    - state-of-the-art
+    - arXiv
+    - NeurIPS
+    - ICML
+    - ICLR
+  evaluation:
+    - evals
+    - SWE-bench
+    - ARC-AGI
+    - LMArena
+    - red teaming
+    - hallucination
+  safety and alignment:
+    - AI safety
+    - alignment
+    - jailbreak
+    - prompt injection
+    - superintelligence
+    - AGI
+    - existential risk
+    - model welfare
+    - deepfake
+  AI policy:
+    - AI regulation
+    - EU AI Act
+    - AI Act
+    - executive order
+    - export controls
+    - AI Safety Institute
+    - AI Security Institute
+    - copyright
+    - AI liability
+    - preemption
+    - AI bill
+  compute and chips:
+    - GPU
+    - data center
+    - datacenter
+    - AI chip
+    - TPU
+    - Blackwell
+    - HBM
+    - gigawatt
+    - Stargate
+    - compute
+  robotics:
+    - humanoid
+    - robotics
+    - embodied AI
+    - self-driving
+    - autonomous vehicle
+    - vision-language-action
+  business:
+    - AI startup
+    - funding round
+    - Series A
+    - Series B
+    - valuation
+    - acquisition
+    - IPO
+    - AI layoffs
+  applications:
+    - generative AI
+    - artificial intelligence
+    - machine learning
+    - deep learning
+    - neural network
+    - chatbot
+    - AI assistant
+    - AI search
+    - voice agent
+    - AI in healthcare
+    - drug discovery
+    - AI tutor
+    - open source AI
+
+# Live search queries for Bluesky and Threads (one API call each, per run).
+search:
+  - LLM
+  - AI agents
+  - Claude
+  - ChatGPT
+  - Gemini
+  - OpenAI
+  - Anthropic
+  - DeepMind
+  - open weights
+  - Hugging Face
+  - AI safety
+  - AI regulation
+  - arXiv
+  - Claude Code
+  - local LLM
+
+# Ambiguous short terms that only count when the surrounding text is clearly
+# about AI (at least one other keyword or org also matches).
+weak:
+  - Claude
+  - Gemini
+  - Llama
+  - Mistral
+  - Grok
+  - Sora
+  - Veo
+  - Cursor
+  - Codex
+  - Kimi
+  - compute
+  - inference
+  - alignment
+  - transformer
+  - Transformers
+  - benchmark
+  - copyright
+  - acquisition
+  - valuation
+  - IPO
+  - Series A
+  - Series B
+  - funding round
+  - executive order
+  - export controls
+  - data center
+  - datacenter
+  - GPU
+  - robotics
+  - self-driving
+  - autonomous vehicle
+  - humanoid
+  - preemption
+  - state-of-the-art
+  - tool use
+  - distillation
+  - quantization
+  - tokenizer
+  - gigawatt
+  - JAX
+  - RAG
+  - AGI
+  - TPU
+  - HBM
+  - evals
+  - hallucination
+  - jailbreak
+  - multimodal
+  - Stargate
+  - Blackwell

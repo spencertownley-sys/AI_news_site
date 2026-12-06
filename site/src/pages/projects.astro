@@ -1,0 +1,40 @@
+---
+import Base from '../layouts/Base.astro';
+import Item from '../components/Item.astro';
+import Sources from '../components/Sources.astro';
+import { projects, sourcesOf } from '../lib/data';
+import { plural } from '../lib/format';
+---
+
+<Base
+  title="Projects"
+  description="A directory of the AI projects and open source releases covered in The Context Window."
+  path="projects/"
+  section="projects"
+>
+  <header>
+    <p class="kicker">Projects</p>
+    <h1 class="mt-3 font-serif text-4xl leading-tight font-semibold tracking-tight sm:text-5xl">
+      Projects and open source
+    </h1>
+    <p class="mt-4 text-ink-soft">
+      {
+        projects.length > 0
+          ? `${plural(projects.length, 'project')} covered so far, newest first. Each title links to the project; the date links back to the edition that covered it.`
+          : 'Projects will be listed here once the first edition is published.'
+      }
+    </p>
+  </header>
+
+  {
+    projects.length > 0 && (
+      <div class="mt-8 divide-y divide-rule border-t-2 border-rule-strong">
+        {projects.map((item) => (
+          <Item item={item} level={2} showEdition linkOut />
+        ))}
+      </div>
+    )
+  }
+
+  <Sources sources={sourcesOf(projects)} />
+</Base>

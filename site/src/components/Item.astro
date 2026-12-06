@@ -1,0 +1,110 @@
+---
+// One news item. Every string here comes from collected or model-written data
+// and is rendered as escaped text only.
+import type { Item } from '../lib/data';
+import { anchorId, getEdition, topicsOf } from '../lib/data';
+import { shortDate } from '../lib/format';
+import { url } from '../lib/url';
+import ConfidenceBadge from './ConfidenceBadge.astro';
+import SourceLinks from './SourceLinks.astro';
+
+interface Props {
+  item: Item;
+  /** lead = Top Stories, compact = Quick Hits, standard = everything else. */
+  variant?: 'lead' | 'standard' | 'compact';
+  /** Heading level for the item title. */
+  level?: 2 | 3 | 4;
+  /** Show a link back to the item's edition (for cross-edition listings). */
+  showEdition?: boolean;
+  /** Link the title out to the first source (projects directory). */
+  linkOut?: boolean;
+}
+
+const { item, variant = 'standard', level = 3, showEdition = false, linkOut = false } = Astro.props;
+const Heading = `h${level}` as 'h2' | 'h3' | 'h4';
+const anchor = anchorId(item.id);
+const edition = showEdition ? getEdition(item.edition) : undefined;
+const permalink = url(`editions/${item.edition}#${anchor}`);
+const outUrl = linkOut ? (item.sources.find((s) => s.url)?.url ?? null) : null;
+
+const topicChips = topicsOf(item);
+
+const titleClass = {
+  lead: 'font-serif text-[1.7rem] leading-[1.18] font-semibold tracking-tight sm:text-[2rem]',
+  standard: 'font-serif text-[1.3rem] leading-snug font-semibold',
+  compact: 'font-serif text-[1.075rem] leading-snug font-semibold',
+}[variant];
+---
+
+{
+  variant === 'compact' ? (
+    <article id={anchor} class="item py-3.5">
+      <Heading class={titleClass} id={`${anchor}-title`}>
+        {item.title}
+      </Heading>
+      {item.summary && <p class="mt-1 line-clamp-2 text-[1rem] leading-normal text-ink-soft">{item.summary}</p>}
+      <div class="mt-1.5 flex flex-wrap items-baseline gap-x-4 gap-y-1">
+        <SourceLinks sources={item.sources} label={item.sources.length === 1 ? 'Source' : 'Sources'} />
+        <ConfidenceBadge confidence={item.confidence} />
+        {edition && (
+          <a class="fine" href={permalink}>
+            {edition.label}, {shortDate(edition.date)}
+          </a>
+        )}
+      </div>
+    </article>
+  ) : (
+    <article id={anchor} class:list={['item', variant === 'lead' ? 'py-7' : 'py-6']}>
+      {(item.confidence || edition) && (
+        <div class="mb-2 flex flex-wrap items-center gap-x-4 gap-y-1">
+          <ConfidenceBadge confidence={item.confidence} />
+          {edition && (
+            <a class="fine" href={permalink}>
+              {edition.label}, {shortDate(edition.date)}
+            </a>
+          )}
+        </div>
+      )}
+      <Heading class={titleClass} id={`${anchor}-title`}>
+        {outUrl ? (
+          <a href={outUrl} rel="noopener noreferrer" class="no-underline hover:underline">
+            {item.title}
+          </a>
+        ) : (
+          item.title
+        )}
+      </Heading>
+      {item.summary && (
+        <p class:list={['mt-2.5 text-ink-soft', variant === 'lead' ? 'text-[1.175rem] leading-relaxed' : '']}>
+          {item.summary}
+        </p>
+      )}
+      {item.why && (
+        <p class="why mt-3.5 text-[1.05rem] leading-normal">
+          <span class="why-label">Why it matters</span>
+          {item.why}
+        </p>
+      )}
+      {(item.entities.length > 0 || topicChips.length > 0) && (
+        <ul class="mt-4 flex flex-wrap gap-1.5" aria-label="Entities and topics">
+          {item.entities.map((name) => (
+            <li class="max-w-full">
+              <span class="chip chip-entity">{name}</span>
+            </li>
+          ))}
+          {topicChips.map((t) => (
+            <li class="max-w-full">
+              <a class="chip" href={url(`topics/${t.slug}`)}>
+                <span aria-hidden="true" class="mr-0.5 text-muted">#</span>
+                {t.name}
+              </a>
+            </li>
+          ))}
+        </ul>
+      )}
+      <div class="mt-3.5">
+        <SourceLinks sources={item.sources} label={item.sources.length === 1 ? 'Source' : 'Sources'} />
+      </div>
+    </article>
+  )
+}

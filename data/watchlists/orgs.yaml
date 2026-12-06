@@ -1,0 +1,220 @@
+# Organizations watchlist. Edit by hand; reloaded on every run.
+#
+# Each org:
+#   name:      canonical name used as the entity tag
+#   aliases:   other spellings / product names that should map to this org
+#   domains:   sites that count as a PRIMARY source for this org
+#   feeds:     RSS/Atom feeds polled by collectors/lab_blogs.py
+#   sitemaps:  for orgs with no feed: {url, include: [path prefixes]} (uses <lastmod>)
+#   youtube:   channel ids polled by collectors/youtube.py
+#   bluesky:   official handle (author feed is pulled by collectors/bluesky.py)
+#   tickers:   stock tickers (informational; sec_filings uses the list at the bottom)
+
+orgs:
+  - name: OpenAI
+    aliases: [ChatGPT, GPT-5, GPT-6, Sora, Codex]
+    domains: [openai.com]
+    feeds: [https://openai.com/news/rss.xml]
+    youtube: [UCXZCJLdBC09xxGZ6gcdrc6A]
+  - name: Anthropic
+    aliases: [Claude, Claude Code]
+    domains: [anthropic.com, claude.com]
+    sitemaps:
+      - url: https://www.anthropic.com/sitemap.xml
+        include: [/news/, /research/, /engineering/]
+    youtube: [UCrDwWp7EBBv4NwvScIpBDOA]
+  - name: Google DeepMind
+    aliases: [DeepMind, Gemini, AlphaFold, Gemma, Veo]
+    domains: [deepmind.google, deepmind.com]
+    feeds: [https://deepmind.google/blog/rss.xml]
+    youtube: [UCP7jMXSY2xbc3KCAE0MHQ-A]
+  - name: Google
+    aliases: [Google AI, Google Research, Alphabet, NotebookLM]
+    domains: [blog.google, research.google, ai.google, googleblog.com]
+    feeds:
+      - https://blog.google/technology/ai/rss/
+      - https://research.google/blog/rss/
+    tickers: [GOOGL]
+  - name: Meta
+    aliases: [Meta AI, FAIR, Llama]
+    domains: [ai.meta.com, about.fb.com, engineering.fb.com]
+    feeds: [https://engineering.fb.com/feed/]
+    tickers: [META]
+  - name: Microsoft
+    aliases: [Microsoft Research, Copilot, Azure AI, MAI]
+    domains: [microsoft.com]
+    feeds: [https://www.microsoft.com/en-us/research/feed/]
+    youtube: [UCCb9_Kn8F_Opb3UCGm-lILQ]
+    tickers: [MSFT]
+  - name: NVIDIA
+    aliases: [Nvidia]
+    domains: [nvidia.com]
+    feeds:
+      - https://blogs.nvidia.com/feed/
+      - https://developer.nvidia.com/blog/feed
+    youtube: [UCHuiy8bXnmK5nisYHUd1J5g]
+    tickers: [NVDA]
+  - name: Mistral AI
+    aliases: [Mistral, Le Chat]
+    domains: [mistral.ai]
+    feeds: [https://mistral.ai/rss.xml]
+  - name: xAI
+    aliases: [Grok]
+    domains: [x.ai]
+  - name: Apple
+    aliases: [Apple Intelligence, Apple Machine Learning Research]
+    domains: [machinelearning.apple.com, apple.com]
+    feeds: [https://machinelearning.apple.com/rss.xml]
+  - name: Amazon
+    aliases: [Amazon Science, AWS, Amazon Web Services, Bedrock, Amazon Nova]
+    domains: [amazon.science, aboutamazon.com, aws.amazon.com]
+    feeds:
+      - https://www.amazon.science/index.rss
+      - https://aws.amazon.com/blogs/machine-learning/feed/
+    tickers: [AMZN]
+  - name: Hugging Face
+    aliases: [HuggingFace]
+    domains: [huggingface.co]
+    feeds: [https://huggingface.co/blog/feed.xml]
+    youtube: [UCHlNU7kIZhRgSbhHvFoy72w]
+  - name: IBM
+    aliases: [IBM Research, watsonx]
+    domains: [research.ibm.com, ibm.com]
+    feeds: [https://research.ibm.com/rss]
+  - name: Salesforce
+    aliases: [Salesforce AI Research, Agentforce]
+    domains: [salesforce.com]
+    feeds: [https://www.salesforce.com/blog/category/ai-research/feed/]
+  - name: Databricks
+    aliases: [MosaicML]
+    domains: [databricks.com]
+    feeds: [https://www.databricks.com/feed]
+  - name: Snowflake
+    domains: [snowflake.com]
+  - name: Together AI
+    aliases: [Together.ai]
+    domains: [together.ai]
+    feeds: [https://www.together.ai/blog/rss.xml]
+  - name: Ollama
+    domains: [ollama.com]
+    feeds: [https://ollama.com/blog/rss.xml]
+  - name: Replicate
+    domains: [replicate.com]
+    feeds: [https://replicate.com/blog/rss]
+  - name: ElevenLabs
+    domains: [elevenlabs.io]
+    feeds: [https://elevenlabs.io/blog/rss.xml]
+  - name: GitHub
+    aliases: [GitHub Copilot]
+    domains: [github.blog]
+    feeds: [https://github.blog/ai-and-ml/feed/]
+  - name: Cloudflare
+    aliases: [Workers AI]
+    domains: [blog.cloudflare.com]
+    feeds: [https://blog.cloudflare.com/tag/ai/rss/]
+  - name: Weights & Biases
+    aliases: [wandb]
+    domains: [wandb.ai]
+    feeds: [https://wandb.ai/fully-connected/rss.xml]
+  - name: Allen Institute for AI
+    aliases: [AI2, Ai2]
+    domains: [allenai.org]
+    feeds: [https://allenai.org/rss.xml]
+  - name: METR
+    domains: [metr.org]
+    feeds: [https://metr.org/feed.xml]
+  - name: Berkeley AI Research
+    aliases: [BAIR]
+    domains: [bair.berkeley.edu]
+    feeds: [https://bair.berkeley.edu/blog/feed.xml]
+  - name: MIT
+    aliases: [MIT CSAIL, CSAIL]
+    domains: [news.mit.edu]
+    feeds: [https://news.mit.edu/topic/mitartificial-intelligence2-rss.xml]
+  - name: AI Alignment Forum
+    domains: [alignmentforum.org]
+    feeds: [https://www.alignmentforum.org/feed.xml]
+  # Tracked for entity tagging and primary-source detection; no working feed found.
+  - name: Cohere
+    domains: [cohere.com]
+  - name: Stability AI
+    aliases: [Stable Diffusion]
+    domains: [stability.ai]
+  - name: Perplexity
+    domains: [perplexity.ai]
+  - name: Scale AI
+    domains: [scale.com]
+  - name: Runway
+    domains: [runwayml.com]
+  - name: Midjourney
+    domains: [midjourney.com]
+  - name: DeepSeek
+    domains: [deepseek.com]
+  - name: Alibaba
+    aliases: [Qwen, Tongyi]
+    domains: [alibabacloud.com]
+  - name: Baidu
+    aliases: [Ernie]
+    domains: [baidu.com]
+  - name: Tencent
+    aliases: [Hunyuan]
+    domains: [tencent.com]
+  - name: Moonshot AI
+    aliases: [Kimi]
+    domains: [moonshot.cn, moonshot.ai]
+  - name: Safe Superintelligence
+    aliases: [SSI]
+    domains: [ssi.inc]
+  - name: Thinking Machines Lab
+    domains: [thinkingmachines.ai]
+  - name: Figure
+    aliases: [Figure AI]
+    domains: [figure.ai]
+  - name: Tesla
+    aliases: [Optimus, FSD]
+    domains: [tesla.com]
+  - name: Palantir
+    domains: [palantir.com]
+    tickers: [PLTR]
+  - name: Super Micro Computer
+    aliases: [Supermicro]
+    domains: [supermicro.com]
+    tickers: [SMCI]
+  - name: AMD
+    domains: [amd.com]
+  - name: Intel
+    domains: [intel.com]
+  - name: TSMC
+    domains: [tsmc.com]
+  - name: CoreWeave
+    domains: [coreweave.com]
+  - name: Cerebras
+    domains: [cerebras.ai]
+  - name: Groq
+    domains: [groq.com]
+  - name: LangChain
+    aliases: [LangGraph]
+    domains: [langchain.com, langchain.dev]
+  - name: Cursor
+    aliases: [Anysphere]
+    domains: [cursor.com]
+  - name: Sakana AI
+    domains: [sakana.ai]
+
+# Independent YouTube channels worth watching (not tied to one org above).
+youtube_channels:
+  - {name: Two Minute Papers, id: UCbfYPyITQ-7l4upoX8nvctg}
+  - {name: Yannic Kilcher, id: UCZHmQk67mSJgfCCTn7xBfew}
+  - {name: AI Explained, id: UCNJ1Ymd5yFuUPtn21xtRbbw}
+  - {name: Dwarkesh Patel, id: UCXl4i9dYBrFOabk0xGmbkRA}
+  - {name: Andrej Karpathy, id: UCXUPKJO5MZQN11PqgIvyuvQ}
+
+# SEC EDGAR: companies whose material-event filings (8-K) are collected.
+sec_companies:
+  - {ticker: NVDA, cik: 1045810, org: NVIDIA}
+  - {ticker: MSFT, cik: 789019, org: Microsoft}
+  - {ticker: GOOGL, cik: 1652044, org: Google}
+  - {ticker: META, cik: 1326801, org: Meta}
+  - {ticker: AMZN, cik: 1018724, org: Amazon}
+  - {ticker: PLTR, cik: 1321655, org: Palantir}
+  - {ticker: SMCI, cik: 1375365, org: Super Micro Computer}

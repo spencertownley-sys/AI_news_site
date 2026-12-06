@@ -1,0 +1,35 @@
+---
+import Base from '../../layouts/Base.astro';
+import { topics } from '../../lib/data';
+import { plural } from '../../lib/format';
+import { url } from '../../lib/url';
+---
+
+<Base title="Topics" description="Browse The Context Window by topic." path="topics/" section="topics">
+  <header>
+    <p class="kicker">Topics</p>
+    <h1 class="mt-3 font-serif text-4xl leading-tight font-semibold tracking-tight sm:text-5xl">Browse by topic</h1>
+    <p class="mt-4 text-ink-soft">
+      {
+        topics.length > 0
+          ? `${plural(topics.length, 'topic')} across all editions, most covered first.`
+          : 'Topics will appear here once the first edition is published.'
+      }
+    </p>
+  </header>
+
+  {
+    topics.length > 0 && (
+      <ul class="mt-10 border-t-2 border-rule-strong">
+        {topics.map((t) => (
+          <li class="border-b border-rule">
+            <a href={url(`topics/${t.slug}`)} class="group flex items-baseline justify-between gap-4 py-3 no-underline">
+              <span class="font-serif text-xl font-semibold group-hover:text-accent group-hover:underline">{t.name}</span>
+              <span class="fine shrink-0 tabular-nums">{plural(t.items.length, 'item')}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+    )
+  }
+</Base>

@@ -1,0 +1,141 @@
+---
+import Base from '../layouts/Base.astro';
+import { repoUrl } from '../lib/config';
+import { url } from '../lib/url';
+---
+
+<Base
+  title="Methodology"
+  description="How The Context Window collects, ranks, drafts and verifies each edition, and where its limits are."
+  path="methodology/"
+  index
+>
+  <header>
+    <p class="kicker">Methodology</p>
+    <h1 class="mt-3 font-serif text-4xl leading-tight font-semibold tracking-tight sm:text-5xl">
+      How each edition is made
+    </h1>
+    <p class="mt-4 text-ink-soft">
+      Every edition is produced by the same automated steps: collect, cluster, score, draft, verify, publish. This page
+      describes each step and what it can and cannot do.
+    </p>
+  </header>
+
+  <div class="prose mt-7">
+    <h2 id="collection">1. Collection</h2>
+    <p>Scripts poll a fixed set of public sources before each edition:</p>
+    <ul>
+      <li>lab and company blogs</li>
+      <li>AI press feeds</li>
+      <li>arXiv, and Hugging Face Daily Papers and Spaces</li>
+      <li>GitHub</li>
+      <li>Hacker News, Reddit, Bluesky, and Threads when it is available</li>
+      <li>YouTube channels</li>
+      <li>SEC EDGAR filings</li>
+      <li>the Federal Register and other policy feeds</li>
+    </ul>
+    <p>
+      The watchlists of organizations, people and keywords that steer collection are plain YAML files in the public
+      repository. When a collector returns nothing for a run, the edition page lists it as a source gap.
+    </p>
+
+    <h2 id="clustering">2. Clustering</h2>
+    <p>
+      Items are de-duplicated by canonical URL. Near-duplicates are then grouped by text similarity, so that one event
+      becomes one cluster no matter how many outlets covered it.
+    </p>
+
+    <h2 id="scoring">3. Scoring</h2>
+    <p>Each cluster gets a score built from five signals:</p>
+    <ul>
+      <li>source tier: primary, press or social</li>
+      <li>the number of independent sources</li>
+      <li>breadth across source types</li>
+      <li>novelty compared with recent editions</li>
+      <li>discussion velocity</li>
+    </ul>
+    <p>The weights are in a public YAML file, so the ranking can be inspected and questioned.</p>
+
+    <h2 id="drafting">4. Drafting</h2>
+    <p>
+      An AI model, Anthropic's Claude, writes the edition from the top-scoring clusters. It paraphrases its sources and
+      quotes at most one short attributed phrase per item.
+    </p>
+
+    <h2 id="verification">5. Verification</h2>
+    <p>
+      A second, separate AI pass sees only the draft and the linked sources. It checks every quote, number and link, and
+      assigns the edition a severity:
+    </p>
+    <dl>
+      <dt>ok</dt>
+      <dd>Nothing to fix.</dd>
+      <dt>nit</dt>
+      <dd>Minor issues that do not change the meaning. The edition is published and the notes are shown.</dd>
+      <dt>hold</dt>
+      <dd>A problem serious enough to stop automatic publication until a human reviews the edition.</dd>
+    </dl>
+    <p>
+      Every lead story needs a primary source or two independent sources. Each edition page shows the verifier's
+      severity, summary and notes.
+    </p>
+
+    <h2 id="confidence">Confidence labels</h2>
+    <p>Each item carries one of three labels:</p>
+    <dl>
+      <dt><span class="badge badge-confirmed">Confirmed</span></dt>
+      <dd>Backed by a primary source or an official statement.</dd>
+      <dt><span class="badge badge-reported">Reported</span></dt>
+      <dd>Credible press reporting that has not been officially confirmed.</dd>
+      <dt><span class="badge badge-unconfirmed">Unconfirmed</span></dt>
+      <dd>Circulating on social media or single-sourced. Treat with caution.</dd>
+    </dl>
+    <p>
+      Source links also carry a tier: <strong>primary</strong> (the organization or author itself),
+      <strong>press</strong> (news reporting) or <strong>social</strong> (posts and discussion threads).
+    </p>
+
+    <h2 id="social-pulse">Social Pulse</h2>
+    <p>
+      The <a href={url('pulse')}>Social Pulse</a> section comes from Bluesky and Threads, plus discussion on Hacker News
+      and Reddit. It is labelled as chatter, not confirmed news. No X, Instagram or Facebook content or embeds are used.
+    </p>
+
+    <h2 id="podcast">Podcast</h2>
+    <p>
+      The <a href={url('podcast')}>podcast</a> script is written by AI from the edition and voiced by two synthetic
+      voices from ElevenLabs. The hosts are not real people.
+    </p>
+
+    <h2 id="digest">Headline digests</h2>
+    <p>
+      If the drafting service is unavailable, an edition may be published as an automated headline digest. Those editions
+      are assembled without AI drafting or verification, their headlines and summaries come directly from the linked
+      sources, and they carry a banner that says so.
+    </p>
+
+    <h2 id="limits">Limits and honesty</h2>
+    <ul>
+      <li>This is an automated publication. Mistakes happen.</li>
+      <li>Corrections are logged publicly on the <a href={url('corrections')}>corrections page</a>.</li>
+      <li>
+        Collected content is treated as untrusted data. It is shown as plain text and is never followed as instructions.
+      </li>
+      <li>No photos of people are used.</li>
+      <li>The site has no ads, analytics or third-party embeds.</li>
+    </ul>
+
+    {
+      repoUrl && (
+        <>
+          <h2 id="code">Code, watchlists and weights</h2>
+          <p>
+            Everything described here is in the
+            <a href={repoUrl} rel="noopener noreferrer">GitHub repository</a>: the pipeline code, the source watchlists
+            and the scoring weights.
+          </p>
+        </>
+      )
+    }
+  </div>
+</Base>

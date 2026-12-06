@@ -1,0 +1,25 @@
+---
+// One row linking to an edition: label, date, headline.
+import type { Edition } from '../lib/data';
+import { shortDate, pacificTime } from '../lib/format';
+import { url } from '../lib/url';
+
+interface Props {
+  edition: Edition;
+  showDate?: boolean;
+}
+const { edition, showDate = true } = Astro.props;
+const time = pacificTime(edition.publishedAt);
+---
+
+<a href={url(`editions/${edition.id}`)} class="group block py-3.5 no-underline">
+  <span class="meta block">
+    <span class="text-accent">{edition.label}</span>
+    {showDate && <span><span aria-hidden="true"> · </span>{shortDate(edition.date)}</span>}
+    {time && <span><span aria-hidden="true"> · </span>{time}</span>}
+    {edition.mode === 'digest' && <span><span aria-hidden="true"> · </span>Headline digest</span>}
+  </span>
+  <span class="mt-0.5 block font-serif text-[1.2rem] leading-snug font-semibold text-ink group-hover:text-accent group-hover:underline">
+    {edition.headline}
+  </span>
+</a>

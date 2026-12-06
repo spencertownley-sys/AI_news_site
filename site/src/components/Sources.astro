@@ -1,0 +1,38 @@
+---
+// Page-end source list: publisher + tier + URL, de-duplicated by the caller.
+import type { SourceRef } from '../lib/data';
+import { plural } from '../lib/format';
+
+interface Props {
+  sources: SourceRef[];
+  note?: string;
+}
+const { sources, note } = Astro.props;
+---
+
+{
+  sources.length > 0 && (
+    <section aria-labelledby="sources-heading" class="mt-16" data-pagefind-ignore>
+      <h2 id="sources-heading" class="section-head">
+        Sources
+      </h2>
+      <p class="fine mt-3">
+        {note ?? `${plural(sources.length, 'source')} linked on this page.`} Tiers: primary (the organisation or author
+        itself), press (news reporting), social (posts and discussion threads).
+      </p>
+      <ol class="mt-4 divide-y divide-rule border-y border-rule">
+        {sources.map((s) => (
+          <li class="flex flex-wrap items-baseline gap-x-2.5 gap-y-0.5 py-2">
+            <span class="font-sans text-sm font-semibold text-ink">{s.publisher}</span>
+            {s.tier !== 'other' && <span class="tier">{s.tier}</span>}
+            {s.url && (
+              <a href={s.url} rel="noopener noreferrer" class="url-text min-w-0 sm:ml-auto sm:text-right">
+                {s.url}
+              </a>
+            )}
+          </li>
+        ))}
+      </ol>
+    </section>
+  )
+}

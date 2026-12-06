@@ -1,0 +1,55 @@
+---
+import Base from '../layouts/Base.astro';
+import Item from '../components/Item.astro';
+import Sources from '../components/Sources.astro';
+import { pulse, sourcesOf, PULSE_EDITIONS } from '../lib/data';
+import { shortDate } from '../lib/format';
+import { url } from '../lib/url';
+---
+
+<Base
+  title="Social Pulse"
+  description="What people are discussing about AI on Bluesky, Threads, Hacker News and Reddit."
+  path="pulse/"
+  section="pulse"
+>
+  <header>
+    <p class="kicker">Social Pulse</p>
+    <h1 class="mt-3 font-serif text-4xl leading-tight font-semibold tracking-tight sm:text-5xl">
+      What people are talking about
+    </h1>
+    <p class="mt-4 text-ink-soft">
+      These are discussions picked up on Bluesky, Threads, Hacker News and Reddit over the last {PULSE_EDITIONS} editions.
+      They show what people are talking about, not what has been established.
+    </p>
+    <p class="notice mt-5" role="note">
+      <strong class="font-semibold text-ink">Chatter, not confirmed news.</strong> Items here may be opinion, speculation
+      or early reports. Check the confidence label and the linked threads before relying on any of it.
+    </p>
+  </header>
+
+  {
+    pulse.length === 0 && (
+      <p class="mt-10 text-ink-soft">Nothing here yet. Social Pulse items appear once the first edition is published.</p>
+    )
+  }
+
+  {
+    pulse.map(({ edition, items }) => (
+      <section aria-labelledby={`pulse-${edition.id}`} class="mt-12">
+        <h2 id={`pulse-${edition.id}`} class="section-head">
+          <a href={url(`editions/${edition.id}`)} class="no-underline hover:underline">
+            {edition.label} · {shortDate(edition.date)}
+          </a>
+        </h2>
+        <div class="mt-1 divide-y divide-rule">
+          {items.map((item) => (
+            <Item item={item} />
+          ))}
+        </div>
+      </section>
+    ))
+  }
+
+  <Sources sources={sourcesOf(pulse.flatMap((g) => g.items))} />
+</Base>

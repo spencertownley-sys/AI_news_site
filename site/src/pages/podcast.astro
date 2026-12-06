@@ -1,0 +1,147 @@
+---
+import Base from '../layouts/Base.astro';
+import AudioPlayer from '../components/AudioPlayer.astro';
+import { editions, episodes } from '../lib/data';
+import { durationLabel, fileSize, isoDuration, shortDate } from '../lib/format';
+import { absUrl, url } from '../lib/url';
+
+const latest = episodes[0] ?? null;
+const feedUrl = absUrl('podcast.xml');
+const pending = editions.filter((e) => e.podcast.status === 'pending').length;
+---
+
+<Base
+  title="Podcast"
+  description="The Context Window podcast: each edition read as a short conversation between two AI-generated voices."
+  path="podcast/"
+  section="podcast"
+  index
+>
+  <link slot="head" rel="alternate" type="application/rss+xml" title="The Context Window (podcast feed)" href={url('podcast.xml')} />
+
+  <header>
+    <p class="kicker">Podcast</p>
+    <h1 class="mt-3 font-serif text-4xl leading-tight font-semibold tracking-tight sm:text-5xl">
+      The Context Window, out loud
+    </h1>
+    <p class="mt-4 text-ink-soft">
+      Every edition has a companion episode: a short conversation that walks through the briefing. The script is written
+      by AI from the edition, and the two hosts are AI-generated voices, not real people.
+    </p>
+  </header>
+
+  <section aria-labelledby="latest-heading" class="mt-10">
+    <h2 id="latest-heading" class="section-head">Latest episode</h2>
+    <div class="mt-4">
+      {
+        latest ? (
+          <>
+            <AudioPlayer edition={latest} level={3} heading={`${latest.label} · ${shortDate(latest.date)}`} />
+            {latest.podcast.description && <p class="mt-3 text-[1.05rem] text-ink-soft">{latest.podcast.description}</p>}
+            <p class="fine mt-2">
+              <a href={url(`editions/${latest.id}`)}>Read this edition</a>
+            </p>
+          </>
+        ) : (
+          <p class="notice" role="status">
+            {pending > 0
+              ? 'Audio for the latest edition is still being generated. The first episode will appear here when it is ready.'
+              : 'No episodes yet. The first one will appear here when the first edition is published.'}
+          </p>
+        )
+      }
+    </div>
+  </section>
+
+  <section aria-labelledby="subscribe-heading" class="mt-12">
+    <h2 id="subscribe-heading" class="section-head">Subscribe with the private feed</h2>
+    <p class="mt-4 text-ink-soft">Paste this into your podcast app's "add by URL" option.</p>
+    <div class="mt-3 flex flex-col gap-2 sm:flex-row sm:items-stretch" data-copy>
+      <code
+        id="feed-url"
+        aria-label="Podcast feed URL"
+        class="block min-w-0 flex-1 border border-rule bg-surface px-3 py-2.5 font-mono text-[0.8125rem] leading-normal break-all text-ink select-all"
+        data-copy-source>{feedUrl}</code
+      >
+      <button type="button" class="btn shrink-0" data-copy-button>Copy feed URL</button>
+    </div>
+    <p class="fine mt-2 min-h-[1.25rem]" role="status" aria-live="polite" data-copy-status></p>
+    <p class="fine mt-1">
+      The show is intentionally not listed in Apple Podcasts or Spotify. The feed address above is the only way to
+      subscribe, and it is free. You can also listen on this page or on any edition page.
+    </p>
+  </section>
+
+  <section aria-labelledby="episodes-heading" class="mt-12">
+    <h2 id="episodes-heading" class="section-head">All episodes</h2>
+    {
+      episodes.length === 0 ? (
+        <p class="mt-4 text-ink-soft">No episodes yet.</p>
+      ) : (
+        <ol class="divide-y divide-rule">
+          {episodes.map((e) => (
+            <li class="py-4">
+              <p class="meta">
+                <time datetime={e.date}>{shortDate(e.date)}</time>
+                {e.podcast.durationSeconds > 0 && (
+                  <span>
+                    <span aria-hidden="true"> · </span>
+                    <time datetime={isoDuration(e.podcast.durationSeconds)}>{durationLabel(e.podcast.durationSeconds)}</time>
+                  </span>
+                )}
+              </p>
+              <h3 class="mt-0.5 font-serif text-[1.2rem] leading-snug font-semibold">
+                <a href={url(`editions/${e.id}`)} class="no-underline hover:underline">
+                  {e.podcast.title || `${e.label}: ${e.headline}`}
+                </a>
+              </h3>
+              <p class="fine mt-1">
+                <a href={e.podcast.audioUrl} download>Download MP3</a>
+                {e.podcast.bytes > 0 && <span> ({fileSize(e.podcast.bytes)})</span>}
+                <span aria-hidden="true"> · </span>
+                <a href={url(`editions/${e.id}`)}>Read the edition</a>
+              </p>
+            </li>
+          ))}
+        </ol>
+      )
+    }
+  </section>
+
+  <script is:inline>
+    (function () {
+      var wrap = document.querySelector('[data-copy]');
+      if (!wrap) return;
+      var source = wrap.querySelector('[data-copy-source]');
+      var button = wrap.querySelector('[data-copy-button]');
+      var status = document.querySelector('[data-copy-status]');
+      function say(text) {
+        if (status) status.textContent = text;
+      }
+      function selectSource() {
+        var range = document.createRange();
+        range.selectNodeContents(source);
+        var selection = window.getSelection();
+        selection.removeAllRanges();
+        selection.addRange(range);
+      }
+      button.addEventListener('click', function () {
+        var value = source.textContent.trim();
+        function fallback() {
+          selectSource();
+          try {
+            if (document.execCommand('copy')) return say('Feed URL copied.');
+          } catch (e) {}
+          say('The URL is selected. Press Ctrl+C or Cmd+C to copy it.');
+        }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(value).then(function () {
+            say('Feed URL copied.');
+          }, fallback);
+        } else {
+          fallback();
+        }
+      });
+    })();
+  </script>
+</Base>

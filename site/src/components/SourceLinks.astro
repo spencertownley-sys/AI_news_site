@@ -1,0 +1,31 @@
+---
+// Inline source links for one item: publisher + tier.
+import type { SourceRef } from '../lib/data';
+
+interface Props {
+  sources: SourceRef[];
+  label?: string;
+}
+const { sources, label = 'Sources' } = Astro.props;
+---
+
+{
+  sources.length > 0 && (
+    <p class="fine flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
+      <span class="tier">{label}</span>
+      {sources.map((s, i) => (
+        <span class="inline-flex items-baseline gap-1.5">
+          {s.url ? (
+            <a href={s.url} rel="noopener noreferrer" class="text-ink-soft">
+              {s.publisher}
+            </a>
+          ) : (
+            <span class="text-ink-soft">{s.publisher}</span>
+          )}
+          {s.tier !== 'other' && <span class="tier">{s.tier}</span>}
+          {i < sources.length - 1 && <span aria-hidden="true" class="text-rule">/</span>}
+        </span>
+      ))}
+    </p>
+  )
+}

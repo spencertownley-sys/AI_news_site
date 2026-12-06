@@ -1,0 +1,56 @@
+---
+import Base from '../layouts/Base.astro';
+import EditionView from '../components/EditionView.astro';
+import EditionCard from '../components/EditionCard.astro';
+import Sources from '../components/Sources.astro';
+import { editions, latestEdition } from '../lib/data';
+import { url } from '../lib/url';
+
+const previous = editions.slice(1, 7);
+---
+
+<Base section="today">
+  {
+    latestEdition ? (
+      <>
+        <EditionView edition={latestEdition} permalink />
+
+        {previous.length > 0 && (
+          <section aria-labelledby="previous-heading" class="mt-16">
+            <h2 id="previous-heading" class="section-head">
+              Previous editions
+            </h2>
+            <ul class="mt-1 divide-y divide-rule">
+              {previous.map((e) => (
+                <li>
+                  <EditionCard edition={e} />
+                </li>
+              ))}
+            </ul>
+            <p class="fine mt-3">
+              <a href={url('archive')}>Browse the full archive</a>
+            </p>
+          </section>
+        )}
+
+        <Sources sources={latestEdition.sources} />
+      </>
+    ) : (
+      <section class="py-10 text-center sm:py-16">
+        <p class="kicker">Not published yet</p>
+        <h1 class="mt-3 font-serif text-4xl leading-tight font-semibold tracking-tight sm:text-5xl">
+          First edition coming soon
+        </h1>
+        <p class="mx-auto mt-5 max-w-xl text-ink-soft">
+          The Context Window is a free AI news briefing published twice a day, with a companion podcast. The Morning
+          Brief arrives by 6:00 AM Pacific and the Evening Edition by 5:00 PM Pacific, plus a Weekly Roll-up on Sundays.
+          Nothing has been published yet. Check back shortly.
+        </p>
+        <p class="mt-7 flex flex-wrap justify-center gap-3">
+          <a class="btn" href={url('about')}>About this site</a>
+          <a class="btn" href={url('methodology')}>How it is made</a>
+        </p>
+      </section>
+    )
+  }
+</Base>

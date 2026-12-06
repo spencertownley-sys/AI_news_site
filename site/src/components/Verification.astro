@@ -1,0 +1,110 @@
+---
+// Verification box and run stats for an edition page.
+import type { Edition } from '../lib/data';
+import { count, plural } from '../lib/format';
+import { url } from '../lib/url';
+
+interface Props {
+  edition: Edition;
+}
+const { edition } = Astro.props;
+const v = edition.verifier;
+const stats = edition.stats;
+
+const SEVERITY = {
+  ok: { label: 'Passed', tone: 'text-ok', text: 'The verifier found no problems.' },
+  nit: { label: 'Passed with minor notes', tone: 'text-warn', text: 'The verifier found only minor issues.' },
+  hold: {
+    label: 'Flagged for human review',
+    tone: 'text-alert',
+    text: 'The verifier flagged this edition, which stops automatic publication until a person reviews it.',
+  },
+} as const;
+const sev = v?.severity ? SEVERITY[v.severity] : null;
+const hasStats = !!stats && (stats.collected !== null || stats.clusters !== null || stats.sources.length > 0 || stats.gaps !== null);
+---
+
+<section aria-labelledby="verification-heading" class="mt-16" data-pagefind-ignore>
+  <h2 id="verification-heading" class="section-head">Verification</h2>
+  <div class="panel mt-4">
+    {
+      edition.mode === 'digest' ? (
+        <p class="font-sans text-sm text-ink-soft">
+          <strong class="font-semibold text-alert">Not verified.</strong> This edition is an automated headline digest and
+          did not go through AI drafting or the verification pass.
+        </p>
+      ) : !v ? (
+        <p class="font-sans text-sm text-ink-soft">No verification record was published with this edition.</p>
+      ) : (
+        <>
+          <p class="font-sans text-sm">
+            <strong class:list={['font-semibold', sev?.tone ?? 'text-ink']}>{sev?.label ?? 'Verifier result not recorded'}</strong>
+            {v.severity && <span class="tier ml-2">severity: {v.severity}</span>}
+          </p>
+          <p class="mt-1.5 text-[1.05rem] leading-normal text-ink-soft">{v.summary || sev?.text}</p>
+          {v.counts.length > 0 && (
+            <p class="fine mt-2">
+              Checks: {v.counts.map((c) => `${count(c.value)} ${c.label}`).join(', ')}
+            </p>
+          )}
+          {v.notes.length > 0 && (
+            <details class="mt-3">
+              <summary class="font-sans text-sm font-semibold text-ink-soft">
+                Verifier notes ({v.notes.length})
+              </summary>
+              <ul class="mt-2 list-disc space-y-1.5 pl-5 font-sans text-sm text-ink-soft">
+                {v.notes.map((n) => (
+                  <li>{n}</li>
+                ))}
+              </ul>
+            </details>
+          )}
+        </>
+      )
+    }
+    <p class="fine mt-3">
+      A separate AI pass checks quotes, numbers and links against the linked sources.
+      <a href={url('methodology#verification')}>How verification works</a>
+    </p>
+  </div>
+
+  {
+    hasStats && stats && (
+      <div class="mt-8">
+        <h3 class="meta !text-ink">Run stats</h3>
+        <dl class="mt-2 grid grid-cols-2 gap-x-6 gap-y-3 font-sans text-sm sm:grid-cols-3">
+          {stats.collected !== null && (
+            <div>
+              <dt class="fine">Items collected</dt>
+              <dd class="text-xl font-semibold tabular-nums">{count(stats.collected)}</dd>
+            </div>
+          )}
+          {stats.clusters !== null && (
+            <div>
+              <dt class="fine">Clusters after de-duplication</dt>
+              <dd class="text-xl font-semibold tabular-nums">{count(stats.clusters)}</dd>
+            </div>
+          )}
+          <div>
+            <dt class="fine">Items published</dt>
+            <dd class="text-xl font-semibold tabular-nums">{count(edition.items.length)}</dd>
+          </div>
+        </dl>
+        {stats.sources.length > 0 && (
+          <p class="fine mt-4">
+            <span class="font-semibold text-ink-soft">Collected by source: </span>
+            {stats.sources.map((s) => `${s.name} ${count(s.count)}`).join(', ')}
+          </p>
+        )}
+        {stats.gaps !== null && (
+          <p class="fine mt-2">
+            <span class="font-semibold text-ink-soft">Source gaps: </span>
+            {stats.gaps.length > 0
+              ? `${plural(stats.gaps.length, 'collector')} returned nothing for this run (${stats.gaps.join(', ')}).`
+              : 'none. Every collector returned data for this run.'}
+          </p>
+        )}
+      </div>
+    )
+  }
+</section>

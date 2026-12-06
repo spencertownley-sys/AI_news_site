@@ -1,0 +1,95 @@
+---
+// Full rendering of one edition. Used by the home page and by /editions/<id>/.
+import type { Edition } from '../lib/data';
+import { longDate, pacificTime } from '../lib/format';
+import { url } from '../lib/url';
+import AudioPlayer from './AudioPlayer.astro';
+import Item from './Item.astro';
+
+interface Props {
+  edition: Edition;
+  /** Home page: link the headline area to the permanent edition page. */
+  permalink?: boolean;
+}
+const { edition, permalink = false } = Astro.props;
+const time = pacificTime(edition.publishedAt);
+
+const PULSE_NOTE =
+  'What people are discussing on Bluesky, Threads, Hacker News and Reddit. This is chatter, not confirmed news.';
+---
+
+<article>
+  <header>
+    <p class="kicker">
+      {edition.label}
+      <span aria-hidden="true"> · </span>
+      <time datetime={edition.date}>{longDate(edition.date)}</time>
+    </p>
+    <h1 class="mt-3 font-serif text-[2.1rem] leading-[1.1] font-semibold tracking-tight sm:text-5xl sm:leading-[1.06]">
+      {edition.headline}
+    </h1>
+    <p class="fine mt-4" data-pagefind-ignore>
+      {time && (
+        <span>
+          Published <time datetime={edition.publishedAt}>{time}</time>
+        </span>
+      )}
+      {time && permalink && <span aria-hidden="true"> · </span>}
+      {permalink && <a href={url(`editions/${edition.id}`)}>Permanent link, verification and run stats</a>}
+    </p>
+  </header>
+
+  {
+    edition.mode === 'digest' && (
+      <p class="notice mt-6" role="note">
+        <strong class="font-semibold text-ink">Automated headline digest.</strong> This edition was assembled without AI
+        drafting or verification because the drafting service was unavailable. Headlines and summaries come directly
+        from the linked sources.
+      </p>
+    )
+  }
+
+  {
+    edition.sixtySecondRead.length > 0 && (
+      <section aria-labelledby="sixty-heading" class="mt-9">
+        <h2 id="sixty-heading" class="section-head">
+          The 60-second read
+        </h2>
+        <ul class="mt-4 space-y-2.5">
+          {edition.sixtySecondRead.map((line) => (
+            <li class="relative pl-6 text-[1.15rem] leading-normal">
+              <span aria-hidden="true" class="absolute top-[0.62em] left-0 h-[0.4rem] w-[0.4rem] rounded-full bg-accent" />
+              {line}
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+
+  <div class="mt-8">
+    <AudioPlayer edition={edition} />
+  </div>
+
+  {
+    edition.sections.map((section) => (
+      <section aria-labelledby={`section-${section.key}`} class="mt-12">
+        <h2 id={`section-${section.key}`} class="section-head">
+          {section.title}
+        </h2>
+        {section.key === 'pulse' && <p class="fine mt-3">{PULSE_NOTE}</p>}
+        <div class:list={['divide-y divide-rule', section.key === 'quick' ? 'mt-1.5' : 'mt-1']}>
+          {section.items.map((item) => (
+            <Item item={item} variant={section.key === 'top' ? 'lead' : section.key === 'quick' ? 'compact' : 'standard'} />
+          ))}
+        </div>
+      </section>
+    ))
+  }
+
+  {
+    edition.sections.length === 0 && (
+      <p class="notice mt-10">This edition has no items.</p>
+    )
+  }
+</article>

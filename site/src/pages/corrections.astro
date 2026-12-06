@@ -1,0 +1,68 @@
+---
+import Base from '../layouts/Base.astro';
+import { corrections, getEdition, anchorId } from '../lib/data';
+import { longDate, shortDate, plural } from '../lib/format';
+import { url } from '../lib/url';
+---
+
+<Base
+  title="Corrections"
+  description="The public log of corrections made to The Context Window."
+  path="corrections/"
+  index
+>
+  <header>
+    <p class="kicker">Corrections</p>
+    <h1 class="mt-3 font-serif text-4xl leading-tight font-semibold tracking-tight sm:text-5xl">Corrections log</h1>
+    <p class="mt-4 text-ink-soft">
+      The Context Window is produced by an automated pipeline, and mistakes happen. When an error is found, the item is
+      fixed and the change is recorded here, newest first.
+    </p>
+  </header>
+
+  {
+    corrections.length === 0 ? (
+      <p class="notice mt-8">No corrections have been logged so far.</p>
+    ) : (
+      <>
+        <p class="fine mt-6">{plural(corrections.length, 'correction')} logged.</p>
+        <ol class="mt-2 divide-y divide-rule border-t-2 border-rule-strong">
+          {corrections.map((c) => {
+            const edition = c.edition ? getEdition(c.edition) : undefined;
+            const item = edition && c.itemId ? edition.items.find((i) => i.id === c.itemId) : undefined;
+            return (
+              <li class="py-6">
+                <p class="meta">
+                  {c.date && <time datetime={c.date}>{longDate(c.date)}</time>}
+                  {c.date && (edition || c.edition) && <span aria-hidden="true"> · </span>}
+                  {edition ? (
+                    <a href={url(`editions/${edition.id}${item ? `#${anchorId(item.id)}` : ''}`)}>
+                      {edition.label}, {shortDate(edition.date)}
+                    </a>
+                  ) : (
+                    c.edition && <span>Edition {c.edition}</span>
+                  )}
+                </p>
+                {item && <h2 class="mt-1.5 font-serif text-xl leading-snug font-semibold">{item.title}</h2>}
+                <dl class="mt-3 space-y-3">
+                  {c.original && (
+                    <div>
+                      <dt class="tier">Original</dt>
+                      <dd class="text-ink-soft">{c.original}</dd>
+                    </div>
+                  )}
+                  {c.correction && (
+                    <div class="why">
+                      <dt class="why-label">Correction</dt>
+                      <dd>{c.correction}</dd>
+                    </div>
+                  )}
+                </dl>
+              </li>
+            );
+          })}
+        </ol>
+      </>
+    )
+  }
+</Base>

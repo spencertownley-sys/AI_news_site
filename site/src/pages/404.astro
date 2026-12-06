@@ -1,0 +1,19 @@
+---
+import Base from '../layouts/Base.astro';
+import { url } from '../lib/url';
+---
+
+<Base title="Page not found" path="404.html" noindex>
+  <section class="py-10 text-center sm:py-16">
+    <p class="kicker">Error 404</p>
+    <h1 class="mt-3 font-serif text-4xl leading-tight font-semibold tracking-tight sm:text-5xl">Page not found</h1>
+    <p class="mx-auto mt-5 max-w-xl text-ink-soft">
+      There is nothing at this address. The page may have moved, or the link may be wrong.
+    </p>
+    <p class="mt-7 flex flex-wrap justify-center gap-3">
+      <a class="btn" href={url()}>Today's edition</a>
+      <a class="btn" href={url('archive')}>Archive</a>
+      <a class="btn" href={url('search')}>Search</a>
+    </p>
+  </section>
+</Base>

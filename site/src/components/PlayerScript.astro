@@ -1,0 +1,53 @@
+---
+// Chapter seeking for AudioPlayer. Rendered only on pages that have a player.
+---
+
+<script is:inline>
+  // Shared by every player on the page; safe to include more than once.
+  (function () {
+    if (window.__tcwPlayers) return;
+    window.__tcwPlayers = true;
+
+    document.addEventListener('click', function (event) {
+      var btn = event.target && event.target.closest ? event.target.closest('[data-seek]') : null;
+      if (!btn) return;
+      var wrap = btn.closest('[data-player]');
+      var audio = wrap && wrap.querySelector('audio');
+      if (!audio) return;
+      var t = Number(btn.getAttribute('data-seek')) || 0;
+      function seek() {
+        try {
+          audio.currentTime = t;
+        } catch (e) {}
+      }
+      if (audio.readyState >= 1) {
+        seek();
+      } else {
+        // preload="none": wait for metadata, which play() will trigger.
+        audio.addEventListener('loadedmetadata', seek, { once: true });
+      }
+      var playing = audio.play();
+      if (playing && playing.catch) playing.catch(function () {});
+    });
+
+    // Highlight the chapter that is currently playing.
+    document.addEventListener(
+      'timeupdate',
+      function (event) {
+        var audio = event.target;
+        var wrap = audio && audio.closest ? audio.closest('[data-player]') : null;
+        if (!wrap) return;
+        var buttons = wrap.querySelectorAll('[data-seek]');
+        var active = null;
+        for (var i = 0; i < buttons.length; i++) {
+          if (Number(buttons[i].getAttribute('data-seek')) <= audio.currentTime + 0.25) active = buttons[i];
+        }
+        for (var j = 0; j < buttons.length; j++) {
+          if (buttons[j] === active) buttons[j].setAttribute('aria-current', 'true');
+          else buttons[j].removeAttribute('aria-current');
+        }
+      },
+      true,
+    );
+  })();
+</script>
