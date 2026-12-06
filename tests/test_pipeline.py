@@ -129,3 +129,18 @@ def test_pause_file_writes_the_edition_but_does_not_publish(collected, fake_mode
     publish.main(ARGS)
     meta, items = assemble.load(collected)
     assert meta["status"] == "paused" and items and not meta["published_at"]
+
+
+def test_weekly_rollup_is_written_from_the_weeks_published_editions(collected, fake_model, monkeypatch):
+    build_through_verify()
+    publish.main(ARGS)
+    monkeypatch.setenv("TCW_NOW", "2026-03-15T15:05:00Z")          # Sunday 08:05 PDT
+    weekly = ["--edition", "2026-03-15-weekly"]
+    for stage in (cluster, score, draft, verify):
+        assert stage.main(weekly) == 0
+    edition = core.resolve_edition("2026-03-15-weekly")
+    meta, items = assemble.load(edition)
+    assert meta["kind"] == "weekly" and meta["status"] == "verified" and items
+    assert all(it["section"] != "quick" for it in items)
+    daily_urls = {s["url"] for it in core.read_jsonl(collected.dir / "items.jsonl") for s in it["sources"]}
+    assert {s["url"] for it in items for s in it["sources"]} <= daily_urls     # nothing new is introduced
