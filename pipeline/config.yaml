@@ -1,0 +1,70 @@
+# Pipeline settings. Safe to edit by hand; read at the start of every stage.
+
+budget:
+  # Hard stop: a run halts before any call that would push the estimated
+  # Anthropic + ElevenLabs spend for one edition past this amount.
+  max_usd_per_edition: 5.00
+
+anthropic:
+  # One model per stage so they can be tuned separately.
+  models:
+    draft: claude-opus-5-5
+    verify: claude-opus-5-5
+    script: claude-opus-5-5
+  effort:
+    draft: medium
+    verify: medium
+    script: medium
+  # USD per million tokens [input, output]; used by the cost estimator.
+  # Unknown models are priced at the most expensive row.
+  prices_per_mtok:
+    claude-opus-5-5: [4.00, 20.00]
+    claude-sonnet-5-5: [2.00, 10.00]
+    claude-haiku-5-5: [0.10, 0.50]
+    claude-fable-5-2: [8.00, 40.00]
+
+collect:
+  timeout_seconds: 420          # per collector
+  collectors:
+    - lab_blogs
+    - press_rss
+    - arxiv
+    - hf_papers
+    - github_trending
+    - hf_spaces
+    - hn
+    - reddit
+    - bluesky
+    - threads
+    - youtube
+    - sec_filings
+    - policy
+
+cluster:
+  similarity: 0.40              # cosine threshold for "same event"
+  social_similarity: 0.50       # stricter for short social posts
+
+draft:
+  # Target number of items per section in a twice-daily edition.
+  quotas: {top: 4, releases: 4, research: 4, projects: 4, policy: 3, money: 3, pulse: 5, quick: 8}
+  weekly_quotas: {top: 6, releases: 5, research: 5, projects: 5, policy: 4, money: 4, pulse: 4, quick: 0}
+  candidate_factor: 2.5         # how many candidates per slot the drafter sees
+  max_candidates: 90
+
+verify:
+  fetch_sources: true
+  max_source_chars: 3000
+  max_sources_per_item: 3
+  batch_size: 12
+  repair_rounds: 1              # flagged items get one rewrite, then a re-check
+
+# What to do when the Anthropic API cannot be used at all (no key, outage):
+#   publish = ship a clearly labelled, link-checked headline digest
+#   hold    = write the digest but hold it for review (draft pull request)
+#   off     = write nothing; the health check will report the missed edition
+digest_fallback: publish
+
+retention:
+  raw_days: 30                  # data/raw/<edition>/ is pruned after this
+  audio_days: 60                # MP3s older than this leave the site and the feed
+  feed_items: 40

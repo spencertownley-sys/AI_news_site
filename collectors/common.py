@@ -136,7 +136,8 @@ def canonical_url(url: str | None) -> str:
 
 _JUNK = re.compile(
     r"(nsfw|not[- ]for[- ]all[- ]audiences|porn|hentai|undress|nudify|face[- ]?swap|deepnude|uncensored|eros\b|"
-    r"free (ai )?api|crack(ed)?\b|keygen|airdrop|casino|betting|\$\d+k\b|unlimited (free|credits)|onlyfans)", re.I)
+    r"free ?(ai |llm ?)?api|crack(ed)?\b|keygen|airdrop|casino|betting|\$\d+k\b|unlimited (free|credits)|onlyfans|"
+    r"(community|extended community) fork|billion tokens per month)", re.I)
 
 
 def looks_junk(text: str) -> bool:

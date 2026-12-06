@@ -1,0 +1,29 @@
+# Ranking weights. Tune here; no code changes needed.
+# score = sum(weight * feature), every feature is scaled to 0..1.
+
+weights:
+  tier: 0.24          # best source tier in the cluster
+  sources: 0.24       # number of independent sources
+  breadth: 0.14       # how many different kinds of source picked it up
+  novelty: 0.16       # how different it is from what recent editions covered
+  velocity: 0.16      # discussion speed (points, comments, likes per hour)
+  watchlist: 0.06     # watched orgs, people and keywords involved
+
+tier_scores:
+  primary: 1.0
+  press: 0.7
+  social: 0.35
+
+# A cluster this similar to something already published is treated as a repeat.
+novelty:
+  lookback_days: 4
+  repeat_similarity: 0.62
+  repeat_penalty: 0.15        # multiplier applied to repeats
+
+# Small per-source nudges (multipliers on the final score).
+source_boost:
+  lab_blogs: 1.10
+  sec_filings: 1.00
+  arxiv: 0.90
+  hf_spaces: 0.85
+  github_trending: 0.90
