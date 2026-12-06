@@ -1,0 +1,146 @@
+{
+ "updated_at": "2026-12-06T01:32:23Z",
+ "first_run_at": "2026-12-06T01:32:23Z",
+ "paused": false,
+ "missing_secrets": [
+  "ANTHROPIC_API_KEY",
+  "ELEVENLABS_API_KEY",
+  "YOUTUBE_API_KEY",
+  "THREADS_ACCESS_TOKEN"
+ ],
+ "last_run": {
+  "edition": "2026-12-05-pm",
+  "kind": "pm",
+  "slot": "2026-12-06T01:00:00Z",
+  "at": "2026-12-06T01:32:23Z",
+  "outcome": "published",
+  "mode": "digest",
+  "items": 19,
+  "verifier": "nit",
+  "audio": "skipped",
+  "audio_reason": "no AI-drafted edition to read",
+  "cost_usd": 0.0,
+  "deployed": "true",
+  "collected": 202,
+  "draft_error": "ANTHROPIC_API_KEY is not set",
+  "run_url": "https://github.com/spencertownley-sys/AI_news_site/actions/runs/47593439868"
+ },
+ "latest_published": {
+  "id": "2026-12-05-pm",
+  "published_at": "2026-12-06T01:32:11Z",
+  "mode": "digest",
+  "audio": "skipped"
+ },
+ "collectors": {
+  "lab_blogs": {
+   "state": "ok",
+   "last_count": 2,
+   "note": "",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-06T01:32:23Z"
+  },
+  "press_rss": {
+   "state": "ok",
+   "last_count": 23,
+   "note": "Don't Worry About the Vase: feed failed (HTTP 403 for https://thezvi.substack.com/feed)",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-06T01:32:23Z"
+  },
+  "arxiv": {
+   "state": "ok",
+   "last_count": 60,
+   "note": "1200 newly announced papers, 463 match the watchlists",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-06T01:32:23Z"
+  },
+  "hf_papers": {
+   "state": "ok",
+   "last_count": 25,
+   "note": "2026-12-06: HTTP 400 for https://huggingface.co/api/daily_papers?date=2026-12-06&limit=100",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-06T01:32:23Z"
+  },
+  "github_trending": {
+   "state": "ok",
+   "last_count": 30,
+   "note": "",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-06T01:32:23Z"
+  },
+  "hf_spaces": {
+   "state": "ok",
+   "last_count": 15,
+   "note": "",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-06T01:32:23Z"
+  },
+  "hn": {
+   "state": "ok",
+   "last_count": 14,
+   "note": "",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-06T01:32:23Z"
+  },
+  "reddit": {
+   "state": "failing",
+   "last_count": 0,
+   "note": "Reddit is refusing this network (HTTP 403/429); skipping the remaining subreddits. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use the OAuth API (see .env.example).",
+   "consecutive_failures": 1,
+   "last_ok_at": ""
+  },
+  "bluesky": {
+   "state": "ok",
+   "last_count": 32,
+   "note": "",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-06T01:32:23Z"
+  },
+  "threads": {
+   "state": "skipped",
+   "last_count": 0,
+   "note": "THREADS_ACCESS_TOKEN is not set; skipping Threads.",
+   "consecutive_failures": 0,
+   "last_ok_at": ""
+  },
+  "youtube": {
+   "state": "skipped",
+   "last_count": 0,
+   "note": "YOUTUBE_API_KEY is not set; skipping YouTube.",
+   "consecutive_failures": 0,
+   "last_ok_at": ""
+  },
+  "sec_filings": {
+   "state": "failing",
+   "last_count": 0,
+   "note": "SEC EDGAR refused the request (HTTP 403). It asks for a User-Agent with a contact address: set SEC_USER_AGENT, for example 'The Context Window you@example.com' (see .env.example).",
+   "consecutive_failures": 1,
+   "last_ok_at": ""
+  },
+  "policy": {
+   "state": "ok",
+   "last_count": 1,
+   "note": "",
+   "consecutive_failures": 0,
+   "last_ok_at": "2026-12-06T01:32:23Z"
+  }
+ },
+ "history": [
+  {
+   "edition": "2026-12-05-pm",
+   "kind": "pm",
+   "slot": "2026-12-06T01:00:00Z",
+   "at": "2026-12-06T01:32:23Z",
+   "outcome": "published",
+   "mode": "digest",
+   "items": 19,
+   "verifier": "nit",
+   "audio": "skipped",
+   "audio_reason": "no AI-drafted edition to read",
+   "cost_usd": 0.0,
+   "deployed": "true",
+   "collected": 202,
+   "draft_error": "ANTHROPIC_API_KEY is not set",
+   "run_url": "https://github.com/spencertownley-sys/AI_news_site/actions/runs/47593439868"
+  }
+ ]
+}
