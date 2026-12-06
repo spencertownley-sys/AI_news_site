@@ -1,0 +1,50 @@
+# Podcast settings. Safe to edit by hand; read at the start of every run.
+
+# elevenlabs: two-voice speech, one API call per line.
+# offline:    no speech, a placeholder tone per line (dry runs and tests).
+# notebooklm: placeholder for a future adapter, see podcast/tts.py.
+provider: elevenlabs
+
+show:
+  title: The Context Window
+  author: The Context Window
+  description: >-
+    The twice-daily AI news briefing, read by two AI hosts. Every story links to its
+    sources on the site. This show is generated automatically: the script is written
+    and checked by AI models and the voices are synthetic.
+  category: Technology
+  subcategory: ""
+  explicit: false
+  cover: podcast-cover.png        # in site/public; 1400 px or larger, square
+
+# The hosts are synthetic voices, and say so at the top of every episode.
+hosts:
+  A: {name: Juno, voice_id: EXAVITQu4vr4xnSDxMaL, voice_name: Sarah}
+  B: {name: Reed, voice_id: JBFqnCBsd6RMkjVDRZzb, voice_name: George}
+
+# Target script length in words.
+words: {am: 1800, pm: 1800, weekly: 2800}
+
+elevenlabs:
+  model_id: eleven_turbo_v2_5     # half the credits per character of the v2 multilingual model
+  fallback_models: [eleven_flash_v2_5, eleven_multilingual_v2]
+  output_format: mp3_44100_128
+  # Used only by the cost estimator. Set it to what a thousand characters costs
+  # on your plan with the model above; the default is deliberately on the high side.
+  usd_per_1k_chars: 0.15
+  concurrency: 3
+  voice_settings: {stability: 0.5, similarity_boost: 0.75}
+
+audio:
+  bitrate: 48k
+  sample_rate: 24000
+  loudness_lufs: -16
+  line_gap_ms: 220
+  chapter_gap_ms: 650
+  sting_seconds: 2.0              # generated intro and outro tone
+
+# repo:    the MP3 is committed under data/audio and served by GitHub Pages.
+# release: the MP3 is uploaded as a GitHub release asset (needs the gh CLI and a token).
+storage: repo
+max_repo_mb: 25                   # larger files always go to a release
+retry_pending_hours: 36           # how long a later run keeps trying to make missing audio

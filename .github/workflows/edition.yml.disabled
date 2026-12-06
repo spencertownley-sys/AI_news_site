@@ -1,0 +1,224 @@
+name: Edition
+
+# Builds and publishes one edition: collect, cluster, score, draft, verify,
+# audio, site, feeds, deploy, heartbeat. Rename this file to edition.yml to
+# switch the schedule on.
+
+on:
+  schedule:
+    # GitHub cron is UTC and ignores daylight saving. Every slot is listed for
+    # both seasons; scripts/is_right_time.py decides in America/Los_Angeles
+    # time which run is real. The later cron of each pair doubles as a retry.
+    - cron: "0 13 * * *"    # Morning Brief, 06:00 PDT
+    - cron: "0 14 * * *"    # Morning Brief, 06:00 PST
+    - cron: "0 0 * * *"     # Evening Edition, 17:00 PDT
+    - cron: "0 1 * * *"     # Evening Edition, 17:00 PST
+    - cron: "0 15 * * 0"    # Weekly Roll-up, Sunday 08:00 PDT
+    - cron: "0 16 * * 0"    # Weekly Roll-up, Sunday 08:00 PST
+    - cron: "0 17 * * 0"    # Weekly Roll-up retry
+  workflow_dispatch:
+    inputs:
+      edition:
+        description: "am, pm, weekly, auto, or a full id such as 2026-12-05-pm"
+        default: auto
+      dry_run:
+        description: "Build everything but publish nothing"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths: [".github/run-now"]     # first line: "<edition> [dry-run]"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+  pull-requests: write
+  issues: write
+
+jobs:
+  gate:
+    name: Is an edition due?
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      run: ${{ steps.time.outputs.run }}
+      edition: ${{ steps.time.outputs.edition }}
+      kind: ${{ steps.time.outputs.kind }}
+      dry_run: ${{ steps.time.outputs.dry_run }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: |
+            scripts/
+            data/health.json
+            data/editions/
+            .github/run-now
+          sparse-checkout-cone-mode: false
+      - name: Check the clock (America/Los_Angeles)
+        id: time
+        env:
+          EVENT: ${{ github.event_name }}
+          INPUT_EDITION: ${{ inputs.edition }}
+          INPUT_DRY_RUN: ${{ inputs.dry_run }}
+        run: |
+          edition=auto; force=""; dry=false
+          if [ "$EVENT" = "workflow_dispatch" ]; then
+            edition="${INPUT_EDITION:-auto}"; force="--force"; dry="${INPUT_DRY_RUN:-false}"
+          elif [ "$EVENT" = "push" ]; then
+            read -r edition mode < .github/run-now || true
+            edition="${edition:-auto}"; force="--force"
+            if [ "${mode:-}" = "dry-run" ]; then dry=true; fi
+          fi
+          python3 scripts/is_right_time.py --edition "$edition" $force
+          echo "dry_run=$dry" >> "$GITHUB_OUTPUT"
+
+  edition:
+    name: Build and publish
+    needs: gate
+    if: needs.gate.outputs.run == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    concurrency:
+      group: tcw-publish
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    env:
+      TCW_EDITION: ${{ needs.gate.outputs.edition }}
+      TCW_DRY_RUN: ${{ needs.gate.outputs.dry_run == 'true' && '1' || '' }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+      THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+      REDDIT_USER_AGENT: ${{ secrets.REDDIT_USER_AGENT }}
+      REDDIT_CLIENT_ID: ${{ secrets.REDDIT_CLIENT_ID }}
+      REDDIT_CLIENT_SECRET: ${{ secrets.REDDIT_CLIENT_SECRET }}
+      SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+      GITHUB_TOKEN: ${{ github.token }}
+      GH_TOKEN: ${{ github.token }}
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Still needed?
+        id: need
+        env:
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT" = "schedule" ]; then
+            python3 scripts/is_right_time.py --edition "$TCW_EDITION" --only-if-pending
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/setup-python@v7
+        if: steps.need.outputs.run == 'true'
+        with:
+          python-version: "3.12"
+          cache: pip
+      - uses: actions/setup-node@v7
+        if: steps.need.outputs.run == 'true'
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+      - name: Install
+        if: steps.need.outputs.run == 'true'
+        run: |
+          pip install -q -r requirements.txt
+          command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          npm ci --prefix site --no-audit --no-fund
+
+      - name: 1. Collect
+        if: steps.need.outputs.run == 'true'
+        run: python -m pipeline.collect
+      - name: Kill switch (data/PAUSE)
+        id: pause
+        if: steps.need.outputs.run == 'true'
+        run: python -m pipeline.publish --check-pause
+      - name: 2. Cluster
+        if: steps.need.outputs.run == 'true'
+        run: python -m pipeline.cluster
+      - name: 3. Score
+        if: steps.need.outputs.run == 'true'
+        run: python -m pipeline.score
+      - name: 4. Draft
+        if: steps.need.outputs.run == 'true'
+        run: python -m pipeline.draft
+      - name: 5. Verify
+        if: steps.need.outputs.run == 'true'
+        run: python -m pipeline.verify
+      - name: 6. Audio
+        if: steps.need.outputs.run == 'true'
+        continue-on-error: true
+        run: python -m podcast.render
+      - name: Audio for editions still waiting
+        if: steps.need.outputs.run == 'true'
+        continue-on-error: true
+        run: python -m podcast.render --retry-pending
+      - name: Publish decision
+        id: publish
+        if: steps.need.outputs.run == 'true'
+        run: python -m pipeline.publish
+      - name: Weekly cleanup
+        if: steps.need.outputs.run == 'true' && needs.gate.outputs.kind == 'weekly' && env.TCW_DRY_RUN != '1'
+        continue-on-error: true
+        run: python scripts/prune.py
+      - name: Commit the edition (main, or a draft pull request if held)
+        id: commit
+        if: steps.need.outputs.run == 'true'
+        env:
+          OUTCOME: ${{ steps.publish.outputs.outcome }}
+          HEADLINE: ${{ steps.publish.outputs.headline }}
+        run: python scripts/git_publish.py --edition "$TCW_EDITION" --outcome "$OUTCOME" --headline "$HEADLINE"
+
+      - name: 7. Site
+        if: steps.need.outputs.run == 'true'
+        run: python -m pipeline.site
+      - name: 8. Feeds
+        if: steps.need.outputs.run == 'true'
+        run: python -m pipeline.feeds
+      - name: Upload the site
+        if: steps.need.outputs.run == 'true' && steps.pause.outputs.paused != 'true' && env.TCW_DRY_RUN != '1'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: site/dist
+      - name: 9. Deploy
+        id: deploy
+        if: steps.need.outputs.run == 'true' && steps.pause.outputs.paused != 'true' && env.TCW_DRY_RUN != '1'
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+      - name: Deploy fallback (push the built site to gh-pages)
+        if: steps.deploy.outcome == 'failure'
+        run: |
+          cd site/dist
+          touch .nojekyll
+          git init -q -b gh-pages
+          git add -A
+          git -c user.name="context-window-bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "Deploy ${GITHUB_SHA}"
+          git push -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" gh-pages
+          echo "### Deploy fallback" >> "$GITHUB_STEP_SUMMARY"
+          echo "The Pages deploy failed, so the built site was pushed to the gh-pages branch. Set Pages to serve that branch if this keeps happening." >> "$GITHUB_STEP_SUMMARY"
+
+      - name: 10. Heartbeat
+        if: steps.need.outputs.run == 'true'
+        env:
+          OUTCOME: ${{ steps.publish.outputs.outcome }}
+          DEPLOYED: ${{ steps.deploy.outcome == 'success' && 'true' || (steps.deploy.outcome == 'failure' && 'gh-pages' || 'false') }}
+          REVIEW_URL: ${{ steps.commit.outputs.review_url }}
+        run: |
+          python -m pipeline.heartbeat --outcome "$OUTCOME" --deployed "$DEPLOYED" --review-url "$REVIEW_URL"
+          python scripts/git_publish.py --message "Heartbeat and feeds for $TCW_EDITION"
+
+      - name: Keep the dry-run output
+        if: steps.need.outputs.run == 'true' && env.TCW_DRY_RUN == '1'
+        uses: actions/upload-artifact@v7
+        with:
+          name: dry-run-${{ needs.gate.outputs.edition }}
+          path: |
+            site/dist
+            data/editions/${{ needs.gate.outputs.edition }}
+          retention-days: 7

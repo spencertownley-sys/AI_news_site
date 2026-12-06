@@ -9,7 +9,7 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && pagefind --site dist",
+    "build": "astro build && pagefind --site \"${TCW_OUT_DIR:-dist}\"",
     "preview": "astro preview",
     "check": "astro check"
   },

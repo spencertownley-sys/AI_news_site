@@ -1,0 +1,31 @@
+name: Healthcheck
+
+# Every hour: open an issue if the latest edition is more than three hours
+# late or a collector has failed three runs in a row. Closes them when fixed.
+
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          sparse-checkout: |
+            scripts/
+            data/health.json
+            data/PAUSE
+            data/editions/
+          sparse-checkout-cone-mode: false
+      - name: Check
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/healthcheck.py

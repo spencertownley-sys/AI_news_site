@@ -1,0 +1,286 @@
+"""Stage 6: audio. Writes the script if needed, voices it line by line, joins the
+lines with a short intro and outro tone, normalises loudness, tags the MP3 with
+ID3 chapters and records the result in the edition.
+
+    python -m podcast.render --edition pm          # the edition being built
+    python -m podcast.render --retry-pending       # editions still waiting for audio
+
+Audio never blocks an edition: on a missing key, a quota error or an outage the
+podcast is left "pending" and a later run tries again.
+"""
+from __future__ import annotations
+
+import argparse
+import shutil
+import subprocess
+import sys
+import tempfile
+import wave
+from concurrent.futures import ThreadPoolExecutor
+from datetime import timedelta
+from pathlib import Path
+
+from pipeline import assemble, core, llm
+from pipeline.core import log
+
+from . import script as script_mod
+from .tts import TTSUnavailable, get_adapter
+
+FF = ["ffmpeg", "-nostdin", "-loglevel", "error", "-y"]
+
+
+def load_config() -> dict:
+    return core.load_yaml(core.ROOT / "podcast" / "config.yaml", {}) or {}
+
+
+def to_wav(src: Path, dst: Path, rate: int) -> None:
+    subprocess.run(FF + ["-i", str(src), "-ar", str(rate), "-ac", "1", "-c:a", "pcm_s16le", str(dst)], check=True)
+
+
+def make_sting(dst: Path, seconds: float, rate: int, notes: tuple[float, ...]) -> None:
+    """A soft generated chord. No samples, no licences."""
+    inputs, labels = [], ""
+    for i, f in enumerate(notes):
+        inputs += ["-f", "lavfi", "-i", f"sine=frequency={f}:duration={seconds}"]
+        labels += f"[{i}:a]"
+    fade = max(0.2, seconds * 0.6)
+    graph = (f"{labels}amix=inputs={len(notes)}:normalize=1,volume=0.25,"
+             f"afade=t=in:d=0.04,afade=t=out:st={seconds - fade:.2f}:d={fade:.2f}")
+    subprocess.run(FF + inputs + ["-filter_complex", graph, "-ar", str(rate), "-ac", "1", "-c:a", "pcm_s16le", str(dst)],
+                   check=True)
+
+
+def read_frames(path: Path) -> bytes:
+    with wave.open(str(path), "rb") as w:
+        return w.readframes(w.getnframes())
+
+
+def tag_mp3(path: Path, *, title: str, show: str, date: str, description: str, chapters: list[dict], duration: float,
+            url: str) -> None:
+    from mutagen.id3 import CHAP, COMM, CTOC, ID3, TALB, TCON, TDRC, TIT2, TPE1, WOAS, CTOCFlags
+
+    tags = ID3()
+    tags.add(TIT2(encoding=3, text=[title]))
+    tags.add(TPE1(encoding=3, text=[show]))
+    tags.add(TALB(encoding=3, text=[show]))
+    tags.add(TDRC(encoding=3, text=[date]))
+    tags.add(TCON(encoding=3, text=["Podcast"]))
+    tags.add(COMM(encoding=3, lang="eng", desc="", text=[description]))
+    if url:
+        tags.add(WOAS(url=url))
+    ids = [f"ch{i}" for i in range(len(chapters))]
+    if ids:
+        tags.add(CTOC(element_id="toc", flags=CTOCFlags.TOP_LEVEL | CTOCFlags.ORDERED, child_element_ids=ids,
+                      sub_frames=[TIT2(encoding=3, text=["Chapters"])]))
+        for i, ch in enumerate(chapters):
+            end = chapters[i + 1]["start"] if i + 1 < len(chapters) else duration
+            tags.add(CHAP(element_id=ids[i], start_time=int(ch["start"] * 1000), end_time=int(end * 1000),
+                          start_offset=0xFFFFFFFF, end_offset=0xFFFFFFFF,
+                          sub_frames=[TIT2(encoding=3, text=[ch["title"]])]))
+    tags.save(str(path), v2_version=3)
+
+
+def store(edition, mp3: Path, pcfg: dict) -> str:
+    """Put the finished file where the site can serve it. Returns podcast.audio_url."""
+    size_mb = mp3.stat().st_size / 1e6
+    want_release = str(pcfg.get("storage", "repo")) == "release" or size_mb > float(pcfg.get("max_repo_mb", 25))
+    repo = core.site_config().get("repo", "")
+    if want_release and not core.is_dry_run() and shutil.which("gh") and repo:
+        tag = f"audio-{edition.date[:7]}"
+        try:
+            if subprocess.run(["gh", "release", "view", tag, "-R", repo], capture_output=True).returncode != 0:
+                subprocess.run(["gh", "release", "create", tag, "-R", repo, "--title", f"Podcast audio {edition.date[:7]}",
+                                "--notes", "Episode audio for The Context Window. Uploaded automatically."],
+                               check=True, capture_output=True)
+            named = mp3.with_name(f"{edition.id}.mp3")
+            if named != mp3:
+                shutil.copyfile(mp3, named)
+            subprocess.run(["gh", "release", "upload", tag, str(named), "-R", repo, "--clobber"],
+                           check=True, capture_output=True)
+            return f"https://github.com/{repo}/releases/download/{tag}/{edition.id}.mp3"
+        except (subprocess.CalledProcessError, OSError) as e:
+            log(f"release upload failed ({e}); keeping the file in the repository instead", stage="audio")
+    core.AUDIO_DIR.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(mp3, core.AUDIO_DIR / f"{edition.id}.mp3")
+    return f"audio/{edition.id}.mp3"
+
+
+def set_podcast(edition, **fields) -> dict:
+    meta, items = assemble.load(edition)
+    pod = dict(meta.get("podcast") or {})
+    pod.update(fields)
+    meta["podcast"] = pod
+    meta["cost"] = llm.Budget(edition.id).summary()
+    assemble.save(edition, meta, items)
+    return pod
+
+
+def render_edition(edition, pcfg: dict) -> str:
+    """Returns the podcast status it left behind: ready | pending | skipped."""
+    meta, items = assemble.load(edition)
+    status = meta.get("status")
+    if status not in ("verified", "published"):
+        set_podcast(edition, status="skipped", reason=f"edition status is {status}")
+        log(f"skipped: edition status is {status}", stage="audio")
+        return "skipped"
+    if core.PAUSE_FILE.exists() and status != "published":
+        set_podcast(edition, status="skipped", reason="publishing is paused")
+        log("skipped: data/PAUSE is present", stage="audio")
+        return "skipped"
+
+    offline = core.is_dry_run() or str(pcfg.get("provider", "")).lower() == "offline"
+    try:
+        outcome, reason = script_mod.write_script(edition, pcfg)
+    except llm.BudgetExceeded as e:
+        outcome, reason = "skipped", str(e)
+    if outcome in ("skipped", "pending"):
+        set_podcast(edition, status=outcome, reason=reason)
+        log(f"{outcome}: {reason}", stage="audio")
+        core.job_summary(f"### Audio\n\n**No audio ({outcome}):** {reason}")
+        return outcome
+    script = core.read_json(edition.dir / "script.json", {}) or {}
+    lines = [dict(l, chapter=ci) for ci, ch in enumerate(script["chapters"]) for l in ch["lines"]]
+
+    try:
+        adapter = get_adapter(pcfg, offline=offline)
+        budget = llm.Budget(edition.id)
+        estimate = adapter.estimate_usd(lines)
+        budget.check(estimate, "the ElevenLabs speech calls")
+    except TTSUnavailable as e:
+        set_podcast(edition, status="pending", reason=str(e))
+        log(f"pending: {e}", stage="audio")
+        core.job_summary(f"### Audio\n\n**Audio not generated:** {e}. The edition publishes without it and a later run retries.")
+        return "pending"
+    except llm.BudgetExceeded as e:
+        set_podcast(edition, status="skipped", reason=str(e))
+        log(f"skipped: {e}", stage="audio")
+        return "skipped"
+
+    acfg = pcfg.get("audio", {}) or {}
+    rate = int(acfg.get("sample_rate", 24000))
+    chars = sum(len(l["text"]) for l in lines)
+    log(f"voicing {len(lines)} lines ({chars} characters, estimated ${estimate:.2f}) with {adapter.name}", stage="audio")
+    with tempfile.TemporaryDirectory(prefix="tcw-audio-") as tmp:
+        tmpdir = Path(tmp)
+
+        def voice(i: int) -> None:
+            ext = "wav" if adapter.name == "offline" else "mp3"
+            raw = tmpdir / f"line{i:04d}.{ext}"
+            prev_text = lines[i - 1]["text"] if i else ""
+            next_text = lines[i + 1]["text"] if i + 1 < len(lines) else ""
+            adapter.synth(lines[i]["text"], lines[i]["speaker"], raw, prev_text, next_text)
+            to_wav(raw, tmpdir / f"line{i:04d}.pcm.wav", rate)
+
+        workers = 1 if adapter.name == "offline" else int((pcfg.get("elevenlabs") or {}).get("concurrency", 3))
+        try:
+            with ThreadPoolExecutor(max_workers=max(1, workers)) as pool:
+                list(pool.map(voice, range(len(lines))))
+        except TTSUnavailable as e:
+            billed = getattr(adapter, "chars_billed", 0)
+            if billed:
+                budget.record("elevenlabs", billed / max(chars, 1) * estimate, {"stage": "audio", "characters": billed,
+                                                                                 "note": "partial; lines are cached"})
+            set_podcast(edition, status="pending", reason=str(e))
+            log(f"pending: {e}", stage="audio")
+            core.job_summary(f"### Audio\n\n**Audio not generated:** {e}. The edition publishes without it and a later "
+                             "run retries (finished lines are cached).")
+            return "pending"
+        billed = getattr(adapter, "chars_billed", 0)
+        if billed:
+            budget.record("elevenlabs", billed / max(chars, 1) * estimate, {"stage": "audio", "characters": billed})
+
+        sting = float(acfg.get("sting_seconds", 2.0))
+        make_sting(tmpdir / "intro.wav", sting, rate, (392.0, 493.88, 587.33))
+        make_sting(tmpdir / "outro.wav", sting, rate, (587.33, 493.88, 392.0, 293.66))
+        gap = b"\x00\x00" * int(rate * int(acfg.get("line_gap_ms", 220)) / 1000)
+        chapter_gap = b"\x00\x00" * int(rate * int(acfg.get("chapter_gap_ms", 650)) / 1000)
+
+        joined = tmpdir / "joined.wav"
+        chapters, frames = [], 0
+        with wave.open(str(joined), "wb") as out:
+            out.setnchannels(1)
+            out.setsampwidth(2)
+            out.setframerate(rate)
+
+            def put(data: bytes) -> None:
+                nonlocal frames
+                out.writeframes(data)
+                frames += len(data) // 2
+
+            put(read_frames(tmpdir / "intro.wav"))
+            put(gap)
+            current = -1
+            for i, line in enumerate(lines):
+                if line["chapter"] != current:
+                    if current >= 0:
+                        put(chapter_gap)
+                    current = line["chapter"]
+                    chapters.append({"start": round(frames / rate, 1), "title": script["chapters"][current]["title"]})
+                put(read_frames(tmpdir / f"line{i:04d}.pcm.wav"))
+                put(gap)
+            put(read_frames(tmpdir / "outro.wav"))
+        if chapters:
+            chapters[0]["start"] = 0.0
+
+        mp3 = tmpdir / "episode.mp3"
+        lufs = float(acfg.get("loudness_lufs", -16))
+        subprocess.run(FF + ["-i", str(joined), "-af", f"loudnorm=I={lufs}:TP=-1.5:LRA=11", "-ar", str(rate), "-ac", "1",
+                             "-c:a", "libmp3lame", "-b:a", str(acfg.get("bitrate", "48k")), str(mp3)], check=True)
+        from mutagen.mp3 import MP3
+
+        duration = round(MP3(str(mp3)).info.length, 1)
+        show = (pcfg.get("show") or {}).get("title", "The Context Window")
+        title = f"{edition.label}, {edition.title()}: {script.get('title') or meta.get('headline', '')}".strip(": ")
+        description = script.get("description") or meta.get("headline", "")
+        page = f"{core.site_config()['root']}/editions/{edition.id}/"
+        tag_mp3(mp3, title=title, show=show, date=edition.date, description=description, chapters=chapters,
+                duration=duration, url=page)
+        size = mp3.stat().st_size
+        audio_url = store(edition, mp3, pcfg)
+
+    set_podcast(edition, status="ready", reason="", audio_url=audio_url, duration_seconds=duration, bytes=size,
+                title=title, description=description, chapters=chapters, generated_at=core.to_iso(core.now_utc()),
+                placeholder=bool(script.get("placeholder")) or adapter.name == "offline", **adapter.describe())
+    log(f"ready: {duration / 60:.1f} min, {size / 1e6:.1f} MB, {len(chapters)} chapters -> {audio_url}", stage="audio")
+    core.job_summary(f"### Audio\n\n{duration / 60:.1f} minutes, {size / 1e6:.1f} MB, {len(chapters)} chapters, "
+                     f"provider `{adapter.name}`. Edition spend so far: ${llm.Budget(edition.id).spent():.2f}.")
+    return "ready"
+
+
+def pending_editions(pcfg: dict, skip: str = "") -> list:
+    hours = float(pcfg.get("retry_pending_hours", 36))
+    cutoff = core.now_utc() - timedelta(hours=hours)
+    out = []
+    for eid in core.list_edition_ids():
+        if eid == skip:
+            continue
+        meta = core.read_json(core.EDITIONS / eid / "edition.json", {}) or {}
+        when = core.parse_iso(meta.get("published_at"))
+        if (meta.get("podcast") or {}).get("status") == "pending" and meta.get("mode") != "digest" and when and when >= cutoff:
+            out.append(core.resolve_edition(eid))
+    return out
+
+
+def main(argv: list[str] | None = None) -> int:
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--retry-pending", action="store_true")
+    known, _ = p.parse_known_args(argv)
+    edition, _ = core.edition_from_args(argv, __doc__ or "")
+    pcfg = load_config()
+    if known.retry_pending:
+        todo = pending_editions(pcfg)
+        if not todo:
+            log("no editions are waiting for audio", stage="audio")
+        for ed in todo:
+            log(f"retrying audio for {ed.id}", stage="audio")
+            render_edition(ed, pcfg)
+        return 0
+    if not (edition.dir / "edition.json").exists():
+        log(f"no edition at {edition.dir}; nothing to voice", stage="audio")
+        return 0
+    render_edition(edition, pcfg)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

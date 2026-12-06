@@ -31,6 +31,9 @@ export default defineConfig({
   base,
   trailingSlash: 'always',
   output: 'static',
+  // A dry run builds from, and into, directories that git does not track.
+  publicDir: process.env.TCW_PUBLIC_DIR || './public',
+  outDir: process.env.TCW_OUT_DIR || './dist',
   build: { format: 'directory' },
   redirects: {
     // There is no edition index page; the archive is the index.

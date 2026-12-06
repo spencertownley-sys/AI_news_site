@@ -19,17 +19,21 @@ from zoneinfo import ZoneInfo
 import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
-DATA = Path(os.environ.get("TCW_DATA_DIR", ROOT / "data"))
+REPO_DATA = ROOT / "data"
+# TCW_DATA_DIR / TCW_PUBLIC_DIR / TCW_OUT_DIR let a dry run write somewhere
+# that is not tracked by git. Watchlists and the HTTP cache always live in the repo.
+DATA = Path(os.environ.get("TCW_DATA_DIR") or REPO_DATA)
 RAW = DATA / "raw"
 EDITIONS = DATA / "editions"
-CACHE = DATA / "cache"
 STATE = DATA / "state"
-WATCHLISTS = DATA / "watchlists"
-SITE = ROOT / "site"
-SITE_PUBLIC = SITE / "public"
-AUDIO_DIR = SITE_PUBLIC / "audio"
+AUDIO_DIR = DATA / "audio"
 HEALTH_FILE = DATA / "health.json"
 PAUSE_FILE = DATA / "PAUSE"
+CACHE = REPO_DATA / "cache"
+WATCHLISTS = REPO_DATA / "watchlists"
+SITE = ROOT / "site"
+SITE_PUBLIC = Path(os.environ.get("TCW_PUBLIC_DIR") or SITE / "public")
+SITE_DIST = Path(os.environ.get("TCW_OUT_DIR") or SITE / "dist")
 
 TZ = ZoneInfo("America/Los_Angeles")
 UTC = timezone.utc

@@ -272,13 +272,32 @@ def build_items(edition, drafted: list[dict], cands: list[dict], quotas: dict, a
     return items, mapping
 
 
+def digest_line(c: dict) -> str:
+    """A factual one-liner built from metadata only. Nothing is copied from the source's own text."""
+    m = c["members"][0]
+    others = list(dict.fromkeys(x["publisher"] for x in c["members"][1:] if x["publisher"] != m["publisher"]))[:3]
+    kind = {"arxiv": "A new paper on arXiv", "hf_papers": "A paper trending on Hugging Face",
+            "github_trending": "An open source repository gaining stars on GitHub",
+            "hf_spaces": "A demo trending on Hugging Face Spaces", "sec_filings": "A regulatory filing",
+            "policy": "A government or regulator notice"}.get(m["source"])
+    line = f"{kind}, from {m['publisher']}." if kind else f"Published by {m['publisher']}."
+    if others:
+        line += f" Also covered by {', '.join(others)}."
+    hn = next((x for x in c["members"] if x["metrics"].get("points")), None)
+    if hn:
+        line += f" Under discussion on Hacker News ({hn['metrics']['points']} points)."
+    return line
+
+
 def digest_items(edition, cands: list[dict], quotas: dict) -> tuple[list[dict], dict, list[str]]:
-    """No-model fallback: headlines and the source's own summary, nothing generated."""
+    """No-model fallback: headlines and links only. Source text is not copied and nothing is generated."""
     drafted = []
     counts: dict[str, int] = {}
     for c in cands:
         section = c["pillar"]
         if section == "pulse":  # unreviewed social posts are never published without the model
+            continue
+        if c["best_tier"] == "social":
             continue
         if section == "top" and not c.get("lead_eligible"):
             section = "quick"
@@ -289,7 +308,7 @@ def digest_items(edition, cands: list[dict], quotas: dict) -> tuple[list[dict], 
         title = re.sub(r"\s+", " ", m["title"]).strip()
         drafted.append({
             "cluster_ids": [c["id"]], "section": section, "type": core.SECTION_TYPE[section], "title": title,
-            "summary": clip(m.get("summary") or title, 240) if not m.get("paywalled") else title,
+            "summary": digest_line(c),
             "why_it_matters": "", "entities": c.get("entities", [])[:5], "topics": c.get("topics", [])[:3],
             "confidence": {"primary": "confirmed", "press": "reported"}.get(c["members"][0]["tier"], "unconfirmed"),
             "source_ids": [f"{c['id']}.{i}" for i in range(1, min(len(c["members"]), 3) + 1)],
