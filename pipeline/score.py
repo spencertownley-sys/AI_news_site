@@ -104,6 +104,10 @@ def slim_member(m: dict) -> dict:
     raw = m["raw"]
     metrics = {k: raw[k] for k in ("points", "comments", "likes", "reposts", "stars", "stars_delta", "likes_delta", "upvotes")
                if raw.get(k)}
+    if m["source"] not in ("hn", "reddit"):
+        # Collectors store a generic "points" value for velocity scoring. Only forum
+        # points are real points; do not pass the others on where they could be misread.
+        metrics.pop("points", None)
     return {
         "source": m["source"], "publisher": publisher_of(m), "tier": raw.get("tier", "press"), "url": m["url"],
         "title": m["title"], "summary": clip(m.get("summary") or "", 500), "author": m.get("author", ""),

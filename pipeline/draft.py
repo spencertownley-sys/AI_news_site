@@ -275,17 +275,29 @@ def build_items(edition, drafted: list[dict], cands: list[dict], quotas: dict, a
 def digest_line(c: dict) -> str:
     """A factual one-liner built from metadata only. Nothing is copied from the source's own text."""
     m = c["members"][0]
-    others = list(dict.fromkeys(x["publisher"] for x in c["members"][1:] if x["publisher"] != m["publisher"]))[:3]
-    kind = {"arxiv": "A new paper on arXiv", "hf_papers": "A paper trending on Hugging Face",
-            "github_trending": "An open source repository gaining stars on GitHub",
-            "hf_spaces": "A demo trending on Hugging Face Spaces", "sec_filings": "A regulatory filing",
-            "policy": "A government or regulator notice"}.get(m["source"])
-    line = f"{kind}, from {m['publisher']}." if kind else f"Published by {m['publisher']}."
+    met = m.get("metrics") or {}
+    if m["source"] == "arxiv":
+        line = "A new paper on arXiv."
+    elif m["source"] == "hf_papers":
+        line = "A paper trending on Hugging Face Daily Papers" + (f" ({met['upvotes']:,} upvotes)." if met.get("upvotes") else ".")
+    elif m["source"] == "github_trending":
+        line = "An open source repository gaining stars on GitHub" + (f" ({met['stars']:,} stars)." if met.get("stars") else ".")
+    elif m["source"] == "hf_spaces":
+        line = "A demo trending on Hugging Face Spaces" + (f" ({met['likes']:,} likes)." if met.get("likes") else ".")
+    elif m["source"] == "sec_filings":
+        line = "A filing with the U.S. Securities and Exchange Commission."
+    elif m["source"] == "policy":
+        line = f"A government or regulator notice, from {m['publisher']}."
+    else:
+        line = f"Published by {m['publisher']}."
+    others = list(dict.fromkeys(x["publisher"] for x in c["members"][1:]
+                                if x["publisher"] != m["publisher"] and x["tier"] != "social"))[:3]
     if others:
         line += f" Also covered by {', '.join(others)}."
-    hn = next((x for x in c["members"] if x["metrics"].get("points")), None)
+    hn = max((x for x in c["members"] if x["source"] == "hn" and x["metrics"].get("points")),
+             key=lambda x: x["metrics"]["points"], default=None)
     if hn:
-        line += f" Under discussion on Hacker News ({hn['metrics']['points']} points)."
+        line += f" Under discussion on Hacker News ({hn['metrics']['points']:,} points)."
     return line
 
 
@@ -298,6 +310,9 @@ def digest_items(edition, cands: list[dict], quotas: dict) -> tuple[list[dict], 
         if section == "pulse":  # unreviewed social posts are never published without the model
             continue
         if c["best_tier"] == "social":
+            continue
+        # With no editor in the loop, repositories, demos and notices must clearly match the watchlists.
+        if section in ("projects", "policy") and c.get("features", {}).get("watchlist", 0) < 0.375:
             continue
         if section == "top" and not c.get("lead_eligible"):
             section = "quick"

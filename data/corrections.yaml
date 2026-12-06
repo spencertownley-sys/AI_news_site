@@ -1,3 +1,12 @@
 # Corrections log, shown on the Corrections page. Newest first.
-# Each entry: date (YYYY-MM-DD), edition (id), item_id (optional), text.
-corrections: []
+# Each entry: date (YYYY-MM-DD), edition (id), item_id (optional), original, correction.
+corrections:
+  - date: "2026-12-05"
+    edition: 2026-12-05-pm
+    original: >-
+      Nine items in the Research, Projects and Quick Hits sections said they were "under discussion on Hacker News"
+      and gave a points figure.
+    correction: >-
+      Those figures were Hugging Face upvotes, GitHub star gains or Bluesky likes, not Hacker News points, and the
+      items were not Hacker News discussions. The lines were removed about 15 minutes after publication and the
+      pipeline bug that mislabelled them was fixed.

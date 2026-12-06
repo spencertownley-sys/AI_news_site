@@ -34,25 +34,25 @@ Confidence: reported. Sources: [The Decoder](https://the-decoder.com/youtube-cut
 
 ### PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act
 
-A paper trending on Hugging Face, from arXiv (via Hugging Face Daily Papers). Under discussion on Hacker News (234 points).
+A paper trending on Hugging Face Daily Papers (234 upvotes).
 
 Confidence: confirmed. Sources: [arXiv (via Hugging Face Daily Papers)](https://arxiv.org/abs/2612.00725)
 
 ### Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky
 
-A paper trending on Hugging Face, from arXiv (via Hugging Face Daily Papers). Under discussion on Hacker News (96 points).
+A paper trending on Hugging Face Daily Papers (96 upvotes).
 
 Confidence: confirmed. Sources: [arXiv (via Hugging Face Daily Papers)](https://arxiv.org/abs/2612.05086)
 
 ### Agentic Geometric Perception
 
-A paper trending on Hugging Face, from arXiv (via Hugging Face Daily Papers). Under discussion on Hacker News (77 points).
+A paper trending on Hugging Face Daily Papers (77 upvotes).
 
 Confidence: confirmed. Sources: [arXiv (via Hugging Face Daily Papers)](https://arxiv.org/abs/2612.06322)
 
 ### Time to Ground: Can GUI Grounding Match Human Efficiency?
 
-A paper trending on Hugging Face, from arXiv (via Hugging Face Daily Papers). Under discussion on Hacker News (271 points).
+A paper trending on Hugging Face Daily Papers (271 upvotes).
 
 Confidence: confirmed. Sources: [arXiv (via Hugging Face Daily Papers)](https://arxiv.org/abs/2611.41659)
 
@@ -60,25 +60,25 @@ Confidence: confirmed. Sources: [arXiv (via Hugging Face Daily Papers)](https://
 
 ### wrong-nebula/forma: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server
 
-An open source repository gaining stars on GitHub, from GitHub. Under discussion on Hacker News (2974 points).
+An open source repository gaining stars on GitHub (9,838 stars).
 
 Confidence: confirmed. Sources: [GitHub](https://github.com/wrong-nebula/forma)
 
 ### alesha-pro/llm.asm: Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090…
 
-An open source repository gaining stars on GitHub, from GitHub. Under discussion on Hacker News (569 points).
+An open source repository gaining stars on GitHub (6,128 stars).
 
 Confidence: confirmed. Sources: [GitHub](https://github.com/alesha-pro/llm.asm)
 
 ### matheusmongarde/garimpo: Prospecção open source do Google Maps ao Pix: acha negócios no Maps, gera um site-prévia com o nome de cada um…
 
-An open source repository gaining stars on GitHub, from GitHub. Under discussion on Hacker News (40 points).
+An open source repository gaining stars on GitHub (444 stars).
 
 Confidence: confirmed. Sources: [GitHub](https://github.com/matheusmongarde/garimpo)
 
 ### gary23w/f-ck_data_brokers: f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data…
 
-An open source repository gaining stars on GitHub, from GitHub. Under discussion on Hacker News (503 points).
+An open source repository gaining stars on GitHub (4,693 stars).
 
 Confidence: confirmed. Sources: [GitHub](https://github.com/gary23w/f-ck_data_brokers)
 
@@ -94,7 +94,7 @@ Confidence: confirmed. Sources: [Federal Register](https://federalregister.gov/d
 
 ### Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)
 
-Published by Simon Willison's Weblog. Also covered by Bluesky @simonwillison.net. Under discussion on Hacker News (18 points).
+Published by Simon Willison's Weblog.
 
 Confidence: reported. Sources: [Simon Willison's Weblog](https://simonwillison.net/2026/Dec/5/datasette-agent), [Bluesky @simonwillison.net](https://bsky.app/profile/simonwillison.net/post/3n3xjnfhork26)
 
