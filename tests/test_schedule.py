@@ -47,7 +47,11 @@ def test_a_held_edition_recorded_by_the_heartbeat_counts_as_done(monkeypatch, tm
 
 
 def test_nothing_is_due_in_the_middle_of_the_day(monkeypatch, tmp_path):
-    assert due("2026-12-07T20:00:00", monkeypatch, tmp_path) is None
+    assert due("2026-12-07T21:00:00", monkeypatch, tmp_path) is None            # 13:00 PST, seven hours after the slot
+
+
+def test_a_run_started_hours_late_still_builds_the_edition(monkeypatch, tmp_path):
+    assert due("2026-12-07T19:00:00", monkeypatch, tmp_path) == ("2026-12-07-am", "am")   # five hours late
 
 
 def test_healthcheck_flags_a_late_edition_and_a_failing_collector(monkeypatch, tmp_path):

@@ -12,10 +12,11 @@ Choices made where the brief was silent or where reality forced a change. One li
   trigger other workflows, so the edition run must deploy itself; `site.yml` covers merges, corrections and site edits.
 - **A clock-gate job runs before the main job.** Wrong-hour cron runs then never start the Pages environment, which
   keeps the Deployments list clean.
-- **`is_right_time.py` uses a 170-minute grace window plus an "already produced" check instead of matching the exact
-  hour.** GitHub cron can start late; this still runs a late edition once and lets the second cron of a pair retry.
-- **The Sunday crons are 15:00, 16:00 and 17:00 UTC, not just 16:00 and 17:00.** 8:00 AM Pacific is 15:00 UTC during
-  daylight time, which the two crons in the brief would have missed for eight months of the year.
+- **`is_right_time.py` uses a six-hour grace window plus an "already produced" check instead of matching the exact
+  hour.** GitHub started one scheduled run seven hours late and dropped most others on the first day; a late edition
+  beats a missing one, and six hours stops a Morning Brief from landing on top of the Evening Edition.
+- **The Sunday window starts at 15:00 UTC, not 16:00.** 8:00 AM Pacific is 15:00 UTC during daylight time, which the
+  two crons in the brief would have missed for eight months of the year.
 - **Each slot is tried every 20 minutes for up to three hours, and the healthcheck starts an edition that is more
   than 25 minutes overdue.** On the first day GitHub started 2 of roughly 20 scheduled runs, one of them seven hours
   late; extra tries cost a few seconds each once the edition exists, and two workflows are less likely to both be
