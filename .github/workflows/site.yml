@@ -31,7 +31,7 @@ jobs:
       cancel-in-progress: false
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy2.outputs.page_url }}
     env:
       GITHUB_TOKEN: ${{ github.token }}
       PYTHONUNBUFFERED: "1"
@@ -69,8 +69,16 @@ jobs:
         id: deploy
         continue-on-error: true
         uses: actions/deploy-pages@v5
-      - name: Deploy fallback (push the built site to gh-pages)
+      - name: Wait before retrying the deploy
         if: steps.deploy.outcome == 'failure'
+        run: sleep 60
+      - name: Deploy (second attempt)
+        id: deploy2
+        if: steps.deploy.outcome == 'failure'
+        continue-on-error: true
+        uses: actions/deploy-pages@v5
+      - name: Deploy fallback (push the built site to gh-pages)
+        if: steps.deploy2.outcome == 'failure'
         run: |
           cd site/dist
           touch .nojekyll
