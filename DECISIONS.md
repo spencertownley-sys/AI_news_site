@@ -1,0 +1,104 @@
+# Decisions
+
+Choices made where the brief was silent or where reality forced a change. One line of reasoning each.
+
+## Publishing and git
+
+- **Work is pushed straight to `main`, no pull requests.** The brief asks for it; only held editions use a branch.
+- **GitHub Pages deploys from Actions (`deploy-pages`), with a `gh-pages` push as the fallback.** No build output in
+  `main`, and the fallback from the brief still exists if the Pages deploy step fails.
+- **`site/dist` is not committed.** It is rebuilt on every run, so committing it would only add churn.
+- **Two workflows deploy: `edition.yml` after a run, `site.yml` on human pushes.** Commits made by a workflow do not
+  trigger other workflows, so the edition run must deploy itself; `site.yml` covers merges, corrections and site edits.
+- **A clock-gate job runs before the main job.** Wrong-hour cron runs then never start the Pages environment, which
+  keeps the Deployments list clean.
+- **`is_right_time.py` uses a 170-minute grace window plus an "already produced" check instead of matching the exact
+  hour.** GitHub cron can start late; this still runs a late edition once and lets the second cron of a pair retry.
+- **The Sunday crons are 15:00, 16:00 and 17:00 UTC, not just 16:00 and 17:00.** 8:00 AM Pacific is 15:00 UTC during
+  daylight time, which the two crons in the brief would have missed for eight months of the year.
+- **The crons fire at the slot time, as specified, so editions land a few minutes after 6:00 and 5:00.** Move the
+  crons an hour earlier in `edition.yml` if "by" must be strict.
+- **A push to `.github/run-now` also triggers a run.** It is a way to start a run from any git client.
+- **A held edition goes to `hold/<id>` with a draft pull request; merging it publishes.** `site.yml` promotes held
+  editions that reach `main`, because only a human merge can put them there. If Actions is not allowed to open pull
+  requests, an issue linking to the branch is opened instead.
+- **Dry runs write to `.dryrun/` and use placeholder tones for audio.** A dry run can then never leave a fake
+  edition or audio file in a tracked path, and never spends ElevenLabs credits.
+- **A local real run pushes once at the end and lets `site.yml` deploy.** The same deploy path is used everywhere.
+
+## Models, cost and safety
+
+- **`claude-opus-5-5` at medium effort for drafting, verification and the script.** Accuracy matters more than cost
+  here and a full edition still estimates well under the $5 cap; change models per stage in `pipeline/config.yaml`.
+- **The budget is enforced before each call from a pessimistic estimate, and recorded after from real usage.** The
+  run stops before the call that would cross $5 rather than after.
+- **If audio would cross the cap, audio is skipped and the text edition still publishes.** The cap exists to stop
+  spending, not to throw away an edition that is already verified and paid for.
+- **Without `ANTHROPIC_API_KEY` an edition is a labelled "headline digest".** Titles, links and metadata only, no
+  copied source text, no social posts and no audio, so the site keeps working while clearly saying no model or
+  verifier was involved. Set `digest_fallback: off` in `pipeline/config.yaml` to publish nothing instead.
+- **The verifier gets one repair round.** Flagged items are rewritten or dropped once and re-checked; anything still
+  failing holds the edition, which keeps the hold rate low without looping.
+- **Verification has a rule layer as well as a model layer.** Dead links, quotes that do not appear verbatim in the
+  fetched source, and lead stories without a primary source or two publishers are caught without trusting a model.
+- **Collected text is wrapped in tags and both system prompts say it is data, never instructions.** Required by the
+  brief; the podcast script prompt says the same.
+- **Server-side refusal fallbacks are requested when available.** A classifier refusal on one news item should not
+  cost the whole edition; the client retries without the beta if the API rejects it.
+- **No images are generated.** The cover and favicon are typographic, so the "no photos of people" rule cannot be
+  broken by the pipeline.
+
+## Collection
+
+- **A fourth watchlist, `feeds.yaml`, holds press, newsletter, policy feeds and subreddits.** They are sources, not
+  organisations, people or keywords, and belong in an editable file like the other three.
+- **robots.txt is enforced for pages and feeds; documented public APIs are called directly.** APIs are published
+  for programmatic use and several sit under paths robots.txt blocks for crawlers.
+- **Feeds whose robots.txt disallows fetching were dropped (Snowflake, YouTube channel feeds).** Respecting robots.txt
+  is a hard constraint.
+- **YouTube needs `YOUTUBE_API_KEY`; there is no keyless fallback.** The only keyless route is the feed robots.txt
+  disallows.
+- **Bluesky search falls back from `public.api.bsky.app` to `api.bsky.app`.** The public host refuses `searchPosts`
+  from cloud addresses; author feeds still use the public host.
+- **Reddit uses public JSON, with optional OAuth (`REDDIT_CLIENT_ID`, `REDDIT_CLIENT_SECRET`).** Reddit blocks most
+  cloud IP ranges, including GitHub's, so expect this collector to need the OAuth pair.
+- **SEC EDGAR is called with a generic User-Agent unless `SEC_USER_AGENT` is set.** EDGAR asks for a contact address
+  and may refuse without one; a personal email is not something to hard-code in a public repo.
+- **arXiv items are tracked by first-seen id, not submission time.** The API lags announcements by days, so a time
+  window alone returned nothing.
+- **Forum link posts are tiered by what they link to.** A Hacker News link to a lab's own post is a primary source;
+  one to an unknown site stays unvetted.
+- **Clustering is TF-IDF cosine in pure Python.** A few hundred short items per run do not justify scikit-learn or
+  an embeddings bill.
+- **Only `data/raw/<id>/` files needed for ranking and attribution are committed.** The cluster dump and per-collector
+  debug status are ignored; the rest is purged after 30 days.
+
+## Podcast
+
+- **Speech is one ElevenLabs call per line, alternating two voices, joined locally.** It works on every paid plan and
+  model, caches per line so a retry does not pay twice, and gives exact chapter times.
+- **Default speech model is `eleven_turbo_v2_5`.** Two editions a day is roughly 700,000 characters a month; a
+  half-credit model keeps that inside a 500,000-credit plan, where the v2 multilingual model would not fit.
+- **If the configured voices or model are missing, the adapter picks from what the account has.** Voice libraries
+  differ between accounts and a missing voice should not cost an episode.
+- **The hosts say they are AI voices at the top of every episode.** Listeners should know.
+- **The intro and outro are two-second generated tones.** No audio assets to license.
+- **Audio is committed under `data/audio` at 48 kbps mono and pruned after 45 days.** Simple and matches the brief's
+  layout; it does grow the repository (about 9 MB a day), so `storage: release` in `podcast/config.yaml` switches to
+  GitHub release assets when that becomes a problem.
+- **Missing audio is retried by later runs for 36 hours, then given up.** The player shows "generating" meanwhile,
+  as the fallback plan asks.
+- **Held and paused editions get no audio in the run that made them.** No point paying to voice something that may
+  never publish; a held edition is voiced by the next run after it is approved.
+- **The podcast feed is marked `itunes:block` and submitted nowhere.** As instructed.
+- **The Weekly Roll-up is written from the week's published editions, not a fresh collection.** It is a roll-up, and
+  those items are already verified.
+- **A NotebookLM adapter is a named placeholder in `podcast/tts.py`.** The seam exists; nothing calls it.
+
+## Site
+
+- **Feeds are written by Python into `site/public` and into the built site.** The stages can then run in either
+  order and the feeds are also in the repo.
+- **Search is Pagefind, built at deploy time.** Static, no server, no third-party service.
+- **`npm audit` reports advisories that need Astro 7.** Not upgraded: they affect the dev server and SSR, which a
+  static build does not ship.

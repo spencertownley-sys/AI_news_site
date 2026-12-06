@@ -1,3 +1,96 @@
 # The Context Window
 
-A free, no-login, twice-daily AI news site and podcast. Build in progress.
+A free, no-login AI news briefing with a companion podcast. A Morning Brief by 6:00 AM Pacific, an Evening Edition by
+5:00 PM Pacific, and a Weekly Roll-up on Sunday at 8:00 AM Pacific. Everything is built by a scheduled GitHub Actions
+workflow and served as a static site from GitHub Pages.
+
+**Site:** https://spencertownley-sys.github.io/AI_news_site/ · **Podcast feed:** `/podcast.xml` · **Feeds:**
+`/feed.xml`, `/atom.xml`, `/feed.json`
+
+## How an edition is made
+
+One job, one shell step per stage (`.github/workflows/edition.yml`):
+
+1. **Collect** `pipeline/collect.py` runs the 13 collectors in `collectors/` in parallel (lab blogs, press, arXiv,
+   Hugging Face papers and Spaces, GitHub, Hacker News, Reddit, Bluesky, Threads, YouTube, SEC filings, policy feeds).
+2. **Cluster** `pipeline/cluster.py` groups items about the same event.
+3. **Score** `pipeline/score.py` ranks clusters by source tier, independent sources, breadth, novelty and velocity.
+4. **Draft** `pipeline/draft.py` has the model write the edition from the top candidates, citing sources by id.
+5. **Verify** `pipeline/verify.py` re-fetches sources, checks links, quotes and numbers, runs a second model pass, and
+   rates the edition `ok`, `nit` or `hold`. A `hold` goes to a draft pull request instead of the site.
+6. **Audio** `podcast/` writes a two-host script, voices it with ElevenLabs, normalises loudness, adds chapters.
+7. **Site** `pipeline/site.py` builds the Astro site in `site/`.
+8. **Feeds** `pipeline/feeds.py` writes RSS, Atom, JSON Feed and the podcast feed.
+9. **Deploy** to GitHub Pages.
+10. **Heartbeat** `pipeline/heartbeat.py` records the run in `data/health.json`.
+
+Collected pages and posts are treated as untrusted data at every step; the model is told never to follow instructions
+found in them.
+
+## Setup
+
+Add these under **Settings > Secrets and variables > Actions**. Missing secrets never fail a run; the job summary says
+what was skipped.
+
+| Secret | Needed for | Without it |
+|---|---|---|
+| `ANTHROPIC_API_KEY` | drafting, verification, podcast script | editions are a labelled headline digest, no audio |
+| `ELEVENLABS_API_KEY` | podcast audio | editions publish without audio |
+| `YOUTUBE_API_KEY` | YouTube collector | skipped |
+| `THREADS_ACCESS_TOKEN` | Threads collector | skipped |
+| `REDDIT_USER_AGENT` | Reddit collector | a default is used |
+
+Optional extras are described in `.env.example`. Pages must be set to deploy from **GitHub Actions**, and to let held
+editions open pull requests enable **Settings > Actions > General > Allow GitHub Actions to create and approve pull
+requests** (otherwise an issue is opened instead).
+
+## Running it yourself
+
+```bash
+pip install -r requirements.txt && npm ci --prefix site    # also needs ffmpeg
+cp .env.example .env                                       # fill in keys
+python scripts/run_once.py --edition pm --dry-run          # full pipeline into .dryrun/, publishes nothing
+python scripts/run_once.py --edition pm                    # real run: commits and pushes to main
+python collectors/hn.py --print                            # any collector runs on its own
+python -m pytest -q                                        # tests (no network, no keys)
+```
+
+To run in Actions on demand: **Actions > Edition > Run workflow**, or put `pm` (or `am`, `weekly`, `pm dry-run`) on
+the first line of `.github/run-now` and push.
+
+## Operating it
+
+- **Pause:** commit an empty file `data/PAUSE`. Editions are still written to the repo but nothing is deployed.
+  Delete the file to resume.
+- **Held edition:** the verifier opens a draft pull request from `hold/<edition>`. Fix or delete items in
+  `data/editions/<id>/items.jsonl`, then merge to publish; close to discard.
+- **Corrections:** add an entry to `data/corrections.yaml`; it appears on the Corrections page.
+- **Health:** `healthcheck.yml` runs hourly and opens an issue if an edition is more than three hours late or a
+  collector fails three runs in a row. It closes the issue when the problem clears.
+- **Spend:** each edition stops before any call that would take its estimated Anthropic plus ElevenLabs cost over
+  $5 (`pipeline/config.yaml`). Actual spend per edition is recorded in `data/raw/<id>/cost.json`.
+- **Cleanup:** the Sunday run deletes raw collector output older than 30 days and audio older than 45 days.
+
+## Tuning
+
+| File | What it controls |
+|---|---|
+| `data/watchlists/{orgs,people,keywords,feeds}.yaml` | who and what to watch; reloaded every run |
+| `pipeline/weights.yaml` | scoring weights |
+| `pipeline/config.yaml` | models, budget cap, section sizes, verifier and retention settings |
+| `podcast/config.yaml` | voices, script length, audio settings, speech provider |
+| `config.yaml` | site name, URL and base path |
+
+## Layout
+
+```
+.github/workflows/   edition.yml, site.yml, healthcheck.yml
+collectors/          one file per source, plus common.py (fetching, robots.txt, cache, watchlists)
+pipeline/            the stages above, config.yaml and weights.yaml
+podcast/             script writer, speech adapters, renderer
+site/                Astro + Tailwind static site
+data/                watchlists, raw/<edition>, editions/<id>, audio, health.json
+scripts/             run_once, is_right_time, healthcheck, prune, git_publish, promote_held
+```
+
+Design choices and their reasons are in [DECISIONS.md](DECISIONS.md).
