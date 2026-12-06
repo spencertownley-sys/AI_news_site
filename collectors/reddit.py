@@ -51,7 +51,8 @@ def collect(ctx: Ctx) -> list[dict]:
                 blocked += 1
                 ctx.note(f"r/{sub}/{sort}: {e}")
                 if e.status in (403, 429) and blocked >= 2:
-                    ctx.note("Reddit is refusing this network; skipping the remaining subreddits.")
+                    ctx.note("Reddit is refusing this network (HTTP 403/429); skipping the remaining subreddits. "
+                             "Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use the OAuth API (see .env.example).")
                     return [it for _, it in items.values()]
                 continue
             for child in (data.get("data") or {}).get("children", []):

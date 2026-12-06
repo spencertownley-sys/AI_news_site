@@ -31,6 +31,11 @@ def collect(ctx: Ctx) -> list[dict]:
             data = ctx.get(f"https://data.sec.gov/submissions/CIK{cik:010d}.json", headers=headers,
                            api=True, min_interval=0.3).json()
         except FetchError as e:
+            if e.status == 403:
+                # EDGAR refuses clients that do not name a contact; do not keep knocking.
+                ctx.note("SEC EDGAR refused the request (HTTP 403). It asks for a User-Agent with a contact address: "
+                         "set SEC_USER_AGENT, for example 'The Context Window you@example.com' (see .env.example).")
+                break
             ctx.note(f"{co['ticker']}: {e}")
             continue
         recent = (data.get("filings") or {}).get("recent") or {}
