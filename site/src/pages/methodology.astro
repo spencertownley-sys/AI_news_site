@@ -46,13 +46,14 @@ import { url } from '../lib/url';
     </p>
 
     <h2 id="scoring">3. Scoring</h2>
-    <p>Each cluster gets a score built from five signals:</p>
+    <p>Each cluster gets a score built from six signals:</p>
     <ul>
       <li>source tier: primary, press or social</li>
       <li>the number of independent sources</li>
       <li>breadth across source types</li>
       <li>novelty compared with recent editions</li>
       <li>discussion velocity</li>
+      <li>relevance to the watchlists</li>
     </ul>
     <p>The weights are in a public YAML file, so the ranking can be inspected and questioned.</p>
 
@@ -110,8 +111,8 @@ import { url } from '../lib/url';
     <h2 id="digest">Headline digests</h2>
     <p>
       If the drafting service is unavailable, an edition may be published as an automated headline digest. Those editions
-      are assembled without AI drafting or verification, their headlines and summaries come directly from the linked
-      sources, and they carry a banner that says so.
+      are assembled without AI drafting or verification: they list headlines and links only, leave out social posts,
+      have no audio, and carry a banner that says so.
     </p>
 
     <h2 id="limits">Limits and honesty</h2>
