@@ -28,6 +28,7 @@ TZ = ZoneInfo("America/Los_Angeles")
 SLOTS = {"am": time(6, 0), "pm": time(17, 0), "weekly": time(8, 0)}
 GRACE = timedelta(hours=6)
 DONE = {"published", "held", "paused"}
+EMPTY_ATTEMPTS = 2   # an edition that came out empty is tried once more, then left alone
 ID_RE = re.compile(r"^\d{4}-\d{2}-\d{2}-(am|pm|weekly)$")
 
 
@@ -65,15 +66,25 @@ def read_json(path: Path) -> dict:
         return {}
 
 
+def last_run(edition_id: str) -> dict:
+    for run in read_json(DATA / "health.json").get("history") or []:
+        if run.get("edition") == edition_id:
+            return run
+    return {}
+
+
 def outcome_of(edition_id: str) -> str:
     """What happened to an edition: its status on disk, or the outcome recorded by the heartbeat."""
     status = read_json(DATA / "editions" / edition_id / "edition.json").get("status", "")
-    if status:
-        return status
-    for run in read_json(DATA / "health.json").get("history") or []:
-        if run.get("edition") == edition_id:
-            return run.get("outcome", "")
-    return ""
+    return status or last_run(edition_id).get("outcome", "")
+
+
+def is_done(edition_id: str) -> bool:
+    """Produced already, or came out empty often enough that another run would not help."""
+    outcome = outcome_of(edition_id)
+    if outcome == "empty":
+        return int(last_run(edition_id).get("attempts") or 1) >= EMPTY_ATTEMPTS
+    return outcome in DONE
 
 
 def due(now: datetime, min_late: int = 0) -> tuple[str, str] | None:
@@ -82,7 +93,7 @@ def due(now: datetime, min_late: int = 0) -> tuple[str, str] | None:
     min_late skips slots that passed fewer than that many minutes ago, for callers that
     only want to step in once the regular run has had its chance."""
     for _slot, kind, eid in reversed(slots_between(now - GRACE, now - timedelta(minutes=min_late))):
-        if outcome_of(eid) not in DONE:
+        if not is_done(eid):
             return eid, kind
     return None
 
@@ -109,7 +120,7 @@ def main() -> int:
     arg = (args.edition or "auto").strip()
 
     if args.only_if_pending:
-        pending = bool(ID_RE.match(arg)) and outcome_of(arg) not in DONE
+        pending = bool(ID_RE.match(arg)) and not is_done(arg)
         if not pending:
             print(f"{arg} was already produced by another run; nothing to do.")
         emit(run="true" if pending else "false")

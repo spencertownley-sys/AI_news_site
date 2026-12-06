@@ -38,7 +38,7 @@ jobs:
           . "$GITHUB_OUTPUT"
           if [ "${run:-false}" = "true" ]; then
             gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/edition.yml/dispatches" \
-              -f ref="$GITHUB_REF_NAME" -f "inputs[edition]=$edition"
+              -f ref="$GITHUB_REF_NAME" -f "inputs[edition]=$edition" -F "inputs[if_pending]=true"
             echo "Started the edition workflow for $edition, which was overdue." >> "$GITHUB_STEP_SUMMARY"
           fi
       - name: Check

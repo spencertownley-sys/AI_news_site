@@ -75,3 +75,13 @@ def test_min_late_waits_for_the_regular_run(monkeypatch, tmp_path):
     monkeypatch.setattr(gate, "DATA", tmp_path)
     assert gate.due(at("2026-12-07T14:10:00"), min_late=25) is None                      # 10 minutes after the slot
     assert gate.due(at("2026-12-07T14:37:00"), min_late=25) == ("2026-12-07-am", "am")   # 37 minutes after
+
+
+def test_an_empty_edition_is_retried_once_then_left_alone(monkeypatch, tmp_path):
+    d = tmp_path / "editions" / "2026-12-07-am"
+    d.mkdir(parents=True)
+    (d / "edition.json").write_text('{"status": "empty"}')
+    (tmp_path / "health.json").write_text('{"history": [{"edition": "2026-12-07-am", "outcome": "empty", "attempts": 1}]}')
+    assert due("2026-12-07T14:20:00", monkeypatch, tmp_path) == ("2026-12-07-am", "am")
+    (tmp_path / "health.json").write_text('{"history": [{"edition": "2026-12-07-am", "outcome": "empty", "attempts": 2}]}')
+    assert due("2026-12-07T14:40:00", monkeypatch, tmp_path) is None

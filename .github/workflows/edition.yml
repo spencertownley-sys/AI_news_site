@@ -24,6 +24,10 @@ on:
         description: "Build everything but publish nothing"
         type: boolean
         default: false
+      if_pending:
+        description: "Skip if this edition has already been produced (used by the healthcheck)"
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths: [".github/run-now"]     # first line: "<edition> [dry-run]"
@@ -105,8 +109,9 @@ jobs:
         id: need
         env:
           EVENT: ${{ github.event_name }}
+          IF_PENDING: ${{ inputs.if_pending }}
         run: |
-          if [ "$EVENT" = "schedule" ]; then
+          if [ "$EVENT" = "schedule" ] || [ "$IF_PENDING" = "true" ]; then
             python3 scripts/is_right_time.py --edition "$TCW_EDITION" --only-if-pending
           else
             echo "run=true" >> "$GITHUB_OUTPUT"

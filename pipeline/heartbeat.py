@@ -49,6 +49,8 @@ def main(argv: list[str] | None = None) -> int:
         "collected": status.get("total", 0),
         "draft_error": ((meta.get("stats") or {}).get("errors") or {}).get("draft", ""),
     }
+    earlier = next((h for h in health.get("history") or [] if h.get("edition") == edition.id), {})
+    run["attempts"] = int(earlier.get("attempts") or (1 if earlier else 0)) + 1
     if known.review_url:
         run["review_url"] = known.review_url
     if os.environ.get("GITHUB_RUN_ID"):

@@ -22,6 +22,10 @@ Choices made where the brief was silent or where reality forced a change. One li
   late; extra tries cost a few seconds each once the edition exists, and two workflows are less likely to both be
   skipped. This replaces the two crons per slot in the brief.
 - **The healthcheck runs twice an hour instead of hourly.** Same reason: most of its hourly runs never started.
+- **An edition that comes out empty is tried once more, then left alone.** Later cron tries would otherwise rebuild
+  and commit the same empty result every 20 minutes for six hours.
+- **Without `ANTHROPIC_API_KEY` there is no Weekly Roll-up at all.** A roll-up is a rewrite of the week; a list of the
+  week's headlines would only repeat the daily digests, so the run records itself as empty and publishes nothing.
 - **The first live edition was started with `.github/run-now`, not by cron and not from a laptop.** The schedule was
   enabled 25 minutes before the 5 PM slot but GitHub had not begun firing the new cron, so the same workflow was
   started by a push half an hour later. The local real-run path was exercised separately in a throwaway clone.
