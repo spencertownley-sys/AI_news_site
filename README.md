@@ -65,8 +65,9 @@ the first line of `.github/run-now` and push.
 - **Held edition:** the verifier opens a draft pull request from `hold/<edition>`. Fix or delete items in
   `data/editions/<id>/items.jsonl`, then merge to publish; close to discard.
 - **Corrections:** add an entry to `data/corrections.yaml`; it appears on the Corrections page.
-- **Health:** `healthcheck.yml` runs hourly and opens an issue if an edition is more than three hours late or a
-  collector fails three runs in a row. It closes the issue when the problem clears.
+- **Health:** `healthcheck.yml` runs hourly and opens an issue if an edition is more than three hours late, a
+  collector fails three runs in a row, or editions are going out as headline digests because AI drafting is not
+  running. It closes the issue when the problem clears.
 - **Spend:** each edition stops before any call that would take its estimated Anthropic plus ElevenLabs cost over
   $5 (`pipeline/config.yaml`). Actual spend per edition is recorded in `data/raw/<id>/cost.json`.
 - **Cleanup:** the Sunday run deletes raw collector output older than 30 days and audio older than 45 days.
