@@ -1,8 +1,8 @@
 name: Edition
 
 # Builds and publishes one edition: collect, cluster, score, draft, verify,
-# audio, site, feeds, deploy, heartbeat. Rename this file to edition.yml to
-# switch the schedule on.
+# audio, site, feeds, deploy, heartbeat. To switch the schedule off, rename this
+# file to edition.yml.disabled (or commit data/PAUSE to keep it running without deploying).
 
 on:
   schedule:
