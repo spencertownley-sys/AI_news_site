@@ -134,7 +134,7 @@ class ElevenLabsAdapter(Adapter):
     # -- synthesis -------------------------------------------------------------
 
     def synth(self, text, speaker, out_path, previous_text="", next_text=""):
-        for attempt in range(6):
+        for attempt in range(8):
             voice, model = self.voices.get(speaker) or "", self.model
             key = hashlib.sha1(f"{voice}|{model}|{text}".encode()).hexdigest()
             cached = self.cache / f"{key}.mp3"
@@ -177,10 +177,11 @@ class ElevenLabsAdapter(Adapter):
             if "voice" in low and not self.voices_resolved:
                 self._resolve_voices()
                 continue
-            if "model" in low and self._next_model():
-                continue
-            if "previous_text" in low or "next_text" in low:
+            if r.status_code in (400, 422) and (previous_text or next_text):
+                # Some models reject the context hints; they only smooth prosody, so drop them.
                 previous_text = next_text = ""
+                continue
+            if r.status_code in (400, 404, 422) and self._next_model():
                 continue
             if r.status_code == 429 or r.status_code >= 500:
                 if attempt >= 4:

@@ -189,12 +189,12 @@ def write_script(edition, pcfg: dict) -> tuple[str, str]:
             user=f"Edition id {edition.id}.\n\n<edition>\n{text}\n</edition>\n\nWrite the script now.",
             schema=SCHEMA, max_tokens=24000, expected_output_tokens=int(words * 1.6) + 1500)
         script = normalise(raw)
+    except llm.LLMRefused as e:
+        return "skipped", str(e)
     except llm.LLMUnavailable as e:
         if not core.is_dry_run():
             return "pending", f"script model unavailable: {e}"
         script, placeholder = placeholder_script(edition, meta, items, hosts), True
-    except llm.LLMRefused as e:
-        return "skipped", str(e)
     if len(script["chapters"]) < 2:
         return "skipped", "the script model returned no usable script"
     script.update({

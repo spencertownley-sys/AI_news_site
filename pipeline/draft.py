@@ -383,6 +383,7 @@ def main(argv: list[str] | None = None) -> int:
             core.write_json(edition.raw_dir / "draft_map.json", {})
             return 0
         mode = "digest"
+        meta["stats"].setdefault("errors", {})["draft"] = str(e)[:300]
         items, mapping, bullets = digest_items(edition, cands, quotas)
         meta["sixty_second_read"] = bullets
         meta["headline"] = items[0]["title"] if items else ""

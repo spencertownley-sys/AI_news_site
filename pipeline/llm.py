@@ -25,7 +25,7 @@ class LLMUnavailable(RuntimeError):
     """No API key, or the API could not be reached / refused the credentials."""
 
 
-class LLMRefused(RuntimeError):
+class LLMRefused(LLMUnavailable):
     pass
 
 
@@ -140,9 +140,9 @@ def call_json(
     except anthropic.RateLimitError as e:
         raise LLMUnavailable(f"Anthropic rate limit after retries: {e}") from e
     except anthropic.APIStatusError as e:
-        if e.status_code >= 500:
-            raise LLMUnavailable(f"Anthropic server error {e.status_code}") from e
-        raise
+        # Any other API error (bad request, overloaded, server error): the caller degrades
+        # gracefully and the reason is surfaced in the job summary and the health record.
+        raise LLMUnavailable(f"Anthropic API error {e.status_code}: {str(e)[:240]}") from e
     except anthropic.APIConnectionError as e:
         raise LLMUnavailable(f"Could not reach the Anthropic API: {e}") from e
 
@@ -160,11 +160,12 @@ def call_json(
         raise LLMRefused(f"the model declined the {stage} request")
     text = "".join(b.text for b in message.content if b.type == "text").strip()
     if message.stop_reason == "max_tokens":
-        raise RuntimeError(f"{stage}: output was cut off at max_tokens={max_tokens}")
+        raise LLMUnavailable(f"the {stage} output was cut off at max_tokens={max_tokens}")
     try:
         return json.loads(text)
     except json.JSONDecodeError:
         start, end = text.find("{"), text.rfind("}")
-        if start >= 0 and end > start:
+        try:
             return json.loads(text[start:end + 1])
-        raise
+        except json.JSONDecodeError as e:
+            raise LLMUnavailable(f"the {stage} output was not valid JSON") from e

@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Hourly health check. Opens a GitHub issue when
 
-  * the latest scheduled edition is more than three hours late, or
-  * a collector has failed three runs in a row,
+  * the latest scheduled edition is more than three hours late,
+  * a collector has failed three runs in a row, or
+  * editions are going out as headline digests because AI drafting is not running,
 
 and closes those issues again once the problem is gone. Reads only
 data/health.json and data/editions. Standard library only.
@@ -65,6 +66,17 @@ def find_problems(now: datetime) -> tuple[dict[str, str], str]:
                     "Check the latest runs of the Edition workflow under the Actions tab. To publish it by hand, run "
                     f"the workflow manually with edition `{eid}`.")
 
+    if last.get("outcome") == "published" and last.get("mode") == "digest":
+        missing = ", ".join(f"`{m}`" for m in health.get("missing_secrets") or []) or "none"
+        problems["Editions are headline digests: AI drafting is not running"] = (
+            f"The latest edition (`{last.get('edition')}`) was published as an automated headline digest: titles and "
+            "links only, with no AI-written summaries, no AI verification and no podcast audio.\n\n"
+            f"Reason recorded by the draft stage: {last.get('draft_error') or 'not recorded'}\n\n"
+            f"Secrets not set in the last run: {missing}\n\n"
+            "To fix: add `ANTHROPIC_API_KEY` (and `ELEVENLABS_API_KEY` for audio) under Settings > Secrets and "
+            "variables > Actions. The next scheduled edition picks them up; this issue closes itself once a full "
+            f"edition publishes.\n\n{run_line}")
+
     for name, row in sorted((health.get("collectors") or {}).items()):
         n = int(row.get("consecutive_failures") or 0)
         if n >= 3:
@@ -114,7 +126,7 @@ def main() -> int:
                                                "healthcheck workflow._", "labels": [LABEL]})
                 print(f"opened #{made['number']}: {title}")
         for title, number in open_issues.items():
-            if title not in problems and title.startswith(("Edition late:", "Collector failing:")):
+            if title not in problems:
                 api("POST", f"/issues/{number}/comments", {"body": "Resolved: the healthcheck no longer sees this "
                                                            "problem. Closing automatically."})
                 api("PATCH", f"/issues/{number}", {"state": "closed"})

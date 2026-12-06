@@ -43,6 +43,8 @@ Choices made where the brief was silent or where reality forced a change. One li
   fetched source, and lead stories without a primary source or two publishers are caught without trusting a model.
 - **Collected text is wrapped in tags and both system prompts say it is data, never instructions.** Required by the
   brief; the podcast script prompt says the same.
+- **A model API error degrades instead of crashing: the draft falls back to the digest and an unverifiable draft is
+  held.** The healthcheck opens an issue whenever editions are going out as digests, so the failure is not silent.
 - **Server-side refusal fallbacks are requested when available.** A classifier refusal on one news item should not
   cost the whole edition; the client retries without the beta if the API rejects it.
 - **No images are generated.** The cover and favicon are typographic, so the "no photos of people" rule cannot be

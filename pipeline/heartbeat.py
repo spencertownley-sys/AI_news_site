@@ -47,6 +47,7 @@ def main(argv: list[str] | None = None) -> int:
         "audio": pod.get("status", "skipped"), "audio_reason": pod.get("reason", ""),
         "cost_usd": (meta.get("cost") or {}).get("total_usd", 0), "deployed": known.deployed,
         "collected": status.get("total", 0),
+        "draft_error": ((meta.get("stats") or {}).get("errors") or {}).get("draft", ""),
     }
     if known.review_url:
         run["review_url"] = known.review_url
