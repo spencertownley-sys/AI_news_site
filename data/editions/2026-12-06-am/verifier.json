@@ -1,0 +1,91 @@
+{
+ "edition": "2026-12-06-am",
+ "severity": "nit",
+ "checked_at": "2026-12-06T14:38:06Z",
+ "model": "",
+ "mode": "digest",
+ "rounds": 0,
+ "counts": {
+  "ok": 12,
+  "nit": 2,
+  "hold": 0
+ },
+ "summary": "Headline digest: nothing was written by a model, so there was no AI verification. Links were checked (12 resolved, 0 dead and removed).",
+ "findings": [
+  {
+   "item_id": "2026-12-06-am-001",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model",
+   "note": "Could not re-fetch the page: HTTP 202 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-06-am-010",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/a6936c1c-62c8-40f3-86ee-2fdb1f279a3d",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  }
+ ],
+ "repairs": [],
+ "links": {
+  "https://marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model": {
+   "link": "blocked",
+   "note": "HTTP 202 (the site refused an automated fetch)"
+  },
+  "https://github.com/stablyai/orca": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/tt-a1i/archify": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/xerj-org/xerj": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/graphify-labs/graphify": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://anthropic.com/news/ipo-close": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/less-news-coverage-pushed-claude-users-to-seek-more-voting-guidance": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://ft.com/content/a6936c1c-62c8-40f3-86ee-2fdb1f279a3d": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world": {
+   "link": "ok",
+   "note": ""
+  }
+ }
+}

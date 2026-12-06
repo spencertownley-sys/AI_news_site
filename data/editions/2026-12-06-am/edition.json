@@ -1,0 +1,108 @@
+{
+ "id": "2026-12-06-am",
+ "kind": "am",
+ "label": "Morning Brief",
+ "date": "2026-12-06",
+ "title": "Morning Brief · Sunday, December 6, 2026",
+ "headline": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text",
+ "published_at": "2026-12-06T14:38:06Z",
+ "window": {
+  "start": "2026-12-06T00:37:20Z",
+  "end": "2026-12-06T14:37:20Z"
+ },
+ "status": "published",
+ "mode": "digest",
+ "sixty_second_read": [],
+ "sections": [
+  {
+   "key": "releases",
+   "title": "Releases & Models",
+   "item_ids": [
+    "2026-12-06-am-001"
+   ]
+  },
+  {
+   "key": "projects",
+   "title": "Projects & Open Source",
+   "item_ids": [
+    "2026-12-06-am-002",
+    "2026-12-06-am-003",
+    "2026-12-06-am-004",
+    "2026-12-06-am-005"
+   ]
+  },
+  {
+   "key": "money",
+   "title": "Money & Markets",
+   "item_ids": [
+    "2026-12-06-am-006"
+   ]
+  },
+  {
+   "key": "quick",
+   "title": "Quick Hits",
+   "item_ids": [
+    "2026-12-06-am-007",
+    "2026-12-06-am-008",
+    "2026-12-06-am-009",
+    "2026-12-06-am-010",
+    "2026-12-06-am-011",
+    "2026-12-06-am-012",
+    "2026-12-06-am-013",
+    "2026-12-06-am-014"
+   ]
+  }
+ ],
+ "podcast": {
+  "status": "skipped",
+  "reason": "no AI-drafted edition to read"
+ },
+ "verifier": {
+  "severity": "nit",
+  "summary": "Headline digest: nothing was written by a model, so there was no AI verification. Links were checked (12 resolved, 0 dead and removed).",
+  "counts": {
+   "ok": 12,
+   "nit": 2,
+   "hold": 0
+  },
+  "notes": [
+   "Item 001: [nit/link] Could not re-fetch the page: HTTP 202 (the site refused an automated fetch).",
+   "Item 010: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  ]
+ },
+ "stats": {
+  "collected": 71,
+  "clusters": 71,
+  "sources": {
+   "lab_blogs": 1,
+   "press_rss": 11,
+   "arxiv": 0,
+   "hf_papers": 0,
+   "github_trending": 30,
+   "hf_spaces": 15,
+   "hn": 5,
+   "reddit": 0,
+   "bluesky": 8,
+   "threads": 0,
+   "youtube": 0,
+   "sec_filings": 0,
+   "policy": 1
+  },
+  "gaps": [
+   "arxiv",
+   "hf_papers",
+   "reddit",
+   "threads",
+   "youtube",
+   "sec_filings"
+  ],
+  "errors": {
+   "draft": "ANTHROPIC_API_KEY is not set"
+  }
+ },
+ "cost": {
+  "anthropic_usd": 0.0,
+  "elevenlabs_usd": 0.0,
+  "total_usd": 0.0
+ }
+}
