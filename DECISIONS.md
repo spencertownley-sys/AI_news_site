@@ -16,6 +16,11 @@ Choices made where the brief was silent or where reality forced a change. One li
   hour.** GitHub cron can start late; this still runs a late edition once and lets the second cron of a pair retry.
 - **The Sunday crons are 15:00, 16:00 and 17:00 UTC, not just 16:00 and 17:00.** 8:00 AM Pacific is 15:00 UTC during
   daylight time, which the two crons in the brief would have missed for eight months of the year.
+- **Each cron has a backup 20 minutes later.** GitHub delays and can drop scheduled runs at the top of the hour
+  (the very first 01:00 UTC run never started); a backup costs a ten-second no-op when the first run worked.
+- **The first live edition was started with `.github/run-now`, not by cron and not from a laptop.** The schedule was
+  enabled 25 minutes before the 5 PM slot but GitHub had not begun firing the new cron, so the same workflow was
+  started by a push half an hour later. The local real-run path was exercised separately in a throwaway clone.
 - **The crons fire at the slot time, as specified, so editions land a few minutes after 6:00 and 5:00.** Move the
   crons an hour earlier in `edition.yml` if "by" must be strict.
 - **A push to `.github/run-now` also triggers a run.** It is a way to start a run from any git client.

@@ -16,6 +16,14 @@ on:
     - cron: "0 15 * * 0"    # Weekly Roll-up, Sunday 08:00 PDT
     - cron: "0 16 * * 0"    # Weekly Roll-up, Sunday 08:00 PST
     - cron: "0 17 * * 0"    # Weekly Roll-up retry
+    # Backups 20 minutes later. GitHub delays and sometimes drops cron runs at
+    # the top of the hour; these do nothing when the edition already exists.
+    - cron: "20 13 * * *"
+    - cron: "20 14 * * *"
+    - cron: "20 0 * * *"
+    - cron: "20 1 * * *"
+    - cron: "20 15 * * 0"
+    - cron: "20 16 * * 0"
   workflow_dispatch:
     inputs:
       edition:
