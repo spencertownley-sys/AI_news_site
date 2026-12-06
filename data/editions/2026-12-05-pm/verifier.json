@@ -1,0 +1,123 @@
+{
+ "edition": "2026-12-05-pm",
+ "severity": "nit",
+ "checked_at": "2026-12-06T01:32:10Z",
+ "model": "",
+ "mode": "digest",
+ "rounds": 0,
+ "counts": {
+  "ok": 17,
+  "nit": 2,
+  "hold": 0
+ },
+ "summary": "Headline digest: nothing was written by a model, so there was no AI verification. Links were checked (19 resolved, 0 dead and removed).",
+ "findings": [
+  {
+   "item_id": "2026-12-05-pm-018",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-05-pm-019",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  }
+ ],
+ "repairs": [],
+ "links": {
+  "https://anthropic.com/news/joint-statement-cryptography": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://openai.com/index/joint-statement-recent-advances-cryptography": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://anthropic.com/research/measuring-capabilities-pacing-frontier": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.00725": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.05086": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.06322": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2611.41659": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/wrong-nebula/forma": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/alesha-pro/llm.asm": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/matheusmongarde/garimpo": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/gary23w/f-ck_data_brokers": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://federalregister.gov/documents/2026/12/07/2026-24702/self-regulatory-organizations-long-term-stock-exchange-inc-notice-of-filing-of-proposed-rule-change": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://simonwillison.net/2026/Dec/5/datasette-agent": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bsky.app/profile/simonwillison.net/post/3n3xjnfhork26": {
+   "link": "not_fetched",
+   "note": "social post; text comes from the platform API"
+  },
+  "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bloomberg.com/news/articles/2026-12-05/anthropic-openai-to-finish-post-quantum-migration-by-june-2027": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  }
+ }
+}
