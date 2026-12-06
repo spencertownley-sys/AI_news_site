@@ -16,8 +16,11 @@ Choices made where the brief was silent or where reality forced a change. One li
   hour.** GitHub cron can start late; this still runs a late edition once and lets the second cron of a pair retry.
 - **The Sunday crons are 15:00, 16:00 and 17:00 UTC, not just 16:00 and 17:00.** 8:00 AM Pacific is 15:00 UTC during
   daylight time, which the two crons in the brief would have missed for eight months of the year.
-- **Each cron has a backup 20 minutes later.** GitHub delays and can drop scheduled runs at the top of the hour
-  (the very first 01:00 UTC run never started); a backup costs a ten-second no-op when the first run worked.
+- **Each slot is tried every 20 minutes for up to three hours, and the healthcheck starts an edition that is more
+  than 25 minutes overdue.** On the first day GitHub started 2 of roughly 20 scheduled runs, one of them seven hours
+  late; extra tries cost a few seconds each once the edition exists, and two workflows are less likely to both be
+  skipped. This replaces the two crons per slot in the brief.
+- **The healthcheck runs twice an hour instead of hourly.** Same reason: most of its hourly runs never started.
 - **The first live edition was started with `.github/run-now`, not by cron and not from a laptop.** The schedule was
   enabled 25 minutes before the 5 PM slot but GitHub had not begun firing the new cron, so the same workflow was
   started by a push half an hour later. The local real-run path was exercised separately in a throwaway clone.

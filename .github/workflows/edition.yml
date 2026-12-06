@@ -6,24 +6,15 @@ name: Edition
 
 on:
   schedule:
-    # GitHub cron is UTC and ignores daylight saving. Every slot is listed for
-    # both seasons; scripts/is_right_time.py decides in America/Los_Angeles
-    # time which run is real. The later cron of each pair doubles as a retry.
-    - cron: "0 13 * * *"    # Morning Brief, 06:00 PDT
-    - cron: "0 14 * * *"    # Morning Brief, 06:00 PST
-    - cron: "0 0 * * *"     # Evening Edition, 17:00 PDT
-    - cron: "0 1 * * *"     # Evening Edition, 17:00 PST
-    - cron: "0 15 * * 0"    # Weekly Roll-up, Sunday 08:00 PDT
-    - cron: "0 16 * * 0"    # Weekly Roll-up, Sunday 08:00 PST
-    - cron: "0 17 * * 0"    # Weekly Roll-up retry
-    # Backups 20 minutes later. GitHub delays and sometimes drops cron runs at
-    # the top of the hour; these do nothing when the edition already exists.
-    - cron: "20 13 * * *"
-    - cron: "20 14 * * *"
-    - cron: "20 0 * * *"
-    - cron: "20 1 * * *"
-    - cron: "20 15 * * 0"
-    - cron: "20 16 * * 0"
+    # GitHub cron is UTC and ignores daylight saving, and it starts runs late or
+    # not at all (most of the first day's runs never started). So each slot gets
+    # a try every 20 minutes across both seasons' hours; scripts/is_right_time.py
+    # decides in America/Los_Angeles time which run is real, and every run after
+    # the edition exists stops in a few seconds. The healthcheck workflow also
+    # starts an edition that is more than 25 minutes overdue.
+    - cron: "*/20 13-15 * * *"    # Morning Brief: 06:00 PDT is 13:00, 06:00 PST is 14:00
+    - cron: "*/20 0-2 * * *"      # Evening Edition: 17:00 PDT is 00:00, 17:00 PST is 01:00
+    - cron: "*/20 15-17 * * 0"    # Weekly Roll-up, Sunday: 08:00 PDT is 15:00, 08:00 PST is 16:00
   workflow_dispatch:
     inputs:
       edition:

@@ -65,3 +65,9 @@ def test_healthcheck_flags_a_late_edition_and_a_failing_collector(monkeypatch, t
     (tmp_path / "PAUSE").write_text("")
     problems, note = healthcheck.find_problems(at("2026-12-07T17:30:00"))
     assert "Edition late: 2026-12-07-am" not in problems and "paused" in note
+
+
+def test_min_late_waits_for_the_regular_run(monkeypatch, tmp_path):
+    monkeypatch.setattr(gate, "DATA", tmp_path)
+    assert gate.due(at("2026-12-07T14:10:00"), min_late=25) is None                      # 10 minutes after the slot
+    assert gate.due(at("2026-12-07T14:37:00"), min_late=25) == ("2026-12-07-am", "am")   # 37 minutes after

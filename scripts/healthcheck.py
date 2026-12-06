@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Hourly health check. Opens a GitHub issue when
+"""Health check, run twice an hour. Opens a GitHub issue when
 
   * the latest scheduled edition is more than three hours late,
   * a collector has failed three runs in a row, or

@@ -1,21 +1,27 @@
 name: Healthcheck
 
-# Every hour: open an issue if the latest edition is more than three hours
-# late or a collector has failed three runs in a row. Closes them when fixed.
+# Twice an hour: open an issue if the latest edition is more than three hours
+# late or a collector has failed three runs in a row, and close it when fixed.
+# Also starts an edition that is overdue, because GitHub does not start every
+# scheduled run of the edition workflow.
 
 on:
   schedule:
-    - cron: "23 * * * *"
+    - cron: "7,37 * * * *"
   workflow_dispatch:
 
 permissions:
   contents: read
   issues: write
+  actions: write
 
 jobs:
   check:
     runs-on: ubuntu-latest
     timeout-minutes: 5
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -25,7 +31,15 @@ jobs:
             data/PAUSE
             data/editions/
           sparse-checkout-cone-mode: false
+      - name: Start an overdue edition
+        id: due
+        run: |
+          python3 scripts/is_right_time.py --min-late 25
+          . "$GITHUB_OUTPUT"
+          if [ "${run:-false}" = "true" ]; then
+            gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/edition.yml/dispatches" \
+              -f ref="$GITHUB_REF_NAME" -f "inputs[edition]=$edition"
+            echo "Started the edition workflow for $edition, which was overdue." >> "$GITHUB_STEP_SUMMARY"
+          fi
       - name: Check
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
         run: python3 scripts/healthcheck.py

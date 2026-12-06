@@ -76,9 +76,12 @@ def outcome_of(edition_id: str) -> str:
     return ""
 
 
-def due(now: datetime) -> tuple[str, str] | None:
-    """(edition id, kind) for the newest slot inside the grace period that is not done yet."""
-    for _slot, kind, eid in reversed(slots_between(now - GRACE, now)):
+def due(now: datetime, min_late: int = 0) -> tuple[str, str] | None:
+    """(edition id, kind) for the newest slot inside the grace period that is not done yet.
+
+    min_late skips slots that passed fewer than that many minutes ago, for callers that
+    only want to step in once the regular run has had its chance."""
+    for _slot, kind, eid in reversed(slots_between(now - GRACE, now - timedelta(minutes=min_late))):
         if outcome_of(eid) not in DONE:
             return eid, kind
     return None
@@ -98,6 +101,8 @@ def main() -> int:
     p.add_argument("--force", action="store_true", help="manual run: skip the clock check")
     p.add_argument("--only-if-pending", action="store_true",
                    help="with a full edition id: run only if that edition has not been produced since the gate ran")
+    p.add_argument("--min-late", type=int, default=0, metavar="MINUTES",
+                   help="auto mode: only report an edition whose slot passed at least this long ago")
     args = p.parse_args()
     now = now_utc()
     local = now.astimezone(TZ)
@@ -127,7 +132,7 @@ def main() -> int:
         emit(run="true", edition=eid, kind=kind)
         return 0
 
-    hit = due(now)
+    hit = due(now, args.min_late)
     if not hit:
         emit(run="false")
         return 0
