@@ -87,8 +87,8 @@ def build(limit: int) -> dict[str, str]:
     root = site["root"]
     name, desc, lang = site["name"], site.get("description", ""), site.get("language", "en")
     editions = load_editions(limit)
-    now = core.now_utc()
-    updated = editions[0]["_when"] if editions else now
+    # With no editions yet, use a fixed date so the files do not change on every build.
+    updated = editions[0]["_when"] if editions else core.parse_iso("2026-01-01T00:00:00Z")
     link = lambda m: f"{root}/editions/{m['id']}/"  # noqa: E731
     title = lambda m: f"{m.get('label', 'Edition')}, {m['title'].split(' · ')[-1]}: {m.get('headline', '')}".rstrip(": ")  # noqa: E731
 
