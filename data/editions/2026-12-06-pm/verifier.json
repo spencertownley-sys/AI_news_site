@@ -1,0 +1,115 @@
+{
+ "edition": "2026-12-06-pm",
+ "severity": "nit",
+ "checked_at": "2026-12-07T01:43:01Z",
+ "model": "",
+ "mode": "digest",
+ "rounds": 0,
+ "counts": {
+  "ok": 11,
+  "nit": 4,
+  "hold": 0
+ },
+ "summary": "Headline digest: nothing was written by a model, so there was no AI verification. Links were checked (11 resolved, 0 dead and removed).",
+ "findings": [
+  {
+   "item_id": "2026-12-06-pm-010",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-06-pm-011",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/articles/nvidias-worsening-weakness",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-06-pm-012",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/articles/will-anthropic-mint-cash-torch-it-wall-street-agree",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-06-pm-013",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/articles/googles-new-ai-models-powering-return-rival-anthropic-openai",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  }
+ ],
+ "repairs": [],
+ "links": {
+  "https://github.com/thedotmack/claude-mem": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/heygen-com/hyperframes": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/cheaper-inference/omniroute": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/unslothai/unsloth": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://techpolicy.press/jensen-huang-says-quiet-part-out-loud-in-silicon-valley-laws-are-optional": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://thezvi.substack.com/p/congress-roasts-jensen-huang": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://semafor.com/article/12/06/2026/openai-anthropic-to-speed-up-cryptography-efforts": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bsky.app/profile/mrsdeborahlynn.bsky.social/post/3n3yy2jsnjs2s": {
+   "link": "not_fetched",
+   "note": "social post; text comes from the platform API"
+  },
+  "https://theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://theinformation.com/articles/nvidias-worsening-weakness": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://theinformation.com/articles/will-anthropic-mint-cash-torch-it-wall-street-agree": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://theinformation.com/articles/googles-new-ai-models-powering-return-rival-anthropic-openai": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://siliconangle.com/2026/12/06/ai-journey-banco-santa-cruz-thecube-aifactoriesdatacenters": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley": {
+   "link": "ok",
+   "note": ""
+  }
+ }
+}
