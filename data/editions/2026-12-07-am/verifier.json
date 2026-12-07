@@ -1,0 +1,183 @@
+{
+ "edition": "2026-12-07-am",
+ "severity": "nit",
+ "checked_at": "2026-12-07T13:35:50Z",
+ "model": "",
+ "mode": "digest",
+ "rounds": 0,
+ "counts": {
+  "ok": 17,
+  "nit": 5,
+  "hold": 0
+ },
+ "summary": "Headline digest: nothing was written by a model, so there was no AI verification. Links were checked (17 resolved, 0 dead and removed).",
+ "findings": [
+  {
+   "item_id": "2026-12-07-am-012",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-07-am-012",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/articles/2026-12-07/tesla-ends-talks-to-combine-with-spacex-unable-to-agree-terms",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-07-am-012",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/briefings/spacex-tesla-call-merger-talks",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-07-am-018",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/newsletters/2026-12-07/anthropic-s-amodei-sees-global-slowdown-in-ai-development-coming",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-07-am-018",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/videos/2026-12-07/anthropic-ceo-says-any-ai-slowdown-must-include-china-video",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-07-am-019",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-07-am-020",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/f2fb16c9-1f39-48ca-966e-923d6db479e1?syn-25a6b1a6=1",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-07-am-022",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/articles/2026-12-07/nvidia-bid-ask-spread-is-four-times-wider-in-overnight-session",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  }
+ ],
+ "repairs": [],
+ "links": {
+  "https://research.ibm.com/blog/how-atomic-clocks-keep-time": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://elevenlabs.io/blog/whats-new-in-flows": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://elevenlabs.io/blog/introducing-audio-effects": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.07271": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.04464": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.07890": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.06455": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/langbot-app/langbot": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/ebony-vinyl/dsh-our-free-model": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/yetone/magpie": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/ollama/ollama": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://bloomberg.com/news/articles/2026-12-07/tesla-ends-talks-to-combine-with-spacex-unable-to-agree-terms": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://theinformation.com/briefings/spacex-tesla-call-merger-talks": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://siliconangle.com/2026/12/07/no-more-manual-tuning-hoid-raises-7-8m-to-automate-ai-model-optimization-for-non-nvidia-chips": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://semafor.com/article/12/07/2026/tesla-spacex-merger-collapses": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://semafor.com/article/12/07/2026/us-scrutiny-of-nvidias-china-ties-is-reshaping-the-chip-trade": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://simonwillison.net/2026/Dec/7/llm-ui-smells": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bloomberg.com/news/newsletters/2026-12-07/anthropic-s-amodei-sees-global-slowdown-in-ai-development-coming": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://bloomberg.com/news/videos/2026-12-07/anthropic-ceo-says-any-ai-slowdown-must-include-china-video": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://ft.com/content/f2fb16c9-1f39-48ca-966e-923d6db479e1?syn-25a6b1a6=1": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://the-decoder.com/investor-marc-ganzi-blasts-germanys-50-percent-renewable-rule-for-data-centers-while-warning-the-us-grid-is-tapped-out": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bloomberg.com/news/articles/2026-12-07/nvidia-bid-ask-spread-is-four-times-wider-in-overnight-session": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  }
+ }
+}
