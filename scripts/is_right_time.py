@@ -6,7 +6,7 @@ workflow fires at every UTC hour that could be a slot in either season and
 this script decides, in America/Los_Angeles time, whether one actually is.
 
 An edition is due when its local slot (Morning Brief 6:00, Evening Edition
-17:00, Weekly Roll-up Sunday 8:00) passed within the last GRACE (six hours) and
+17:00, Weekly Roll-up Sunday 8:00) passed within the last GRACE (ten hours) and
 it has not been produced yet. The grace period absorbs cron runs that GitHub
 starts hours late and lets every later run act as a retry if an earlier one failed.
 
@@ -26,7 +26,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = Path(os.environ.get("TCW_DATA_DIR") or ROOT / "data")
 TZ = ZoneInfo("America/Los_Angeles")
 SLOTS = {"am": time(6, 0), "pm": time(17, 0), "weekly": time(8, 0)}
-GRACE = timedelta(hours=6)
+GRACE = timedelta(hours=10)
 DONE = {"published", "held", "paused"}
 EMPTY_ATTEMPTS = 2   # an edition that came out empty is tried once more, then left alone
 ID_RE = re.compile(r"^\d{4}-\d{2}-\d{2}-(am|pm|weekly)$")

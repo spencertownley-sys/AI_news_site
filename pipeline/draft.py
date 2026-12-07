@@ -401,7 +401,9 @@ def main(argv: list[str] | None = None) -> int:
         meta["stats"].setdefault("errors", {})["draft"] = str(e)[:300]
         items, mapping, bullets = digest_items(edition, cands, quotas)
         meta["sixty_second_read"] = bullets
-        meta["headline"] = items[0]["title"] if items else ""
+        # Lead with a news item when there is one; a repository description makes a poor headline.
+        lead = next((it for it in items if it["section"] != "projects"), items[0] if items else None)
+        meta["headline"] = clip(lead["title"], 110) if lead else ""
 
     meta["mode"] = mode
     meta["cost"] = llm.Budget(edition.id).summary()
