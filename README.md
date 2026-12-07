@@ -1,8 +1,14 @@
 # The Context Window
 
 A free, no-login AI news briefing with a companion podcast. A Morning Brief by 6:00 AM Pacific, an Evening Edition by
-5:00 PM Pacific, and a Weekly Roll-up on Sunday at 8:00 AM Pacific. Everything is built by a scheduled GitHub Actions
-workflow and served as a static site from GitHub Pages.
+5:00 PM Pacific, and a Weekly Roll-up on Sunday at 8:00 AM Pacific. Everything is built by a GitHub Actions workflow
+and served as a static site from GitHub Pages.
+
+**What starts each edition:** three Claude scheduled tasks (claude.ai, Claude Code scheduled tasks) dispatch the Edition
+workflow at 5:33 AM and 4:33 PM Pacific daily and 7:13 AM Pacific on Sunday, with `if_pending` so a run stops at once
+if the edition already exists. GitHub's own crons in `edition.yml` and the overdue check in `healthcheck.yml` stay on
+as backups; GitHub has been starting this repo's scheduled runs hours late, so they cannot be relied on for timing.
+To stop the schedule, pause those tasks (and rename `edition.yml` to `edition.yml.disabled`), or commit `data/PAUSE`.
 
 **Site:** https://spencertownley-sys.github.io/AI_news_site/ · **Podcast feed:** `/podcast.xml` · **Feeds:**
 `/feed.xml`, `/atom.xml`, `/feed.json`

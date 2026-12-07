@@ -10,6 +10,10 @@ Choices made where the brief was silent or where reality forced a change. One li
 - **`site/dist` is not committed.** It is rebuilt on every run, so committing it would only add churn.
 - **Two workflows deploy: `edition.yml` after a run, `site.yml` on human pushes.** Commits made by a workflow do not
   trigger other workflows, so the edition run must deploy itself; `site.yml` covers merges, corrections and site edits.
+- **Editions are started by Claude scheduled tasks, not by GitHub cron.** Over the first two days GitHub started
+  five of this repo's scheduled runs, all five to seven hours late, so every edition had to be started by hand. The
+  tasks dispatch the workflow 27 minutes before each slot (47 before the Sunday roll-up, so it follows the Morning
+  Brief), check the result, and retry once; the crons and the healthcheck remain as a second line.
 - **A clock-gate job runs before the main job.** Wrong-hour cron runs then never start the Pages environment, which
   keeps the Deployments list clean.
 - **`is_right_time.py` uses a ten-hour grace window plus an "already produced" check instead of matching the exact
