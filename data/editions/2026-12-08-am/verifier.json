@@ -1,0 +1,123 @@
+{
+ "edition": "2026-12-08-am",
+ "severity": "nit",
+ "checked_at": "2026-12-08T13:35:31Z",
+ "model": "",
+ "mode": "digest",
+ "rounds": 0,
+ "counts": {
+  "ok": 15,
+  "nit": 3,
+  "hold": 0
+ },
+ "summary": "Headline digest: nothing was written by a model, so there was no AI verification. Links were checked (16 resolved, 0 dead and removed).",
+ "findings": [
+  {
+   "item_id": "2026-12-08-am-010",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/c31f2ba0-5393-438f-9da2-4ce188b22548?syn-25a6b1a6=1",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-08-am-017",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/articles/2026-12-08/microsoft-amazon-cloud-units-hit-by-eu-s-big-tech-rules",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-08-am-018",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/articles/spacex-tesla-challenges-overvalued-company-math",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  }
+ ],
+ "repairs": [],
+ "links": {
+  "https://openai.com/index/millennium-expands-openai-access": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://huggingface.co/blog/ssh-post-quantum": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://research.ibm.com/blog/making-3-d-nanostack-transistors-the-future-of-chip-scaling": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://research.ibm.com/blog/how-next-gen-icephobic-surface-coatings-keep-machines-running": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.08340": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.05429": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.05701": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.10935": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://ft.com/content/c31f2ba0-5393-438f-9da2-4ce188b22548?syn-25a6b1a6=1": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://techpolicy.press/under-the-eu-ai-act-ai-companies-still-decide-what-fair-means": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://semafor.com/article/12/08/2026/coreweave-sells-3b-in-stock-and-warrants-to-fund-compute": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://simonwillison.net/2026/Dec/7/llm": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bsky.app/profile/simonwillison.net/post/3n44pih4qfs2h": {
+   "link": "not_fetched",
+   "note": "social post; text comes from the platform API"
+  },
+  "https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://semafor.com/article/12/08/2026/scrutiny-of-nvidia-intensifies-from-all-sides": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bloomberg.com/news/articles/2026-12-08/microsoft-amazon-cloud-units-hit-by-eu-s-big-tech-rules": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://theinformation.com/articles/spacex-tesla-challenges-overvalued-company-math": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  }
+ }
+}
