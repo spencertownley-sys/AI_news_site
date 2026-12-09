@@ -1,0 +1,119 @@
+{
+ "edition": "2026-12-09-am",
+ "severity": "nit",
+ "checked_at": "2026-12-09T13:35:09Z",
+ "model": "",
+ "mode": "digest",
+ "rounds": 0,
+ "counts": {
+  "ok": 14,
+  "nit": 3,
+  "hold": 0
+ },
+ "summary": "Headline digest: nothing was written by a model, so there was no AI verification. Links were checked (16 resolved, 0 dead and removed).",
+ "findings": [
+  {
+   "item_id": "2026-12-09-am-001",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/articles/2026-12-09/mit-to-host-google-s-quantum-computer-in-first-for-universities",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-09-am-014",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/articles/2026-12-09/chatgpt-muse-gemini-compete-as-personal-assistants-best-ai-agents-for-you",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-09-am-017",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/articles/2026-12-09/meta-loses-eu-court-fight-over-facebook-instagram-ad-data",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  }
+ ],
+ "repairs": [],
+ "links": {
+  "https://news.mit.edu/2026/mit-site-google-quantum-computer-new-quantum-systems-laboratory-1209": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://semafor.com/article/12/09/2026/google-strikes-quantum-computer-deal-with-mit": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bloomberg.com/news/articles/2026-12-09/mit-to-host-google-s-quantum-computer-in-first-for-universities": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://news.mit.edu/2026/better-way-to-identify-unknown-molecules-1209": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://databricks.com/blog/spark-now-best-engine-batch-and-real-time-processing": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.09708": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.12838": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.00568": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.11702": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/mrnote-ai/mrnote": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://siliconangle.com/2026/12/09/ai-sales-agent-startup-gojiberry-raises-4m-after-hitting-5m-in-recurring-revenue": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://siliconangle.com/2026/12/08/doj-links-megaspeed-to-multibillion-dollar-nvidia-chip-smuggling-scheme": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://marktechpost.com/2026/12/09/google-gemini-4-live-and-live-translate-release": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bloomberg.com/news/articles/2026-12-09/chatgpt-muse-gemini-compete-as-personal-assistants-best-ai-agents-for-you": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://semafor.com/article/12/08/2026/rounds-zeroes-in-on-commerce-department-in-nvidia-probe": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bloomberg.com/news/articles/2026-12-09/meta-loses-eu-court-fight-over-facebook-instagram-ad-data": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  }
+ }
+}
