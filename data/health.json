@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-09T00:35:19Z",
+ "updated_at": "2026-12-09T13:35:22Z",
  "first_run_at": "2026-12-06T01:32:23Z",
  "paused": false,
  "missing_secrets": [
@@ -9,92 +9,92 @@
   "THREADS_ACCESS_TOKEN"
  ],
  "last_run": {
-  "edition": "2026-12-08-pm",
-  "kind": "pm",
-  "slot": "2026-12-09T01:00:00Z",
-  "at": "2026-12-09T00:35:19Z",
+  "edition": "2026-12-09-am",
+  "kind": "am",
+  "slot": "2026-12-09T14:00:00Z",
+  "at": "2026-12-09T13:35:22Z",
   "outcome": "published",
   "mode": "digest",
-  "items": 21,
+  "items": 17,
   "verifier": "nit",
   "audio": "skipped",
   "audio_reason": "no AI-drafted edition to read",
   "cost_usd": 0.0,
   "deployed": "true",
-  "collected": 232,
+  "collected": 198,
   "draft_error": "ANTHROPIC_API_KEY is not set",
   "attempts": 1,
-  "run_url": "https://github.com/spencertownley-sys/AI_news_site/actions/runs/48197118471"
+  "run_url": "https://github.com/spencertownley-sys/AI_news_site/actions/runs/48313633541"
  },
  "latest_published": {
-  "id": "2026-12-08-pm",
-  "published_at": "2026-12-09T00:35:07Z",
+  "id": "2026-12-09-am",
+  "published_at": "2026-12-09T13:35:10Z",
   "mode": "digest",
   "audio": "skipped"
  },
  "collectors": {
   "lab_blogs": {
    "state": "ok",
-   "last_count": 25,
+   "last_count": 4,
    "note": "",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-09T00:35:19Z"
+   "last_ok_at": "2026-12-09T13:35:22Z"
   },
   "press_rss": {
    "state": "ok",
-   "last_count": 79,
+   "last_count": 29,
    "note": "Don't Worry About the Vase: feed failed (HTTP 403 for https://thezvi.substack.com/feed)",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-09T00:35:19Z"
+   "last_ok_at": "2026-12-09T13:35:22Z"
   },
   "arxiv": {
    "state": "ok",
-   "last_count": 0,
-   "note": "0 newly announced papers, 0 match the watchlists",
+   "last_count": 60,
+   "note": "696 newly announced papers, 254 match the watchlists",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-09T00:35:19Z"
+   "last_ok_at": "2026-12-09T13:35:22Z"
   },
   "hf_papers": {
    "state": "ok",
    "last_count": 25,
-   "note": "2026-12-09: HTTP 400 for https://huggingface.co/api/daily_papers?date=2026-12-09&limit=100",
+   "note": "",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-09T00:35:19Z"
+   "last_ok_at": "2026-12-09T13:35:22Z"
   },
   "github_trending": {
    "state": "ok",
    "last_count": 30,
    "note": "",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-09T00:35:19Z"
+   "last_ok_at": "2026-12-09T13:35:22Z"
   },
   "hf_spaces": {
    "state": "ok",
    "last_count": 15,
    "note": "",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-09T00:35:19Z"
+   "last_ok_at": "2026-12-09T13:35:22Z"
   },
   "hn": {
    "state": "ok",
-   "last_count": 15,
+   "last_count": 7,
    "note": "",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-09T00:35:19Z"
+   "last_ok_at": "2026-12-09T13:35:22Z"
   },
   "reddit": {
    "state": "failing",
    "last_count": 0,
    "note": "Reddit is refusing this network (HTTP 403/429); skipping the remaining subreddits. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use the OAuth API (see .env.example).",
-   "consecutive_failures": 7,
+   "consecutive_failures": 8,
    "last_ok_at": ""
   },
   "bluesky": {
    "state": "ok",
-   "last_count": 41,
+   "last_count": 27,
    "note": "",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-09T00:35:19Z"
+   "last_ok_at": "2026-12-09T13:35:22Z"
   },
   "threads": {
    "state": "skipped",
@@ -114,18 +114,36 @@
    "state": "failing",
    "last_count": 0,
    "note": "SEC EDGAR refused the request (HTTP 403). It asks for a User-Agent with a contact address: set SEC_USER_AGENT, for example 'The Context Window you@example.com' (see .env.example).",
-   "consecutive_failures": 7,
+   "consecutive_failures": 8,
    "last_ok_at": ""
   },
   "policy": {
    "state": "ok",
-   "last_count": 2,
+   "last_count": 1,
    "note": "",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-09T00:35:19Z"
+   "last_ok_at": "2026-12-09T13:35:22Z"
   }
  },
  "history": [
+  {
+   "edition": "2026-12-09-am",
+   "kind": "am",
+   "slot": "2026-12-09T14:00:00Z",
+   "at": "2026-12-09T13:35:22Z",
+   "outcome": "published",
+   "mode": "digest",
+   "items": 17,
+   "verifier": "nit",
+   "audio": "skipped",
+   "audio_reason": "no AI-drafted edition to read",
+   "cost_usd": 0.0,
+   "deployed": "true",
+   "collected": 198,
+   "draft_error": "ANTHROPIC_API_KEY is not set",
+   "attempts": 1,
+   "run_url": "https://github.com/spencertownley-sys/AI_news_site/actions/runs/48313633541"
+  },
   {
    "edition": "2026-12-08-pm",
    "kind": "pm",
