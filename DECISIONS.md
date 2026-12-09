@@ -69,6 +69,18 @@ Choices made where the brief was silent or where reality forced a change. One li
 
 ## Collection
 
+- **Newsroom reporting outranks company announcements (changed Dec 9).** The first editions were led by company
+  blogs, papers and repositories, because a primary source scored highest on its own. Press now scores 1.0 and
+  primary 0.8, a story takes the best tier and boost among its sources, and broad company blogs (IBM, NVIDIA,
+  Databricks, Amazon, Meta, Microsoft, MIT) only contribute posts that mention an AI topic. Primary sources still
+  decide lead eligibility and confidence labels.
+- **General news organisations and Techmeme were added as sources.** The Guardian, NYT, WSJ, Washington Post, BBC,
+  NPR, The Atlantic, LA Times, Nikkei Asia and Engadget, all fetched where robots.txt allows (Reuters, AP, Axios and
+  Business Insider disallow it). Techmeme entries are credited to the outlet they link to, with only Techmeme's
+  headline kept; its editors' selection is the strongest public signal of what counts as the day's news.
+- **The headline digest gives papers and repositories two slots each.** Without the model nothing judges which
+  paper matters, so the slots go to reported news instead.
+- **The Register was dropped; robots.txt disallows its feed.**
 - **A fourth watchlist, `feeds.yaml`, holds press, newsletter, policy feeds and subreddits.** They are sources, not
   organisations, people or keywords, and belong in an editable file like the other three.
 - **robots.txt is enforced for pages and feeds; documented public APIs are called directly.** APIs are published

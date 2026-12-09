@@ -7,8 +7,23 @@
 #              false = AI-focused feed; keep everything in the window
 #   paywalled: true  = headlines only (the summary is dropped)
 #   tier:      press (default) | primary
+#   aggregator: true = an editor-curated news list (Techmeme): each entry is credited to the
+#              outlet it links to, and only the aggregator's headline is kept
 
 press:
+  # General news organisations: newsroom reporting rather than company announcements.
+  - {name: Techmeme, url: "https://www.techmeme.com/feed.xml", filter: true, aggregator: true}
+  - {name: The Guardian, url: "https://www.theguardian.com/technology/artificialintelligenceai/rss", filter: false}
+  - {name: The New York Times, url: "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml", filter: true, paywalled: true}
+  - {name: The Wall Street Journal, url: "https://feeds.content.dowjones.io/public/rss/RSSWSJD", filter: true, paywalled: true}
+  - {name: The Washington Post, url: "https://feeds.washingtonpost.com/rss/business/technology", filter: true, paywalled: true}
+  - {name: BBC News, url: "https://feeds.bbci.co.uk/news/technology/rss.xml", filter: true}
+  - {name: NPR, url: "https://feeds.npr.org/1019/rss.xml", filter: true}
+  - {name: The Atlantic, url: "https://www.theatlantic.com/feed/channel/technology/", filter: true, paywalled: true}
+  - {name: Los Angeles Times, url: "https://www.latimes.com/business/technology/rss2.0.xml", filter: true}
+  - {name: Nikkei Asia, url: "https://asia.nikkei.com/rss/feed/nar", filter: true, paywalled: true}
+  - {name: Engadget, url: "https://www.engadget.com/rss.xml", filter: true}
+  # Technology and AI trade press.
   - {name: TechCrunch, url: "https://techcrunch.com/category/artificial-intelligence/feed/", filter: false}
   - {name: The Verge, url: "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml", filter: false}
   - {name: Ars Technica, url: "https://arstechnica.com/ai/feed/", filter: false}
@@ -17,13 +32,12 @@ press:
   - {name: MIT Technology Review, url: "https://www.technologyreview.com/topic/artificial-intelligence/feed", filter: false}
   - {name: WIRED, url: "https://www.wired.com/feed/tag/ai/latest/rss", filter: false}
   - {name: The Decoder, url: "https://the-decoder.com/feed/", filter: false}
-  - {name: The Register, url: "https://www.theregister.com/software/ai_ml/headlines.atom", filter: false}
   - {name: IEEE Spectrum, url: "https://spectrum.ieee.org/feeds/topic/artificial-intelligence.rss", filter: false}
   - {name: ZDNET, url: "https://www.zdnet.com/topic/artificial-intelligence/rss.xml", filter: false}
   - {name: SiliconANGLE, url: "https://siliconangle.com/category/ai/feed/", filter: false}
   - {name: MarkTechPost, url: "https://www.marktechpost.com/feed/", filter: false}
   - {name: 404 Media, url: "https://www.404media.co/rss/", filter: true}
-  - {name: Bloomberg Technology, url: "https://feeds.bloomberg.com/technology/news.rss", filter: true, paywalled: true}
+  - {name: Bloomberg, url: "https://feeds.bloomberg.com/technology/news.rss", filter: true, paywalled: true}
   - {name: Financial Times, url: "https://www.ft.com/artificial-intelligence?format=rss", filter: false, paywalled: true}
   - {name: The Information, url: "https://www.theinformation.com/feed", filter: true, paywalled: true}
   - {name: Stratechery, url: "https://stratechery.com/feed/", filter: true, paywalled: true}

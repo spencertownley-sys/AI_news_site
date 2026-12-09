@@ -399,7 +399,7 @@ def main(argv: list[str] | None = None) -> int:
             return 0
         mode = "digest"
         meta["stats"].setdefault("errors", {})["draft"] = str(e)[:300]
-        items, mapping, bullets = digest_items(edition, cands, quotas)
+        items, mapping, bullets = digest_items(edition, cands, dcfg.get("digest_quotas") or quotas)
         meta["sixty_second_read"] = bullets
         # Lead with a news item when there is one; a repository description makes a poor headline.
         lead = next((it for it in items if it["section"] != "projects"), items[0] if items else None)

@@ -9,9 +9,12 @@ weights:
   velocity: 0.16      # discussion speed (points, comments, likes per hour)
   watchlist: 0.06     # watched orgs, people and keywords involved
 
+# Newsroom reporting ranks above a company writing about itself: a story that
+# journalists picked up is news, a blog post alone is an announcement. Primary
+# sources still matter for verification and lead eligibility, not for rank.
 tier_scores:
-  primary: 1.0
-  press: 0.7
+  primary: 0.8
+  press: 1.0
   social: 0.35
 
 # A cluster this similar to something already published is treated as a repeat.
@@ -22,8 +25,10 @@ novelty:
 
 # Small per-source nudges (multipliers on the final score).
 source_boost:
-  lab_blogs: 1.10
+  press_rss: 1.10
+  lab_blogs: 0.90
   sec_filings: 1.00
-  arxiv: 0.90
-  hf_spaces: 0.85
-  github_trending: 0.90
+  arxiv: 0.75
+  hf_papers: 0.80
+  hf_spaces: 0.70
+  github_trending: 0.75

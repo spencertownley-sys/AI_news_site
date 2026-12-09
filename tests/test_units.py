@@ -65,3 +65,26 @@ def test_edition_windows_and_ids(sandbox):
     assert ed.id == "2026-03-10-pm" and ed.label == "Evening Edition"
     assert core.parse_iso(ed.window_end) > core.parse_iso(ed.window_start)
     assert core.edition_sort_key("2026-03-10-am") < core.edition_sort_key("2026-03-10-weekly") < core.edition_sort_key("2026-03-10-pm")
+
+
+def test_aggregator_entries_are_credited_to_the_outlet_they_link_to():
+    from collectors.press_rss import aggregated_link, outlet_name
+    entry = {"summary": '<a href="https://www.bloomberg.com/news/articles/2026-12-09/openai-tests-calls">'
+                        '<img src="http://www.techmeme.com/261209/i51.jpg"></a>'
+                        '<p><a href="https://www.techmeme.com/261209/p51#a261209p51">permalink</a></p>'}
+    url = aggregated_link(entry, "techmeme.com")
+    assert url == "https://www.bloomberg.com/news/articles/2026-12-09/openai-tests-calls"
+    assert outlet_name(url) == "Bloomberg"
+    assert outlet_name("https://example-news.org/a") == "example-news.org"
+    assert aggregated_link({"summary": '<a href="https://www.techmeme.com/x">x</a>'}, "techmeme.com") is None
+
+
+def test_broad_company_blogs_keep_only_posts_about_ai():
+    from types import SimpleNamespace
+    from collectors.common import Watchlists
+    from collectors.lab_blogs import about_ai
+    ctx = SimpleNamespace(watch=Watchlists())
+    ibm = {"name": "IBM", "filter": True}
+    assert not about_ai(ctx, ibm, "How atomic clocks keep time", "IBM researchers explain timekeeping.")
+    assert about_ai(ctx, ibm, "Granite 4 is a new open-weight model family", "")
+    assert about_ai(ctx, {"name": "OpenAI"}, "Anything at all", "")   # AI-only labs are not filtered

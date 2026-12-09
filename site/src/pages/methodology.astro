@@ -25,8 +25,10 @@ import { url } from '../lib/url';
     <h2 id="collection">1. Collection</h2>
     <p>Scripts poll a fixed set of public sources before each edition:</p>
     <ul>
-      <li>lab and company blogs</li>
-      <li>AI press feeds</li>
+      <li>news organizations (The Guardian, The New York Times, The Wall Street Journal, BBC News and others) and
+        Techmeme's curated list of the day's tech news</li>
+      <li>AI and technology press feeds</li>
+      <li>lab and company blogs (for broad companies, only posts about AI)</li>
       <li>arXiv, and Hugging Face Daily Papers and Spaces</li>
       <li>GitHub</li>
       <li>Hacker News, Reddit, Bluesky, and Threads when it is available</li>
@@ -55,7 +57,11 @@ import { url } from '../lib/url';
       <li>discussion velocity</li>
       <li>relevance to the watchlists</li>
     </ul>
-    <p>The weights are in a public YAML file, so the ranking can be inspected and questioned.</p>
+    <p>
+      Newsroom reporting ranks above a company's own announcement: a story that journalists picked up is news, while a
+      blog post on its own is a press release. Company posts and papers still count as primary sources for
+      verification. The weights are in a public YAML file, so the ranking can be inspected and questioned.
+    </p>
 
     <h2 id="drafting">4. Drafting</h2>
     <p>

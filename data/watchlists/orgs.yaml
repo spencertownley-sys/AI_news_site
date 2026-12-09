@@ -6,6 +6,7 @@
 #   domains:   sites that count as a PRIMARY source for this org
 #   feeds:     RSS/Atom feeds polled by collectors/lab_blogs.py
 #   sitemaps:  for orgs with no feed: {url, include: [path prefixes]} (uses <lastmod>)
+#   filter:    true = the blog covers more than AI; keep only posts that mention an AI topic
 #   youtube:   channel ids polled by collectors/youtube.py
 #   bluesky:   official handle (author feed is pulled by collectors/bluesky.py)
 #   tickers:   stock tickers (informational; sec_filings uses the list at the bottom)
@@ -36,17 +37,20 @@ orgs:
       - https://research.google/blog/rss/
     tickers: [GOOGL]
   - name: Meta
+    filter: true      # broad company blog: keep only posts that mention an AI topic
     aliases: [Meta AI, FAIR, Llama]
     domains: [ai.meta.com, about.fb.com, engineering.fb.com]
     feeds: [https://engineering.fb.com/feed/]
     tickers: [META]
   - name: Microsoft
+    filter: true      # broad company blog: keep only posts that mention an AI topic
     aliases: [Microsoft Research, Copilot, Azure AI, MAI]
     domains: [microsoft.com]
     feeds: [https://www.microsoft.com/en-us/research/feed/]
     youtube: [UCCb9_Kn8F_Opb3UCGm-lILQ]
     tickers: [MSFT]
   - name: NVIDIA
+    filter: true      # broad company blog: keep only posts that mention an AI topic
     aliases: [Nvidia]
     domains: [nvidia.com]
     feeds:
@@ -66,6 +70,7 @@ orgs:
     domains: [machinelearning.apple.com, apple.com]
     feeds: [https://machinelearning.apple.com/rss.xml]
   - name: Amazon
+    filter: true      # broad company blog: keep only posts that mention an AI topic
     aliases: [Amazon Science, AWS, Amazon Web Services, Bedrock, Amazon Nova]
     domains: [amazon.science, aboutamazon.com, aws.amazon.com]
     feeds:
@@ -78,6 +83,7 @@ orgs:
     feeds: [https://huggingface.co/blog/feed.xml]
     youtube: [UCHlNU7kIZhRgSbhHvFoy72w]
   - name: IBM
+    filter: true      # broad company blog: keep only posts that mention an AI topic
     aliases: [IBM Research, watsonx]
     domains: [research.ibm.com, ibm.com]
     feeds: [https://research.ibm.com/rss]
@@ -86,6 +92,7 @@ orgs:
     domains: [salesforce.com]
     feeds: [https://www.salesforce.com/blog/category/ai-research/feed/]
   - name: Databricks
+    filter: true      # broad company blog: keep only posts that mention an AI topic
     aliases: [MosaicML]
     domains: [databricks.com]
     feeds: [https://www.databricks.com/feed]
@@ -128,6 +135,7 @@ orgs:
     domains: [bair.berkeley.edu]
     feeds: [https://bair.berkeley.edu/blog/feed.xml]
   - name: MIT
+    filter: true      # broad company blog: keep only posts that mention an AI topic
     aliases: [MIT CSAIL, CSAIL]
     domains: [news.mit.edu]
     feeds: [https://news.mit.edu/topic/mitartificial-intelligence2-rss.xml]

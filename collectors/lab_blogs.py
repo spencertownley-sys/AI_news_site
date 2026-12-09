@@ -1,7 +1,9 @@
 """Lab and company blogs: RSS/Atom feeds (and sitemaps for labs with no feed).
 
 Feed URLs come from data/watchlists/orgs.yaml. Items are tier "primary":
-the organization is speaking for itself.
+the organization is speaking for itself. An org marked `filter: true` publishes
+on more than AI (IBM Research, Databricks, NVIDIA's company blog), so its posts
+are kept only when they mention an AI topic from keywords.yaml.
 """
 import re
 import sys
@@ -16,12 +18,22 @@ NAME = "lab_blogs"
 MAX_PER_FEED = 15
 
 
+def about_ai(ctx: Ctx, org: dict, title: str, summary: str) -> bool:
+    """For broad company blogs: does the post mention an AI topic (not just the company)?"""
+    if not org.get("filter"):
+        return True
+    rx = ctx.watch._topic_re
+    return bool(rx and rx.search(f"{title}. {summary}"))
+
+
 def from_feed(ctx: Ctx, org: dict, url: str) -> list[dict]:
     items = []
     for e in read_feed(ctx, url):
         dt = entry_date(e)
         link = e.get("link")
         if not link or not ctx.in_window(dt):
+            continue
+        if not about_ai(ctx, org, e.get("title", ""), entry_summary(e)):
             continue
         items.append(ctx.item(
             id=f"{NAME}:{link}", url=link, title=e.get("title", ""), summary=entry_summary(e),
@@ -63,6 +75,8 @@ def from_sitemap(ctx: Ctx, org: dict, spec: dict) -> list[dict]:
                 summary = strip_html(m.group(1))
         except FetchError as e:
             ctx.note(f"{org['name']}: could not read {url}: {e}")
+        if not about_ai(ctx, org, title, summary):
+            continue
         items.append(ctx.item(
             id=f"{NAME}:{url}", url=url, title=title, summary=summary, author=org["name"],
             published_at=dt, entities=[org["name"]], tier="primary", publisher=org["name"],

@@ -146,7 +146,7 @@ def main(argv: list[str] | None = None) -> int:
         n_pubs, n_social = independent_sources(members)
         best_tier = min((m["raw"].get("tier", "press") for m in members),
                         key=lambda t: {"primary": 0, "press": 1, "social": 2}.get(t, 1))
-        f_tier = tier_scores.get(best_tier, 0.5)
+        f_tier = max(tier_scores.get(m["raw"].get("tier", "press"), 0.5) for m in members)
         f_sources = min(1.0, math.log2(1 + n_pubs + 0.25 * min(n_social, 8)) / 3.0)
         f_breadth = min(1.0, len(c.get("families") or []) / 4.0)
         f_velocity = min(1.0, math.log10(1 + velocity_of(members)) / 2.7)
@@ -160,7 +160,7 @@ def main(argv: list[str] | None = None) -> int:
         feats = {"tier": f_tier, "sources": f_sources, "breadth": f_breadth, "novelty": f_novelty,
                  "velocity": f_velocity, "watchlist": f_watch}
         score = sum(float(weights.get(k, 0)) * v for k, v in feats.items())
-        score *= float(boosts.get(members[0]["source"], 1.0))
+        score *= max(float(boosts.get(m["source"], 1.0)) for m in members)
         if is_repeat:
             score *= float(ncfg.get("repeat_penalty", 0.15))
         score = min(score, 1.0)

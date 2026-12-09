@@ -48,6 +48,9 @@ draft:
   # Target number of items per section in a twice-daily edition.
   quotas: {top: 4, releases: 4, research: 4, projects: 4, policy: 3, money: 3, pulse: 5, quick: 8}
   weekly_quotas: {top: 6, releases: 5, research: 5, projects: 5, policy: 4, money: 4, pulse: 4, quick: 0}
+  # Without the model (headline digest), papers and repositories cannot be judged for
+  # importance, so they get fewer slots and the news sections get more.
+  digest_quotas: {top: 6, releases: 4, research: 2, projects: 2, policy: 3, money: 3, pulse: 0, quick: 10}
   candidate_factor: 2.5         # how many candidates per slot the drafter sees
   max_candidates: 90
 
