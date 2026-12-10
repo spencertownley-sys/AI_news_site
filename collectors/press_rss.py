@@ -8,6 +8,7 @@ from the aggregator's excerpt is kept.
 """
 import re
 import sys
+from html import unescape
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -53,6 +54,7 @@ def aggregated_link(entry, own_host: str) -> str | None:
     for c in entry.get("content") or []:
         html += c.get("value", "")
     for url in HREF_RE.findall(html):
+        url = unescape(url)
         host = domain_of(url)
         if host and host != own_host and not host.endswith("." + own_host):
             return url

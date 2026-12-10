@@ -93,14 +93,15 @@ def strip_html(text: str | None, keep_newlines: bool = False) -> str:
     return text.strip()
 
 
-_TRACKING = re.compile(r"^(utm_|fbclid$|gclid$|mc_cid$|mc_eid$|ref$|ref_src$|source$|cmpid$|ftag$|guccounter$|share$|smid$|s$)", re.I)
+_TRACKING = re.compile(r"^(utm_|fbclid$|gclid$|mc_cid$|mc_eid$|ref$|ref_src$|source$|cmpid$|ftag$|guccounter$|share$|smid$|s$|"
+                       r"unlocked_article_code$|giftcopy$|gift$|accesstoken$|sharetoken$)", re.I)
 
 
 def canonical_url(url: str | None) -> str:
     """Normalise a URL so the same page from two feeds compares equal."""
     if not url:
         return ""
-    url = url.strip()
+    url = html.unescape(url.strip())
     try:
         parts = urlsplit(url)
     except ValueError:
@@ -112,7 +113,9 @@ def canonical_url(url: str | None) -> str:
         host = host[4:]
     host = {"old.reddit.com": "reddit.com", "m.youtube.com": "youtube.com", "export.arxiv.org": "arxiv.org"}.get(host, host)
     path = parts.path
-    query = [(k, v) for k, v in parse_qsl(parts.query, keep_blank_values=True) if not _TRACKING.match(k)]
+    # "amp;" prefixes come from feeds that escaped & twice; drop them before matching.
+    query = [(re.sub(r"^(amp)?;", "", k), v) for k, v in parse_qsl(parts.query, keep_blank_values=True)]
+    query = [(k, v) for k, v in query if not _TRACKING.match(k)]
     # arXiv: abs/pdf/html and version suffixes all point at one paper.
     m = re.match(r"^/(abs|pdf|html)/(\d{4}\.\d{4,5})(v\d+)?(\.pdf)?/?$", path)
     if host == "arxiv.org" and m:

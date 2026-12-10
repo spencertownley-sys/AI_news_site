@@ -88,3 +88,11 @@ def test_broad_company_blogs_keep_only_posts_about_ai():
     assert not about_ai(ctx, ibm, "How atomic clocks keep time", "IBM researchers explain timekeeping.")
     assert about_ai(ctx, ibm, "Granite 4 is a new open-weight model family", "")
     assert about_ai(ctx, {"name": "OpenAI"}, "Anything at all", "")   # AI-only labs are not filtered
+
+
+def test_share_links_and_escaped_ampersands_match_the_plain_article_url():
+    plain = "https://www.nytimes.com/2026/12/10/technology/jensen-huang-hearing.html"
+    shared = plain + "?unlocked_article_code=1.W1E.xfB_.owtVIL6PfuGk&amp;smid=url-share"
+    assert canonical_url(shared) == canonical_url(plain)
+    assert canonical_url(plain + "?id=3&amp;page=2") == canonical_url(plain + "?id=3&page=2")
+    assert canonical_url(plain + "?unlocked_article_code=x&amp%3Bsmid=url-share") == canonical_url(plain)
