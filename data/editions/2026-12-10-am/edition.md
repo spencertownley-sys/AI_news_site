@@ -18,7 +18,7 @@
 
 Published by The New York Times. Also covered by Bloomberg.
 
-Confidence: reported. Sources: [The New York Times](https://nytimes.com/2026/12/10/technology/jensen-huang-house-intelligence-committee-hearing.html?unlocked_article_code=1.W1E.xfB_.owtVIL6PfuGk&amp%3Bsmid=url-share), [The New York Times](https://nytimes.com/2026/12/10/technology/jensen-huang-house-intelligence-committee-hearing.html), [Bloomberg](https://bloomberg.com/news/newsletters/2026-12-10/nvidia-s-jensen-huang-to-face-closed-door-hearing-on-china-espionage-concerns)
+Confidence: reported. Sources: [The New York Times](https://nytimes.com/2026/12/10/technology/jensen-huang-house-intelligence-committee-hearing.html), [Bloomberg](https://bloomberg.com/news/newsletters/2026-12-10/nvidia-s-jensen-huang-to-face-closed-door-hearing-on-china-espionage-concerns)
 
 ### Anthropic finds that Claude models can learn some misaligned behaviors from their pretraining data and that standard post-training doesn't…
 
@@ -136,7 +136,7 @@ Confidence: reported. Sources: [MarkTechPost](https://marktechpost.com/2026/12/1
 
 Published by The Wall Street Journal.
 
-Confidence: reported. Sources: [The Wall Street Journal](https://wsj.com/us-news/after-fueling-a-rent-surge-ai-giants-put-200-million-toward-san-francisco-housing-08155b61?st=NMUzQF&amp%3Breflink=desktopwebshare_permalink)
+Confidence: reported. Sources: [The Wall Street Journal](https://wsj.com/us-news/after-fueling-a-rent-surge-ai-giants-put-200-million-toward-san-francisco-housing-08155b61?st=NMUzQF&reflink=desktopwebshare_permalink)
 
 ### Startup Magic pivots from frontier model development to AI safety research after laying off a third of its staff
 
@@ -176,7 +176,6 @@ Confidence: reported. Sources: [The Information](https://theinformation.com/arti
 
 ## Sources
 
-- The New York Times (press): https://nytimes.com/2026/12/10/technology/jensen-huang-house-intelligence-committee-hearing.html?unlocked_article_code=1.W1E.xfB_.owtVIL6PfuGk&amp%3Bsmid=url-share
 - The New York Times (press): https://nytimes.com/2026/12/10/technology/jensen-huang-house-intelligence-committee-hearing.html
 - Bloomberg (press): https://bloomberg.com/news/newsletters/2026-12-10/nvidia-s-jensen-huang-to-face-closed-door-hearing-on-china-espionage-concerns
 - alignment.anthropic.com (primary): https://alignment.anthropic.com/2026/pretraining-misalignment
@@ -202,7 +201,7 @@ Confidence: reported. Sources: [The Information](https://theinformation.com/arti
 - Simon Willison's Weblog (press): https://simonwillison.net/2026/Dec/9/running-local-llms
 - Bluesky @simonwillison.net (social): https://bsky.app/profile/simonwillison.net/post/3n4bolfv4jk24
 - MarkTechPost (press): https://marktechpost.com/2026/12/10/meta-velox-linux-foundation-velox-foundation
-- The Wall Street Journal (press): https://wsj.com/us-news/after-fueling-a-rent-surge-ai-giants-put-200-million-toward-san-francisco-housing-08155b61?st=NMUzQF&amp%3Breflink=desktopwebshare_permalink
+- The Wall Street Journal (press): https://wsj.com/us-news/after-fueling-a-rent-surge-ai-giants-put-200-million-toward-san-francisco-housing-08155b61?st=NMUzQF&reflink=desktopwebshare_permalink
 - SiliconANGLE (press): https://siliconangle.com/2026/12/09/startup-magic-pivots-from-frontier-model-development-to-ai-safety-research-after-laying-off-a-third-of-its-staff
 - The Decoder (press): https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research
 - Fortune (press): https://fortune.com/2026/12/10/exclusive-tacit-labs-lands-48-million-series-a-led-by-a16z-and-sequoia
