@@ -1,0 +1,199 @@
+{
+ "edition": "2026-12-10-am",
+ "severity": "nit",
+ "checked_at": "2026-12-10T13:36:10Z",
+ "model": "",
+ "mode": "digest",
+ "rounds": 0,
+ "counts": {
+  "ok": 21,
+  "nit": 4,
+  "hold": 0
+ },
+ "summary": "Headline digest: nothing was written by a model, so there was no AI verification. Links were checked (19 resolved, 0 dead and removed).",
+ "findings": [
+  {
+   "item_id": "2026-12-10-am-001",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://nytimes.com/2026/12/10/technology/jensen-huang-house-intelligence-committee-hearing.html?unlocked_article_code=1.W1E.xfB_.owtVIL6PfuGk&amp%3Bsmid=url-share",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-10-am-001",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://nytimes.com/2026/12/10/technology/jensen-huang-house-intelligence-committee-hearing.html",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-10-am-001",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/newsletters/2026-12-10/nvidia-s-jensen-huang-to-face-closed-door-hearing-on-china-espionage-concerns",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-10-am-003",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/briefings/nscale-begins-pause-work-large-data-center-project-anthropic",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-10-am-018",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://marktechpost.com/2026/12/10/meta-velox-linux-foundation-velox-foundation",
+   "note": "Could not re-fetch the page: HTTP 202 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-10-am-025",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/articles/broadcoms-fast-growing-ai-chip-business-means-nvidia",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  }
+ ],
+ "repairs": [],
+ "links": {
+  "https://nytimes.com/2026/12/10/technology/jensen-huang-house-intelligence-committee-hearing.html?unlocked_article_code=1.W1E.xfB_.owtVIL6PfuGk&amp%3Bsmid=url-share": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://nytimes.com/2026/12/10/technology/jensen-huang-house-intelligence-committee-hearing.html": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://bloomberg.com/news/newsletters/2026-12-10/nvidia-s-jensen-huang-to-face-closed-door-hearing-on-china-espionage-concerns": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://alignment.anthropic.com/2026/pretraining-misalignment": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bsky.app/profile/rey-notnecessarily.bsky.social/post/3n4bug43g3g2g": {
+   "link": "not_fetched",
+   "note": "social post; text comes from the platform API"
+  },
+  "https://wsj.com/tech/ai/nvidia-backed-nscale-pauses-anthropic-data-center-work-amid-financing-holdup-a34e049c?mod=rss_Technology": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://theinformation.com/briefings/nscale-begins-pause-work-large-data-center-project-anthropic": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://research.ibm.com/blog/ai-peer-pressure-swarms-of-benevolent-agents-can-bend-a-rogue-agents-behavior": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://elevenlabs.io/blog/urbancompany": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.13082": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.00978": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/ccch1mneyyy/dsh-go": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/wrong-nebula/sculta": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://wsj.com/tech/chinese-tech-is-trying-to-access-nvidia-chips-in-america-to-skirt-export-controls-35d8e404?mod=rss_Technology": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://techpolicy.press/meta-can-no-longer-ignore-rohingya-reparations-after-the-icj-genocide-ruling": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://wired.com/story/black-forest-labs-acquires-mimic-robotics": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://siliconangle.com/2026/12/09/vibe-coding-startup-hercules-raises-41m-in-funding": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bsky.app/profile/leahmcelrath.bsky.social/post/3n4cwndzrbs23": {
+   "link": "not_fetched",
+   "note": "social post; text comes from the platform API"
+  },
+  "https://bsky.app/profile/popbase.tv/post/3n4cxxr36ks2o": {
+   "link": "not_fetched",
+   "note": "social post; text comes from the platform API"
+  },
+  "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://simonwillison.net/2026/Dec/9/running-local-llms": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bsky.app/profile/simonwillison.net/post/3n4bolfv4jk24": {
+   "link": "not_fetched",
+   "note": "social post; text comes from the platform API"
+  },
+  "https://marktechpost.com/2026/12/10/meta-velox-linux-foundation-velox-foundation": {
+   "link": "blocked",
+   "note": "HTTP 202 (the site refused an automated fetch)"
+  },
+  "https://wsj.com/us-news/after-fueling-a-rent-surge-ai-giants-put-200-million-toward-san-francisco-housing-08155b61?st=NMUzQF&amp%3Breflink=desktopwebshare_permalink": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://siliconangle.com/2026/12/09/startup-magic-pivots-from-frontier-model-development-to-ai-safety-research-after-laying-off-a-third-of-its-staff": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/meta-brings-the-foundation-model-approach-behind-modern-ai-to-brain-research": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://fortune.com/2026/12/10/exclusive-tacit-labs-lands-48-million-series-a-led-by-a16z-and-sequoia": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://semafor.com/article/12/10/2026/nvidia-ceo-jensen-huang-faces-fresh-questions": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://semafor.com/article/12/09/2026/gop-member-calls-nvidia-ceo-a-patriot-amid-bipartisan-scrutiny": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theinformation.com/articles/broadcoms-fast-growing-ai-chip-business-means-nvidia": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  }
+ }
+}
