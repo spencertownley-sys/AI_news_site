@@ -1,0 +1,147 @@
+{
+ "id": "2026-12-09-pm",
+ "kind": "pm",
+ "label": "Evening Edition",
+ "date": "2026-12-09",
+ "title": "Evening Edition · Wednesday, December 9, 2026",
+ "headline": "Megaspeed denies links to man accused of diverting Nvidia chips to China",
+ "published_at": "2026-12-10T00:36:17Z",
+ "window": {
+  "start": "2026-12-09T12:34:38Z",
+  "end": "2026-12-10T00:34:38Z"
+ },
+ "status": "published",
+ "mode": "digest",
+ "sixty_second_read": [
+  "Megaspeed denies links to man accused of diverting Nvidia chips to China (BBC News)",
+  "Google brings rival AI models into its Gemini business agent while launching \"Minis\" as AI teammates (The Decoder)",
+  "Google AI Ultra plan in eligible coding agents (Google)",
+  "Nvidia says it was subpoenaed over Megaspeed in delayed financial filing (Financial Times)"
+ ],
+ "sections": [
+  {
+   "key": "top",
+   "title": "Top Stories",
+   "item_ids": [
+    "2026-12-09-pm-001",
+    "2026-12-09-pm-002",
+    "2026-12-09-pm-003",
+    "2026-12-09-pm-004"
+   ]
+  },
+  {
+   "key": "releases",
+   "title": "Releases & Models",
+   "item_ids": [
+    "2026-12-09-pm-005",
+    "2026-12-09-pm-006",
+    "2026-12-09-pm-007",
+    "2026-12-09-pm-008"
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "item_ids": [
+    "2026-12-09-pm-009",
+    "2026-12-09-pm-010"
+   ]
+  },
+  {
+   "key": "projects",
+   "title": "Projects & Open Source",
+   "item_ids": [
+    "2026-12-09-pm-011",
+    "2026-12-09-pm-012"
+   ]
+  },
+  {
+   "key": "policy",
+   "title": "Policy & Regulation",
+   "item_ids": [
+    "2026-12-09-pm-013",
+    "2026-12-09-pm-014"
+   ]
+  },
+  {
+   "key": "money",
+   "title": "Money & Markets",
+   "item_ids": [
+    "2026-12-09-pm-015",
+    "2026-12-09-pm-016",
+    "2026-12-09-pm-017"
+   ]
+  },
+  {
+   "key": "quick",
+   "title": "Quick Hits",
+   "item_ids": [
+    "2026-12-09-pm-018",
+    "2026-12-09-pm-019",
+    "2026-12-09-pm-020",
+    "2026-12-09-pm-021",
+    "2026-12-09-pm-022",
+    "2026-12-09-pm-023",
+    "2026-12-09-pm-024",
+    "2026-12-09-pm-025",
+    "2026-12-09-pm-026",
+    "2026-12-09-pm-027"
+   ]
+  }
+ ],
+ "podcast": {
+  "status": "skipped",
+  "reason": "no AI-drafted edition to read"
+ },
+ "verifier": {
+  "severity": "nit",
+  "summary": "Headline digest: nothing was written by a model, so there was no AI verification. Links were checked (28 resolved, 0 dead and removed).",
+  "counts": {
+   "ok": 22,
+   "nit": 5,
+   "hold": 0
+  },
+  "notes": [
+   "Item 001: [nit/link] Could not re-fetch the page: ReadTimeout: HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=15).",
+   "Item 004: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 004: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 018: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 024: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 026: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  ]
+ },
+ "stats": {
+  "collected": 243,
+  "clusters": 224,
+  "sources": {
+   "lab_blogs": 20,
+   "press_rss": 104,
+   "arxiv": 0,
+   "hf_papers": 25,
+   "github_trending": 30,
+   "hf_spaces": 15,
+   "hn": 15,
+   "reddit": 0,
+   "bluesky": 32,
+   "threads": 0,
+   "youtube": 0,
+   "sec_filings": 0,
+   "policy": 2
+  },
+  "gaps": [
+   "arxiv",
+   "reddit",
+   "threads",
+   "youtube",
+   "sec_filings"
+  ],
+  "errors": {
+   "draft": "ANTHROPIC_API_KEY is not set"
+  }
+ },
+ "cost": {
+  "anthropic_usd": 0.0,
+  "elevenlabs_usd": 0.0,
+  "total_usd": 0.0
+ }
+}

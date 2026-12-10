@@ -1,0 +1,219 @@
+{
+ "edition": "2026-12-09-pm",
+ "severity": "nit",
+ "checked_at": "2026-12-10T00:36:16Z",
+ "model": "",
+ "mode": "digest",
+ "rounds": 0,
+ "counts": {
+  "ok": 22,
+  "nit": 5,
+  "hold": 0
+ },
+ "summary": "Headline digest: nothing was written by a model, so there was no AI verification. Links were checked (28 resolved, 0 dead and removed).",
+ "findings": [
+  {
+   "item_id": "2026-12-09-pm-001",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://washingtonpost.com/technology/2026/12/09/megaspeed-denies-it-directed-man-smuggle-nvidia-chips-china",
+   "note": "Could not re-fetch the page: ReadTimeout: HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=15)."
+  },
+  {
+   "item_id": "2026-12-09-pm-004",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-09-pm-004",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/briefings/nvidias-delayed-quarterly-filing-adds-risk-disclosures-leaves-financials-unchanged",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-09-pm-018",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-09-pm-024",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/articles/2026-12-09/tencent-invests-448-million-into-ubisoft-for-debt-repayments",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-09-pm-026",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/articles/amazon-diverges-openai-anthropic-taming-rogue-agents",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  }
+ ],
+ "repairs": [],
+ "links": {
+  "https://bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://wsj.com/tech/megaspeed-denies-authorizing-chinese-executive-to-divert-nvidia-chips-to-china-6f3945ba?mod=rss_Technology": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://washingtonpost.com/technology/2026/12/09/megaspeed-denies-it-directed-man-smuggle-nvidia-chips-china": {
+   "link": "unreachable",
+   "note": "ReadTimeout: HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=15)"
+  },
+  "https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theverge.com/tech/1052532/google-gemini-ai-agent-work-minis": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://ft.com/content/041d7b36-cafd-47fc-a019-d8868226479c?syn-25a6b1a6=1": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://theinformation.com/briefings/nvidias-delayed-quarterly-filing-adds-risk-disclosures-leaves-financials-unchanged": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://openai.com/index/violence-interventions-in-chatgpt": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://siliconangle.com/2026/12/09/reflection-robotics-launches-with-new-model-to-revolutionize-electronics-manufacturing": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://blog.cloudflare.com/new-security-audit-skill": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.11712": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.09310": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/fiendpelicanmarch/ollamadesktop": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/mksglu/context-mode": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theguardian.com/us-news/2026/dec/09/new-york-ai-datacenter-protest-arrests": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://wsj.com/tech/nvidia-files-its-delayed-quarterly-financial-report-865ca899?mod=rss_Technology": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://wsj.com/tech/meta-faces-u-k-antitrust-investigation-over-ai-agents-52d854a1?mod=rss_Technology": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://siliconangle.com/2026/12/09/startup-agentphone-raises-4-5m-to-fix-up-ai-agents-with-their-own-phone-numbers": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bloomberg.com/news/articles/2026-12-09/nscale-pauses-construction-of-a-major-data-center-for-anthropic": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://bsky.app/profile/jessefelder.com/post/3n4blowqz2s2e": {
+   "link": "not_fetched",
+   "note": "social post; text comes from the platform API"
+  },
+  "https://bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bbc.com/news/articles/cmg46px4gee7o": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/openais-chatgpt-text-watermark-is-too-unreliable-for-everyday-use": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theguardian.com/technology/2026/dec/09/open-source-china-ai-cyber-attacks-ai-security-institute": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/the-cia-is-reportedly-sharing-top-secret-intelligence-with-private-us-ai-companies-for-the-first-time": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bloomberg.com/news/articles/2026-12-09/tencent-invests-448-million-into-ubisoft-for-debt-repayments": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://engadget.com/2341471/chatgpt-promised-tumbler-ridge-shooter-notoriety-for-mass-killing-in-a-disturbing-novella": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theinformation.com/articles/amazon-diverges-openai-anthropic-taming-rogue-agents": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us": {
+   "link": "ok",
+   "note": ""
+  }
+ }
+}
