@@ -1,0 +1,239 @@
+{
+ "edition": "2026-12-10-pm",
+ "severity": "nit",
+ "checked_at": "2026-12-11T00:35:57Z",
+ "model": "",
+ "mode": "digest",
+ "rounds": 0,
+ "counts": {
+  "ok": 21,
+  "nit": 6,
+  "hold": 0
+ },
+ "summary": "Headline digest: nothing was written by a model, so there was no AI verification. Links were checked (28 resolved, 0 dead and removed).",
+ "findings": [
+  {
+   "item_id": "2026-12-10-pm-001",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/articles/2026-12-10/openai-hires-uber-s-georgie-jeffreys-as-its-marketing-chief",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-10-pm-001",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/briefings/openai-hires-new-cmo-uber",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-10-pm-005",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-10-pm-005",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/videos/2026-12-10/big-take-nvidia-10-q-filing-flags-new-risks-video",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-10-pm-006",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252?syn-25a6b1a6=1",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-10-pm-006",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/briefings/nvidia-proposes-major-business-model-change-keep-lid-chip-smuggling",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-10-pm-015",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/articles/nadella-backs-startup-competes-microsofts-agent-controls",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-10-pm-021",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/videos/2026-12-10/fmr-intel-clo-on-what-boards-can-learn-from-nvidia-video",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-10-pm-024",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/briefings/thinking-machines-strikes-ai-partnership-palantir",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  }
+ ],
+ "repairs": [],
+ "links": {
+  "https://adweek.com/brand-marketing/openai-hires-uber-georgie-jeffreys-cmo": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bloomberg.com/news/articles/2026-12-10/openai-hires-uber-s-georgie-jeffreys-as-its-marketing-chief": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://theinformation.com/briefings/openai-hires-new-cmo-uber": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://claude.com/resources/articles/claude-duet-waitlist-lifted": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://nytimes.com/2026/12/09/technology/nvidia-risks-business-filing.html": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://bloomberg.com/news/videos/2026-12-10/big-take-nvidia-10-q-filing-flags-new-risks-video": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://ft.com/content/bf8e3cbe-e96a-4705-a0e2-2f7e47912252?syn-25a6b1a6=1": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://theinformation.com/briefings/nvidia-proposes-major-business-model-change-keep-lid-chip-smuggling": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://databricks.com/blog/genie-code-cli-generally-available-local-coding-agent-data-and-ai": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.11463": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.13700": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/rasbt/llms-from-scratch": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/garrytan/gstack": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://techpolicy.press/un-food-agencys-palantir-contract-threatens-humanitarian-principles-and-digital-sovereignty": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theinformation.com/articles/nadella-backs-startup-competes-microsofts-agent-controls": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://siliconangle.com/2026/12/10/conduct-raises-100m-at-1-35b-valuation-to-speed-up-erp-upgrades": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/claude-helped-a-researcher-find-a-dwarf-planet-candidate-hiding-in-plain-sight-in-public-data": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bloomberg.com/news/videos/2026-12-10/fmr-intel-clo-on-what-boards-can-learn-from-nvidia-video": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://zdnet.com/business/holiday-shoppers-ai-agents-cyber-week": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theinformation.com/briefings/thinking-machines-strikes-ai-partnership-palantir": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://siliconangle.com/2026/12/10/exclusive-speakeasy-introduces-okta-for-agents": {
+   "link": "ok",
+   "note": ""
+  }
+ }
+}
