@@ -1,0 +1,155 @@
+{
+ "edition": "2026-12-11-am",
+ "severity": "nit",
+ "checked_at": "2026-12-11T13:35:29Z",
+ "model": "",
+ "mode": "digest",
+ "rounds": 0,
+ "counts": {
+  "ok": 21,
+  "nit": 3,
+  "hold": 0
+ },
+ "summary": "Headline digest: nothing was written by a model, so there was no AI verification. Links were checked (19 resolved, 0 dead and removed).",
+ "findings": [
+  {
+   "item_id": "2026-12-11-am-002",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/3451a8b8-6dba-465f-be51-9821749da0f6?syn-25a6b1a6=1",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-11-am-002",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/briefings/lawmaker-calls-jensen-huang-step-testimony",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-11-am-015",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://link.mail.beehiiv.com/ss/c/u001.KT4rQsO6sHS_v2VASG2xuspMdi5lq-RI1vYhJaYii1SmRI-17U4Ds0CTge0vknxGPtmo75GEQycBJmX9IuQu6Eul8atKp722HHaDmsE7lLOshPEpY8BCEwniBOMkFjNaXjyTAAPtaswutiTFlCIhXCtrtzasC-H71Dxasjd90XJM6RE3qiHVgW5yiQmxZdmR-iuFiFrmqaxzy0TYG1MEZQ_pJDfMZfDtkoeA3mNbNMSICXBLnafMprcQVVEvbnfi2d-MH_ay8LbNWaUMjD_IVCDfjCYsOZw7Ek-EDZ31aqA/4wh/X8Nfao7jQ3KudrjKNc5vyA/h5/h001.TbsKVp_Eh4PswjR5EiwMOIsQEu-4UeBhhfN5QysMHhk",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-11-am-016",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/features/2026-12-11/budding-protests-risk-india-s-shot-at-being-ai-data-center-giant",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  }
+ ],
+ "repairs": [],
+ "links": {
+  "https://anthropic.com/news/risk-report-updates": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://ft.com/content/3451a8b8-6dba-465f-be51-9821749da0f6?syn-25a6b1a6=1": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://theinformation.com/briefings/lawmaker-calls-jensen-huang-step-testimony": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://elevenlabs.io/blog/unicredit": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://huggingface.co/blog/hf-s3ream": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://huggingface.co/blog/training-swarms-part-2": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://elevenlabs.io/blog/impact-album": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.15016": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.14377": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/stablyai/orca": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/tt-a1i/archify": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://wsj.com/finance/fintech-company-plaid-plans-long-awaited-ipo-next-year-a2a6040e": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://link.mail.beehiiv.com/ss/c/u001.KT4rQsO6sHS_v2VASG2xuspMdi5lq-RI1vYhJaYii1SmRI-17U4Ds0CTge0vknxGPtmo75GEQycBJmX9IuQu6Eul8atKp722HHaDmsE7lLOshPEpY8BCEwniBOMkFjNaXjyTAAPtaswutiTFlCIhXCtrtzasC-H71Dxasjd90XJM6RE3qiHVgW5yiQmxZdmR-iuFiFrmqaxzy0TYG1MEZQ_pJDfMZfDtkoeA3mNbNMSICXBLnafMprcQVVEvbnfi2d-MH_ay8LbNWaUMjD_IVCDfjCYsOZw7Ek-EDZ31aqA/4wh/X8Nfao7jQ3KudrjKNc5vyA/h5/h001.TbsKVp_Eh4PswjR5EiwMOIsQEu-4UeBhhfN5QysMHhk": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://bloomberg.com/news/features/2026-12-11/budding-protests-risk-india-s-shot-at-being-ai-data-center-giant": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://reuters.com/business/autos-transportation/europeans-split-teslas-self-driving-tech-eu-vote-nears-2026-12-11": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://asia.nikkei.com/business/technology/tsmc-housewives-turn-entrepreneurs-in-arizona-makeover": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theguardian.com/technology/2026/dec/10/elizabeth-warren-oped-tech-jensen-huang": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theverge.com/tech/1053803/meta-muse-charm-ai-review": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://reuters.com/legal/litigation/immigration-system-flaws-expose-passport-data-royals-business-leaders-researcher-2026-12-11": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://siliconangle.com/2026/12/10/googles-newest-speech-transcription-models-are-faster-and-make-less-mistakes": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://calcalistech.com/ctechnews/article/ankmtuatz": {
+   "link": "ok",
+   "note": ""
+  }
+ }
+}
