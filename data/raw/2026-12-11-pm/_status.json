@@ -1,0 +1,127 @@
+{
+ "edition": "2026-12-11-pm",
+ "collected_at": "2026-12-12T00:35:46Z",
+ "total": 249,
+ "collectors": [
+  {
+   "collector": "lab_blogs",
+   "ok": true,
+   "count": 9,
+   "error": "",
+   "notes": [],
+   "seconds": 39.9
+  },
+  {
+   "collector": "press_rss",
+   "ok": true,
+   "count": 64,
+   "error": "",
+   "notes": [
+    "VentureBeat: feed failed (HTTP 429 for https://venturebeat.com/category/ai/feed/)"
+   ],
+   "seconds": 52.6
+  },
+  {
+   "collector": "arxiv",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "notes": [
+    "615 newly announced papers, 238 match the watchlists"
+   ],
+   "seconds": 18.6
+  },
+  {
+   "collector": "hf_papers",
+   "ok": true,
+   "count": 25,
+   "error": "",
+   "notes": [
+    "2026-12-12: HTTP 400 for https://huggingface.co/api/daily_papers?date=2026-12-12&limit=100"
+   ],
+   "seconds": 3.3
+  },
+  {
+   "collector": "github_trending",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "notes": [],
+   "seconds": 28.0
+  },
+  {
+   "collector": "hf_spaces",
+   "ok": true,
+   "count": 15,
+   "error": "",
+   "notes": [],
+   "seconds": 1.2
+  },
+  {
+   "collector": "hn",
+   "ok": true,
+   "count": 9,
+   "error": "",
+   "notes": [],
+   "seconds": 1.4
+  },
+  {
+   "collector": "reddit",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "notes": [
+    "r/LocalLLaMA/hot: HTTP 403 for https://www.reddit.com/r/LocalLLaMA/hot.json?limit=50&raw_json=1",
+    "r/LocalLLaMA/new: HTTP 403 for https://www.reddit.com/r/LocalLLaMA/new.json?limit=50&raw_json=1",
+    "Reddit is refusing this network (HTTP 403/429); skipping the remaining subreddits. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use the OAuth API (see .env.example)."
+   ],
+   "seconds": 2.9
+  },
+  {
+   "collector": "bluesky",
+   "ok": true,
+   "count": 33,
+   "error": "",
+   "notes": [],
+   "seconds": 31.7
+  },
+  {
+   "collector": "threads",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "notes": [
+    "THREADS_ACCESS_TOKEN is not set; skipping Threads."
+   ],
+   "seconds": 1.1
+  },
+  {
+   "collector": "youtube",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "notes": [
+    "YOUTUBE_API_KEY is not set; skipping YouTube."
+   ],
+   "seconds": 1.1
+  },
+  {
+   "collector": "sec_filings",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "notes": [
+    "SEC EDGAR refused the request (HTTP 403). It asks for a User-Agent with a contact address: set SEC_USER_AGENT, for example 'The Context Window you@example.com' (see .env.example)."
+   ],
+   "seconds": 1.2
+  },
+  {
+   "collector": "policy",
+   "ok": true,
+   "count": 4,
+   "error": "",
+   "notes": [],
+   "seconds": 19.0
+  }
+ ]
+}

@@ -1,0 +1,135 @@
+{
+ "edition": "2026-12-11-pm",
+ "severity": "nit",
+ "checked_at": "2026-12-12T00:35:51Z",
+ "model": "",
+ "mode": "digest",
+ "rounds": 0,
+ "counts": {
+  "ok": 20,
+  "nit": 2,
+  "hold": 0
+ },
+ "summary": "Headline digest: nothing was written by a model, so there was no AI verification. Links were checked (20 resolved, 0 dead and removed).",
+ "findings": [
+  {
+   "item_id": "2026-12-11-pm-010",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://axios.com/2026/12/11/anthropic-shares-trump-announts",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-11-pm-011",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  }
+ ],
+ "repairs": [],
+ "links": {
+  "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://openai.com/index/introducing-gpt-6-3-astra": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://blog.cloudflare.com/open-sourcing-infire": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.15631": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.17172": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/deepseek-ai/deepseek-harness": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/unslothai/unsloth": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://transparencycoalition.ai/news/new-jersey-lawmakers-advance-bill-holding-companies-liable-for-ai-harm": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://axios.com/2026/12/11/anthropic-shares-trump-announts": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://bsky.app/profile/axios.com/post/3n4fp7vb7ic2r": {
+   "link": "not_fetched",
+   "note": "social post; text comes from the platform API"
+  },
+  "https://wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98?st=fxR5WM&reflink=desktopwebshare_permalink": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://siliconangle.com/2026/12/11/investors-grow-warier-of-stocks-exposed-to-ai-while-vcs-keep-investing-in-ai-startups": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theguardian.com/technology/2026/dec/12/supermarkets-banks-government-departments-australia-reels-from-a-week-of-relentless-cyber-attacks": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://scientificamerican.com/article/scientists-call-out-anthropic-openai-saying-preventing-ai-from-codebreaking-is-riskier-in-the-long-term": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://businessinsider.com/openai-to-aim-for-a-first-half-of-2027-2026-12": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://404media.co/podcast-the-new-apple-watch-will-record-everyone-all-the-time": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://wsj.com/tech/ai/openai-releases-new-gpt-6-3-astra-ai-model-amid-year-end-revenue-push-02b055e9?mod=rss_Technology": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code": {
+   "link": "ok",
+   "note": ""
+  }
+ }
+}
