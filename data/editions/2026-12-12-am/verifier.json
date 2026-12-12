@@ -1,0 +1,103 @@
+{
+ "edition": "2026-12-12-am",
+ "severity": "nit",
+ "checked_at": "2026-12-12T13:36:24Z",
+ "model": "",
+ "mode": "digest",
+ "rounds": 0,
+ "counts": {
+  "ok": 15,
+  "nit": 2,
+  "hold": 0
+ },
+ "summary": "Headline digest: nothing was written by a model, so there was no AI verification. Links were checked (14 resolved, 0 dead and removed).",
+ "findings": [
+  {
+   "item_id": "2026-12-12-am-012",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/articles/2026-12-12/anthropic-to-enter-nasdaq-100-coreweave-exit-in-index-reshuffle",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-12-am-014",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  }
+ ],
+ "repairs": [],
+ "links": {
+  "https://siliconangle.com/2026/12/11/openai-launches-flagship-gpt-6-3-model-with-efficiency-video-processing-improvements": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.17181": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.14777": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/graphify-labs/graphify": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/51bodila/awesome-chatgpt-trading": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://calcalistech.com/ctechnews/article/rjul11eegxx": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://engadget.com/2337885/how-much-energy-one-ai-question-uses": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bloomberg.com/news/articles/2026-12-12/anthropic-to-enter-nasdaq-100-coreweave-exit-in-index-reshuffle": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://nature.com/articles/d41586-026-04061-4": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://wsj.com/tech/softbank-sold-data-center-startup-over-possible-alice-huang-link-17683e1e?st=osGdHS&reflink=desktopwebshare_permalink": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base": {
+   "link": "ok",
+   "note": ""
+  }
+ }
+}
