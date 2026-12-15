@@ -1,0 +1,231 @@
+{
+ "edition": "2026-12-15-am",
+ "severity": "nit",
+ "checked_at": "2026-12-15T13:35:38Z",
+ "model": "",
+ "mode": "digest",
+ "rounds": 0,
+ "counts": {
+  "ok": 17,
+  "nit": 8,
+  "hold": 0
+ },
+ "summary": "Headline digest: nothing was written by a model, so there was no AI verification. Links were checked (18 resolved, 0 dead and removed).",
+ "findings": [
+  {
+   "item_id": "2026-12-15-am-001",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/videos/2026-12-15/nvidia-said-to-give-amazon-buy-now-pay-later-chips-deal-video",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-15-am-001",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/articles/2026-12-15/nvidia-gives-amazon-up-to-a-year-to-pay-for-ai-chips-ft-says",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-15-am-001",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d?syn-25a6b1a6=1",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-15-am-003",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/briefings/nvidia-halts-china-shipment-export-compliant-ai-chips",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-15-am-013",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/articles/2026-12-15/tesla-secures-approval-to-launch-assisted-driving-across-the-eu",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-15-am-017",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-15-am-020",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/articles/2026-12-15/meta-fined-275-million-by-french-watchdog-over-ad-verification",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-15-am-021",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/articles/2026-12-15/alibaba-executive-firm-client-alleged-nvidia-smuggler-megaspeed-alice-huang-shuwei-sam-shao",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-15-am-021",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/videos/2026-12-15/alibaba-exec-s-firm-was-alleged-nvidia-smuggler-s-client-video",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-15-am-022",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/238c82c1-9208-474f-af95-f498b064698d",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-15-am-024",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/articles/2026-12-15/chinese-executive-resigns-after-us-accusations-of-chip-smuggling",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  }
+ ],
+ "repairs": [],
+ "links": {
+  "https://bloomberg.com/news/videos/2026-12-15/nvidia-said-to-give-amazon-buy-now-pay-later-chips-deal-video": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://bloomberg.com/news/articles/2026-12-15/nvidia-gives-amazon-up-to-a-year-to-pay-for-ai-chips-ft-says": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d?syn-25a6b1a6=1": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://openai.com/index/preserving-human-understanding": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bsky.app/profile/maximilianiras.bsky.social/post/3n4o7hb4i2k26": {
+   "link": "not_fetched",
+   "note": "social post; text comes from the platform API"
+  },
+  "https://the-decoder.com/nvidia-halts-shipments-of-four-us-compliant-ai-chips-to-china": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theinformation.com/briefings/nvidia-halts-china-shipment-export-compliant-ai-chips": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://marktechpost.com/2026/12/15/genmo-mochi-2-world-model-robot-control": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://anthropic.com/research/economic-index-data-release-december-2026": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.20313": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.20551": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/walidboulanouar/freefall": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/wrong-nebula/sculta": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://npr.org/2026/12/15/nx-s1-6078557/nvidia-partner-super-micro-steps-up-lobbying-amid-chip-smuggling-scrutiny": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://engadget.com/2346308/meta-fined-295-million-for-boxing-out-french-ad-company": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bloomberg.com/news/articles/2026-12-15/tesla-secures-approval-to-launch-assisted-driving-across-the-eu": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://wsj.com/pro/venture-capital/all-purpose-a-startup-seeking-to-corral-ai-swarms-is-valued-at-1-billion-5d4c5834": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://the-decoder.com/thick-factory-manuals-were-always-out-of-date-so-now-ai-just-watches-workers-through-head-mounted-cameras": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://cnbc.com/2026/12/15/nvidia-stock-jensen-huang-return.html": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bloomberg.com/news/articles/2026-12-15/meta-fined-275-million-by-french-watchdog-over-ad-verification": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://bloomberg.com/news/articles/2026-12-15/alibaba-executive-firm-client-alleged-nvidia-smuggler-megaspeed-alice-huang-shuwei-sam-shao": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://bloomberg.com/news/videos/2026-12-15/alibaba-exec-s-firm-was-alleged-nvidia-smuggler-s-client-video": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://ft.com/content/238c82c1-9208-474f-af95-f498b064698d": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://the-decoder.com/claudes-new-widgets-hint-at-a-future-where-you-prompt-your-own-phone-os": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bloomberg.com/news/articles/2026-12-15/chinese-executive-resigns-after-us-accusations-of-chip-smuggling": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://siliconangle.com/2026/12/15/exclusive-creatio-enlists-ai-agents-to-accelerate-enterprise-software-implementations": {
+   "link": "ok",
+   "note": ""
+  }
+ }
+}
