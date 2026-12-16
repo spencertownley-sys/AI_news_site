@@ -1,0 +1,163 @@
+{
+ "edition": "2026-12-16-am",
+ "severity": "nit",
+ "checked_at": "2026-12-16T13:35:43Z",
+ "model": "",
+ "mode": "digest",
+ "rounds": 0,
+ "counts": {
+  "ok": 20,
+  "nit": 3,
+  "hold": 0
+ },
+ "summary": "Headline digest: nothing was written by a model, so there was no AI verification. Links were checked (21 resolved, 0 dead and removed).",
+ "findings": [
+  {
+   "item_id": "2026-12-16-am-001",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-16-am-001",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/briefings/report-jensen-huang-testified-sex-foreign-women",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-16-am-002",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-16-am-018",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://nytimes.com/2026/12/16/us/california-nvidia-stolen-chips.html",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  }
+ ],
+ "repairs": [],
+ "links": {
+  "https://nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://theinformation.com/briefings/report-jensen-huang-testified-sex-foreign-women": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://nytimes.com/2026/12/16/technology/ai-lawsuit-states-new-mexico.html": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://theguardian.com/society/2026/dec/16/deepfake-ai-slop-new-terms-british-sign-language": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://openintelligence.foundation/": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://elevenlabs.io/blog/voice-design-v4": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.22396": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.18501": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/stablyai/orca": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/ccch1mneyyy/dsh-go": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://wsj.com/cio-journal/databricks-hits-236-billion-valuation-with-new-investment-9e4978c1?st=kR2HXs&reflink=desktopwebshare_permalink": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://siliconangle.com/2026/12/16/superdial-bags-38-5m-in-funding-to-automate-communications-between-healthcare-providers-and-insurers": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://wsj.com/cio-journal/databricks-hits-236-billion-valuation-with-new-investment-9e4978c1?mod=rss_Technology": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://platformer.news/openais-skydive-feels-like-the-future": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bsky.app/profile/caseynewton.bsky.social/post/3n4qtxyzck223": {
+   "link": "not_fetched",
+   "note": "social post; text comes from the platform API"
+  },
+  "https://wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://nature.com/articles/s42256-026-01350-5": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theguardian.com/music/2026/dec/16/url-temper-trap-albanese-sweet-dispositon-song-ai-video-sam-altman": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://nytimes.com/2026/12/16/us/california-nvidia-stolen-chips.html": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://the-decoder.com/chatgpt-and-claude-often-keep-using-personal-details-after-agreeing-to-forget-them": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://marktechpost.com/2026/12/15/alibaba-openguardrail-ai-agent-guardrails": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theguardian.com/science/video/2026/dec/16/what-can-slime-mould-teach-us-about-intelligence-video": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany": {
+   "link": "ok",
+   "note": ""
+  }
+ }
+}
