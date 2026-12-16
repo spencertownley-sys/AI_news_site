@@ -1,0 +1,179 @@
+{
+ "edition": "2026-12-15-pm",
+ "severity": "nit",
+ "checked_at": "2026-12-16T00:35:40Z",
+ "model": "",
+ "mode": "digest",
+ "rounds": 0,
+ "counts": {
+  "ok": 25,
+  "nit": 2,
+  "hold": 0
+ },
+ "summary": "Headline digest: nothing was written by a model, so there was no AI verification. Links were checked (30 resolved, 0 dead and removed).",
+ "findings": [
+  {
+   "item_id": "2026-12-15-pm-001",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-15-pm-020",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/articles/2026-12-15/microsoft-s-ai-copilot-passes-80-million-active-weekly-users",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  }
+ ],
+ "repairs": [],
+ "links": {
+  "https://semafor.com/article/12/15/2026/anthropic-openai-and-meta-reveal-russian-recruiting-operation": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://nytimes.com/2026/12/15/us/politics/russia-ukraine-war-ai-recruitment-foreign-soldiers.html": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://bsky.app/profile/sheeraf.bsky.social/post/3n4pwocfo3c2h": {
+   "link": "not_fetched",
+   "note": "social post; text comes from the platform API"
+  },
+  "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://thenewstack.io/nvidia-nemotron-decision-model": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/google-opens-background-computer-use-to-free-gemini-mac-users": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://9to5google.com/2026/12/15/gemini-mac-messages-mail": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theverge.com/tech/1056950/nyt-google-ai-licensing-deal": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://engadget.com/2347115/new-york-times-enters-ai-content-partnership-with-google": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://anthropic.com/news/disrupting-deceptive-recruitment-russia": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bsky.app/profile/shipwreck75.bsky.social/post/3n4qjm3u2bk2z": {
+   "link": "not_fetched",
+   "note": "social post; text comes from the platform API"
+  },
+  "https://anthropic.com/news/policy-principles-embedded-evaluators": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.21487": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.21970": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/shanraisshan/claude-code-best-practice": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/rasbt/llms-from-scratch": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/anthropic-rejects-uk-parliaments-second-request-for-unredacted-ai-safety-report": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://tomshardware.com/tech-industry/artificial-intelligence/bipartisan-safe-and-trace-bills-target-ai-with-strict-developer-liability-proposals-would-let-the-us-block-open-weight-downloads-and-force-bank-style-id-checks-on-huggingface": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://semafor.com/article/12/15/2026/openai-makes-year-end-dc-sweep": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://siliconangle.com/2026/12/15/ai-agent-swarm-startup-all-purpose-raises-180m-from-prominent-investors": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://fortune.com/2026/12/15/exclusive-aurascape-raises-55-million-series-b-to-do-what-cybersecurity-giants-cant": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://semafor.com/article/12/15/2026/nvidia-sweetens-terms-for-us-buyers-to-cushion-export-control-blow": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bsky.app/profile/edzitron.com/post/3n4pqxnbkx22e": {
+   "link": "not_fetched",
+   "note": "social post; text comes from the platform API"
+  },
+  "https://bsky.app/profile/edzitron.com/post/3n4qiik225s2i": {
+   "link": "not_fetched",
+   "note": "social post; text comes from the platform API"
+  },
+  "https://theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bloomberg.com/news/articles/2026-12-15/microsoft-s-ai-copilot-passes-80-million-active-weekly-users": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://siliconangle.com/2026/12/15/after-almost-folding-freebuff-gets-a-second-lease-on-life-with-13-3m-in-funding": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/deepseeks-newest-model-beat-rivals-on-hacking-performance-and-price": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://latent.space/p/harbor": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/companies-are-using-more-ai-but-the-leaders-are-pulling-further-ahead-openai-says": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control": {
+   "link": "ok",
+   "note": ""
+  }
+ }
+}
