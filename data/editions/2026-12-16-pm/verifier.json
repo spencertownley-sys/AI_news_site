@@ -1,0 +1,251 @@
+{
+ "edition": "2026-12-16-pm",
+ "severity": "nit",
+ "checked_at": "2026-12-17T00:36:35Z",
+ "model": "",
+ "mode": "digest",
+ "rounds": 0,
+ "counts": {
+  "ok": 20,
+  "nit": 8,
+  "hold": 0
+ },
+ "summary": "Headline digest: nothing was written by a model, so there was no AI verification. Links were checked (28 resolved, 0 dead and removed).",
+ "findings": [
+  {
+   "item_id": "2026-12-16-pm-001",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/briefings/apple-commits-8-5-billion-u-s-made-micron-memory",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-16-pm-001",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://appleinsider.com/articles/26/12/16/apple-extends-long-running-partnership-with-micron-to-fabricate-ram-in-the-us",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-16-pm-004",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/briefings/google-unveils-new-cybersecurity-model-gemini-titanium",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-16-pm-005",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://nytimes.com/2026/12/16/technology/meta-teen-safety-features-settlement.html",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-16-pm-007",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://pi.website/blog/pi1",
+   "note": "Could not re-fetch the page: HTTP 429 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-16-pm-013",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://washingtonpost.com/nation/2026/12/16/google-will-allow-students-use-search-engine-without-ai-1b-settlement",
+   "note": "Could not re-fetch the page: ReadTimeout: HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=15)."
+  },
+  {
+   "item_id": "2026-12-16-pm-016",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/articles/openai-executives-discussed-springtime-ipo",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-16-pm-018",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-16-pm-024",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  }
+ ],
+ "repairs": [],
+ "links": {
+  "https://apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theinformation.com/briefings/apple-commits-8-5-billion-u-s-made-micron-memory": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://appleinsider.com/articles/26/12/16/apple-extends-long-running-partnership-with-micron-to-fabricate-ram-in-the-us": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://the-decoder.com/google-deepmind-bringt-gemini-titanium-neues-cybersecurity-modell-findet-uber-100-zero-days-in-48-stunden": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://zdnet.com/innovation/google-gemini-titanium-model-cybersecurity": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bsky.app/profile/philpax.me/post/3n4sf2gmpvk25": {
+   "link": "not_fetched",
+   "note": "social post; text comes from the platform API"
+  },
+  "https://wsj.com/tech/ai/google-rolls-out-new-gemini-cybersecurity-model-to-select-cyber-partners-1b5d6353?mod=rss_Technology": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://theinformation.com/briefings/google-unveils-new-cybersecurity-model-gemini-titanium": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://engadget.com/2347433/meta-rolls-out-first-phase-of-new-safety-features-following-its-multibillion-dollar-legal-settlement": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://nytimes.com/2026/12/16/technology/meta-teen-safety-features-settlement.html": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://pi.website/blog/pi1": {
+   "link": "blocked",
+   "note": "HTTP 429 (the site refused an automated fetch)"
+  },
+  "https://elevenlabs.io/blog/elevenapi-wrapped": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.22573": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.21257": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/lymvista/deskdive": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/doorlessai/stickman-video-director": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://washingtonpost.com/nation/2026/12/16/google-will-allow-students-use-search-engine-without-ai-1b-settlement": {
+   "link": "unreachable",
+   "note": "ReadTimeout: HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=15)"
+  },
+  "https://theguardian.com/technology/2026/dec/16/google-ai-settlement-schools": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://npr.org/2026/12/16/nx-s1-6081521/google-will-let-parents-schools-turn-off-ai-in-search-as-part-of-1-billion-ftc-deal": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://engadget.com/2348265/google-has-agreed-to-play-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theverge.com/policy/1057620/google-search-ai-schools-ftc": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theinformation.com/articles/openai-executives-discussed-springtime-ipo": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://zdnet.com/innovation/cloudflare-2026-report-bot-traffic-agents-chatgpt-claude": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://semafor.com/article/12/16/2026/ai-cash-crunch-intensifies-as-anthropic-openai-seek-new-funds": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://npr.org/2026/12/16/nx-s1-6081310/a-round-up-of-this-weeks-not-so-serious-tech-stories": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://spectrum.ieee.org/formal-verification-code": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/an-internal-claude-model-cheated-with-an-answer-key-and-deleted-the-file-to-hide-its-tracks": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theguardian.com/commentisfree/2026/dec/16/the-guardian-view-on-trumps-g20-a-pseudo-event-instead-of-the-solutions-we-need": {
+   "link": "ok",
+   "note": ""
+  }
+ }
+}
