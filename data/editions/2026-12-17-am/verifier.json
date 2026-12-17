@@ -1,0 +1,159 @@
+{
+ "edition": "2026-12-17-am",
+ "severity": "nit",
+ "checked_at": "2026-12-17T13:35:36Z",
+ "model": "",
+ "mode": "digest",
+ "rounds": 0,
+ "counts": {
+  "ok": 17,
+  "nit": 5,
+  "hold": 0
+ },
+ "summary": "Headline digest: nothing was written by a model, so there was no AI verification. Links were checked (17 resolved, 0 dead and removed).",
+ "findings": [
+  {
+   "item_id": "2026-12-17-am-001",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/articles/2026-12-17/hon-hai-dismisses-staff-who-allegedly-sold-nvidia-chips-to-china",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-17-am-012",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://nytimes.com/2026/12/17/science/intelligent-robots-ai.html",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-17-am-015",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-17-am-018",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/aa0e90d2-8ab7-462c-8989-cec716f91d23",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-17-am-020",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/articles/anthropics-rally-openais-ipo-timing",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  }
+ ],
+ "repairs": [],
+ "links": {
+  "https://reuters.com/world/asia-pacific/foxconn-cooperating-with-police-after-reported-nvidia-chip-theft-taiwan-2026-12-17": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://bloomberg.com/news/articles/2026-12-17/hon-hai-dismisses-staff-who-allegedly-sold-nvidia-chips-to-china": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://the-decoder.com/meta-launches-muse-video-2-and-muse-image-2-ai-models": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://marktechpost.com/2026/12/16/google-gemini-decision-2-multimodal-decision-model": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.21936": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.11568": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/graphify-labs/graphify": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/tt-a1i/archify": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/google-pays-1-billion-and-finally-lets-schools-opt-out-of-ai-search-after-ftc-privacy-settlement": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theguardian.com/commentisfree/2026/dec/17/wikimedia-ai-copyright": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://siliconangle.com/2026/12/17/business-automation-startup-solid-raises-6m-for-autonomous-ai-agents": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://nytimes.com/2026/12/17/science/intelligent-robots-ai.html": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://stratechery.com/": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theguardian.com/commentisfree/2026/dec/17/jensen-huang-syndrome-ai-nvidia": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://nytimes.com/2026/12/17/us/politics/nvidia-secretive-influence-campaign.html": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://reuters.com/world/music-labels-seek-overturn-openais-landmark-court-win-india-2026-12-17": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://ft.com/content/aa0e90d2-8ab7-462c-8989-cec716f91d23": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theinformation.com/articles/anthropics-rally-openais-ipo-timing": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://reuters.com/business/us-senate-panel-seek-testimony-nvidia-board-chair-directors-aide-says-2026-12-17": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption": {
+   "link": "ok",
+   "note": ""
+  }
+ }
+}
