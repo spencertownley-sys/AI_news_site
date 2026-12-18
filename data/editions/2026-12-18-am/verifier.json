@@ -1,0 +1,115 @@
+{
+ "edition": "2026-12-18-am",
+ "severity": "nit",
+ "checked_at": "2026-12-18T13:35:39Z",
+ "model": "",
+ "mode": "digest",
+ "rounds": 0,
+ "counts": {
+  "ok": 16,
+  "nit": 2,
+  "hold": 0
+ },
+ "summary": "Headline digest: nothing was written by a model, so there was no AI verification. Links were checked (17 resolved, 0 dead and removed).",
+ "findings": [
+  {
+   "item_id": "2026-12-18-am-013",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/162b3a6b-db18-4194-8e7f-29e41be50ebd?syn-25a6b1a6=1",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-18-am-016",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/articles/amazon-ponders-escape-new-york-senates-nvidia-board-gambit",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  }
+ ],
+ "repairs": [],
+ "links": {
+  "https://siliconangle.com/2026/12/17/perplexity-moves-into-vibe-coding-with-its-rival-to-claude-code-and-cursor": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://engadget.com/2350237/anthropic-puts-up-100-million-for-scientists-to-test-possible-ai-biology-discoveries": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.27404": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.23279": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/web-casa/divemakeup": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/a7s-ai/a7s-builder": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://federalregister.gov/documents/2026/12/17/2026-25733/forensic-practices-in-deepfake-detection": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://engadget.com/2350205/chatgpt-apple-watch-openai-dots-personal-agents": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://simonwillison.net/2026/Dec/18/gilad-edelman": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://reuters.com/world/meta-legal-challenge-against-uk-media-regulator-fails-2026-12-18": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://ft.com/content/162b3a6b-db18-4194-8e7f-29e41be50ebd?syn-25a6b1a6=1": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://marktechpost.com/2026/12/17/copilotkit-openbot-open-source-grok-bot-alternative": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theinformation.com/articles/amazon-ponders-escape-new-york-senates-nvidia-board-gambit": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law": {
+   "link": "ok",
+   "note": ""
+  }
+ }
+}
