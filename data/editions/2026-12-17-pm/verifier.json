@@ -1,0 +1,243 @@
+{
+ "edition": "2026-12-17-pm",
+ "severity": "nit",
+ "checked_at": "2026-12-18T00:35:35Z",
+ "model": "",
+ "mode": "digest",
+ "rounds": 0,
+ "counts": {
+  "ok": 24,
+  "nit": 6,
+  "hold": 0
+ },
+ "summary": "Headline digest: nothing was written by a model, so there was no AI verification. Links were checked (33 resolved, 0 dead and removed).",
+ "findings": [
+  {
+   "item_id": "2026-12-17-pm-004",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/briefings/new-york-city-council-passes-law-regulating-amazon-deliveries",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-17-pm-006",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-17-pm-015",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://nytimes.com/2026/12/16/technology/google-search-ai-schools.html",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-17-pm-016",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-17-pm-016",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/briefings/senate-banking-committee-calls-nvidia-board-members-testify",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-17-pm-024",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/articles/microsoft-withheld-copilot-figure-seat-growth-slowed-sharply",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-17-pm-030",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/articles/meta-plans-enterprise-version-muse-assistant-first-half-2027",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  }
+ ],
+ "repairs": [],
+ "links": {
+  "https://claude.com/resources/articles/talk-instead-of-type": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/claudes-new-quick-write-feature-lets-you-dictate-into-almost-any-desktop-app": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://blog.google/products-and-platforms/products/search/google-finance-ios-app": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/google-finance-lands-on-iphone-with-ai-answers-about-your-portfolio": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://engadget.com/2348801/meta-quest-headsets-3d-movies-peacock": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://zdnet.com/tech/meta-quest-peacock-3d-movies-streaming-apps": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://wsj.com/business/retail/nyc-council-passes-law-that-changes-how-amazon-delivers-packages-6c7a2b80?mod=rss_Technology": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://theinformation.com/briefings/new-york-city-council-passes-law-regulating-amazon-deliveries": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://siliconangle.com/2026/12/17/release-of-openais-upcoming-ai-smart-speaker-reportedly-pushed-back": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://mistral.ai/news/mistral-5": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://siliconangle.com/2026/12/17/mistral-announces-nano-and-flash-the-first-two-mistral-5-ai-family-models": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://marktechpost.com/2026/12/17/perplexity-releases-hydra-1-flash-a-321b-open-weight-research-model": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://siliconangle.com/2026/12/17/meta-launches-muse-realtime-voice-speech-model": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://elevenlabs.io/blog/eleven-lipsync": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.25636": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.22951": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/langbot-app/langbot": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/career-ops-hq/career-ops": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://transparencycoalition.ai/news/google-agrees-to-shut-off-ai-for-schools-pay-1-billion-fine-for-targeting-kids-under-13": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://nytimes.com/2026/12/16/technology/google-search-ai-schools.html": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://nytimes.com/2026/12/17/technology/nvidia-board-testify-senate.html": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://theinformation.com/briefings/senate-banking-committee-calls-nvidia-board-members-testify": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://siliconangle.com/2026/12/17/healthcare-ai-startup-ellipsis-health-raises-70m-for-its-sage-care-manager": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://siliconangle.com/2026/12/17/minoic-intelligence-launches-with-5-9m-to-bring-autonomous-operations-to-industrial-plants": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bsky.app/profile/emilymullin.bsky.social/post/3n4uxvv3rzs2t": {
+   "link": "not_fetched",
+   "note": "social post; text comes from the platform API"
+  },
+  "https://siliconangle.com/2026/12/17/anthropic-launches-claude-conjectures-biology-catalog-with-up-to-100m-in-grants": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://siliconangle.com/2026/12/17/infinity-announces-ignition-a-universal-model-compiler-for-any-ai-chip": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theinformation.com/articles/microsoft-withheld-copilot-figure-seat-growth-slowed-sharply": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://wired.com/story/automated-auditing-research-ai-agents-hall-monitors": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://latent.space/p/langchain-agents": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theinformation.com/articles/meta-plans-enterprise-version-muse-assistant-first-half-2027": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  }
+ }
+}
