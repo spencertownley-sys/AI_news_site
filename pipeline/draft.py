@@ -75,7 +75,9 @@ are affected by AI; do not restate the summary. Titles are sentence case, 90 cha
 event rather than tease it. Use the reader's time well.
 
 # Output
-- headline: one plain sentence (90 characters or fewer) for the most important item in this edition.
+- headline: one plain sentence (90 characters or fewer) for the most important item in this edition. The first top \
+item is the lead and the headline describes it. When any top item has a press source, the lead must be one of those: \
+a company's own announcement alone does not lead while news reporting is available.
 - sixty_second_read: 4 to 6 single-sentence bullets covering the most important items, each fully supported by the \
 items you wrote.
 - items: in the order they should appear within each section.
@@ -200,7 +202,35 @@ def lead_ok(sources: list[dict]) -> bool:
     return len({s["publisher"].lower() for s in sources if s["tier"] != "social"}) >= 2
 
 
-def build_items(edition, drafted: list[dict], cands: list[dict], quotas: dict, allowed_topics: list[str]) -> tuple[list[dict], dict]:
+def has_news(sources: list[dict]) -> bool:
+    """True when a news organisation (press tier) reported the story, not only the company or social posts."""
+    return any(s.get("tier") == "press" for s in sources)
+
+
+def promote_news_lead(items: list[dict]) -> dict | None:
+    """Make the lead (the first top story) one that a news organisation reported, whenever the edition has one.
+
+    A company's own announcement alone should not lead while news reporting is available. The first news-reported
+    top story moves to the front; if no top story has news coverage, the highest-scoring news-reported story from
+    another section (quick items last, never projects or pulse) joins the top section as the lead.
+    Returns the item moved to the front, or None when nothing changed.
+    """
+    tops = sorted((it for it in items if it["section"] == "top"), key=lambda it: it["rank"])
+    if tops and has_news(tops[0]["sources"]):
+        return None
+    lead = next((it for it in tops if has_news(it["sources"])), None)
+    if lead is None:
+        others = [it for it in items if it["section"] not in ("top", "projects", "pulse") and has_news(it["sources"])]
+        if not others:
+            return None
+        lead = max(others, key=lambda it: (it["section"] != "quick", it.get("score", 0)))
+        lead["section"], lead["type"] = "top", core.SECTION_TYPE["top"]
+    lead["rank"] = min((it["rank"] for it in tops), default=0) - 1
+    return lead
+
+
+def build_items(edition, drafted: list[dict], cands: list[dict], quotas: dict, allowed_topics: list[str],
+                notes: dict | None = None) -> tuple[list[dict], dict]:
     by_id = {c["id"]: c for c in cands}
     src_index: dict[str, tuple[dict, dict]] = {}
     for c in cands:
@@ -266,6 +296,9 @@ def build_items(edition, drafted: list[dict], cands: list[dict], quotas: dict, a
             "_clusters": cids,
         }
         items.append(item)
+    promoted = promote_news_lead(items)
+    if notes is not None:
+        notes["lead_promoted"] = promoted
     items = assemble.renumber(edition, items)
     for it in items:
         mapping[it["id"]] = it.pop("_clusters")
@@ -382,8 +415,11 @@ def main(argv: list[str] | None = None) -> int:
     try:
         out = llm.call_json(edition_id=edition.id, stage="draft", system=SYSTEM + (WEEKLY_EXTRA if weekly else ""),
                             user=user, schema=SCHEMA, max_tokens=40000, expected_output_tokens=14000)
-        items, mapping = build_items(edition, out.get("items", []), cands, quotas, allowed_topics)
+        notes: dict = {}
+        items, mapping = build_items(edition, out.get("items", []), cands, quotas, allowed_topics, notes)
         meta["headline"] = clip((out.get("headline") or "").strip(), 160)
+        if notes.get("lead_promoted"):  # the model's headline was about a story that no longer leads
+            meta["headline"] = clip(notes["lead_promoted"]["title"], 110)
         meta["sixty_second_read"] = [b.strip() for b in out.get("sixty_second_read", []) if b and b.strip()][:6]
         if not items:
             raise llm.LLMUnavailable("the drafter returned no usable items")
@@ -402,7 +438,8 @@ def main(argv: list[str] | None = None) -> int:
         items, mapping, bullets = digest_items(edition, cands, dcfg.get("digest_quotas") or quotas)
         meta["sixty_second_read"] = bullets
         # Lead with a news item when there is one; a repository description makes a poor headline.
-        lead = next((it for it in items if it["section"] != "projects"), items[0] if items else None)
+        lead = next((it for it in items if it["section"] == "top"), None) or \
+            next((it for it in items if it["section"] != "projects"), items[0] if items else None)
         meta["headline"] = clip(lead["title"], 110) if lead else ""
 
     meta["mode"] = mode

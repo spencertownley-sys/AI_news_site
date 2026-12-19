@@ -96,3 +96,31 @@ def test_share_links_and_escaped_ampersands_match_the_plain_article_url():
     assert canonical_url(shared) == canonical_url(plain)
     assert canonical_url(plain + "?id=3&amp;page=2") == canonical_url(plain + "?id=3&page=2")
     assert canonical_url(plain + "?unlocked_article_code=x&amp%3Bsmid=url-share") == canonical_url(plain)
+
+
+def _item(title, section, rank, tiers, score=0.5):
+    return {"title": title, "section": section, "type": core.SECTION_TYPE[section], "rank": rank, "score": score,
+            "sources": [{"url": f"https://x/{title}/{i}", "publisher": f"P{i}", "tier": t} for i, t in enumerate(tiers)]}
+
+
+def test_lead_prefers_a_news_reported_top_story():
+    from pipeline.draft import promote_news_lead
+    items = [_item("company post", "top", 0, ["primary"]), _item("reported", "top", 1, ["press", "press"])]
+    lead = promote_news_lead(items)
+    assert lead["title"] == "reported"
+    assert min(items, key=lambda it: it["rank"])["title"] == "reported"
+
+
+def test_lead_pulls_in_news_from_another_section_when_top_has_none():
+    from pipeline.draft import promote_news_lead
+    items = [_item("company post", "top", 0, ["primary"]), _item("repo", "projects", 1, ["press"], 0.9),
+             _item("brief", "quick", 2, ["press"], 0.8), _item("deal", "money", 3, ["press"], 0.4)]
+    lead = promote_news_lead(items)
+    assert lead["title"] == "deal" and lead["section"] == "top" and lead["type"] == core.SECTION_TYPE["top"]
+    assert lead["rank"] < 0
+
+
+def test_lead_unchanged_when_already_reported_or_no_news_exists():
+    from pipeline.draft import promote_news_lead
+    assert promote_news_lead([_item("reported", "top", 0, ["press"]), _item("b", "top", 1, ["primary"])]) is None
+    assert promote_news_lead([_item("company post", "top", 0, ["primary"]), _item("chat", "pulse", 1, ["press"])]) is None
