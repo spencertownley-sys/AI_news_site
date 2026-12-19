@@ -1,0 +1,137 @@
+{
+ "edition": "2026-12-19-am",
+ "severity": "nit",
+ "checked_at": "2026-12-19T13:35:47Z",
+ "model": "",
+ "mode": "digest",
+ "rounds": 0,
+ "counts": {
+  "ok": 17,
+  "nit": 3,
+  "hold": 0
+ },
+ "summary": "Headline digest: nothing was written by a model, so there was no AI verification. Links were checked (17 resolved, 0 dead and removed).",
+ "findings": [
+  {
+   "item_id": "2026-12-19-am-014",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-19-am-018",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/articles/2026-12-19/tesla-falters-in-california-dmv-fight-over-autopilot-marketing",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-19-am-019",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/d7491da8-a436-4b0d-908e-59c7ea689690",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  }
+ ],
+ "repairs": [
+  {
+   "item_id": "2026-12-19-am-001",
+   "action": "moved out of Top Stories",
+   "reason": "A lead story needs a primary source or two independent publishers."
+  }
+ ],
+ "links": {
+  "https://npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bsky.app/profile/kenbazinet.bsky.social/post/3n4zbqojb622p": {
+   "link": "not_fetched",
+   "note": "social post; text comes from the platform API"
+  },
+  "https://anthropic.com/news/expanding-safeguards-ai-research": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bsky.app/profile/rey-notnecessarily.bsky.social/post/3n4yipp7aex2k": {
+   "link": "not_fetched",
+   "note": "social post; text comes from the platform API"
+  },
+  "https://openai.com/index/faster-inference-with-etched": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://openai.com/index/human-oversight-of-ai-research": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.25628": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.21677": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/mksglu/context-mode": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/ebony-vinyl/dsh-our-free-model": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://scmp.com/tech/big-tech/article/3378573/alibabas-happywan-model-powers-ai-revenue-chinese-tech-giant-surpasses-growth-target": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theguardian.com/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://nytimes.com/2026/12/18/business/coreweave-ai-debt.html": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theverge.com/tech/1059462/best-things-installer-2026": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bloomberg.com/news/articles/2026-12-19/tesla-falters-in-california-dmv-fight-over-autopilot-marketing": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://ft.com/content/d7491da8-a436-4b0d-908e-59c7ea689690": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://latent.space/p/ainews-gpt-live-1-2": {
+   "link": "ok",
+   "note": ""
+  }
+ }
+}
