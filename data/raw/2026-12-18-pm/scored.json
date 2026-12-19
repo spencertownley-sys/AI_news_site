@@ -1,0 +1,4901 @@
+{
+ "edition": "2026-12-18-pm",
+ "scored_at": "2026-12-19T00:35:35Z",
+ "stats": {
+  "collected": 204,
+  "clusters": 191,
+  "sources": {
+   "lab_blogs": 16,
+   "press_rss": 63,
+   "arxiv": 0,
+   "hf_papers": 25,
+   "github_trending": 30,
+   "hf_spaces": 15,
+   "hn": 14,
+   "reddit": 0,
+   "bluesky": 36,
+   "threads": 0,
+   "youtube": 0,
+   "sec_filings": 0,
+   "policy": 5
+  },
+  "gaps": [
+   "arxiv",
+   "reddit",
+   "threads",
+   "youtube",
+   "sec_filings"
+  ],
+  "errors": {}
+ },
+ "candidates": [
+  {
+   "id": "c090",
+   "score": 0.8504,
+   "pillar": "top",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.602,
+    "breadth": 0.75,
+    "novelty": 0.906,
+    "velocity": 0.491,
+    "watchlist": 1.0
+   },
+   "independent_sources": 2,
+   "social_posts": 2,
+   "best_tier": "press",
+   "title": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda",
+   "entities": [
+    "Google",
+    "Google DeepMind",
+    "METR",
+    "Neel Nanda"
+   ],
+   "topics": [
+    "research"
+   ],
+   "members": [
+    {
+     "source": "hn",
+     "publisher": "theguardian.com",
+     "tier": "press",
+     "url": "https://theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+     "title": "Leading Google AI researcher resigns, warning of 'AI Chernobyl'",
+     "summary": "Hacker News discussion: 16 points, 1 comments.",
+     "author": "helsinkiandrew",
+     "published_at": "2026-12-18T19:51:41Z",
+     "metrics": {
+      "points": 16,
+      "comments": 1
+     },
+     "discussion_url": "https://news.ycombinator.com/item?id=50956464",
+     "paywalled": false,
+     "extra": ""
+    },
+    {
+     "source": "hn",
+     "publisher": "theguardian.com",
+     "tier": "press",
+     "url": "https://theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+     "title": "Neel Nanda: I'm resigning from Google DeepMind",
+     "summary": "Hacker News discussion: 15 points, 0 comments.",
+     "author": "Philpax",
+     "published_at": "2026-12-18T20:03:48Z",
+     "metrics": {
+      "points": 15
+     },
+     "discussion_url": "https://news.ycombinator.com/item?id=50956607",
+     "paywalled": false,
+     "extra": ""
+    },
+    {
+     "source": "press_rss",
+     "publisher": "The Guardian",
+     "tier": "press",
+     "url": "https://theguardian.com/commentisfree/2026/dec/18/google-deepmind-ai-development",
+     "title": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda",
+     "summary": "I spent years trying to ensure we would notice before AIs go rogue. I’m quitting to focus on buying the world time Lead Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown I just resigned from Google, where I led the interpretability team. AI interpretability, a field I helped build, is the study of how to read the “minds” – understand the reasoning – of AIs. A central hope of plans to make AI safe is that we could use interpretability to notice before AIs go rogue.…",
+     "author": "Neel Nanda",
+     "published_at": "2026-12-18T19:38:03Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    },
+    {
+     "source": "press_rss",
+     "publisher": "The Guardian",
+     "tier": "press",
+     "url": "https://theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+     "title": "Neel Nanda, a lead on Google DeepMind's interpretability team, resigns to join METR, calls for pacing AI development and warns of an \"AI Chernobyl\" (Nick Robins-Early/The Guardian)",
+     "summary": "",
+     "author": "The Guardian",
+     "published_at": "2026-12-18T22:51:21Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": true,
+     "extra": ""
+    },
+    {
+     "source": "bluesky",
+     "publisher": "Bluesky @philpax.me",
+     "tier": "social",
+     "url": "https://bsky.app/profile/philpax.me/post/3n4xsqeyuo22p",
+     "title": "holy shit, Neel Nanda just resigned www.theguardian.com/commentisfre...",
+     "summary": "holy shit, Neel Nanda just resigned www.theguardian.com/commentisfre...",
+     "author": "philpax (@philpax.me)",
+     "published_at": "2026-12-18T20:15:51Z",
+     "metrics": {
+      "likes": 55,
+      "reposts": 4
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    },
+    {
+     "source": "bluesky",
+     "publisher": "Bluesky @iamjenmcg.bsky.social",
+     "tier": "social",
+     "url": "https://bsky.app/profile/iamjenmcg.bsky.social/post/3n4xzurckss2c",
+     "title": "Nobody asked for this No one wants this These problem are entirely self created when these people’s minds could have been solving climate",
+     "summary": "Nobody asked for this No one wants this These problem are entirely self created when these people’s minds could have been solving climate change, poverty or other real challenges It’s all so dumb www.theguardian.com/commentisfre...",
+     "author": "Jen McGowan (@iamjenmcg.bsky.social)",
+     "published_at": "2026-12-18T22:23:35Z",
+     "metrics": {
+      "likes": 9,
+      "reposts": 7
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 6
+  },
+  {
+   "id": "c123",
+   "score": 0.7706,
+   "pillar": "policy",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.39,
+    "breadth": 0.5,
+    "novelty": 0.863,
+    "velocity": 0.665,
+    "watchlist": 0.875
+   },
+   "independent_sources": 1,
+   "social_posts": 1,
+   "best_tier": "press",
+   "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+   "entities": [
+    "Google",
+    "Google DeepMind"
+   ],
+   "topics": [
+    "applications"
+   ],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "Ars Technica",
+     "tier": "press",
+     "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away",
+     "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+     "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+     "author": "Cyrus Farivar",
+     "published_at": "2026-12-18T21:59:31Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    },
+    {
+     "source": "bluesky",
+     "publisher": "Bluesky @hypervisible.blacksky.app",
+     "tier": "social",
+     "url": "https://bsky.app/profile/hypervisible.blacksky.app/post/3n4y2r4wi3k2m",
+     "title": "The lawsuit “argues that over time, Gemini made the student, Kimora Dean, ‘feel as if there was no one she could trust besides Gemini.’”",
+     "summary": "The lawsuit “argues that over time, Gemini made the student, Kimora Dean, ‘feel as if there was no one she could trust besides Gemini.’”",
+     "author": "Elf on the Shelf is surveillance propaganda (@hypervisible.blacksky.app)",
+     "published_at": "2026-12-18T22:39:26Z",
+     "metrics": {
+      "likes": 63,
+      "reposts": 24
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 2
+  },
+  {
+   "id": "c130",
+   "score": 0.7167,
+   "pillar": "top",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.39,
+    "breadth": 0.5,
+    "novelty": 1.0,
+    "velocity": 0.409,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 1,
+   "best_tier": "press",
+   "title": "A US judge cuts a $110.7M verdict against Apple for infringing a 3G patent to $2, ruling the award for Spain's TOT Power Control was based on \"speculation\" (Blake Brittain/Reuters)",
+   "entities": [
+    "Apple"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "Reuters",
+     "tier": "press",
+     "url": "https://reuters.com/legal/legalindustry/apple-convinces-us-judge-cut-1107-million-patent-verdict-2-2026-12-18",
+     "title": "A US judge cuts a $110.7M verdict against Apple for infringing a 3G patent to $2, ruling the award for Spain's TOT Power Control was based on \"speculation\" (Blake Brittain/Reuters)",
+     "summary": "",
+     "author": "Reuters",
+     "published_at": "2026-12-18T19:51:03Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": true,
+     "extra": ""
+    },
+    {
+     "source": "hn",
+     "publisher": "reuters.com (via Hacker News)",
+     "tier": "social",
+     "url": "https://reuters.com/legal/legalindustry/apple-convinces-us-judge-cut-1107-million-patent-verdict-2-2026-12-18",
+     "title": "Apple convinces US judge to cut $110.7M patent verdict to $2",
+     "summary": "Hacker News discussion: 35 points, 4 comments.",
+     "author": "minimaxir",
+     "published_at": "2026-12-18T20:54:51Z",
+     "metrics": {
+      "points": 35,
+      "comments": 4
+     },
+     "discussion_url": "https://news.ycombinator.com/item?id=50957183",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 2
+  },
+  {
+   "id": "c099",
+   "score": 0.6162,
+   "pillar": "top",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.528,
+    "breadth": 0.25,
+    "novelty": 0.849,
+    "velocity": 0.0,
+    "watchlist": 0.375
+   },
+   "independent_sources": 2,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
+   "entities": [
+    "Microsoft"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "The Decoder",
+     "tier": "press",
+     "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks",
+     "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
+     "summary": "Microsoft has moved up its deadline for switching critical products and services to quantum-safe encryption from 2029 to the end of 2027, citing recent findings that AI can find new ways to attack today's encryption. The company is also joining the Post-Quantum Cryptography Alliance. The article Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks appeared first on The Decoder.",
+     "author": "Matthias Bastian",
+     "published_at": "2026-12-18T19:14:55Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    },
+    {
+     "source": "press_rss",
+     "publisher": "cyberscoop.com",
+     "tier": "press",
+     "url": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation",
+     "title": "Microsoft moves up its timeline to transition critical products and services to post-quantum cryptography and hybrid cryptography from 2029 to the end of 2027 (Greg Otto/CyberScoop)",
+     "summary": "",
+     "author": "cyberscoop.com",
+     "published_at": "2026-12-18T20:40:03Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": true,
+     "extra": ""
+    }
+   ],
+   "member_count": 2
+  },
+  {
+   "id": "c094",
+   "score": 0.6032,
+   "pillar": "top",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.834,
+    "velocity": 0.0,
+    "watchlist": 1.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "Foundation Friday: Google, OpenAI and Meta release new AI models",
+   "entities": [
+    "Google",
+    "Google DeepMind",
+    "Meta",
+    "OpenAI"
+   ],
+   "topics": [
+    "applications"
+   ],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "SiliconANGLE",
+     "tier": "press",
+     "url": "https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models",
+     "title": "Foundation Friday: Google, OpenAI and Meta release new AI models",
+     "summary": "Three of the artificial intelligence market’s leading players today released new models that set performance records in their respective categories. Gemini Helium is a midrange, general-purpose AI from Google LLC. OpenAI Group PBC, in turn, introduced a model called GPT‑Live‑1.2 that can ingest video footage and generate prompt responses at the same time. The new […] The post Foundation Friday: Google, OpenAI and Meta release new AI models appeared first on SiliconANGLE.",
+     "author": "Maria Deutscher",
+     "published_at": "2026-12-19T00:17:40Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c138",
+   "score": 0.6013,
+   "pillar": "releases",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.916,
+    "velocity": 0.0,
+    "watchlist": 0.75
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "Meta unveils Muse Glimmer 1.5, a dense 30B open-weight model that it says is competitive with Haiku 5.5, and releases muse-inference, a local inference engine (Frederic Lardinois/The New Stack)",
+   "entities": [
+    "Meta"
+   ],
+   "topics": [
+    "models",
+    "training and inference"
+   ],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "thenewstack.io",
+     "tier": "press",
+     "url": "https://thenewstack.io/meta-muse-glimmer-1-5-local",
+     "title": "Meta unveils Muse Glimmer 1.5, a dense 30B open-weight model that it says is competitive with Haiku 5.5, and releases muse-inference, a local inference engine (Frederic Lardinois/The New Stack)",
+     "summary": "",
+     "author": "thenewstack.io",
+     "published_at": "2026-12-18T21:36:07Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": true,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c095",
+   "score": 0.5997,
+   "pillar": "policy",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.814,
+    "velocity": 0.0,
+    "watchlist": 1.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "AI hits the government buzzsaw, encryption hits its Y2K moment and AI gets physical",
+   "entities": [
+    "Anthropic",
+    "Google",
+    "OpenAI"
+   ],
+   "topics": [
+    "applications"
+   ],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "SiliconANGLE",
+     "tier": "press",
+     "url": "https://siliconangle.com/2026/12/18/ai-hits-the-government-buzzsaw-encryption-hits-its-y2k-moment-and-ai-gets-physical",
+     "title": "AI hits the government buzzsaw, encryption hits its Y2K moment and AI gets physical",
+     "summary": "Congress and state legislators are finally catching up to the concerns of their constituents about artificial intelligence’s actual and potential harms. This week, four states sued AI labs such as OpenAI, Anthropic and Google on what they view as their lax model safety practices. Also, Google felt forced into a $1 billion settlement with the […] The post AI hits the government buzzsaw, encryption hits its Y2K moment and AI gets physical appeared first on SiliconANGLE.",
+     "author": "Robert Hof",
+     "published_at": "2026-12-18T15:00:03Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c101",
+   "score": 0.5996,
+   "pillar": "top",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.813,
+    "velocity": 0.0,
+    "watchlist": 1.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+   "entities": [
+    "Anthropic",
+    "Google",
+    "Google DeepMind"
+   ],
+   "topics": [
+    "agents"
+   ],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "The Decoder",
+     "tier": "press",
+     "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents",
+     "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+     "summary": "Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel. At its highest reasoning setting, Helium matches Claude Opus 5.5 on the Artificial Analysis Intelligence Index at about a third of the cost. The article Google launches Gemini Helium, a fast new AI model for everyday work and AI agents appeared first on The Decoder.",
+     "author": "Matthias Bastian",
+     "published_at": "2026-12-18T18:34:29Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c139",
+   "score": 0.5913,
+   "pillar": "top",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 1.0,
+    "velocity": 0.0,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "Amazon signs a deal with Zipline for some drone deliveries beginning next year, after previously relying solely on its own Prime Air program (Annie Palmer/CNBC)",
+   "entities": [
+    "Amazon"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "CNBC",
+     "tier": "press",
+     "url": "https://cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+     "title": "Amazon signs a deal with Zipline for some drone deliveries beginning next year, after previously relying solely on its own Prime Air program (Annie Palmer/CNBC)",
+     "summary": "",
+     "author": "CNBC",
+     "published_at": "2026-12-18T20:15:02Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": true,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c096",
+   "score": 0.5877,
+   "pillar": "policy",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.839,
+    "velocity": 0.0,
+    "watchlist": 0.75
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report",
+   "entities": [
+    "Anthropic",
+    "METR"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "The Decoder",
+     "tier": "press",
+     "url": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report",
+     "title": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report",
+     "summary": "The UK Parliament is stepping up pressure on Anthropic over METR's redacted safety report. Committee chair Liam Byrne wants access to the report in a secure reading room and has called Anthropic's UK chief Pip White back to testify. Anthropic previously refused to hand over the report or let lawmakers review it in confidence. The article UK Parliament isn't letting Anthropic off the hook over that redacted METR report appeared first on The Decoder.",
+     "author": "Matthias Bastian",
+     "published_at": "2026-12-18T15:10:36Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c145",
+   "score": 0.5874,
+   "pillar": "top",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.838,
+    "velocity": 0.0,
+    "watchlist": 0.75
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "OpenAI, Anthropic Aim to Set Limits on Self-Improving AI",
+   "entities": [
+    "Anthropic",
+    "OpenAI"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "Bloomberg",
+     "tier": "press",
+     "url": "https://bloomberg.com/news/newsletters/2026-12-18/openai-anthropic-aim-to-set-limits-on-self-improving-ai",
+     "title": "OpenAI, Anthropic Aim to Set Limits on Self-Improving AI",
+     "summary": "",
+     "author": "Shirin Ghaffary",
+     "published_at": "2026-12-18T20:00:01Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": true,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c113",
+   "score": 0.5827,
+   "pillar": "top",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.904,
+    "velocity": 0.0,
+    "watchlist": 0.5
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "Fender changes its online store's instructions for AI agents after accusations of prompt injection",
+   "entities": [],
+   "topics": [
+    "agents",
+    "safety and alignment"
+   ],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "Engadget",
+     "tier": "press",
+     "url": "https://engadget.com/2351172/fender-changes-its-online-stores-instructions-for-ai-shopping-assistants-after-accusations-of-prompt-injection",
+     "title": "Fender changes its online store's instructions for AI agents after accusations of prompt injection",
+     "summary": "There's no evidence any shopping assistant was fooled by the instructions, which told agents to avoid buying from dealer or marketplace listings.",
+     "author": "staff@engadget.com (Igor Bonifacic)",
+     "published_at": "2026-12-18T22:49:55Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c135",
+   "score": 0.582,
+   "pillar": "top",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.807,
+    "velocity": 0.0,
+    "watchlist": 0.75
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "Letter: Nvidia's board told Sen. Booker that Scott Bessent and DNI Jay Clayton spoke to it about national security while Nvidia weighed Jensen Huang's return (Emily Birnbaum/Bloomberg)",
+   "entities": [
+    "Jensen Huang",
+    "NVIDIA"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "Bloomberg",
+     "tier": "press",
+     "url": "https://bloomberg.com/news/articles/2026-12-18/bessent-spoke-to-nvidia-board-on-security-company-tells-senator",
+     "title": "Letter: Nvidia's board told Sen. Booker that Scott Bessent and DNI Jay Clayton spoke to it about national security while Nvidia weighed Jensen Huang's return (Emily Birnbaum/Bloomberg)",
+     "summary": "",
+     "author": "Bloomberg",
+     "published_at": "2026-12-18T23:10:00Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": true,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c100",
+   "score": 0.58,
+   "pillar": "top",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.843,
+    "velocity": 0.0,
+    "watchlist": 0.625
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
+   "entities": [
+    "OpenAI"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "The Decoder",
+     "tier": "press",
+     "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time",
+     "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
+     "summary": "OpenAI has replaced its Advanced Voice Mode with GPT-Live-1.2, a voice model that natively processes live video. ChatGPT can now respond to what it sees on camera or on a shared screen in real time, and it's getting 15 new voices. Developers can now access full-duplex video through the API, too. The article GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time appeared first on The Decoder.",
+     "author": "Matthias Bastian",
+     "published_at": "2026-12-18T17:43:37Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c111",
+   "score": 0.578,
+   "pillar": "top",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.925,
+    "velocity": 0.0,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "How to adjust the onscreen keyboard on your iPad",
+   "entities": [
+    "Apple"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "Engadget",
+     "tier": "press",
+     "url": "https://engadget.com/2344628/how-to-adjust-onscreen-keyboard-ipad",
+     "title": "How to adjust the onscreen keyboard on your iPad",
+     "summary": "The iPad's on-screen keyboard should work fine out of the box for most users, but Apple offers a few ways to tweak it to suit different users' needs.",
+     "author": "staff@engadget.com (Filipe Espósito)",
+     "published_at": "2026-12-18T13:15:00Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c097",
+   "score": 0.5764,
+   "pillar": "releases",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.822,
+    "velocity": 0.0,
+    "watchlist": 0.625
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "Thinking Machines debuts multimodal Inkling Interaction model",
+   "entities": [],
+   "topics": [
+    "models"
+   ],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "SiliconANGLE",
+     "tier": "press",
+     "url": "https://siliconangle.com/2026/12/18/thinking-machines-debuts-multimodal-inkling-interaction-model",
+     "title": "Thinking Machines debuts multimodal Inkling Interaction model",
+     "summary": "Thinking Machines Labs Inc. has opened access to Inkling Interaction, a large language model that uses so-called branched forks to process prompts. The company stated on Thursday that the LLM is designed for lengthy user sessions. A business analyst, for example, could have the model generate a graph and incrementally refine it with a set […] The post Thinking Machines debuts multimodal Inkling Interaction model appeared first on SiliconANGLE.",
+     "author": "Maria Deutscher",
+     "published_at": "2026-12-18T21:07:35Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c105",
+   "score": 0.5762,
+   "pillar": "releases",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.82,
+    "velocity": 0.0,
+    "watchlist": 0.625
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
+   "entities": [
+    "Google DeepMind"
+   ],
+   "topics": [
+    "models"
+   ],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "MarkTechPost",
+     "tier": "press",
+     "url": "https://marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model",
+     "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
+     "summary": "Google DeepMind released EmbeddingGemma for Biomedicine, an open 740M-parameter embedding model (440M active) that maps medical images, clinical text and single-cell data into 1 space, beating MedSigLIP on 26 of 27 tasks. The post Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model appeared first on MarkTechPost.",
+     "author": "Asif Razzaq",
+     "published_at": "2026-12-18T14:43:28Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c112",
+   "score": 0.5756,
+   "pillar": "top",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.911,
+    "velocity": 0.0,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy",
+   "entities": [
+    "OpenAI"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "NPR",
+     "tier": "press",
+     "url": "https://npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt",
+     "title": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy",
+     "summary": "Luca Guadagnino's film shrewdly packages this AI tale as a tech-bro frat-house comedy — replete with coding, gaming, trash talk and testosterone.",
+     "author": "Justin Chang",
+     "published_at": "2026-12-18T14:01:47Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c136",
+   "score": 0.575,
+   "pillar": "money",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.907,
+    "velocity": 0.0,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "Anthropic stock closes up 12.78%, lifting the company's market cap above $2T for the first time, as investors' confidence in the AI trade appears to rebound (Ashley Capoot/CNBC)",
+   "entities": [
+    "Anthropic"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "CNBC",
+     "tier": "press",
+     "url": "https://cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+     "title": "Anthropic stock closes up 12.78%, lifting the company's market cap above $2T for the first time, as investors' confidence in the AI trade appears to rebound (Ashley Capoot/CNBC)",
+     "summary": "",
+     "author": "CNBC",
+     "published_at": "2026-12-18T21:51:08Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": true,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c116",
+   "score": 0.5746,
+   "pillar": "top",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.811,
+    "velocity": 0.0,
+    "watchlist": 0.625
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "OpenAI adds live video chat to ChatGPT",
+   "entities": [
+    "OpenAI"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "TechCrunch",
+     "tier": "press",
+     "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt",
+     "title": "OpenAI adds live video chat to ChatGPT",
+     "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+     "author": "Ivan Mehta",
+     "published_at": "2026-12-18T16:00:00Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c137",
+   "score": 0.5702,
+   "pillar": "top",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.88,
+    "velocity": 0.0,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "OpenAI says its chief research officer Mark Chen is reassuming direct oversight of the company's safety teams, reversing a decision made earlier in the summer (Wall Street Journal)",
+   "entities": [
+    "OpenAI"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "The Wall Street Journal",
+     "tier": "press",
+     "url": "https://wsj.com/tech/ai/openai-reverses-summer-safety-shake-up-after-researcher-clashes-0773f45a",
+     "title": "OpenAI says its chief research officer Mark Chen is reassuming direct oversight of the company's safety teams, reversing a decision made earlier in the summer (Wall Street Journal)",
+     "summary": "",
+     "author": "The Wall Street Journal",
+     "published_at": "2026-12-18T21:45:02Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": true,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c092",
+   "score": 0.5695,
+   "pillar": "top",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.923,
+    "velocity": 0.0,
+    "watchlist": 0.25
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "Doctors fear AI could hurt patients, but they’re still training it",
+   "entities": [],
+   "topics": [
+    "applications"
+   ],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "The Guardian",
+     "tier": "press",
+     "url": "https://theguardian.com/technology/2026/dec/18/doctors-training-ai",
+     "title": "Doctors fear AI could hurt patients, but they’re still training it",
+     "summary": "Through various new AI platforms, doctors are flocking to coach chatbots to give expert-approved responses, read scans and help diagnose disease For roughly 20 hours a week, Jeffrey Huang steps away from caring for patients to train artificial intelligence models to interpret CT scans and MRIs like a radiologist. Shaping the technology from the inside has its draw. “I can at least try my best to ensure the safety of these models and ideally improve patient care,” he said. Continue reading...",
+     "author": "Varsha Bansal with photographs by Carolyn Fong",
+     "published_at": "2026-12-18T12:51:48Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c114",
+   "score": 0.5686,
+   "pillar": "top",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.871,
+    "velocity": 0.0,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+   "entities": [
+    "Databricks"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "Latent Space",
+     "tier": "press",
+     "url": "https://latent.space/p/databricks-unity-ontology",
+     "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+     "summary": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
+     "author": "Richard MacManus",
+     "published_at": "2026-12-18T17:59:00Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c140",
+   "score": 0.5683,
+   "pillar": "top",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.729,
+    "velocity": 0.0,
+    "watchlist": 0.75
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
+   "entities": [
+    "Jensen Huang",
+    "NVIDIA"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "The New York Times",
+     "tier": "press",
+     "url": "https://nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
+     "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back",
+     "summary": "",
+     "author": "Michael S. Schmidt and Tripp Mickle",
+     "published_at": "2026-12-18T20:11:03Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": true,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c144",
+   "score": 0.5682,
+   "pillar": "top",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.822,
+    "velocity": 0.0,
+    "watchlist": 0.5
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "Oracle-OpenAI Data Center Gas Pipeline Delayed for Three Months",
+   "entities": [
+    "OpenAI"
+   ],
+   "topics": [
+    "compute and chips"
+   ],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "Bloomberg",
+     "tier": "press",
+     "url": "https://bloomberg.com/news/articles/2026-12-18/oracle-openai-data-center-gas-pipeline-delayed-for-three-months",
+     "title": "Oracle-OpenAI Data Center Gas Pipeline Delayed for Three Months",
+     "summary": "",
+     "author": "Julian Hast",
+     "published_at": "2026-12-18T23:05:53Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": true,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c109",
+   "score": 0.5674,
+   "pillar": "top",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.865,
+    "velocity": 0.0,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+   "entities": [
+    "NVIDIA"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "WIRED",
+     "tier": "press",
+     "url": "https://wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare",
+     "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+     "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+     "author": "Lauren Goode",
+     "published_at": "2026-12-18T16:00:00Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c146",
+   "score": 0.5673,
+   "pillar": "top",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.864,
+    "velocity": 0.0,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "Amazon Taps Rival Zipline for Drone Deliveries in 2027",
+   "entities": [
+    "Amazon"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "Bloomberg",
+     "tier": "press",
+     "url": "https://bloomberg.com/news/articles/2026-12-18/amazon-taps-rival-zipline-for-drone-deliveries-starting-in-2027",
+     "title": "Amazon Taps Rival Zipline for Drone Deliveries in 2027",
+     "summary": "",
+     "author": "Matt Day",
+     "published_at": "2026-12-18T18:59:01Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": true,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c102",
+   "score": 0.5657,
+   "pillar": "top",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.808,
+    "velocity": 0.0,
+    "watchlist": 0.5
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "Anthropic paid UK staff £1.2m on average last year",
+   "entities": [
+    "Anthropic"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "The Guardian",
+     "tier": "press",
+     "url": "https://theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
+     "title": "Anthropic paid UK staff £1.2m on average last year",
+     "summary": "AI developer known for Claude assistant spent £120.8m on its 103 employees based in Britain in 2025 Anthropic’s UK staff were paid £1.2m on average last year, as rapid growth in AI pushes salaries in the tech sector to new heights. It is almost double what the AI developer spent on staff pay in the UK the year before, when the average package was £560,000. Continue reading...",
+     "author": "Lauren Almeida",
+     "published_at": "2026-12-18T14:57:29Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c143",
+   "score": 0.5653,
+   "pillar": "top",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.853,
+    "velocity": 0.0,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "Nvidia’s Madison Huang Turns on Charm to Rebuild Father’s Status",
+   "entities": [
+    "NVIDIA"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "Bloomberg",
+     "tier": "press",
+     "url": "https://bloomberg.com/news/articles/2026-12-18/nvidia-s-madison-huang-turns-on-charm-to-rebuild-father-s-status",
+     "title": "Nvidia’s Madison Huang Turns on Charm to Rebuild Father’s Status",
+     "summary": "",
+     "author": "Ian King and Brody Ford",
+     "published_at": "2026-12-18T23:46:10Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": true,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c098",
+   "score": 0.5644,
+   "pillar": "top",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.895,
+    "velocity": 0.0,
+    "watchlist": 0.25
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
+   "entities": [],
+   "topics": [
+    "agents"
+   ],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "The Decoder",
+     "tier": "press",
+     "url": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests",
+     "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
+     "summary": "Scale Labs uses PSI Bench to test how well AI agents handle real everyday tasks over days and weeks, from calendars to group chats. The result: even the best model, GPT 6.3 Astra, solves only about 52 percent of the 85 tasks. The agents particularly lack social awareness and the discipline to ask before acting. The article Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests appeared first on The Decoder.",
+     "author": "Maximilian Schreiner",
+     "published_at": "2026-12-18T13:22:46Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c091",
+   "score": 0.5643,
+   "pillar": "money",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.894,
+    "velocity": 0.0,
+    "watchlist": 0.25
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "Savitar Enterprises raises $45M for its AI operating system for energy and utilities",
+   "entities": [],
+   "topics": [
+    "applications"
+   ],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "SiliconANGLE",
+     "tier": "press",
+     "url": "https://siliconangle.com/2026/12/18/savitar-enterprises-raises-45m-for-its-ai-operating-system-for-energy-and-utilities",
+     "title": "Savitar Enterprises raises $45M for its AI operating system for energy and utilities",
+     "summary": "Critical infrastructure management company Savitar Enterprises today announced that it has raised $45 million in new funding to accelerate the international expansion of its artificial intelligence operating system for energy and utilities. Savitar offers what it calls an AI-native operating system for energy and utility operators, covering how critical infrastructure is inspected, maintained and protected. […] The post Savitar Enterprises raises $45M for its AI operating system for energy and…",
+     "author": "Duncan Riley",
+     "published_at": "2026-12-18T14:00:26Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c142",
+   "score": 0.5642,
+   "pillar": "top",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.846,
+    "velocity": 0.0,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "See How Much Nvidia Stock Is Held by Members of Congress",
+   "entities": [
+    "NVIDIA"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "The Wall Street Journal",
+     "tier": "press",
+     "url": "https://wsj.com/politics/policy/see-how-much-nvidia-stock-is-held-by-members-of-congress-fadcd9e0?mod=rss_Technology",
+     "title": "See How Much Nvidia Stock Is Held by Members of Congress",
+     "summary": "",
+     "author": "Rosie Ettenheim",
+     "published_at": "2026-12-18T19:00:00Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": true,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c132",
+   "score": 0.5622,
+   "pillar": "top",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.835,
+    "velocity": 0.0,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "Meta adds a feature called Interests letting Muse share users' interests and shopping preferences with Facebook and Instagram; it is on by default for new users (Ina Fried/Axios)",
+   "entities": [
+    "Meta"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "Axios",
+     "tier": "press",
+     "url": "https://axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy",
+     "title": "Meta adds a feature called Interests letting Muse share users' interests and shopping preferences with Facebook and Instagram; it is on by default for new users (Ina Fried/Axios)",
+     "summary": "",
+     "author": "Axios",
+     "published_at": "2026-12-19T00:15:00Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": true,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c129",
+   "score": 0.5613,
+   "pillar": "top",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.83,
+    "velocity": 0.0,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "ChatGPT's voice mode can see now too",
+   "entities": [
+    "OpenAI"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "Engadget",
+     "tier": "press",
+     "url": "https://engadget.com/2350512/chatgpts-voice-mode-can-see-now-too",
+     "title": "ChatGPT's voice mode can see now too",
+     "summary": "The feature won't automatically turn on your camera.",
+     "author": "staff@engadget.com (Igor Bonifacic)",
+     "published_at": "2026-12-18T16:03:45Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c122",
+   "score": 0.5592,
+   "pillar": "top",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.818,
+    "velocity": 0.0,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "ChatGPT’s $300 doughnut speaker with moving parts and no screen is delayed – again",
+   "entities": [
+    "OpenAI"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "ZDNET",
+     "tier": "press",
+     "url": "https://zdnet.com/innovation/openai-smart-speaker-more-delays",
+     "title": "ChatGPT’s $300 doughnut speaker with moving parts and no screen is delayed – again",
+     "summary": "Now due in spring 2027, the smart speaker is expected to boast at least one business application.",
+     "author": "Maria Diaz",
+     "published_at": "2026-12-18T17:52:09Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c133",
+   "score": 0.5584,
+   "pillar": "top",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.813,
+    "velocity": 0.0,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "Sources: Jensen Huang aggressively pushed back against the Biden administration's AI diffusion rule in a Jan. 2025 call; Tim Teter called the plan malpractice (New York Times)",
+   "entities": [
+    "Jensen Huang"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "The New York Times",
+     "tier": "press",
+     "url": "https://nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html",
+     "title": "Sources: Jensen Huang aggressively pushed back against the Biden administration's AI diffusion rule in a Jan. 2025 call; Tim Teter called the plan malpractice (New York Times)",
+     "summary": "",
+     "author": "The New York Times",
+     "published_at": "2026-12-19T00:06:08Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": true,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c147",
+   "score": 0.558,
+   "pillar": "top",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.811,
+    "velocity": 0.0,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "Nvidia Eyes New Cloud Business Model as Scrutiny Mounts",
+   "entities": [
+    "NVIDIA"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "Bloomberg",
+     "tier": "press",
+     "url": "https://bloomberg.com/news/videos/2026-12-18/bloomberg-tech-12-18-2026-video",
+     "title": "Nvidia Eyes New Cloud Business Model as Scrutiny Mounts",
+     "summary": "",
+     "author": "Bloomberg",
+     "published_at": "2026-12-18T19:11:25Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": true,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c134",
+   "score": 0.5573,
+   "pillar": "top",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.807,
+    "velocity": 0.0,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "OpenAI expands Skydive to Windows and says users on Plus and Business Standard plans can try Skydive for free for one hour per week until January 2 (Jay Peters/The Verge)",
+   "entities": [
+    "OpenAI"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "The Verge",
+     "tier": "press",
+     "url": "https://theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+     "title": "OpenAI expands Skydive to Windows and says users on Plus and Business Standard plans can try Skydive for free for one hour per week until January 2 (Jay Peters/The Verge)",
+     "summary": "",
+     "author": "The Verge",
+     "published_at": "2026-12-18T23:51:10Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": true,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c089",
+   "score": 0.5571,
+   "pillar": "top",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.947,
+    "velocity": 0.0,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "Christmas: never as starry as advertised | Brief letters",
+   "entities": [],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "The Guardian",
+     "tier": "press",
+     "url": "https://theguardian.com/lifeandstyle/2026/dec/18/christmas-never-as-starry-as-advertised",
+     "title": "Christmas: never as starry as advertised | Brief letters",
+     "summary": "Seasonal advertising | Labour and growth | Towns and bands | A good education Christmas attractions that don’t match their billing may seem modern (‘Best part was leaving’: AI-hyped Christmas winter wonderland leaves families cold, 16 December), but surely they’re as old as Christmas itself. In the nativity story, the magi expect to find a king in a palace and instead find a baby in a manger. Literally a one-star event (although they may have given it a five‑star review). Elli Woollard London •…",
+     "author": "Guardian Staff",
+     "published_at": "2026-12-18T17:34:25Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c127",
+   "score": 0.5554,
+   "pillar": "top",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.937,
+    "velocity": 0.0,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "The rapid pace of AI progress is a little bit illusory",
+   "entities": [],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "Understanding AI",
+     "tier": "press",
+     "url": "https://understandingai.org/p/the-rapid-pace-of-ai-progress-is",
+     "title": "The rapid pace of AI progress is a little bit illusory",
+     "summary": "Models are completing longer-horizon tasks — but only some of them.",
+     "author": "Timothy B. Lee",
+     "published_at": "2026-12-18T16:57:43Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c118",
+   "score": 0.555,
+   "pillar": "top",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.794,
+    "velocity": 0.0,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "Lutnick survived US Senate hearing, but his chips deals might not",
+   "entities": [
+    "NVIDIA"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "Semafor",
+     "tier": "press",
+     "url": "https://semafor.com/article/12/18/2026/lutnicks-way-of-working-isnt-long-for-this-world",
+     "title": "Lutnick survived US Senate hearing, but his chips deals might not",
+     "summary": "The politics of how powerful US chips from companies like Nvidia are sold around the world is likely to change.",
+     "author": "Ashley Gold",
+     "published_at": "2026-12-18T17:04:25Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c141",
+   "score": 0.5543,
+   "pillar": "top",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.79,
+    "velocity": 0.0,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "OpenAI Reverses Summer Safety Shake-Up After Researcher Clashes",
+   "entities": [
+    "OpenAI"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "The Wall Street Journal",
+     "tier": "press",
+     "url": "https://wsj.com/tech/ai/openai-reverses-summer-safety-shake-up-after-researcher-clashes-0773f45a?mod=rss_Technology",
+     "title": "OpenAI Reverses Summer Safety Shake-Up After Researcher Clashes",
+     "summary": "",
+     "author": "Maxwell Zeff",
+     "published_at": "2026-12-18T21:31:00Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": true,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c115",
+   "score": 0.5542,
+   "pillar": "top",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.93,
+    "velocity": 0.0,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "Gmail won’t kill ‘Send as’ after all – but Gmailify and POP still end in 2027",
+   "entities": [],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "ZDNET",
+     "tier": "press",
+     "url": "https://zdnet.com/tech/google-keeps-gmail-send-as-ends-gmailify-pop",
+     "title": "Gmail won’t kill ‘Send as’ after all – but Gmailify and POP still end in 2027",
+     "summary": "You can still send emails from another address in your Gmail account, but Gmail protections of your third-party inbox are going for good.",
+     "author": "Jada Jones",
+     "published_at": "2026-12-18T16:33:50Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c121",
+   "score": 0.552,
+   "pillar": "top",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.777,
+    "velocity": 0.0,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+   "entities": [
+    "Meta"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "BBC News",
+     "tier": "press",
+     "url": "https://bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+     "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+     "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
+     "author": "BBC News",
+     "published_at": "2026-12-18T15:20:54Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c110",
+   "score": 0.5515,
+   "pillar": "top",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.915,
+    "velocity": 0.0,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+   "entities": [],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "TechCrunch",
+     "tier": "press",
+     "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse",
+     "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+     "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+     "author": "Julie Bort",
+     "published_at": "2026-12-18T23:43:27Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c084",
+   "score": 0.5503,
+   "pillar": "pulse",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.857,
+    "velocity": 0.523,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+   "entities": [
+    "Google DeepMind"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "hn",
+     "publisher": "Google",
+     "tier": "primary",
+     "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators",
+     "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+     "summary": "Hacker News discussion: 165 points, 37 comments.",
+     "author": "xnx",
+     "published_at": "2026-12-18T14:57:47Z",
+     "metrics": {
+      "points": 165,
+      "comments": 37
+     },
+     "discussion_url": "https://news.ycombinator.com/item?id=50952346",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c120",
+   "score": 0.5494,
+   "pillar": "top",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.903,
+    "velocity": 0.0,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "AI pillow talk: goodnight data, goodnight supply chains | Jess Harwood",
+   "entities": [],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "The Guardian",
+     "tier": "press",
+     "url": "https://theguardian.com/commentisfree/picture/2026/dec/19/ai-pillow-talk-goodnight-data-goodnight-supply-chains",
+     "title": "AI pillow talk: goodnight data, goodnight supply chains | Jess Harwood",
+     "summary": "Are we sleepwalking into a catastrophe? See more of Jess Harwood’s cartoons here Continue reading...",
+     "author": "Jess Harwood",
+     "published_at": "2026-12-18T14:00:11Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c125",
+   "score": 0.5494,
+   "pillar": "top",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.903,
+    "velocity": 0.0,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+   "entities": [],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "Ars Technica",
+     "tier": "press",
+     "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs",
+     "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+     "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.",
+     "author": "Jeremy Hsu",
+     "published_at": "2026-12-18T17:59:32Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c119",
+   "score": 0.5492,
+   "pillar": "top",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.902,
+    "velocity": 0.0,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "Samsung Wallet is giving away $20 gift cards if you tap twice – see if you qualify",
+   "entities": [],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "ZDNET",
+     "tier": "press",
+     "url": "https://zdnet.com/tech/samsung-wallet-free-cash-20-tap-to-pay",
+     "title": "Samsung Wallet is giving away $20 gift cards if you tap twice – see if you qualify",
+     "summary": "Select Samsung Wallet users can get a free Samsung Cash card for using tap-to-pay this holiday season.",
+     "author": "Taylor Clemons",
+     "published_at": "2026-12-18T19:29:17Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c108",
+   "score": 0.5473,
+   "pillar": "money",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.891,
+    "velocity": 0.0,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+   "entities": [],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "Latent Space",
+     "tier": "press",
+     "url": "https://latent.space/p/atlassian",
+     "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+     "summary": "Watch the annotated episode on YouTube: 📺 When swyx wrote his bull case for $TEAM at the time of the 2015 IPO, Atlassian was doing roughly $300M in revenue...",
+     "author": "Latent.Space",
+     "published_at": "2026-12-18T15:00:00Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c117",
+   "score": 0.547,
+   "pillar": "top",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.749,
+    "velocity": 0.0,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+   "entities": [
+    "Google"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "TechCrunch",
+     "tier": "press",
+     "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
+     "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+     "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+     "author": "Sarah Perez",
+     "published_at": "2026-12-18T22:19:44Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c151",
+   "score": 0.547,
+   "pillar": "top",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.749,
+    "velocity": 0.0,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "Meta to Share Muse Data Across Apps To Improve Ad Targeting",
+   "entities": [
+    "Meta"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "The Information",
+     "tier": "press",
+     "url": "https://theinformation.com/briefings/meta-share-muse-data-across-apps-improve-ad-targeting",
+     "title": "Meta to Share Muse Data Across Apps To Improve Ad Targeting",
+     "summary": "",
+     "author": "Jyoti Mann",
+     "published_at": "2026-12-19T00:00:35Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": true,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c149",
+   "score": 0.5453,
+   "pillar": "top",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.88,
+    "velocity": 0.0,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "Today in market democratisation: uninhibited Grok day-trading",
+   "entities": [],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "Financial Times",
+     "tier": "press",
+     "url": "https://ft.com/content/b80438e8-2eab-4164-b85b-d9b5fb0b4fa6",
+     "title": "Today in market democratisation: uninhibited Grok day-trading",
+     "summary": "",
+     "author": "Financial Times",
+     "published_at": "2026-12-18T16:55:21Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": true,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c104",
+   "score": 0.5427,
+   "pillar": "money",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.865,
+    "velocity": 0.0,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+   "entities": [],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "The Verge",
+     "tier": "press",
+     "url": "https://theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+     "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+     "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported […]",
+     "author": "Jay Peters",
+     "published_at": "2026-12-18T22:37:33Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c103",
+   "score": 0.5378,
+   "pillar": "policy",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.861,
+    "velocity": 0.0,
+    "watchlist": 0.75
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "FPF Roundtable Looks Inside AI Agents to Map Privacy Risks and Safeguards",
+   "entities": [],
+   "topics": [
+    "AI policy",
+    "agents",
+    "applications"
+   ],
+   "members": [
+    {
+     "source": "policy",
+     "publisher": "Future of Privacy Forum",
+     "tier": "press",
+     "url": "https://fpf.org/blog/fpf-roundtable-looks-inside-ai-agents-to-map-privacy-risks-and-safeguards",
+     "title": "FPF Roundtable Looks Inside AI Agents to Map Privacy Risks and Safeguards",
+     "summary": "On December 15, 2026, the FPF Center for Artificial Intelligence held the second session of its four-part virtual roundtable series on agentic AI. In this roundtable, Agentic Data Flows: A Closer Look at Data Realities, Risks, and Safeguards, guest experts looked inside AI agents to trace how data moves through their components and memory. They […]",
+     "author": "acuffley",
+     "published_at": "2026-12-18T19:39:51Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c173",
+   "score": 0.5365,
+   "pillar": "pulse",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.35,
+    "sources": 0.269,
+    "breadth": 0.5,
+    "novelty": 0.882,
+    "velocity": 0.823,
+    "watchlist": 0.75
+   },
+   "independent_sources": 0,
+   "social_posts": 3,
+   "best_tier": "social",
+   "title": "Anthropic has published a research preview of a new Rust-like programming language called Rattle. No announcement yet, I think. github.com/",
+   "entities": [
+    "Anthropic",
+    "GitHub"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "hn",
+     "publisher": "github.com (via Hacker News)",
+     "tier": "social",
+     "url": "https://github.com/anthropics/rattle",
+     "title": "Anthropic's Rattle Language",
+     "summary": "Hacker News discussion: 555 points, 349 comments.",
+     "author": "guybedo",
+     "published_at": "2026-12-18T16:15:01Z",
+     "metrics": {
+      "points": 555,
+      "comments": 349
+     },
+     "discussion_url": "https://news.ycombinator.com/item?id=50953345",
+     "paywalled": false,
+     "extra": ""
+    },
+    {
+     "source": "hn",
+     "publisher": "modulovalue.com (via Hacker News)",
+     "tier": "social",
+     "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
+     "title": "Three bugs in Anthropic's verified Rattle parser",
+     "summary": "Hacker News discussion: 125 points, 15 comments.",
+     "author": "modulovalue",
+     "published_at": "2026-12-18T23:17:24Z",
+     "metrics": {
+      "points": 125,
+      "comments": 15
+     },
+     "discussion_url": "https://news.ycombinator.com/item?id=50958822",
+     "paywalled": false,
+     "extra": ""
+    },
+    {
+     "source": "bluesky",
+     "publisher": "Bluesky @pekka.bsky.social",
+     "tier": "social",
+     "url": "https://bsky.app/profile/pekka.bsky.social/post/3n4xgydk6x22p",
+     "title": "Anthropic has published a research preview of a new Rust-like programming language called Rattle. No announcement yet, I think. github.com/",
+     "summary": "Anthropic has published a research preview of a new Rust-like programming language called Rattle. No announcement yet, I think. github.com/anthropics/r...",
+     "author": "Pekka Lund (@pekka.bsky.social)",
+     "published_at": "2026-12-18T16:45:33Z",
+     "metrics": {
+      "likes": 30,
+      "reposts": 6
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 3
+  },
+  {
+   "id": "c093",
+   "score": 0.5146,
+   "pillar": "policy",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.81,
+    "velocity": 0.0,
+    "watchlist": 0.5
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "China’s military sought banned Nvidia chips for shadowy air base, records show",
+   "entities": [
+    "NVIDIA"
+   ],
+   "topics": [
+    "AI policy"
+   ],
+   "members": [
+    {
+     "source": "policy",
+     "publisher": "CSET",
+     "tier": "press",
+     "url": "https://cset.georgetown.edu/article/chinas-military-sought-banned-nvidia-chips-for-shadowy-air-base-records-show",
+     "title": "China’s military sought banned Nvidia chips for shadowy air base, records show",
+     "summary": "CSET’s Sam Bresnick was featured in an article published by The Washington Post. The article examines China’s military efforts to acquire restricted Nvidia AI chips despite U.S. export controls. It highlights how the Chinese military is seeking advanced semiconductor technology to support its military modernization and AI development. The post China’s military sought banned Nvidia chips for shadowy air base, records show appeared first on Center for Security and Emerging Technology.",
+     "author": "Jason Ly",
+     "published_at": "2026-12-18T18:26:00Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c131",
+   "score": 0.5065,
+   "pillar": "policy",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.806,
+    "velocity": 0.0,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "Congress Should Apply the Nvidia Toxicity Test to Tech’s Trade Groups",
+   "entities": [
+    "NVIDIA"
+   ],
+   "topics": [
+    "AI policy"
+   ],
+   "members": [
+    {
+     "source": "policy",
+     "publisher": "Tech Policy Press",
+     "tier": "press",
+     "url": "https://techpolicy.press/congress-should-apply-the-nvidia-toxicity-test-to-techs-trade-groups",
+     "title": "Congress Should Apply the Nvidia Toxicity Test to Tech’s Trade Groups",
+     "summary": "",
+     "author": "Tech Policy Press",
+     "published_at": "2026-12-18T13:43:00Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c088",
+   "score": 0.4921,
+   "pillar": "policy",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.857,
+    "velocity": 0.0,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "The Copyright Office Belongs in a Library, Not in the President’s Hands",
+   "entities": [],
+   "topics": [
+    "AI policy"
+   ],
+   "members": [
+    {
+     "source": "policy",
+     "publisher": "Electronic Frontier Foundation",
+     "tier": "press",
+     "url": "https://eff.org/deeplinks/2026/12/copyright-office-belongs-library-not-presidents-hands",
+     "title": "The Copyright Office Belongs in a Library, Not in the President’s Hands",
+     "summary": "Congress has handed the president control over the U.S. Copyright Office, a change that big entertainment and publishing companies have been pushing for more than a decade, and that EFF has opposed just as long. The change was included in a last-minute funding bill passed last week and signed by President Trump on Dec. 12. Getting the Copyright Office away from its current overseer, the Library of Congress, has been on the wishlist of big content companies for a long time. That’s because the…",
+     "author": "Joe Mullin",
+     "published_at": "2026-12-18T20:11:08Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c179",
+   "score": 0.4669,
+   "pillar": "pulse",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.35,
+    "sources": 0.107,
+    "breadth": 0.25,
+    "novelty": 0.862,
+    "velocity": 0.917,
+    "watchlist": 0.625
+   },
+   "independent_sources": 0,
+   "social_posts": 1,
+   "best_tier": "social",
+   "title": "Another Google engineer has resigned from the tech giant over mounting concerns that AI is being developed too quickly",
+   "entities": [
+    "Google"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "bluesky",
+     "publisher": "Bluesky @phillewis.bsky.social",
+     "tier": "social",
+     "url": "https://bsky.app/profile/phillewis.bsky.social/post/3n4y3zcaqzs2x",
+     "title": "Another Google engineer has resigned from the tech giant over mounting concerns that AI is being developed too quickly",
+     "summary": "Another Google engineer has resigned from the tech giant over mounting concerns that AI is being developed too quickly",
+     "author": "Phil Lewis (@phillewis.bsky.social)",
+     "published_at": "2026-12-18T23:01:54Z",
+     "metrics": {
+      "likes": 275,
+      "reposts": 78
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c153",
+   "score": 0.4567,
+   "pillar": "pulse",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.35,
+    "sources": 0.107,
+    "breadth": 0.25,
+    "novelty": 0.92,
+    "velocity": 0.701,
+    "watchlist": 0.875
+   },
+   "independent_sources": 0,
+   "social_posts": 1,
+   "best_tier": "social",
+   "title": "ChatGPT talked with mass shooters about: • making 3D-printed gun parts • torturing victims • having violent sex • becoming infamous • using",
+   "entities": [
+    "OpenAI"
+   ],
+   "topics": [
+    "applications"
+   ],
+   "members": [
+    {
+     "source": "bluesky",
+     "publisher": "Bluesky @markfollman.bsky.social",
+     "tier": "social",
+     "url": "https://bsky.app/profile/markfollman.bsky.social/post/3n4xfbuo2ws2n",
+     "title": "ChatGPT talked with mass shooters about: • making 3D-printed gun parts • torturing victims • having violent sex • becoming infamous • using",
+     "summary": "ChatGPT talked with mass shooters about: • making 3D-printed gun parts • torturing victims • having violent sex • becoming infamous • using chemical weapons • evading its own safeguards Read my six-part investigation on these horrors fueled by OpenAI's chatbot www.motherjones.com/media/2026/1...",
+     "author": "Mark Follman (@markfollman.bsky.social)",
+     "published_at": "2026-12-18T16:15:06Z",
+     "metrics": {
+      "likes": 294,
+      "reposts": 153
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c162",
+   "score": 0.45,
+   "pillar": "pulse",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.35,
+    "sources": 0.107,
+    "breadth": 0.25,
+    "novelty": 0.857,
+    "velocity": 0.676,
+    "watchlist": 1.0
+   },
+   "independent_sources": 0,
+   "social_posts": 1,
+   "best_tier": "social",
+   "title": "Joined @stephruhle.bsky.social on MSNOW this morning to talk about our irrational markets, and how China has dogwalked America on AI - easil",
+   "entities": [
+    "Anthropic",
+    "Ed Zitron",
+    "NVIDIA",
+    "OpenAI"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "bluesky",
+     "publisher": "Bluesky @edzitron.com",
+     "tier": "social",
+     "url": "https://bsky.app/profile/edzitron.com/post/3n4xw7png6c2z",
+     "title": "Joined @stephruhle.bsky.social on MSNOW this morning to talk about our irrational markets, and how China has dogwalked America on AI - easil",
+     "summary": "Joined @stephruhle.bsky.social on MSNOW this morning to talk about our irrational markets, and how China has dogwalked America on AI - easily buying export-restricted NVIDIA GPUs and distilling OpenAI and Anthropic's models, all without investing trillions of dollars.",
+     "author": "Ed Zitron (@edzitron.com)",
+     "published_at": "2026-12-18T21:18:07Z",
+     "metrics": {
+      "likes": 177,
+      "reposts": 15
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c184",
+   "score": 0.4499,
+   "pillar": "pulse",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.35,
+    "sources": 0.107,
+    "breadth": 0.25,
+    "novelty": 0.882,
+    "velocity": 0.791,
+    "watchlist": 0.625
+   },
+   "independent_sources": 0,
+   "social_posts": 1,
+   "best_tier": "social",
+   "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+   "entities": [
+    "Google"
+   ],
+   "topics": [
+    "research"
+   ],
+   "members": [
+    {
+     "source": "hn",
+     "publisher": "twitter.com (via Hacker News)",
+     "tier": "social",
+     "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+     "title": "I resigned from Google today. I ran the AI interpretability team for 3 years",
+     "summary": "Hacker News discussion: 130 points, 211 comments.",
+     "author": "notRobot",
+     "published_at": "2026-12-18T20:30:37Z",
+     "metrics": {
+      "points": 130,
+      "comments": 211
+     },
+     "discussion_url": "https://news.ycombinator.com/item?id=50956920",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c183",
+   "score": 0.44,
+   "pillar": "pulse",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.35,
+    "sources": 0.107,
+    "breadth": 0.25,
+    "novelty": 0.774,
+    "velocity": 0.79,
+    "watchlist": 0.75
+   },
+   "independent_sources": 0,
+   "social_posts": 1,
+   "best_tier": "social",
+   "title": "Muse Glimmer 1.5",
+   "entities": [
+    "Hugging Face",
+    "Meta"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "hn",
+     "publisher": "dev.meta.ai (via Hacker News)",
+     "tier": "social",
+     "url": "https://dev.meta.ai/models/muse-glimmer",
+     "title": "Muse Glimmer 1.5",
+     "summary": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+     "author": "giancarlostoro",
+     "published_at": "2026-12-18T21:24:54Z",
+     "metrics": {
+      "points": 251,
+      "comments": 88
+     },
+     "discussion_url": "https://news.ycombinator.com/item?id=50957517",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c152",
+   "score": 0.4368,
+   "pillar": "pulse",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.35,
+    "sources": 0.107,
+    "breadth": 0.25,
+    "novelty": 1.0,
+    "velocity": 0.45,
+    "watchlist": 1.0
+   },
+   "independent_sources": 0,
+   "social_posts": 1,
+   "best_tier": "social",
+   "title": "Uma graça o presidente da Microsoft \"alertando\" para um colapso digital próximo, explicando que o uso da IA está fazendo com que ataques fiq",
+   "entities": [
+    "Microsoft",
+    "OpenAI",
+    "Tesla"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "bluesky",
+     "publisher": "Bluesky @renatagames.bsky.social",
+     "tier": "social",
+     "url": "https://bsky.app/profile/renatagames.bsky.social/post/3n4xepxykwc25",
+     "title": "Uma graça o presidente da Microsoft \"alertando\" para um colapso digital próximo, explicando que o uso da IA está fazendo com que ataques fiq",
+     "summary": "Uma graça o presidente da Microsoft \"alertando\" para um colapso digital próximo, explicando que o uso da IA está fazendo com que ataques fiquem 20x mais frequentes, COMO SE ELE NÃO TIVESSE NADA A VER COM ISSO! A Microsoft foi apenas a PRIMEIRA FINANCIADORA da OpenAI, dps que o nazi da Tesla vazou",
+     "author": "Renata Gomes (@renatagames.bsky.social)",
+     "published_at": "2026-12-18T16:05:05Z",
+     "metrics": {
+      "likes": 89,
+      "reposts": 18
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c163",
+   "score": 0.4347,
+   "pillar": "pulse",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.35,
+    "sources": 0.107,
+    "breadth": 0.25,
+    "novelty": 0.894,
+    "velocity": 0.73,
+    "watchlist": 0.5
+   },
+   "independent_sources": 0,
+   "social_posts": 1,
+   "best_tier": "social",
+   "title": "This accounting trick is a literal case study from Howard Schilit's Financial Shenanigans, a book about accounting manipulation. The case st",
+   "entities": [
+    "Ed Zitron",
+    "NVIDIA"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "bluesky",
+     "publisher": "Bluesky @edzitron.com",
+     "tier": "social",
+     "url": "https://bsky.app/profile/edzitron.com/post/3n4xcca73yk2j",
+     "title": "This accounting trick is a literal case study from Howard Schilit's Financial Shenanigans, a book about accounting manipulation. The case st",
+     "summary": "This accounting trick is a literal case study from Howard Schilit's Financial Shenanigans, a book about accounting manipulation. The case study Schilit uses? NVIDIA, when it wrote off inventory in FY2016 then sold it in FY2017, boosting its gross margins by 0.7%.",
+     "author": "Ed Zitron (@edzitron.com)",
+     "published_at": "2026-12-18T15:21:37Z",
+     "metrics": {
+      "likes": 584,
+      "reposts": 124
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c154",
+   "score": 0.4326,
+   "pillar": "pulse",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.35,
+    "sources": 0.107,
+    "breadth": 0.25,
+    "novelty": 0.854,
+    "velocity": 0.71,
+    "watchlist": 0.625
+   },
+   "independent_sources": 0,
+   "social_posts": 1,
+   "best_tier": "social",
+   "title": "A prominent AI interpretability researcher has resigned from Google DeepMind: “I don't think the field is on track to solve Al safety or in",
+   "entities": [
+    "Google DeepMind"
+   ],
+   "topics": [
+    "research"
+   ],
+   "members": [
+    {
+     "source": "bluesky",
+     "publisher": "Bluesky @leahmcelrath.bsky.social",
+     "tier": "social",
+     "url": "https://bsky.app/profile/leahmcelrath.bsky.social/post/3n4xtyplt322z",
+     "title": "A prominent AI interpretability researcher has resigned from Google DeepMind: “I don't think the field is on track to solve Al safety or in",
+     "summary": "A prominent AI interpretability researcher has resigned from Google DeepMind: “I don't think the field is on track to solve Al safety or interpretability in time. Al is going too fast. We urgently need to slow Al development and speed up safety.” Link to his full thread: x.com/neelnanda5/s...",
+     "author": "Leah McElrath (@leahmcelrath.bsky.social)",
+     "published_at": "2026-12-18T20:38:24Z",
+     "metrics": {
+      "likes": 173,
+      "reposts": 63
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c172",
+   "score": 0.4316,
+   "pillar": "pulse",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.35,
+    "sources": 0.107,
+    "breadth": 0.25,
+    "novelty": 0.899,
+    "velocity": 0.519,
+    "watchlist": 1.0
+   },
+   "independent_sources": 0,
+   "social_posts": 1,
+   "best_tier": "social",
+   "title": "another day, another year-start-flagship-at-home model huggingface.co/meta-models/... 34 on AAI, which is, again, the same as Grok 4.7 a 3",
+   "entities": [
+    "Hugging Face",
+    "Meta",
+    "xAI"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "bluesky",
+     "publisher": "Bluesky @philpax.me",
+     "tier": "social",
+     "url": "https://bsky.app/profile/philpax.me/post/3n4xvoka5lk27",
+     "title": "another day, another year-start-flagship-at-home model huggingface.co/meta-models/... 34 on AAI, which is, again, the same as Grok 4.7 a 3",
+     "summary": "another day, another year-start-flagship-at-home model huggingface.co/meta-models/... 34 on AAI, which is, again, the same as Grok 4.7 a 30B model matches Grok 4.7. \"lol\"",
+     "author": "philpax (@philpax.me)",
+     "published_at": "2026-12-18T21:08:31Z",
+     "metrics": {
+      "likes": 63,
+      "reposts": 6
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c156",
+   "score": 0.426,
+   "pillar": "pulse",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.35,
+    "sources": 0.107,
+    "breadth": 0.25,
+    "novelty": 0.911,
+    "velocity": 0.659,
+    "watchlist": 0.5
+   },
+   "independent_sources": 0,
+   "social_posts": 1,
+   "best_tier": "social",
+   "title": "Premium Newsletter: The Hater's Guide To Supermicro - one of the largest vendors of AI servers has a history of accounting scandals, missed",
+   "entities": [
+    "Ed Zitron",
+    "Super Micro Computer"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "bluesky",
+     "publisher": "Bluesky @edzitron.com",
+     "tier": "social",
+     "url": "https://bsky.app/profile/edzitron.com/post/3n4xvdsyymg2w",
+     "title": "Premium Newsletter: The Hater's Guide To Supermicro - one of the largest vendors of AI servers has a history of accounting scandals, missed",
+     "summary": "Premium Newsletter: The Hater's Guide To Supermicro - one of the largest vendors of AI servers has a history of accounting scandals, missed SEC filings, was delisted by the NASDAQ, and has become existentially dependent on neoclouds and debt for survival. www.wheresyoured.at/premium-the-...",
+     "author": "Ed Zitron (@edzitron.com)",
+     "published_at": "2026-12-18T21:02:30Z",
+     "metrics": {
+      "likes": 146,
+      "reposts": 30
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    },
+    {
+     "source": "bluesky",
+     "publisher": "Bluesky @edzitron.com",
+     "tier": "social",
+     "url": "https://bsky.app/profile/edzitron.com/post/3n4xvjzdsck2z",
+     "title": "This quote from @rohangoswami.bsky.social leads my Hater's Guide To Supermicro, and is one of the most brutally-honest and eviscerating take",
+     "summary": "This quote from @rohangoswami.bsky.social leads my Hater's Guide To Supermicro, and is one of the most brutally-honest and eviscerating takes I've ever heard about a company. Both his thoughts and the piece in general are essential reading. www.wheresyoured.at/premium-the-...",
+     "author": "Ed Zitron (@edzitron.com)",
+     "published_at": "2026-12-18T21:05:59Z",
+     "metrics": {
+      "likes": 88,
+      "reposts": 17
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 2
+  },
+  {
+   "id": "c020",
+   "score": 0.425,
+   "pillar": "projects",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.905,
+    "velocity": 0.343,
+    "watchlist": 1.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "cheaper-inference/OmniRoute: ~11.8B free tokens a month. 516 providers, 78 with free access. 304 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and…",
+   "entities": [
+    "Anthropic",
+    "Cursor",
+    "MIT",
+    "Microsoft",
+    "OpenAI"
+   ],
+   "topics": [
+    "a2a",
+    "ai-agents",
+    "ai-gateway",
+    "anthropic",
+    "training and inference"
+   ],
+   "members": [
+    {
+     "source": "github_trending",
+     "publisher": "GitHub",
+     "tier": "primary",
+     "url": "https://github.com/cheaper-inference/omniroute",
+     "title": "cheaper-inference/OmniRoute: ~11.8B free tokens a month. 516 providers, 78 with free access. 304 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and…",
+     "summary": "~11.8B free tokens a month. 516 providers, 78 with free access. 304 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, token compression, encrypted keys. Free and open source (MIT). Works with Claude Code, Codex, Cursor, Cline and Copilot. (94,876 stars, +89 in the window; TypeScript)",
+     "author": "cheaper-inference",
+     "published_at": "2026-12-18T20:26:10Z",
+     "metrics": {
+      "stars": 94876,
+      "stars_delta": 89
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c165",
+   "score": 0.4231,
+   "pillar": "pulse",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.35,
+    "sources": 0.107,
+    "breadth": 0.25,
+    "novelty": 0.871,
+    "velocity": 0.541,
+    "watchlist": 0.875
+   },
+   "independent_sources": 0,
+   "social_posts": 1,
+   "best_tier": "social",
+   "title": "The latest model of OpenAI’s chatbot can seemingly reconstruct shredded documents Former OpenAI intern Thijs Simonian posted a video on X o",
+   "entities": [
+    "OpenAI"
+   ],
+   "topics": [
+    "applications"
+   ],
+   "members": [
+    {
+     "source": "bluesky",
+     "publisher": "Bluesky @democratswin.bsky.social",
+     "tier": "social",
+     "url": "https://bsky.app/profile/democratswin.bsky.social/post/3n4xzi2rsk22y",
+     "title": "The latest model of OpenAI’s chatbot can seemingly reconstruct shredded documents Former OpenAI intern Thijs Simonian posted a video on X o",
+     "summary": "The latest model of OpenAI’s chatbot can seemingly reconstruct shredded documents Former OpenAI intern Thijs Simonian posted a video on X of GPT-6.3 Astra reconstructing 100 shredded documents from the Epstein files 🔗: www.telegraph.co.uk/business/202...",
+     "author": "Democratic Activists (@democratswin.bsky.social)",
+     "published_at": "2026-12-18T22:16:28Z",
+     "metrics": {
+      "likes": 34,
+      "reposts": 14
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c005",
+   "score": 0.4212,
+   "pillar": "research",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.924,
+    "velocity": 0.307,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+   "entities": [],
+   "topics": [
+    "evaluation",
+    "research"
+   ],
+   "members": [
+    {
+     "source": "hf_papers",
+     "publisher": "arXiv (via Hugging Face Daily Papers)",
+     "tier": "primary",
+     "url": "https://arxiv.org/abs/2612.28817",
+     "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+     "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies. Along the control axis, the…",
+     "author": "Haoyuan Chen, Shuo Liang, Hexin Wang, Yixing Ma et al.",
+     "published_at": "2026-12-17T09:40:56Z",
+     "metrics": {
+      "comments": 1,
+      "upvotes": 69
+     },
+     "discussion_url": "https://huggingface.co/papers/2612.28817",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c039",
+   "score": 0.4209,
+   "pillar": "projects",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.865,
+    "velocity": 0.489,
+    "watchlist": 0.625
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "heygen-com/hyperframes: Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+   "entities": [
+    "Anthropic",
+    "OpenAI"
+   ],
+   "topics": [
+    "agent-skills",
+    "ai",
+    "ai-agents",
+    "ai-video"
+   ],
+   "members": [
+    {
+     "source": "github_trending",
+     "publisher": "GitHub",
+     "tier": "primary",
+     "url": "https://github.com/heygen-com/hyperframes",
+     "title": "heygen-com/hyperframes: Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+     "summary": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. (110,154 stars, +239 in the window; TypeScript)",
+     "author": "heygen-com",
+     "published_at": "2026-12-19T00:33:19Z",
+     "metrics": {
+      "stars": 110154,
+      "stars_delta": 239
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c037",
+   "score": 0.4206,
+   "pillar": "projects",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.834,
+    "velocity": 0.424,
+    "watchlist": 0.875
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "ndragun92/gamedev-craft: Practical game development skills and guidelines for AI coding agents. Lessons from building and shipping real games. Compatible with Claude Code, Codex and other AI agents.",
+   "entities": [
+    "Anthropic",
+    "OpenAI"
+   ],
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "agents"
+   ],
+   "members": [
+    {
+     "source": "github_trending",
+     "publisher": "GitHub",
+     "tier": "primary",
+     "url": "https://github.com/ndragun92/gamedev-craft",
+     "title": "ndragun92/gamedev-craft: Practical game development skills and guidelines for AI coding agents. Lessons from building and shipping real games. Compatible with Claude Code, Codex and other AI agents.",
+     "summary": "Practical game development skills and guidelines for AI coding agents. Lessons from building and shipping real games. Compatible with Claude Code, Codex and other AI agents. (180 stars, +155 per day since creation; Python)",
+     "author": "ndragun92",
+     "published_at": "2026-12-18T21:00:27Z",
+     "metrics": {
+      "stars": 180,
+      "stars_delta": 155
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c023",
+   "score": 0.4176,
+   "pillar": "projects",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.84,
+    "velocity": 0.346,
+    "watchlist": 1.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "Ebony-Vinyl/dsh-our-free-model: Our Free Model (OFM) 本地 AI 模型网关：接入 DeepSeek、Kimi、GLM、Qwen 等免费与自有账号渠道，提供 DSH 插件、独立服务与 Windows 桌面端，统一 OpenAI 兼容接口、多账号池、用量统计和自更新。Local AI gateway with free and account-backed channels for DeepSeek Harness, standalone service and desktop.",
+   "entities": [
+    "Alibaba",
+    "DeepSeek",
+    "Moonshot AI",
+    "OpenAI"
+   ],
+   "topics": [
+    "account-pool",
+    "ai-agents",
+    "ai-gateway",
+    "api-gateway"
+   ],
+   "members": [
+    {
+     "source": "github_trending",
+     "publisher": "GitHub",
+     "tier": "primary",
+     "url": "https://github.com/ebony-vinyl/dsh-our-free-model",
+     "title": "Ebony-Vinyl/dsh-our-free-model: Our Free Model (OFM) 本地 AI 模型网关：接入 DeepSeek、Kimi、GLM、Qwen 等免费与自有账号渠道，提供 DSH 插件、独立服务与 Windows 桌面端，统一 OpenAI 兼容接口、多账号池、用量统计和自更新。Local AI gateway with free and account-backed channels for DeepSeek Harness, standalone service and desktop.",
+     "summary": "Our Free Model (OFM) 本地 AI 模型网关：接入 DeepSeek、Kimi、GLM、Qwen 等免费与自有账号渠道，提供 DSH 插件、独立服务与 Windows 桌面端，统一 OpenAI 兼容接口、多账号池、用量统计和自更新。Local AI gateway with free and account-backed channels for DeepSeek Harness, standalone service and desktop. (99,686 stars, +91 in the window; JavaScript)",
+     "author": "Ebony-Vinyl",
+     "published_at": "2026-12-18T16:15:24Z",
+     "metrics": {
+      "stars": 99686,
+      "stars_delta": 91
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c051",
+   "score": 0.417,
+   "pillar": "projects",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 1.0,
+    "velocity": 0.463,
+    "watchlist": 0.25
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "huizhi-ai/AI-IAM: Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+   "entities": [],
+   "topics": [
+    "ai-agent",
+    "apisix",
+    "iam",
+    "litellm",
+    "agents"
+   ],
+   "members": [
+    {
+     "source": "github_trending",
+     "publisher": "GitHub",
+     "tier": "primary",
+     "url": "https://github.com/huizhi-ai/ai-iam",
+     "title": "huizhi-ai/AI-IAM: Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+     "summary": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway) (754 stars, +201 in the window; Java)",
+     "author": "huizhi-ai",
+     "published_at": "2026-12-17T09:27:18Z",
+     "metrics": {
+      "stars": 754,
+      "stars_delta": 201
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c002",
+   "score": 0.4127,
+   "pillar": "research",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.936,
+    "velocity": 0.23,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
+   "entities": [],
+   "topics": [
+    "agents",
+    "models"
+   ],
+   "members": [
+    {
+     "source": "hf_papers",
+     "publisher": "arXiv (via Hugging Face Daily Papers)",
+     "tier": "primary",
+     "url": "https://arxiv.org/abs/2612.29005",
+     "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
+     "summary": "In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label clip classification or generic video QA, missing dyadic interaction. We introduce Agentic Behavioral Perception, framing behavioral observation as active, context-grounded investigation over full dyadic streams. We build DyadKit, a multimodal extraction and query engine for…",
+     "author": "Junjie Chen, Yanbin Hao, Pengyu Liu, Meng Wang",
+     "published_at": "2026-12-17T10:58:28Z",
+     "metrics": {
+      "comments": 1,
+      "upvotes": 38
+     },
+     "discussion_url": "https://huggingface.co/papers/2612.29005",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c045",
+   "score": 0.4121,
+   "pillar": "projects",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.929,
+    "velocity": 0.587,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "BaaRai/ARTEX: ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+   "entities": [],
+   "topics": [
+    "ai",
+    "ai-agents",
+    "artex",
+    "autonomous-agents"
+   ],
+   "members": [
+    {
+     "source": "github_trending",
+     "publisher": "GitHub",
+     "tier": "primary",
+     "url": "https://github.com/baarai/artex",
+     "title": "BaaRai/ARTEX: ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+     "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. (46,178 stars, +449 in the window; Go)",
+     "author": "BaaRai",
+     "published_at": "2026-12-18T23:57:06Z",
+     "metrics": {
+      "stars": 46178,
+      "stars_delta": 449
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c047",
+   "score": 0.4103,
+   "pillar": "projects",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.924,
+    "velocity": 0.576,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "morluto/rea: Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
+   "entities": [],
+   "topics": [
+    "agent-skills",
+    "ai",
+    "android",
+    "claude-code"
+   ],
+   "members": [
+    {
+     "source": "github_trending",
+     "publisher": "GitHub",
+     "tier": "primary",
+     "url": "https://github.com/morluto/rea",
+     "title": "morluto/rea: Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
+     "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools (503,981 stars, +420 in the window; TypeScript)",
+     "author": "morluto",
+     "published_at": "2026-12-19T00:34:40Z",
+     "metrics": {
+      "stars": 503981,
+      "stars_delta": 420
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c035",
+   "score": 0.4061,
+   "pillar": "research",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.921,
+    "velocity": 0.239,
+    "watchlist": 0.25
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
+   "entities": [],
+   "topics": [
+    "training and inference"
+   ],
+   "members": [
+    {
+     "source": "hf_papers",
+     "publisher": "arXiv (via Hugging Face Daily Papers)",
+     "tier": "primary",
+     "url": "https://arxiv.org/abs/2612.21769",
+     "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
+     "summary": "Pull-Push Vector Quantization replaces auxiliary codebook and commitment losses by passing reconstruction gradients to all codes through a Gaussian kernel, improving VQ tokenizer training and autoregressive image generation.",
+     "author": "Joowon Kim, Jung Hyun Lee, Joonsuk Park, Eunho Yang et al.",
+     "published_at": "2026-12-14T19:00:00Z",
+     "metrics": {
+      "comments": 2,
+      "upvotes": 41
+     },
+     "discussion_url": "https://huggingface.co/papers/2612.21769",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c029",
+   "score": 0.4051,
+   "pillar": "projects",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.859,
+    "velocity": 0.41,
+    "watchlist": 0.5
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "mirabase/mirabase: An open-source context system for AI agents and teams. Agentic Dropbox with memory and more: people and agents share versioned files and knowledge, and each agent gets cited context for its task.",
+   "entities": [],
+   "topics": [
+    "agent-memory",
+    "agentic-ai",
+    "ai-agents",
+    "ai-memory",
+    "agents"
+   ],
+   "members": [
+    {
+     "source": "github_trending",
+     "publisher": "GitHub",
+     "tier": "primary",
+     "url": "https://github.com/mirabase/mirabase",
+     "title": "mirabase/mirabase: An open-source context system for AI agents and teams. Agentic Dropbox with memory and more: people and agents share versioned files and knowledge, and each agent gets cited context for its task.",
+     "summary": "An open-source context system for AI agents and teams. Agentic Dropbox with memory and more: people and agents share versioned files and knowledge, and each agent gets cited context for its task. (721 stars, +142 in the window; TypeScript)",
+     "author": "mirabase",
+     "published_at": "2026-12-18T23:34:32Z",
+     "metrics": {
+      "stars": 721,
+      "stars_delta": 142
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c036",
+   "score": 0.4023,
+   "pillar": "research",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.81,
+    "velocity": 0.226,
+    "watchlist": 0.5
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
+   "entities": [],
+   "topics": [
+    "models"
+   ],
+   "members": [
+    {
+     "source": "hf_papers",
+     "publisher": "arXiv (via Hugging Face Daily Papers)",
+     "tier": "primary",
+     "url": "https://arxiv.org/abs/2612.23913",
+     "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
+     "summary": "Cosmos-Latent-Policy uses a lightweight latent gateway and action expert within a frozen video world model to enable efficient robotic control without video generation, achieving strong simulated and real-world performance.",
+     "author": "Ziyu Shan, Xiao Ma, Gaoyuan Wu, Dikai Liu et al.",
+     "published_at": "2026-12-14T19:00:00Z",
+     "metrics": {
+      "comments": 2,
+      "upvotes": 37
+     },
+     "discussion_url": "https://huggingface.co/papers/2612.23913",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c053",
+   "score": 0.4008,
+   "pillar": "projects",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.862,
+    "velocity": 0.372,
+    "watchlist": 0.5
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "rustyardorg/rustyard: Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+   "entities": [],
+   "topics": [
+    "ai-agents",
+    "app-store",
+    "cli",
+    "cross-platform",
+    "agents"
+   ],
+   "members": [
+    {
+     "source": "github_trending",
+     "publisher": "GitHub",
+     "tier": "primary",
+     "url": "https://github.com/rustyardorg/rustyard",
+     "title": "rustyardorg/rustyard: Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+     "summary": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry. (400 stars, +109 in the window; Rust)",
+     "author": "rustyardorg",
+     "published_at": "2026-12-19T00:33:57Z",
+     "metrics": {
+      "stars": 400,
+      "stars_delta": 109
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c017",
+   "score": 0.4006,
+   "pillar": "projects",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.883,
+    "velocity": 0.536,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "sansan0/TrendRadar: ⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI 舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报直推手机，支持接入 MCP 架构，赋能 AI 自然语言对话分析、实时检索、情感洞察与趋势预测。支持…",
+   "entities": [],
+   "topics": [
+    "ai",
+    "bark",
+    "data-analysis",
+    "deepseek"
+   ],
+   "members": [
+    {
+     "source": "github_trending",
+     "publisher": "GitHub",
+     "tier": "primary",
+     "url": "https://github.com/sansan0/trendradar",
+     "title": "sansan0/TrendRadar: ⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI 舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报直推手机，支持接入 MCP 架构，赋能 AI 自然语言对话分析、实时检索、情感洞察与趋势预测。支持…",
+     "summary": "⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & smart alerts.🎯 告别信息过载，你的 AI 舆情监控助手与热点筛选工具！聚合多平台热点 + RSS 订阅 + 定时联网搜索，支持关键词与 AI 智能筛选。AI 翻译 + AI 分析简报直推手机，支持接入 MCP 架构，赋能 AI 自然语言对话分析、实时检索、情感洞察与趋势预测。支持 Docker，数据本地/云端自持。集成微信/飞书/钉钉/Telegram/邮件/ntfy/Bark/Slack 等渠道智能推送。 (64,489 stars, +324 in the window; TypeScript)",
+     "author": "sansan0",
+     "published_at": "2026-12-18T14:04:57Z",
+     "metrics": {
+      "stars": 64489,
+      "stars_delta": 324
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c003",
+   "score": 0.3998,
+   "pillar": "research",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.881,
+    "velocity": 0.23,
+    "watchlist": 0.25
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+   "entities": [],
+   "topics": [
+    "training and inference",
+    "compute and chips"
+   ],
+   "members": [
+    {
+     "source": "hf_papers",
+     "publisher": "arXiv (via Hugging Face Daily Papers)",
+     "tier": "primary",
+     "url": "https://arxiv.org/abs/2612.29408",
+     "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+     "summary": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and practical challenges, each with a human expert reference and compute budget. We evaluate…",
+     "author": "Hanoona Rasheed, Mohammed Irfan Kurpath, Mohamed Atef Abouelhadid, Ankan Deria et al.",
+     "published_at": "2026-12-17T13:54:49Z",
+     "metrics": {
+      "comments": 2,
+      "upvotes": 38
+     },
+     "discussion_url": "https://huggingface.co/papers/2612.29408",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c057",
+   "score": 0.3966,
+   "pillar": "research",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.937,
+    "velocity": 0.242,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+   "entities": [],
+   "topics": [],
+   "members": [
+    {
+     "source": "hf_papers",
+     "publisher": "arXiv (via Hugging Face Daily Papers)",
+     "tier": "primary",
+     "url": "https://arxiv.org/abs/2612.26075",
+     "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+     "summary": "StreamDuo harmonizes past and present by distilling history and realtime teachers into a unified student for streaming video understanding under fixed memory.",
+     "author": "Junwei Chen, Jinrui Zhang, Zhiyuan Qi, Lei Zhang",
+     "published_at": "2026-12-15T19:00:00Z",
+     "metrics": {
+      "comments": 3,
+      "upvotes": 42
+     },
+     "discussion_url": "https://huggingface.co/papers/2612.26075",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c048",
+   "score": 0.3959,
+   "pillar": "research",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.884,
+    "velocity": 0.29,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+   "entities": [],
+   "topics": [],
+   "members": [
+    {
+     "source": "hf_papers",
+     "publisher": "arXiv (via Hugging Face Daily Papers)",
+     "tier": "primary",
+     "url": "https://arxiv.org/abs/2612.29160",
+     "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+     "summary": "ESPA enables large language models to run locally on consumer devices by co-optimizing memory, computation, and context handling while preserving privacy through sandboxed data access.",
+     "author": "Zhixuan Liu, Ziyue Xu, Yixing Zhang, Zhuoyu Wu et al.",
+     "published_at": "2026-12-17T12:08:15Z",
+     "metrics": {
+      "comments": 1,
+      "upvotes": 61
+     },
+     "discussion_url": "https://huggingface.co/papers/2612.29160",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c006",
+   "score": 0.3956,
+   "pillar": "research",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.855,
+    "velocity": 0.223,
+    "watchlist": 0.25
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+   "entities": [],
+   "topics": [
+    "models"
+   ],
+   "members": [
+    {
+     "source": "hf_papers",
+     "publisher": "arXiv (via Hugging Face Daily Papers)",
+     "tier": "primary",
+     "url": "https://arxiv.org/abs/2612.26709",
+     "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+     "summary": "In code-driven world models, coding agents author a world as an executable program whose coarse proxy videos guide a video diffusion model toward realistic observations. As the creator of this world, the agent should be responsible for observing it, revising it, and making it increasingly realistic and faithful to its intended design. We introduce AuraWorld, an agent harness for self-evolving code world models in which agents leverage their coding and review capabilities to continually improve…",
+     "author": "Yaqi Zhao, Zeyue Tian, Lin Wang, Mingzhe Zheng et al.",
+     "published_at": "2026-12-15T19:00:00Z",
+     "metrics": {
+      "comments": 2,
+      "upvotes": 36
+     },
+     "discussion_url": "https://huggingface.co/papers/2612.26709",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c026",
+   "score": 0.3939,
+   "pillar": "research",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.912,
+    "velocity": 0.153,
+    "watchlist": 0.25
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+   "entities": [],
+   "topics": [
+    "models"
+   ],
+   "members": [
+    {
+     "source": "hf_papers",
+     "publisher": "arXiv (via Hugging Face Daily Papers)",
+     "tier": "primary",
+     "url": "https://arxiv.org/abs/2612.29130",
+     "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+     "summary": "StereoGraft converts frozen text-to-video models into stereo video generators without training by branching a right view from the left view's sampling trajectory via depth-guided latent warping and a donor chain that maintains cross-view agreement.",
+     "author": "Israel Ben David, Noam Issachar, Matan Levy, Dani Lischinski",
+     "published_at": "2026-12-17T11:53:57Z",
+     "metrics": {
+      "comments": 1,
+      "upvotes": 19
+     },
+     "discussion_url": "https://huggingface.co/papers/2612.29130",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c015",
+   "score": 0.3938,
+   "pillar": "research",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.876,
+    "velocity": 0.281,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+   "entities": [],
+   "topics": [],
+   "members": [
+    {
+     "source": "hf_papers",
+     "publisher": "arXiv (via Hugging Face Daily Papers)",
+     "tier": "primary",
+     "url": "https://arxiv.org/abs/2612.25958",
+     "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+     "summary": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing to separate specialist models. PixVerse Omni-One, our multimodal architecture, runs on the OmniCore computational engine. For spatiotemporal contexts exceeding one million tokens, Flow-Adaptive Sparse Attention controls…",
+     "author": "Lionel Deng, Muyuan Lin, Jason Chen, Muyao Chen et al.",
+     "published_at": "2026-12-15T19:00:00Z",
+     "metrics": {
+      "comments": 2,
+      "upvotes": 57
+     },
+     "discussion_url": "https://huggingface.co/papers/2612.25958",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  }
+ ],
+ "ranking": [
+  {
+   "id": "c090",
+   "score": 0.8504,
+   "pillar": "top",
+   "title": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda"
+  },
+  {
+   "id": "c123",
+   "score": 0.7706,
+   "pillar": "policy",
+   "title": "Mom sues Google, says Gemini urged teen daughter to run away"
+  },
+  {
+   "id": "c130",
+   "score": 0.7167,
+   "pillar": "top",
+   "title": "A US judge cuts a $110.7M verdict against Apple for infringing a 3G patent to $2, ruling the award for Spain's TOT Power"
+  },
+  {
+   "id": "c099",
+   "score": 0.6162,
+   "pillar": "top",
+   "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks"
+  },
+  {
+   "id": "c094",
+   "score": 0.6032,
+   "pillar": "top",
+   "title": "Foundation Friday: Google, OpenAI and Meta release new AI models"
+  },
+  {
+   "id": "c138",
+   "score": 0.6013,
+   "pillar": "releases",
+   "title": "Meta unveils Muse Glimmer 1.5, a dense 30B open-weight model that it says is competitive with Haiku 5.5, and releases mu"
+  },
+  {
+   "id": "c095",
+   "score": 0.5997,
+   "pillar": "policy",
+   "title": "AI hits the government buzzsaw, encryption hits its Y2K moment and AI gets physical"
+  },
+  {
+   "id": "c101",
+   "score": 0.5996,
+   "pillar": "top",
+   "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents"
+  },
+  {
+   "id": "c139",
+   "score": 0.5913,
+   "pillar": "top",
+   "title": "Amazon signs a deal with Zipline for some drone deliveries beginning next year, after previously relying solely on its o"
+  },
+  {
+   "id": "c096",
+   "score": 0.5877,
+   "pillar": "policy",
+   "title": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report"
+  },
+  {
+   "id": "c145",
+   "score": 0.5874,
+   "pillar": "top",
+   "title": "OpenAI, Anthropic Aim to Set Limits on Self-Improving AI"
+  },
+  {
+   "id": "c113",
+   "score": 0.5827,
+   "pillar": "top",
+   "title": "Fender changes its online store's instructions for AI agents after accusations of prompt injection"
+  },
+  {
+   "id": "c135",
+   "score": 0.582,
+   "pillar": "top",
+   "title": "Letter: Nvidia's board told Sen. Booker that Scott Bessent and DNI Jay Clayton spoke to it about national security while"
+  },
+  {
+   "id": "c100",
+   "score": 0.58,
+   "pillar": "top",
+   "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time"
+  },
+  {
+   "id": "c111",
+   "score": 0.578,
+   "pillar": "top",
+   "title": "How to adjust the onscreen keyboard on your iPad"
+  },
+  {
+   "id": "c097",
+   "score": 0.5764,
+   "pillar": "releases",
+   "title": "Thinking Machines debuts multimodal Inkling Interaction model"
+  },
+  {
+   "id": "c105",
+   "score": 0.5762,
+   "pillar": "releases",
+   "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model"
+  },
+  {
+   "id": "c112",
+   "score": 0.5756,
+   "pillar": "top",
+   "title": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy"
+  },
+  {
+   "id": "c136",
+   "score": 0.575,
+   "pillar": "money",
+   "title": "Anthropic stock closes up 12.78%, lifting the company's market cap above $2T for the first time, as investors' confidenc"
+  },
+  {
+   "id": "c116",
+   "score": 0.5746,
+   "pillar": "top",
+   "title": "OpenAI adds live video chat to ChatGPT"
+  },
+  {
+   "id": "c137",
+   "score": 0.5702,
+   "pillar": "top",
+   "title": "OpenAI says its chief research officer Mark Chen is reassuming direct oversight of the company's safety teams, reversing"
+  },
+  {
+   "id": "c092",
+   "score": 0.5695,
+   "pillar": "top",
+   "title": "Doctors fear AI could hurt patients, but they’re still training it"
+  },
+  {
+   "id": "c114",
+   "score": 0.5686,
+   "pillar": "top",
+   "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology"
+  },
+  {
+   "id": "c140",
+   "score": 0.5683,
+   "pillar": "top",
+   "title": "Nvidia’s Board Tells Congress It Had to Bring Jensen Huang Back"
+  },
+  {
+   "id": "c144",
+   "score": 0.5682,
+   "pillar": "top",
+   "title": "Oracle-OpenAI Data Center Gas Pipeline Delayed for Three Months"
+  },
+  {
+   "id": "c109",
+   "score": 0.5674,
+   "pillar": "top",
+   "title": "A Kill Switch for AI Chips Is a Security Nightmare"
+  },
+  {
+   "id": "c146",
+   "score": 0.5673,
+   "pillar": "top",
+   "title": "Amazon Taps Rival Zipline for Drone Deliveries in 2027"
+  },
+  {
+   "id": "c102",
+   "score": 0.5657,
+   "pillar": "top",
+   "title": "Anthropic paid UK staff £1.2m on average last year"
+  },
+  {
+   "id": "c143",
+   "score": 0.5653,
+   "pillar": "top",
+   "title": "Nvidia’s Madison Huang Turns on Charm to Rebuild Father’s Status"
+  },
+  {
+   "id": "c098",
+   "score": 0.5644,
+   "pillar": "top",
+   "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests"
+  },
+  {
+   "id": "c091",
+   "score": 0.5643,
+   "pillar": "money",
+   "title": "Savitar Enterprises raises $45M for its AI operating system for energy and utilities"
+  },
+  {
+   "id": "c142",
+   "score": 0.5642,
+   "pillar": "top",
+   "title": "See How Much Nvidia Stock Is Held by Members of Congress"
+  },
+  {
+   "id": "c132",
+   "score": 0.5622,
+   "pillar": "top",
+   "title": "Meta adds a feature called Interests letting Muse share users' interests and shopping preferences with Facebook and Inst"
+  },
+  {
+   "id": "c129",
+   "score": 0.5613,
+   "pillar": "top",
+   "title": "ChatGPT's voice mode can see now too"
+  },
+  {
+   "id": "c122",
+   "score": 0.5592,
+   "pillar": "top",
+   "title": "ChatGPT’s $300 doughnut speaker with moving parts and no screen is delayed – again"
+  },
+  {
+   "id": "c133",
+   "score": 0.5584,
+   "pillar": "top",
+   "title": "Sources: Jensen Huang aggressively pushed back against the Biden administration's AI diffusion rule in a Jan. 2025 call;"
+  },
+  {
+   "id": "c147",
+   "score": 0.558,
+   "pillar": "top",
+   "title": "Nvidia Eyes New Cloud Business Model as Scrutiny Mounts"
+  },
+  {
+   "id": "c134",
+   "score": 0.5573,
+   "pillar": "top",
+   "title": "OpenAI expands Skydive to Windows and says users on Plus and Business Standard plans can try Skydive for free for one ho"
+  },
+  {
+   "id": "c089",
+   "score": 0.5571,
+   "pillar": "top",
+   "title": "Christmas: never as starry as advertised | Brief letters"
+  },
+  {
+   "id": "c127",
+   "score": 0.5554,
+   "pillar": "top",
+   "title": "The rapid pace of AI progress is a little bit illusory"
+  },
+  {
+   "id": "c118",
+   "score": 0.555,
+   "pillar": "top",
+   "title": "Lutnick survived US Senate hearing, but his chips deals might not"
+  },
+  {
+   "id": "c141",
+   "score": 0.5543,
+   "pillar": "top",
+   "title": "OpenAI Reverses Summer Safety Shake-Up After Researcher Clashes"
+  },
+  {
+   "id": "c115",
+   "score": 0.5542,
+   "pillar": "top",
+   "title": "Gmail won’t kill ‘Send as’ after all – but Gmailify and POP still end in 2027"
+  },
+  {
+   "id": "c121",
+   "score": 0.552,
+   "pillar": "top",
+   "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines"
+  },
+  {
+   "id": "c110",
+   "score": 0.5515,
+   "pillar": "top",
+   "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse"
+  },
+  {
+   "id": "c084",
+   "score": 0.5503,
+   "pillar": "pulse",
+   "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators"
+  },
+  {
+   "id": "c120",
+   "score": 0.5494,
+   "pillar": "top",
+   "title": "AI pillow talk: goodnight data, goodnight supply chains | Jess Harwood"
+  },
+  {
+   "id": "c125",
+   "score": 0.5494,
+   "pillar": "top",
+   "title": "Drone swarm talks like dolphins to hide military comms while hunting subs"
+  },
+  {
+   "id": "c119",
+   "score": 0.5492,
+   "pillar": "top",
+   "title": "Samsung Wallet is giving away $20 gift cards if you tap twice – see if you qualify"
+  },
+  {
+   "id": "c108",
+   "score": 0.5473,
+   "pillar": "money",
+   "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes"
+  },
+  {
+   "id": "c117",
+   "score": 0.547,
+   "pillar": "top",
+   "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension"
+  },
+  {
+   "id": "c151",
+   "score": 0.547,
+   "pillar": "top",
+   "title": "Meta to Share Muse Data Across Apps To Improve Ad Targeting"
+  },
+  {
+   "id": "c149",
+   "score": 0.5453,
+   "pillar": "top",
+   "title": "Today in market democratisation: uninhibited Grok day-trading"
+  },
+  {
+   "id": "c150",
+   "score": 0.5435,
+   "pillar": "top",
+   "title": "FT People of the Year: Dario and Daniela Amodei"
+  },
+  {
+   "id": "c104",
+   "score": 0.5427,
+   "pillar": "money",
+   "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review"
+  },
+  {
+   "id": "c107",
+   "score": 0.5424,
+   "pillar": "top",
+   "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration."
+  },
+  {
+   "id": "c128",
+   "score": 0.5407,
+   "pillar": "top",
+   "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen"
+  },
+  {
+   "id": "c124",
+   "score": 0.5394,
+   "pillar": "top",
+   "title": "I gave my iPhone a classic iPod makeover – try it for free"
+  },
+  {
+   "id": "c148",
+   "score": 0.5394,
+   "pillar": "top",
+   "title": "Robinhood users trading with Grok AI can opt out of human controls"
+  },
+  {
+   "id": "c103",
+   "score": 0.5378,
+   "pillar": "policy",
+   "title": "FPF Roundtable Looks Inside AI Agents to Map Privacy Risks and Safeguards"
+  },
+  {
+   "id": "c173",
+   "score": 0.5365,
+   "pillar": "pulse",
+   "title": "Anthropic has published a research preview of a new Rust-like programming language called Rattle. No announcement yet, I"
+  },
+  {
+   "id": "c126",
+   "score": 0.5349,
+   "pillar": "top",
+   "title": "Your Apple Watch just got ChatGPT Dots to handle calls, texts, and even tasks"
+  },
+  {
+   "id": "c093",
+   "score": 0.5146,
+   "pillar": "policy",
+   "title": "China’s military sought banned Nvidia chips for shadowy air base, records show"
+  },
+  {
+   "id": "c131",
+   "score": 0.5065,
+   "pillar": "policy",
+   "title": "Congress Should Apply the Nvidia Toxicity Test to Tech’s Trade Groups"
+  },
+  {
+   "id": "c088",
+   "score": 0.4921,
+   "pillar": "policy",
+   "title": "The Copyright Office Belongs in a Library, Not in the President’s Hands"
+  },
+  {
+   "id": "c179",
+   "score": 0.4669,
+   "pillar": "pulse",
+   "title": "Another Google engineer has resigned from the tech giant over mounting concerns that AI is being developed too quickly"
+  },
+  {
+   "id": "c018",
+   "score": 0.4619,
+   "pillar": "top",
+   "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore"
+  },
+  {
+   "id": "c056",
+   "score": 0.4608,
+   "pillar": "top",
+   "title": "Run Any Inference Engine in Its Own Container with a More Modular Dynamo"
+  },
+  {
+   "id": "c153",
+   "score": 0.4567,
+   "pillar": "pulse",
+   "title": "ChatGPT talked with mass shooters about: • making 3D-printed gun parts • torturing victims • having violent sex • becomi"
+  },
+  {
+   "id": "c063",
+   "score": 0.456,
+   "pillar": "top",
+   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era"
+  },
+  {
+   "id": "c162",
+   "score": 0.45,
+   "pillar": "pulse",
+   "title": "Joined @stephruhle.bsky.social on MSNOW this morning to talk about our irrational markets, and how China has dogwalked A"
+  },
+  {
+   "id": "c184",
+   "score": 0.4499,
+   "pillar": "pulse",
+   "title": "I resigned from Google today. I ran the AI interpretability team for 3 years"
+  },
+  {
+   "id": "c183",
+   "score": 0.44,
+   "pillar": "pulse",
+   "title": "Muse Glimmer 1.5"
+  },
+  {
+   "id": "c152",
+   "score": 0.4368,
+   "pillar": "pulse",
+   "title": "Uma graça o presidente da Microsoft \"alertando\" para um colapso digital próximo, explicando que o uso da IA está fazendo"
+  },
+  {
+   "id": "c163",
+   "score": 0.4347,
+   "pillar": "pulse",
+   "title": "This accounting trick is a literal case study from Howard Schilit's Financial Shenanigans, a book about accounting manip"
+  },
+  {
+   "id": "c019",
+   "score": 0.4345,
+   "pillar": "top",
+   "title": "Set numeric targets in Amazon SageMaker AI inference recommendations"
+  },
+  {
+   "id": "c154",
+   "score": 0.4326,
+   "pillar": "pulse",
+   "title": "A prominent AI interpretability researcher has resigned from Google DeepMind: “I don't think the field is on track to so"
+  },
+  {
+   "id": "c172",
+   "score": 0.4316,
+   "pillar": "pulse",
+   "title": "another day, another year-start-flagship-at-home model huggingface.co/meta-models/... 34 on AAI, which is, again, the sa"
+  },
+  {
+   "id": "c049",
+   "score": 0.4305,
+   "pillar": "top",
+   "title": "Finding communities in a token graph speeds up long-context LLM inference"
+  },
+  {
+   "id": "c156",
+   "score": 0.426,
+   "pillar": "pulse",
+   "title": "Premium Newsletter: The Hater's Guide To Supermicro - one of the largest vendors of AI servers has a history of accounti"
+  },
+  {
+   "id": "c020",
+   "score": 0.425,
+   "pillar": "projects",
+   "title": "cheaper-inference/OmniRoute: ~11.8B free tokens a month. 516 providers, 78 with free access. 304 free models. One OpenAI"
+  },
+  {
+   "id": "c050",
+   "score": 0.425,
+   "pillar": "top",
+   "title": "Adding custom CodeQL queries to Code Scanning"
+  },
+  {
+   "id": "c165",
+   "score": 0.4231,
+   "pillar": "pulse",
+   "title": "The latest model of OpenAI’s chatbot can seemingly reconstruct shredded documents Former OpenAI intern Thijs Simonian po"
+  },
+  {
+   "id": "c005",
+   "score": 0.4212,
+   "pillar": "research",
+   "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments"
+  },
+  {
+   "id": "c039",
+   "score": 0.4209,
+   "pillar": "projects",
+   "title": "heygen-com/hyperframes: Open-source AI video editor: edit your own footage, or create and remake any video with Claude C"
+  },
+  {
+   "id": "c185",
+   "score": 0.4207,
+   "pillar": "pulse",
+   "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key"
+  },
+  {
+   "id": "c037",
+   "score": 0.4206,
+   "pillar": "projects",
+   "title": "ndragun92/gamedev-craft: Practical game development skills and guidelines for AI coding agents. Lessons from building an"
+  },
+  {
+   "id": "c161",
+   "score": 0.4194,
+   "pillar": "pulse",
+   "title": "\"Detective Ball said that Ms. Ortiz had demanded that her family put forward queries on her behalf. Sometimes, he said, "
+  },
+  {
+   "id": "c023",
+   "score": 0.4176,
+   "pillar": "projects",
+   "title": "Ebony-Vinyl/dsh-our-free-model: Our Free Model (OFM) 本地 AI 模型网关：接入 DeepSeek、Kimi、GLM、Qwen 等免费与自有账号渠道，提供 DSH 插件、独立服务与 Win"
+  },
+  {
+   "id": "c051",
+   "score": 0.417,
+   "pillar": "projects",
+   "title": "huizhi-ai/AI-IAM: Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_"
+  },
+  {
+   "id": "c180",
+   "score": 0.4151,
+   "pillar": "pulse",
+   "title": "Enquanto isso Sam Altman já matou não sei quantas pessoas por meio do ChatGPT e nada acontece feijoada"
+  },
+  {
+   "id": "c087",
+   "score": 0.4134,
+   "pillar": "top",
+   "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer"
+  },
+  {
+   "id": "c014",
+   "score": 0.4133,
+   "pillar": "top",
+   "title": "Control evals are pretty cursed"
+  },
+  {
+   "id": "c002",
+   "score": 0.4127,
+   "pillar": "research",
+   "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction"
+  },
+  {
+   "id": "c025",
+   "score": 0.4124,
+   "pillar": "top",
+   "title": "Progress on FlashProve: New features and improved efficiency"
+  },
+  {
+   "id": "c045",
+   "score": 0.4121,
+   "pillar": "projects",
+   "title": "BaaRai/ARTEX: ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Co"
+  },
+  {
+   "id": "c164",
+   "score": 0.4119,
+   "pillar": "pulse",
+   "title": "absolutely unreal how hard Dario is asking the US government to nationalize Anthropic. I believe Anthropic has genuine c"
+  },
+  {
+   "id": "c157",
+   "score": 0.4112,
+   "pillar": "pulse",
+   "title": "Seriously if Anthropic and OpenAI had just ignored the consumer market altogether and concentrated their pitch on indust"
+  },
+  {
+   "id": "c047",
+   "score": 0.4103,
+   "pillar": "projects",
+   "title": "morluto/rea: Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Dis"
+  },
+  {
+   "id": "c061",
+   "score": 0.4097,
+   "pillar": "top",
+   "title": "5 AI Compliance Tips For Startups"
+  },
+  {
+   "id": "c178",
+   "score": 0.4091,
+   "pillar": "pulse",
+   "title": "Amazon’s $18B investment in Anthropic is now worth $300B That’s 17x its original investment in just over 3 years Crazy n"
+  },
+  {
+   "id": "c035",
+   "score": 0.4061,
+   "pillar": "research",
+   "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses"
+  },
+  {
+   "id": "c029",
+   "score": 0.4051,
+   "pillar": "projects",
+   "title": "mirabase/mirabase: An open-source context system for AI agents and teams. Agentic Dropbox with memory and more: people a"
+  },
+  {
+   "id": "c086",
+   "score": 0.4051,
+   "pillar": "top",
+   "title": "Mathematical proof discovery with Gemini"
+  },
+  {
+   "id": "c160",
+   "score": 0.4045,
+   "pillar": "pulse",
+   "title": "“Riley is no more qualified to tell this story than a ChatGPT-generated article.” The story “does not engage in any mean"
+  },
+  {
+   "id": "c085",
+   "score": 0.4029,
+   "pillar": "top",
+   "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk"
+  },
+  {
+   "id": "c036",
+   "score": 0.4023,
+   "pillar": "research",
+   "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space"
+  },
+  {
+   "id": "c053",
+   "score": 0.4008,
+   "pillar": "projects",
+   "title": "rustyardorg/rustyard: Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agent"
+  },
+  {
+   "id": "c017",
+   "score": 0.4006,
+   "pillar": "projects",
+   "title": "sansan0/TrendRadar: ⭐AI-driven public opinion & trend monitor with multi-platform aggregation, RSS, web search, MCP & sm"
+  },
+  {
+   "id": "c003",
+   "score": 0.3998,
+   "pillar": "research",
+   "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?"
+  },
+  {
+   "id": "c062",
+   "score": 0.3995,
+   "pillar": "top",
+   "title": "Progress on provable inference for large language models"
+  },
+  {
+   "id": "c189",
+   "score": 0.3986,
+   "pillar": "pulse",
+   "title": "The Issue with Nvidia No One Is Talking About"
+  },
+  {
+   "id": "c052",
+   "score": 0.3973,
+   "pillar": "projects",
+   "title": "Leonxlnx/taste-skill: Agent skills that give coding agents taste: art direction, reference images and a browser check in"
+  },
+  {
+   "id": "c057",
+   "score": 0.3966,
+   "pillar": "research",
+   "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation"
+  },
+  {
+   "id": "c048",
+   "score": 0.3959,
+   "pillar": "research",
+   "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices"
+  },
+  {
+   "id": "c006",
+   "score": 0.3956,
+   "pillar": "research",
+   "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World"
+  },
+  {
+   "id": "c169",
+   "score": 0.3945,
+   "pillar": "pulse",
+   "title": "google releasing multiple models per month is starting to feel like openai/anthropic maybe overestimated their first mov"
+  },
+  {
+   "id": "c067",
+   "score": 0.3942,
+   "pillar": "projects",
+   "title": "BitterSecurity/Decepticon: Autonomous Hacking Agent for Red Team"
+  },
+  {
+   "id": "c026",
+   "score": 0.3939,
+   "pillar": "research",
+   "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching"
+  },
+  {
+   "id": "c015",
+   "score": 0.3938,
+   "pillar": "research",
+   "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation"
+  },
+  {
+   "id": "c034",
+   "score": 0.3929,
+   "pillar": "projects",
+   "title": "ai-job-search-dev/ai-job-search: The job search that runs on your machine. AI job application framework built on Claude "
+  },
+  {
+   "id": "c032",
+   "score": 0.3923,
+   "pillar": "research",
+   "title": "PEAR-Go: Learning to Use Robots Efficiently"
+  },
+  {
+   "id": "c171",
+   "score": 0.3915,
+   "pillar": "pulse",
+   "title": "I took a look at the potential biological discoveries made by Anthropic's Claude AI. They're definitely not worth spendi"
+  },
+  {
+   "id": "c055",
+   "score": 0.3902,
+   "pillar": "projects",
+   "title": "future-agi/omega: Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent "
+  },
+  {
+   "id": "c060",
+   "score": 0.39,
+   "pillar": "projects",
+   "title": "ftooling/fcode: Native Rust coding-agent harness — CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm"
+  },
+  {
+   "id": "c042",
+   "score": 0.3898,
+   "pillar": "projects",
+   "title": "garrytan/gstack: Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their"
+  },
+  {
+   "id": "c043",
+   "score": 0.3897,
+   "pillar": "research",
+   "title": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models"
+  },
+  {
+   "id": "c191",
+   "score": 0.3891,
+   "pillar": "pulse",
+   "title": "ring the bell 9to5google.com/2026/12/18/g..."
+  },
+  {
+   "id": "c011",
+   "score": 0.389,
+   "pillar": "research",
+   "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments"
+  },
+  {
+   "id": "c027",
+   "score": 0.3877,
+   "pillar": "research",
+   "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation"
+  },
+  {
+   "id": "c058",
+   "score": 0.3874,
+   "pillar": "top",
+   "title": "AI for Scientific Discovery: How Researchers Use Claude"
+  },
+  {
+   "id": "c159",
+   "score": 0.3858,
+   "pillar": "pulse",
+   "title": "FYI for those in the Anthropic-settlement queue: ACH transfer, for Anthropic \"refund,\" showed up in bank acct today, at "
+  },
+  {
+   "id": "c013",
+   "score": 0.383,
+   "pillar": "research",
+   "title": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos"
+  },
+  {
+   "id": "c186",
+   "score": 0.3828,
+   "pillar": "pulse",
+   "title": "Major US retailers pull AI chatbot toys after troubling consumer tests"
+  },
+  {
+   "id": "c166",
+   "score": 0.3813,
+   "pillar": "pulse",
+   "title": "\"Inside Higher Ed spoke with the adjunct named in a New York Times opinion piece about AI agents and education. She said"
+  },
+  {
+   "id": "c033",
+   "score": 0.3802,
+   "pillar": "research",
+   "title": "Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models"
+  },
+  {
+   "id": "c041",
+   "score": 0.3801,
+   "pillar": "projects",
+   "title": "firecrawl/firecrawl: Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to t"
+  },
+  {
+   "id": "c010",
+   "score": 0.3798,
+   "pillar": "research",
+   "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops"
+  },
+  {
+   "id": "c016",
+   "score": 0.3793,
+   "pillar": "research",
+   "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence"
+  },
+  {
+   "id": "c068",
+   "score": 0.378,
+   "pillar": "projects",
+   "title": "NousResearch/hermes-agent: The agent that grows with you"
+  },
+  {
+   "id": "c188",
+   "score": 0.3776,
+   "pillar": "pulse",
+   "title": "Nvidia's Smooth Profit Margins Deserve More Scrutiny"
+  },
+  {
+   "id": "c176",
+   "score": 0.3775,
+   "pillar": "pulse",
+   "title": "Joining @stephruhle.bsky.social at 9:25AM ET to talk about the AI bubble, Lutnick, NVIDIA and the \"AI arms race\" with Ch"
+  },
+  {
+   "id": "c182",
+   "score": 0.3773,
+   "pillar": "pulse",
+   "title": "Gemini Helium Terra / Sonnet level, but better blog.google/innovation-a..."
+  },
+  {
+   "id": "c168",
+   "score": 0.3768,
+   "pillar": "pulse",
+   "title": "🍎 Mistral 5 Nano (95B-A7B) is already running on Apple Silicon with experimental MLX support! Available quantizations: 🔹"
+  },
+  {
+   "id": "c065",
+   "score": 0.3754,
+   "pillar": "projects",
+   "title": "paperclipai/paperclip: The open-source app everyone uses to manage agents at work"
+  },
+  {
+   "id": "c187",
+   "score": 0.3732,
+   "pillar": "pulse",
+   "title": "Using Apple's foundation models in Wolfram Language sessions"
+  },
+  {
+   "id": "c001",
+   "score": 0.3719,
+   "pillar": "research",
+   "title": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization"
+  },
+  {
+   "id": "c174",
+   "score": 0.371,
+   "pillar": "pulse",
+   "title": "Grantees have to have either a Claude Team or Claude Enterprise account to apply. Meaning to even APPLY you and/or your "
+  },
+  {
+   "id": "c031",
+   "score": 0.3685,
+   "pillar": "research",
+   "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation"
+  },
+  {
+   "id": "c155",
+   "score": 0.3677,
+   "pillar": "pulse",
+   "title": "I've been playing with using the Patchwork Simulation approach we introduced in arXiv:2612.06180 to simulate the Algorit"
+  }
+ ]
+}
