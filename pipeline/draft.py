@@ -212,15 +212,17 @@ def promote_news_lead(items: list[dict]) -> dict | None:
 
     A company's own announcement alone should not lead while news reporting is available. The first news-reported
     top story moves to the front; if no top story has news coverage, the highest-scoring news-reported story from
-    another section (quick items last, never projects or pulse) joins the top section as the lead.
-    Returns the item moved to the front, or None when nothing changed.
+    another section (quick items last, never projects or pulse) that meets the lead sourcing rule joins the top
+    section as the lead. Returns the item moved to the front, or None when nothing changed.
     """
     tops = sorted((it for it in items if it["section"] == "top"), key=lambda it: it["rank"])
     if tops and has_news(tops[0]["sources"]):
         return None
     lead = next((it for it in tops if has_news(it["sources"])), None)
     if lead is None:
-        others = [it for it in items if it["section"] not in ("top", "projects", "pulse") and has_news(it["sources"])]
+        # It must still meet the lead sourcing rule, or the verifier moves it straight back out of Top Stories.
+        others = [it for it in items if it["section"] not in ("top", "projects", "pulse")
+                  and has_news(it["sources"]) and lead_ok(it["sources"])]
         if not others:
             return None
         lead = max(others, key=lambda it: (it["section"] != "quick", it.get("score", 0)))

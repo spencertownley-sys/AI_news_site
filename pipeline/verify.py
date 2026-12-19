@@ -189,6 +189,12 @@ def numbers_missing(text: str, evidence: str) -> list[str]:
     return list(dict.fromkeys(out))
 
 
+def headline_is_about(headline: str, title: str) -> bool:
+    """True when the edition headline is this item's title, whole or clipped with an ellipsis."""
+    head = headline.strip().rstrip("…").strip()
+    return bool(head) and title.strip().startswith(head)
+
+
 def lead_ok(sources: list[dict]) -> bool:
     if any(s.get("tier") == "primary" for s in sources):
         return True
@@ -375,6 +381,10 @@ def repair(edition, meta: dict, items: list[dict], findings: list[dict], ev: Evi
             it["section"], it["type"] = "quick", "quick"
             changed.add(it["id"])
             log_rows.append({"item_id": it["id"], "action": "moved out of Top Stories", "reason": f["note"]})
+            if headline_is_about(meta.get("headline", ""), it["title"]):
+                # The headline described this item; it now names the story that leads instead.
+                lead = next((x for x in items if x["section"] == "top" and x["id"] != it["id"]), None)
+                meta["headline"] = clip(it["title"] if lead is None else lead["title"], 110)
         else:
             need_model.setdefault(it["id"], []).append(f)
     meta["sixty_second_read"] = [b for b in meta.get("sixty_second_read") or [] if b]

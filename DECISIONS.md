@@ -74,12 +74,14 @@ Choices made where the brief was silent or where reality forced a change. One li
   primary 0.8, a story takes the best tier and boost among its sources, and broad company blogs (IBM, NVIDIA,
   Databricks, Amazon, Meta, Microsoft, MIT) only contribute posts that mention an AI topic. Primary sources still
   decide lead eligibility and confidence labels.
-- **The lead needs news coverage whenever the edition has any (changed Dec 18, at the owner's request).** A
-  company's own post could still lead on its own, as an ElevenLabs customer story did on Dec 14. Now the first
-  top story must have at least one press source: a news-reported top story moves to the front, and if no top
-  story has one, the highest-scoring news-reported story from another section (not projects or social pulse)
-  joins the top section as the lead. The editor is told the same rule, and if the lead changes after drafting,
-  the headline follows it. A company post still leads when nothing in the edition was reported by the press.
+- **The lead needs news coverage whenever the edition has a story that can lead (changed Dec 18-19, at the
+  owner's request).** A company's own post could lead on its own, as an ElevenLabs customer story did on Dec 14.
+  Now a top story with a press source moves to the front; if no top story has one, the highest-scoring story from
+  another section (not projects or social pulse) that has a press source and still meets the brief's lead rule
+  (a primary source or two independent publishers) joins Top Stories as the lead. A single-outlet report cannot
+  lead: the first try did that on Dec 19 and the verifier moved the story back out, leaving the headline on a
+  Quick Hit. The verifier now also re-points the headline when it moves the lead out of Top Stories. When no
+  story qualifies, the company post still leads. The editor is told the same rule once a key is set.
 - **General news organisations and Techmeme were added as sources.** The Guardian, NYT, WSJ, Washington Post, BBC,
   NPR, The Atlantic, LA Times, Nikkei Asia and Engadget, all fetched where robots.txt allows (Reuters, AP, Axios and
   Business Insider disallow it). Techmeme entries are credited to the outlet they link to, with only Techmeme's

@@ -114,7 +114,7 @@ def test_lead_prefers_a_news_reported_top_story():
 def test_lead_pulls_in_news_from_another_section_when_top_has_none():
     from pipeline.draft import promote_news_lead
     items = [_item("company post", "top", 0, ["primary"]), _item("repo", "projects", 1, ["press"], 0.9),
-             _item("brief", "quick", 2, ["press"], 0.8), _item("deal", "money", 3, ["press"], 0.4)]
+             _item("brief", "quick", 2, ["press", "press"], 0.8), _item("deal", "money", 3, ["press", "press"], 0.4)]
     lead = promote_news_lead(items)
     assert lead["title"] == "deal" and lead["section"] == "top" and lead["type"] == core.SECTION_TYPE["top"]
     assert lead["rank"] < 0
@@ -124,3 +124,20 @@ def test_lead_unchanged_when_already_reported_or_no_news_exists():
     from pipeline.draft import promote_news_lead
     assert promote_news_lead([_item("reported", "top", 0, ["press"]), _item("b", "top", 1, ["primary"])]) is None
     assert promote_news_lead([_item("company post", "top", 0, ["primary"]), _item("chat", "pulse", 1, ["press"])]) is None
+
+
+def test_promoted_lead_must_meet_the_lead_sourcing_rule():
+    from pipeline.draft import promote_news_lead
+    one_outlet = _item("one outlet", "quick", 1, ["press", "social"], 0.9)
+    two_outlets = _item("two outlets", "policy", 2, ["press", "press"], 0.3)
+    items = [_item("company post", "top", 0, ["primary"]), one_outlet, two_outlets]
+    assert promote_news_lead(items)["title"] == "two outlets"
+    assert one_outlet["section"] == "quick"
+    assert promote_news_lead([_item("company post", "top", 0, ["primary"]), _item("solo", "money", 1, ["press"])]) is None
+
+
+def test_headline_is_about_handles_clipped_titles():
+    from pipeline.verify import headline_is_about
+    assert headline_is_about("Former employees say OpenAI…", "Former employees say OpenAI and Anthropic prioritized")
+    assert not headline_is_about("Something else", "Former employees say OpenAI")
+    assert not headline_is_about("", "Anything")
