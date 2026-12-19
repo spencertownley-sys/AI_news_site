@@ -47,19 +47,20 @@ WINDOW_HOURS = {"am": 14, "pm": 12, "weekly": 7 * 24}
 MAX_WINDOW_HOURS = 36
 
 SECTIONS = [
-    ("top", "Top Stories"),
-    ("releases", "Releases & Models"),
+    ("top", "The News"),                  # reported by news organisations; the lead is always one of these
+    ("company", "From the Companies"),    # announcements companies published themselves
+    ("releases", "Releases & Models"),    # older editions only; new editions file releases under the two above
     ("research", "Research"),
     ("projects", "Projects & Open Source"),
-    ("policy", "Policy & Regulation"),
-    ("money", "Money & Markets"),
-    ("pulse", "Social Pulse"),
+    ("policy", "Policy & Regulation"),    # government and regulator documents
+    ("money", "Money & Markets"),         # filings
+    ("pulse", "Social Pulse"),            # older editions only; The Hype replaced it
     ("quick", "Quick Hits"),
 ]
 SECTION_TITLES = dict(SECTIONS)
 # Default item type per section (an item's type can differ, e.g. a paper that leads).
 SECTION_TYPE = {
-    "top": "story", "releases": "release", "research": "paper", "projects": "project",
+    "top": "story", "company": "story", "releases": "release", "research": "paper", "projects": "project",
     "policy": "policy", "money": "money", "pulse": "pulse", "quick": "quick",
 }
 ITEM_TYPES = ("story", "release", "project", "pulse", "paper", "policy", "money", "quick")

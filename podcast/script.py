@@ -36,8 +36,8 @@ when it reads better. Be warm and direct, not hyped. No filler banter.
 
 Structure:
 - chapters[0] "Intro": greeting with the edition name and date, the AI disclosure, then the headline in a sentence.
-- One chapter per main story or section that has material (use short plain titles, for example "Top stories", \
-"Releases", "Research", "Open source", "Policy", "Money", "Social pulse", "Quick hits"). Spend the most time on the \
+- One chapter per main story or section that has material (use short plain titles, for example "The news", \
+"From the companies", "Research", "Open source", "Policy", "Money", "Quick hits"). Spend the most time on the \
 top stories and on why they matter. Skip sections with nothing in them.
 - Last chapter "Sign-off": one or two lines, pointing to the site for sources.
 

@@ -83,9 +83,10 @@ import { url } from '../lib/url';
       <dd>A problem serious enough to stop automatic publication until a human reviews the edition.</dd>
     </dl>
     <p>
-      Every lead story needs a primary source or two independent sources. Among stories that meet that bar, one a
-      news organisation reported leads ahead of a company's own announcement. Each edition page shows the verifier's
-      severity, summary and notes.
+      Every story in The News, the lead included, must have been reported by a news organisation; a single outlet is
+      enough. A company's own announcement never leads: until the press reports it, it appears under From the
+      Companies. The verifier moves anything without news coverage out of The News. Each edition page shows the
+      verifier's severity, summary and notes.
     </p>
 
     <h2 id="confidence">Confidence labels</h2>
@@ -103,10 +104,25 @@ import { url } from '../lib/url';
       <strong>press</strong> (news reporting) or <strong>social</strong> (posts and discussion threads).
     </p>
 
-    <h2 id="social-pulse">Social Pulse</h2>
+    <h2 id="sections">Sections</h2>
+    <dl>
+      <dt>The News</dt>
+      <dd>Stories a news organisation reported. The first one leads the edition.</dd>
+      <dt>From the Companies</dt>
+      <dd>Announcements that AI companies, labs and universities published themselves and the press has not yet
+        reported. Their claims, in their words.</dd>
+      <dt>The Hype</dt>
+      <dd>The stories drawing the most attention, counted across news outlets, Bluesky and Threads posts, Hacker
+        News, Reddit, YouTube videos and podcast episodes. Only counts are shown, never a post's own words: each
+        entry is named by a news or company headline, the article a post links to, or a busy forum thread's title.
+        It measures attention, not truth or importance.</dd>
+      <dt>Research, Projects, Policy, Money, Quick Hits</dt>
+      <dd>Papers, open-source projects, government documents, company filings, and shorter items.</dd>
+    </dl>
     <p>
-      The <a href={url('pulse')}>Social Pulse</a> section comes from Bluesky and Threads, plus discussion on Hacker News
-      and Reddit. It is labelled as chatter, not confirmed news. No X, Instagram or Facebook content or embeds are used.
+      Social posts come from Bluesky and Threads only. No X, Instagram or Facebook content or embeds are used.
+      Editions published before December 20, 2026 used a Social Pulse section and a Top Stories section that could
+      be led by a company's own post.
     </p>
 
     <h2 id="podcast">Podcast</h2>

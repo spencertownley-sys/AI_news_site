@@ -45,17 +45,17 @@ its own product as established fact, and do not present what a social media post
 - Never write URLs. Cite sources by their ids in source_ids.
 
 # Sections
-- top: the most important events. Only candidates marked lead_eligible (a primary source, or two independent \
-publishers) may go here. Summary of 2 to 4 sentences.
-- releases: new models, products, features, versions. 1 to 3 sentences.
+- top (The News): events that news organisations reported. Only candidates marked lead_eligible (at least one \
+press source) may go here, and each item must cite a press source. Order by importance; the first item is the \
+edition's lead. Summary of 2 to 4 sentences.
+- company (From the Companies): announcements a company published itself (its blog, release notes, product page) \
+that no news organisation has reported yet. Attribute the claims to the company. 1 to 3 sentences.
 - research: papers and technical results. Say what was done and what was found, in plain language. 1 to 3 sentences.
 - projects: open-source projects and demos worth a look. Skip star-farmed, low-effort or spam repositories.
-- policy: regulation, legislation, courts, government and standards bodies.
-- money: funding, deals, earnings, filings, markets.
-- pulse: what people who work on AI are discussing on Bluesky, Threads, Hacker News and Reddit. Describe the \
-conversation and attribute views to handles or communities. This is chatter, not confirmed news. Skip jokes, insults, \
-pile-ons, personal attacks, rumours about private individuals, and anything you would not want to explain to the \
-person being discussed.
+- policy: documents from governments, legislatures, courts, regulators and standards bodies themselves.
+- money: company filings and official market disclosures.
+- Do not use the releases or pulse sections; they exist for older editions only. A release goes in top when the \
+press reported it and in company when only the company announced it.
 - quick: brief one-sentence items (30 words or fewer) for things worth knowing that did not earn a full entry. \
 why_it_matters may be an empty string for quick items.
 
@@ -75,9 +75,8 @@ are affected by AI; do not restate the summary. Titles are sentence case, 90 cha
 event rather than tease it. Use the reader's time well.
 
 # Output
-- headline: one plain sentence (90 characters or fewer) for the most important item in this edition. The first top \
-item is the lead and the headline describes it. When any top item has a press source, the lead must be one of those: \
-a company's own announcement alone does not lead while news reporting is available.
+- headline: one plain sentence (90 characters or fewer) for the lead: the first item in top. A company's own \
+announcement never leads.
 - sixty_second_read: 4 to 6 single-sentence bullets covering the most important items, each fully supported by the \
 items you wrote.
 - items: in the order they should appear within each section.
@@ -141,9 +140,12 @@ def weekly_candidates(edition) -> list[dict]:
             srcs = it.get("sources") or []
             tiers = {s.get("tier") for s in srcs}
             pubs = {s.get("publisher") for s in srcs if s.get("tier") != "social"}
+            pillar = it.get("section", "top")
+            if pillar in ("top", "releases", "pulse"):  # sections from before The News / From the Companies split
+                pillar = "top" if has_news(srcs) else "company" if "primary" in tiers else "quick"
             out.append({
-                "id": f"w{n:03d}", "score": float(it.get("score") or 0), "pillar": it.get("section", "top"),
-                "lead_eligible": "primary" in tiers or len(pubs) >= 2, "title": it.get("title", ""),
+                "id": f"w{n:03d}", "score": float(it.get("score") or 0), "pillar": pillar,
+                "lead_eligible": has_news(srcs), "title": it.get("title", ""),
                 "entities": it.get("entities") or [], "topics": it.get("topics") or [],
                 "published_in": eid, "confidence": it.get("confidence", "reported"),
                 "members": [{"publisher": s.get("publisher", ""), "tier": s.get("tier", "press"), "url": s["url"],
@@ -196,43 +198,16 @@ def tier_confidence(sources: list[dict], wanted: str) -> str:
     return wanted
 
 
-def lead_ok(sources: list[dict]) -> bool:
-    if any(s["tier"] == "primary" for s in sources):
-        return True
-    return len({s["publisher"].lower() for s in sources if s["tier"] != "social"}) >= 2
+TALK = {"bluesky", "threads", "podcasts", "youtube"}
 
 
 def has_news(sources: list[dict]) -> bool:
-    """True when a news organisation (press tier) reported the story, not only the company or social posts."""
-    return any(s.get("tier") == "press" for s in sources)
+    """True when a news organisation reported the story: a press source that is not a video or podcast."""
+    return any(s.get("tier") == "press" and not str(s.get("publisher", "")).startswith(("YouTube:", "Podcast:"))
+               for s in sources)
 
 
-def promote_news_lead(items: list[dict]) -> dict | None:
-    """Make the lead (the first top story) one that a news organisation reported, whenever the edition has one.
-
-    A company's own announcement alone should not lead while news reporting is available. The first news-reported
-    top story moves to the front; if no top story has news coverage, the highest-scoring news-reported story from
-    another section (quick items last, never projects or pulse) that meets the lead sourcing rule joins the top
-    section as the lead. Returns the item moved to the front, or None when nothing changed.
-    """
-    tops = sorted((it for it in items if it["section"] == "top"), key=lambda it: it["rank"])
-    if tops and has_news(tops[0]["sources"]):
-        return None
-    lead = next((it for it in tops if has_news(it["sources"])), None)
-    if lead is None:
-        # It must still meet the lead sourcing rule, or the verifier moves it straight back out of Top Stories.
-        others = [it for it in items if it["section"] not in ("top", "projects", "pulse")
-                  and has_news(it["sources"]) and lead_ok(it["sources"])]
-        if not others:
-            return None
-        lead = max(others, key=lambda it: (it["section"] != "quick", it.get("score", 0)))
-        lead["section"], lead["type"] = "top", core.SECTION_TYPE["top"]
-    lead["rank"] = min((it["rank"] for it in tops), default=0) - 1
-    return lead
-
-
-def build_items(edition, drafted: list[dict], cands: list[dict], quotas: dict, allowed_topics: list[str],
-                notes: dict | None = None) -> tuple[list[dict], dict]:
+def build_items(edition, drafted: list[dict], cands: list[dict], quotas: dict, allowed_topics: list[str]) -> tuple[list[dict], dict]:
     by_id = {c["id"]: c for c in cands}
     src_index: dict[str, tuple[dict, dict]] = {}
     for c in cands:
@@ -262,16 +237,16 @@ def build_items(edition, drafted: list[dict], cands: list[dict], quotas: dict, a
                         seen_urls.add(m["url"])
                         sources.append({"url": m["url"], "publisher": m["publisher"], "tier": m["tier"]})
         sources = sources[:6]
-        if section == "top" and not lead_ok(sources):
-            # A lead needs a primary source or two independent publishers. Try the
-            # cluster's other sources before demoting the item.
+        if section == "top" and not has_news(sources):
+            # The News holds only what news organisations reported. Add the cluster's press sources the
+            # editor did not cite; failing that, the item belongs with the companies' own posts.
             for cid in cids:
                 for m in by_id[cid]["members"]:
-                    if m["url"] not in seen_urls and m["tier"] != "social" and len(sources) < 6:
+                    if m["url"] not in seen_urls and m["tier"] == "press" and m.get("source") not in TALK and len(sources) < 6:
                         seen_urls.add(m["url"])
                         sources.append({"url": m["url"], "publisher": m["publisher"], "tier": m["tier"]})
-            if not lead_ok(sources):
-                section = "quick"
+            if not has_news(sources):
+                section = "company" if any(s["tier"] == "primary" for s in sources) else "quick"
         if per_section.get(section, 0) >= quotas.get(section, 6) + 2:
             if section == "quick":
                 continue
@@ -298,9 +273,6 @@ def build_items(edition, drafted: list[dict], cands: list[dict], quotas: dict, a
             "_clusters": cids,
         }
         items.append(item)
-    promoted = promote_news_lead(items)
-    if notes is not None:
-        notes["lead_promoted"] = promoted
     items = assemble.renumber(edition, items)
     for it in items:
         mapping[it["id"]] = it.pop("_clusters")
@@ -350,7 +322,7 @@ def digest_items(edition, cands: list[dict], quotas: dict) -> tuple[list[dict], 
         if section in ("projects", "policy") and c.get("features", {}).get("watchlist", 0) < 0.375:
             continue
         if section == "top" and not c.get("lead_eligible"):
-            section = "quick"
+            section = "company" if c["best_tier"] == "primary" else "quick"
         if counts.get(section, 0) >= quotas.get(section, 4):
             continue
         counts[section] = counts.get(section, 0) + 1
@@ -367,6 +339,18 @@ def digest_items(edition, cands: list[dict], quotas: dict) -> tuple[list[dict], 
     items, mapping = build_items(edition, drafted, cands, quotas, allowed)
     bullets = [f"{it['title']} ({it['sources'][0]['publisher']})" for it in items if it["section"] == "top"][:5]
     return items, mapping, bullets
+
+
+def hype_entries(raw: list[dict]) -> list[dict]:
+    """The Hype as published: headline, link and counts only. Nothing a social post or episode says is shown."""
+    out = []
+    for h in raw:
+        if not h.get("url") or not h.get("title"):
+            continue
+        out.append({"title": clip(re.sub(r"\s+", " ", h["title"]).strip(), 140), "url": h["url"],
+                    "publisher": h.get("publisher", ""), "signals": h.get("signals") or {},
+                    "discussion_url": h.get("discussion_url", "")})
+    return out
 
 
 # -------------------------------------------------------------------------- main
@@ -386,13 +370,14 @@ def main(argv: list[str] | None = None) -> int:
     else:
         scored = core.read_json(edition.raw_dir / "scored.json", {}) or {}
         cands, stats = scored.get("candidates", []), scored.get("stats", {})
+    hype = [] if weekly else hype_entries(scored.get("hype") or [])
 
     meta = {
         "id": edition.id, "kind": edition.kind, "label": edition.label, "date": edition.date,
         "title": f"{edition.label} · {edition.title()}", "headline": "",
         "published_at": "", "window": {"start": edition.window_start, "end": edition.window_end},
         "status": "draft", "mode": "full", "sixty_second_read": [], "sections": [],
-        "podcast": {"status": "pending"}, "verifier": {}, "stats": stats, "cost": {},
+        "podcast": {"status": "pending"}, "verifier": {}, "stats": stats, "cost": {}, "hype": hype,
     }
     if not cands:
         log("no candidates: nothing to draft (empty edition)", stage="draft")
@@ -417,11 +402,8 @@ def main(argv: list[str] | None = None) -> int:
     try:
         out = llm.call_json(edition_id=edition.id, stage="draft", system=SYSTEM + (WEEKLY_EXTRA if weekly else ""),
                             user=user, schema=SCHEMA, max_tokens=40000, expected_output_tokens=14000)
-        notes: dict = {}
-        items, mapping = build_items(edition, out.get("items", []), cands, quotas, allowed_topics, notes)
+        items, mapping = build_items(edition, out.get("items", []), cands, quotas, allowed_topics)
         meta["headline"] = clip((out.get("headline") or "").strip(), 160)
-        if notes.get("lead_promoted"):  # the model's headline was about a story that no longer leads
-            meta["headline"] = clip(notes["lead_promoted"]["title"], 110)
         meta["sixty_second_read"] = [b.strip() for b in out.get("sixty_second_read", []) if b and b.strip()][:6]
         if not items:
             raise llm.LLMUnavailable("the drafter returned no usable items")

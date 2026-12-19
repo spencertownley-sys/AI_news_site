@@ -7,7 +7,6 @@ Output: data/raw/<edition>/scored.json
 from __future__ import annotations
 
 import math
-import re
 import sys
 from datetime import timedelta
 
@@ -18,17 +17,6 @@ from .textsim import Neighbors, TfidfIndex, tokenize
 
 sys.path.insert(0, str(core.ROOT))
 from collectors.common import canonical_url, domain_of  # noqa: E402
-
-RELEASE_RE = re.compile(
-    r"\b(introduc\w+|launch\w*|releas\w+|announc\w+|unveil\w*|now available|generally available|open[- ]sourc\w+|"
-    r"rolls? out|debuts?|ships?|preview|v\d+(\.\d+)+)\b", re.I)
-MONEY_RE = re.compile(
-    r"\b(rais\w+ \$|\$\d[\d.,]* ?(million|billion|m|b|bn)\b|funding|valuation|series [a-f]\b|acqui\w+|ipo\b|earnings|"
-    r"revenue|merger|stake|invest\w+|layoffs?|8-k|stock|shares)\b", re.I)
-POLICY_RE = re.compile(
-    r"\b(regulat\w+|legislat\w+|bill\b|senate|congress|parliament|executive order|lawsuit|court|ruling|ftc|"
-    r"commission|ai act|export controls?|copyright|policy|ban\b|antitrust|attorney general|governor)\b", re.I)
-
 
 def publisher_of(m: dict) -> str:
     return m["raw"].get("publisher") or domain_of(m["url"]) or m["source"]
@@ -57,33 +45,133 @@ def velocity_of(members: list[dict]) -> float:
     return max(best, total * 0.6)
 
 
+TALK_SOURCES = {"bluesky", "threads", "podcasts", "youtube"}
+
+
+def is_news(m: dict) -> bool:
+    """Reported by a news organisation: a press-tier article, not a video, podcast or social post.
+
+    A Hacker News or Reddit link to a known news site counts, because the linked article is the report.
+    """
+    return m["raw"].get("tier") == "press" and m["source"] not in TALK_SOURCES
+
+
 def pillar_of(cluster: dict) -> str:
+    """Section for a story. News organisations' reporting goes to The News (top) whatever the topic;
+    a company's own announcement goes to From the Companies; official filings and government documents,
+    papers and repositories keep their own sections."""
     members = cluster["members"]
     sources = {m["source"] for m in members}
     fams = set(cluster.get("families") or [])
-    text = " ".join(m["title"] for m in members[:4]) + " " + (members[0].get("summary") or "")[:300]
-    topics = {t for m in members for t in m.get("topics") or []}
+    if any(is_news(m) for m in members):
+        return "top"
     if "sec_filings" in sources:
         return "money"
     if "policy" in sources:
         return "policy"
     if fams <= SOCIAL:
         return "pulse"
-    if fams & {"paper"} and not fams & {"lab", "press"}:
+    if fams & {"paper"} and "lab" not in fams:
         return "research"
-    if fams & {"code"} and not fams & {"lab", "press"}:
+    if fams & {"code"} and "lab" not in fams:
         return "projects"
-    if MONEY_RE.search(text) and len(MONEY_RE.findall(text)) >= 2:
-        return "money"
-    if POLICY_RE.search(text) and ("AI policy" in topics or len(POLICY_RE.findall(text)) >= 2):
-        return "policy"
-    if "lab" in fams and RELEASE_RE.search(members[0]["title"]):
-        return "releases"
-    if RELEASE_RE.search(members[0]["title"]) and (topics & {"models", "model families", "developer tools"}):
-        return "releases"
+    if any(m["raw"].get("tier") == "primary" for m in members):
+        return "company"
     if "paper" in fams:
         return "research"
-    return "top"
+    return "quick"
+
+
+def linked_headline(m: dict) -> tuple[str, str, str] | None:
+    """(title, url, publisher) of the article a social post links to, when it links to one.
+
+    That is the linked page's own title, not anything the poster wrote, so it can name a story in The Hype.
+    """
+    raw = m["raw"]
+    title = (raw.get("link_title") or "").strip()
+    link = next((u for u in raw.get("links") or [] if u and domain_of(u) not in SOCIAL_LINK_HOSTS), "")
+    if not title or not link:
+        return None
+    return title, link, outlet_name(domain_of(link))
+
+
+_OUTLETS: dict[str, str] | None = None
+
+
+def outlet_name(host: str) -> str:
+    """'The Guardian' for theguardian.com, using the press list in feeds.yaml; the bare domain otherwise."""
+    global _OUTLETS
+    if _OUTLETS is None:
+        feeds = core.load_yaml(core.ROOT / "data" / "watchlists" / "feeds.yaml", {}) or {}
+        _OUTLETS = {}
+        for f in feeds.get("press") or []:
+            parts = domain_of(f.get("url", "")).split(".")
+            if len(parts) >= 2 and f.get("name") and not f.get("aggregator"):
+                _OUTLETS.setdefault(".".join(parts[-2:]), f["name"])
+    parts = host.split(".")
+    return _OUTLETS.get(".".join(parts[-2:]), host)
+
+
+SOCIAL_LINK_HOSTS = {"bsky.app", "threads.net", "threads.com", "x.com", "twitter.com", "news.ycombinator.com",
+                     "reddit.com", "www.reddit.com", "youtube.com", "youtu.be", ""}
+
+
+def hype_of(clusters: list[dict], limit: int, min_channels: int = 2, loud: dict | None = None) -> list[dict]:
+    """The stories people are talking about most, across news, social posts, forums, videos and podcasts.
+
+    Each entry counts its signals; nothing a social post or episode says is quoted. A story needs a headline from
+    a news organisation, a company, the article a post links to, or a busy forum thread's title (never a
+    social post's own words), and either
+    `min_channels` kinds of signal or one channel that is loud on its own (`loud` thresholds).
+    """
+    loud = loud or {"social_engagement": 300, "hn_points": 150, "reddit_points": 300, "news_outlets": 3}
+    out = []
+    for c in clusters:
+        members = c["members"]
+        named = sorted((m for m in members if m["raw"].get("tier") in ("press", "primary") and m["source"] not in TALK_SOURCES),
+                       key=lambda m: (not is_news(m), -len(m.get("summary") or "")))
+        if named:
+            title, url, publisher, tier = named[0]["title"], named[0]["url"], publisher_of(named[0]), named[0]["raw"].get("tier", "press")
+        else:
+            linked = next((h for h in (linked_headline(m) for m in members if m["source"] in ("bluesky", "threads")) if h), None)
+            forum = sorted((m for m in members if m["source"] in ("hn", "reddit")),
+                           key=lambda m: -int(m["raw"].get("points") or 0))
+            if linked:
+                (title, url, publisher), tier = linked, "linked"
+            elif forum and int(forum[0]["raw"].get("points") or 0) >= loud["hn_points"]:
+                # A busy forum thread with no article behind it (an Ask HN, say): its title names it.
+                f = forum[0]
+                title, url, tier = f["title"], f["raw"].get("discussion_url") or f["url"], "forum"
+                publisher = "Hacker News" if f["source"] == "hn" else "Reddit"
+            else:
+                continue
+        sig = {
+            "news_outlets": len({publisher_of(m).lower() for m in members if is_news(m)}),
+            "social_posts": sum(1 for m in members if m["source"] in ("bluesky", "threads")),
+            "social_engagement": sum(int(m["raw"].get("likes") or 0) + int(m["raw"].get("reposts") or 0)
+                                     for m in members if m["source"] in ("bluesky", "threads")),
+            "hn_points": sum(int(m["raw"].get("points") or 0) for m in members if m["source"] == "hn"),
+            "hn_comments": sum(int(m["raw"].get("comments") or 0) for m in members if m["source"] == "hn"),
+            "reddit_points": sum(int(m["raw"].get("points") or 0) for m in members if m["source"] == "reddit"),
+            "videos": sum(1 for m in members if m["source"] == "youtube"),
+            "podcast_episodes": sum(1 for m in members if m["source"] == "podcasts"),
+        }
+        channels = sum(1 for k in ("news_outlets", "social_posts", "hn_points", "reddit_points", "videos",
+                                   "podcast_episodes") if sig[k])
+        if channels < min_channels and not any(sig.get(k, 0) >= v for k, v in loud.items()):
+            continue
+        score = (1.0 * sig["news_outlets"] + 0.5 * min(sig["social_posts"], 10)
+                 + 0.8 * math.log10(1 + sig["social_engagement"]) + 1.0 * math.log10(1 + sig["hn_points"])
+                 + 0.8 * math.log10(1 + sig["reddit_points"]) + 1.0 * sig["videos"] + 1.2 * sig["podcast_episodes"]
+                 + 0.5 * channels)
+        discussion = next((m["raw"].get("discussion_url") for m in members if m["raw"].get("discussion_url")), "")
+        out.append({
+            "cluster_id": c["id"], "title": clip(title, 140), "url": url, "publisher": publisher, "tier": tier,
+            "score": round(score, 3), "channels": channels,
+            "signals": {k: v for k, v in sig.items() if v}, "discussion_url": discussion,
+        })
+    out.sort(key=lambda h: h["score"], reverse=True)
+    return out[:limit]
 
 
 def recent_published(edition, lookback_days: int) -> tuple[list[dict], set[str]]:
@@ -165,7 +253,8 @@ def main(argv: list[str] | None = None) -> int:
             score *= float(ncfg.get("repeat_penalty", 0.15))
         score = min(score, 1.0)
         pillar = pillar_of(c)
-        lead_eligible = best_tier == "primary" or n_pubs >= 2
+        # The News leads every edition, so only a story a news organisation reported can lead.
+        lead_eligible = any(is_news(m) for m in members)
         topics = list(dict.fromkeys(t for m in members for t in m.get("topics") or []))[:6]
         ordered = sorted(members, key=lambda m: ({"primary": 0, "press": 1, "social": 2}.get(m["raw"].get("tier"), 1),
                                                  -(m["raw"].get("points") or 0)))
@@ -205,9 +294,11 @@ def main(argv: list[str] | None = None) -> int:
         "gaps": [s["collector"] for s in status.get("collectors", []) if not s["count"]],
         "errors": {s["collector"]: s["error"] for s in status.get("collectors", []) if s.get("error")},
     }
+    hcfg = core.pipeline_config().get("hype", {}) or {}
+    hype = hype_of(clusters, int(hcfg.get("count", 6)), int(hcfg.get("min_channels", 2)))
     core.write_json(edition.raw_dir / "scored.json", {
         "edition": edition.id, "scored_at": core.to_iso(core.now_utc()), "stats": stats,
-        "candidates": candidates,
+        "candidates": candidates, "hype": hype,
         "ranking": [{"id": c["id"], "score": c["score"], "pillar": c["pillar"], "title": c["title"][:120]} for c in scored[:150]],
     })
     by_pillar: dict[str, int] = {}

@@ -1,4 +1,5 @@
 ---
+import HypeList from './HypeList.astro';
 // Full rendering of one edition. Used by the home page and by /editions/<id>/.
 import type { Edition } from '../lib/data';
 import { longDate, pacificTime } from '../lib/format';
@@ -16,6 +17,16 @@ const time = pacificTime(edition.publishedAt);
 
 const PULSE_NOTE =
   'What people are discussing on Bluesky, Threads, Hacker News and Reddit. This is chatter, not confirmed news.';
+const NOTES: Record<string, string> = {
+  top: 'Stories reported by news organisations. The first is the lead.',
+  company: 'Announcements companies published themselves, not yet reported by the press. Their claims, in their words.',
+  pulse: PULSE_NOTE,
+};
+// The Hype sits after The News and From the Companies.
+const leading = edition.sections.filter((s, i) => ['top', 'company'].includes(s.key) && edition.sections
+  .slice(0, i).every((p) => ['top', 'company'].includes(p.key)));
+const rest = edition.sections.slice(leading.length);
+const groups = [leading, rest];
 ---
 
 <article>
@@ -72,18 +83,37 @@ const PULSE_NOTE =
   </div>
 
   {
-    edition.sections.map((section) => (
-      <section aria-labelledby={`section-${section.key}`} class="mt-12">
-        <h2 id={`section-${section.key}`} class="section-head">
-          {section.title}
-        </h2>
-        {section.key === 'pulse' && <p class="fine mt-3">{PULSE_NOTE}</p>}
-        <div class:list={['divide-y divide-rule', section.key === 'quick' ? 'mt-1.5' : 'mt-1']}>
-          {section.items.map((item) => (
-            <Item item={item} variant={section.key === 'top' ? 'lead' : section.key === 'quick' ? 'compact' : 'standard'} />
-          ))}
-        </div>
-      </section>
+    groups.map((group, g) => (
+      <Fragment>
+        {group.map((section) => (
+          <section aria-labelledby={`section-${section.key}`} class="mt-12">
+            <h2 id={`section-${section.key}`} class="section-head">
+              {section.title}
+            </h2>
+            {NOTES[section.key] && <p class="fine mt-3">{NOTES[section.key]}</p>}
+            <div class:list={['divide-y divide-rule', section.key === 'quick' ? 'mt-1.5' : 'mt-1']}>
+              {section.items.map((item, i) => (
+                <Item
+                  item={item}
+                  variant={section.key === 'top' && i === 0 ? 'lead' : section.key === 'quick' ? 'compact' : 'standard'}
+                />
+              ))}
+            </div>
+          </section>
+        ))}
+        {g === 0 && edition.hype.length > 0 && (
+          <section aria-labelledby="section-hype" class="mt-12">
+            <h2 id="section-hype" class="section-head">
+              The Hype
+            </h2>
+            <p class="fine mt-3">
+              What people are talking about most right now, counted across news outlets, Bluesky, Hacker News, Reddit,
+              YouTube and podcasts. These are counts of attention, not a judgement that a story matters.
+            </p>
+            <HypeList entries={edition.hype} />
+          </section>
+        )}
+      </Fragment>
     ))
   }
 

@@ -74,14 +74,27 @@ Choices made where the brief was silent or where reality forced a change. One li
   primary 0.8, a story takes the best tier and boost among its sources, and broad company blogs (IBM, NVIDIA,
   Databricks, Amazon, Meta, Microsoft, MIT) only contribute posts that mention an AI topic. Primary sources still
   decide lead eligibility and confidence labels.
-- **The lead needs news coverage whenever the edition has a story that can lead (changed Dec 18-19, at the
-  owner's request).** A company's own post could lead on its own, as an ElevenLabs customer story did on Dec 14.
-  Now a top story with a press source moves to the front; if no top story has one, the highest-scoring story from
-  another section (not projects or social pulse) that has a press source and still meets the brief's lead rule
-  (a primary source or two independent publishers) joins Top Stories as the lead. A single-outlet report cannot
-  lead: the first try did that on Dec 19 and the verifier moved the story back out, leaving the headline on a
-  Quick Hit. The verifier now also re-points the headline when it moves the lead out of Top Stories. When no
-  story qualifies, the company post still leads. The editor is told the same rule once a key is set.
+- **Editions open with The News, then From the Companies, then The Hype (Dec 19, at the owner's request).**
+  - *The News* holds only stories a news organisation reported (a press source that is not a podcast or YouTube
+    video), and its first item leads. One outlet is enough, which overrides the brief's "primary source or two
+    independent sources" rule for the lead: the owner asked that reported news always lead and that a company's
+    own post never does. Two earlier attempts (Dec 18-19) kept the brief's rule and still let company posts lead.
+  - *From the Companies* holds announcements companies, labs and universities published themselves. A story
+    moves to The News once the press reports it. The verifier moves anything without news coverage out of The
+    News, and re-points the headline if it moved the lead.
+  - *The Hype* ranks stories by attention across channels: news outlets, Bluesky/Threads posts and their likes
+    and reposts, Hacker News and Reddit points, YouTube videos and podcast episodes. A story needs two kinds of
+    signal or one loud one (300 likes and reposts, 150 HN points, 300 Reddit points, or 3 outlets). It is named by
+    a news or company headline, the title of the article a post links to, or a busy forum thread's title, never
+    by a post's own words, and shows counts only. Up to 6 entries; thin until Threads and YouTube keys are set,
+    because Bluesky, Hacker News and podcasts are the only live talk sources.
+  - The Social Pulse and Releases sections are retired (quota 0); old editions keep them. /pulse now shows The
+    Hype, under the nav label "Hype".
+- **Podcasts are collected from public RSS feeds** (Hard Fork, Latent Space, No Priors, The AI Daily Brief, The
+  Cognitive Revolution, TWIML, Dwarkesh, Last Week in AI, and AI episodes of Lex Fridman, Decoder, The Vergecast and
+  Pivot), only to count which stories they discuss. Episode titles and links are stored; no audio or transcript.
+  Practical AI is left out because changelog.com's robots.txt disallows its feed. YouTube channel feeds are also
+  disallowed by robots.txt, so YouTube needs `YOUTUBE_API_KEY`.
 - **General news organisations and Techmeme were added as sources.** The Guardian, NYT, WSJ, Washington Post, BBC,
   NPR, The Atlantic, LA Times, Nikkei Asia and Engadget, all fetched where robots.txt allows (Reuters, AP, Axios and
   Business Insider disallow it). Techmeme entries are credited to the outlet they link to, with only Techmeme's

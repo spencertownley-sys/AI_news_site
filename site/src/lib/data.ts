@@ -48,6 +48,16 @@ export interface Section {
   items: Item[];
 }
 
+/** One entry of The Hype: a story and how much it is being talked about. Counts only. */
+export interface HypeEntry {
+  title: string;
+  url: string;
+  publisher: string;
+  /** Hacker News thread, when there is one. */
+  discussionUrl: string | null;
+  signals: { label: string; count: number }[];
+}
+
 export interface Chapter {
   start: number;
   title: string;
@@ -89,6 +99,7 @@ export interface Edition {
   mode: 'full' | 'digest';
   sixtySecondRead: string[];
   sections: Section[];
+  hype: HypeEntry[];
   items: Item[];
   podcast: Podcast;
   verifier: Verifier | null;
@@ -134,7 +145,8 @@ const KIND_LABEL: Record<string, string> = {
 const KIND_ORDER: Record<string, number> = { am: 0, weekly: 1, other: 2, pm: 3 };
 
 const SECTION_TITLES: Record<string, string> = {
-  top: 'Top Stories',
+  top: 'The News',
+  company: 'From the Companies',
   releases: 'Releases & Models',
   research: 'Research',
   projects: 'Projects & Open Source',
@@ -144,6 +156,34 @@ const SECTION_TITLES: Record<string, string> = {
   quick: 'Quick Hits',
 };
 const SECTION_ORDER = Object.keys(SECTION_TITLES);
+
+const SIGNALS: [string, string, string][] = [
+  ['news_outlets', 'news outlet', 'news outlets'],
+  ['social_posts', 'Bluesky or Threads post', 'Bluesky or Threads posts'],
+  ['social_engagement', 'like or repost', 'likes and reposts'],
+  ['hn_points', 'Hacker News point', 'Hacker News points'],
+  ['hn_comments', 'Hacker News comment', 'Hacker News comments'],
+  ['reddit_points', 'Reddit point', 'Reddit points'],
+  ['videos', 'YouTube video', 'YouTube videos'],
+  ['podcast_episodes', 'podcast episode', 'podcast episodes'],
+];
+
+function parseHype(v: unknown): HypeEntry[] {
+  const out: HypeEntry[] = [];
+  for (const raw of arr(v)) {
+    const h = obj(raw);
+    const url = safeHttpUrl(h.url);
+    const title = str(h.title);
+    if (!url || !title) continue;
+    const sig = obj(h.signals);
+    const signals = SIGNALS.map(([key, one, many]) => {
+      const count = Math.max(0, Math.round(num(sig[key])));
+      return { label: count === 1 ? one : many, count };
+    }).filter((s) => s.count > 0);
+    out.push({ title, url, publisher: str(h.publisher), discussionUrl: safeHttpUrl(h.discussion_url), signals });
+  }
+  return out.slice(0, 10);
+}
 
 function tier(v: unknown): Tier {
   const t = str(v).toLowerCase();
@@ -363,6 +403,7 @@ function readEdition(dir: string, dirName: string): Edition | null {
     mode: str(e.mode).toLowerCase() === 'digest' ? 'digest' : 'full',
     sixtySecondRead: strList(e.sixty_second_read),
     sections,
+    hype: parseHype(e.hype),
     items: shown,
     podcast: parsePodcast(e.podcast, id),
     verifier: parseVerifier(e.verifier),
@@ -532,11 +573,18 @@ export const projects: Item[] = (() => {
 
 export const PULSE_EDITIONS = 10;
 
-/** Social Pulse items from the most recent editions, grouped by edition. */
-export const pulse: { edition: Edition; items: Item[] }[] = editions
+/**
+ * The Hype from the most recent editions, grouped by edition. Editions from before The Hype existed show their
+ * Social Pulse items instead.
+ */
+export const pulse: { edition: Edition; hype: HypeEntry[]; items: Item[] }[] = editions
   .slice(0, PULSE_EDITIONS)
-  .map((edition) => ({ edition, items: edition.items.filter((i) => i.type === 'pulse') }))
-  .filter((group) => group.items.length > 0);
+  .map((edition) => ({
+    edition,
+    hype: edition.hype,
+    items: edition.hype.length ? [] : edition.items.filter((i) => i.type === 'pulse'),
+  }))
+  .filter((group) => group.hype.length > 0 || group.items.length > 0);
 
 // ---------------------------------------------------------------- podcast
 

@@ -39,6 +39,44 @@ def sources_of(edition, items: list[dict]) -> dict:
     return {"edition": edition.id, "sources": list(seen.values())}
 
 
+SIGNAL_LABELS = [
+    ("news_outlets", "news outlet", "news outlets"), ("social_posts", "Bluesky or Threads post", "Bluesky or Threads posts"),
+    ("social_engagement", "like or repost", "likes and reposts"),
+    ("hn_points", "Hacker News point", "Hacker News points"),
+    ("hn_comments", "Hacker News comment", "Hacker News comments"), ("reddit_points", "Reddit point", "Reddit points"),
+    ("videos", "YouTube video", "YouTube videos"), ("podcast_episodes", "podcast episode", "podcast episodes"),
+]
+
+
+def hype_line(signals: dict) -> str:
+    """'5 news outlets · 12 Bluesky or Threads posts · 340 Hacker News points'"""
+    parts = []
+    for key, one, many in SIGNAL_LABELS:
+        n = int(signals.get(key) or 0)
+        if n:
+            parts.append(f"{n:,} {one if n == 1 else many}")
+    return " · ".join(parts)
+
+
+def hype_position(sections: list[dict]) -> int:
+    """The Hype comes right after The News and From the Companies."""
+    n = 0
+    for sec in sections:
+        if sec.get("key") in ("top", "company"):
+            n += 1
+        else:
+            break
+    return n
+
+
+def hype_markdown(hype: list[dict]) -> list[str]:
+    lines = ["## The Hype", "", "_What people are talking about most, counted across news, social posts, forums, "
+             "videos and podcasts. Counts, not endorsements._", ""]
+    for n, h in enumerate(hype, 1):
+        lines += [f"{n}. [{h['title']}]({h['url']}) ({h.get('publisher') or 'source'}): {hype_line(h.get('signals') or {})}"]
+    return lines + [""]
+
+
 def markdown(meta: dict, items: list[dict]) -> str:
     by_id = {it["id"]: it for it in items}
     lines = [f"# {meta.get('title', '')}", ""]
@@ -48,7 +86,10 @@ def markdown(meta: dict, items: list[dict]) -> str:
         lines += ["> Automated headline digest. This edition was assembled without AI drafting or verification.", ""]
     if meta.get("sixty_second_read"):
         lines += ["## The 60-second read", ""] + [f"- {b}" for b in meta["sixty_second_read"]] + [""]
-    for sec in meta.get("sections", []):
+    hype = meta.get("hype") or []
+    for n, sec in enumerate(meta.get("sections", [])):
+        if hype and n == hype_position(meta.get("sections", [])):
+            lines += hype_markdown(hype)
         lines += [f"## {sec['title']}", ""]
         for iid in sec["item_ids"]:
             it = by_id.get(iid)
@@ -59,6 +100,8 @@ def markdown(meta: dict, items: list[dict]) -> str:
                 lines += [f"*Why it matters:* {it['why_it_matters']}", ""]
             srcs = ", ".join(f"[{s.get('publisher') or 'source'}]({s['url']})" for s in it.get("sources") or [])
             lines += [f"Confidence: {it.get('confidence', 'reported')}. Sources: {srcs}", ""]
+    if hype and hype_position(meta.get("sections", [])) >= len(meta.get("sections", [])):
+        lines += hype_markdown(hype)
     lines += ["## Sources", ""]
     seen = set()
     for it in items:

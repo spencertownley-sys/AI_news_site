@@ -98,42 +98,89 @@ def test_share_links_and_escaped_ampersands_match_the_plain_article_url():
     assert canonical_url(plain + "?unlocked_article_code=x&amp%3Bsmid=url-share") == canonical_url(plain)
 
 
-def _item(title, section, rank, tiers, score=0.5):
-    return {"title": title, "section": section, "type": core.SECTION_TYPE[section], "rank": rank, "score": score,
-            "sources": [{"url": f"https://x/{title}/{i}", "publisher": f"P{i}", "tier": t} for i, t in enumerate(tiers)]}
+def _member(source, tier, publisher="", **raw):
+    return {"source": source, "url": f"https://{source}.example/{publisher or tier}", "title": f"{source} {tier}",
+            "summary": "", "raw": {"tier": tier, "publisher": publisher or source, **raw}}
 
 
-def test_lead_prefers_a_news_reported_top_story():
-    from pipeline.draft import promote_news_lead
-    items = [_item("company post", "top", 0, ["primary"]), _item("reported", "top", 1, ["press", "press"])]
-    lead = promote_news_lead(items)
-    assert lead["title"] == "reported"
-    assert min(items, key=lambda it: it["rank"])["title"] == "reported"
+def _cluster(*members, families=None):
+    from pipeline.cluster import FAMILY
+    return {"id": "c001", "members": list(members),
+            "families": families or sorted({FAMILY.get(m["source"], "other") for m in members})}
 
 
-def test_lead_pulls_in_news_from_another_section_when_top_has_none():
-    from pipeline.draft import promote_news_lead
-    items = [_item("company post", "top", 0, ["primary"]), _item("repo", "projects", 1, ["press"], 0.9),
-             _item("brief", "quick", 2, ["press", "press"], 0.8), _item("deal", "money", 3, ["press", "press"], 0.4)]
-    lead = promote_news_lead(items)
-    assert lead["title"] == "deal" and lead["section"] == "top" and lead["type"] == core.SECTION_TYPE["top"]
-    assert lead["rank"] < 0
+def test_news_reported_stories_go_to_the_news_and_company_posts_to_their_own_section():
+    from pipeline.score import pillar_of
+    assert pillar_of(_cluster(_member("lab_blogs", "primary", "Anthropic"))) == "company"
+    assert pillar_of(_cluster(_member("lab_blogs", "primary", "OpenAI"), _member("press_rss", "press", "BBC News"))) == "top"
+    # A Hacker News link to a news article is the article: news.
+    assert pillar_of(_cluster(_member("hn", "press", "theverge.com"))) == "top"
+    # Videos, podcasts and social posts are talk, not reporting.
+    assert pillar_of(_cluster(_member("podcasts", "social", "Podcast: Hard Fork"))) == "pulse"
+    assert pillar_of(_cluster(_member("youtube", "press", "YouTube: Some Channel"), _member("lab_blogs", "primary"))) == "company"
 
 
-def test_lead_unchanged_when_already_reported_or_no_news_exists():
-    from pipeline.draft import promote_news_lead
-    assert promote_news_lead([_item("reported", "top", 0, ["press"]), _item("b", "top", 1, ["primary"])]) is None
-    assert promote_news_lead([_item("company post", "top", 0, ["primary"]), _item("chat", "pulse", 1, ["press"])]) is None
+def test_hype_counts_attention_across_channels_and_needs_a_real_headline():
+    from pipeline.score import hype_of
+    busy = _cluster(_member("press_rss", "press", "BBC News"), _member("press_rss", "press", "NPR"),
+                    _member("bluesky", "social", "Bluesky @a", likes=500, reposts=100),
+                    _member("hn", "social", "Hacker News", points=300, comments=120,
+                            discussion_url="https://news.ycombinator.com/item?id=1"),
+                    _member("podcasts", "social", "Podcast: Hard Fork"))
+    quiet = dict(_cluster(_member("press_rss", "press", "BBC News")), id="c002")
+    # Loud, but only a post's own words could name it: left out.
+    post_only = dict(_cluster(_member("bluesky", "social", "Bluesky @b", likes=9000)), id="c003")
+    # A post linking to an article: named by the article's own title and outlet.
+    linked = dict(_cluster(_member("bluesky", "social", "Bluesky @c", likes=800, reposts=50,
+                                   link_title="Op-ed title", links=["https://www.theguardian.com/x"])), id="c004")
+    # A busy Ask HN thread: named by the thread's title.
+    forum = dict(_cluster(_member("hn", "social", "Hacker News", points=400)), id="c005")
+    hype = hype_of([quiet, post_only, linked, forum, busy], limit=5)
+    assert [h["cluster_id"] for h in hype] == ["c001", "c004", "c005"]
+    h = hype[0]
+    assert h["signals"] == {"news_outlets": 2, "social_posts": 1, "social_engagement": 600, "hn_points": 300,
+                            "hn_comments": 120, "podcast_episodes": 1}
+    assert h["publisher"] == "BBC News" and h["discussion_url"].startswith("https://news.ycombinator.com/")
+    by_id = {h["cluster_id"]: h for h in hype}
+    assert (by_id["c004"]["title"], by_id["c004"]["publisher"]) == ("Op-ed title", "The Guardian")
+    assert by_id["c005"]["publisher"] == "Hacker News"
 
 
-def test_promoted_lead_must_meet_the_lead_sourcing_rule():
-    from pipeline.draft import promote_news_lead
-    one_outlet = _item("one outlet", "quick", 1, ["press", "social"], 0.9)
-    two_outlets = _item("two outlets", "policy", 2, ["press", "press"], 0.3)
-    items = [_item("company post", "top", 0, ["primary"]), one_outlet, two_outlets]
-    assert promote_news_lead(items)["title"] == "two outlets"
-    assert one_outlet["section"] == "quick"
-    assert promote_news_lead([_item("company post", "top", 0, ["primary"]), _item("solo", "money", 1, ["press"])]) is None
+def test_the_news_only_holds_press_reported_items():
+    from types import SimpleNamespace
+    from pipeline.draft import build_items, has_news
+    ed = SimpleNamespace(id="2026-12-19-am")
+    cands = [
+        {"id": "c001", "score": 0.9, "topics": [], "members": [
+            {"publisher": "Anthropic", "tier": "primary", "url": "https://anthropic.example/a", "source": "lab_blogs"}]},
+        {"id": "c002", "score": 0.5, "topics": [], "members": [
+            {"publisher": "OpenAI", "tier": "primary", "url": "https://openai.example/b", "source": "lab_blogs"},
+            {"publisher": "BBC News", "tier": "press", "url": "https://bbc.example/b", "source": "press_rss"}]},
+    ]
+    drafted = [
+        {"cluster_ids": ["c001"], "section": "top", "title": "Company post", "summary": "s", "source_ids": ["c001.1"]},
+        {"cluster_ids": ["c002"], "section": "top", "title": "Reported", "summary": "s", "source_ids": ["c002.1"]},
+    ]
+    items, _ = build_items(ed, drafted, cands, {"top": 8, "company": 5}, [])
+    by_title = {it["title"]: it for it in items}
+    assert by_title["Company post"]["section"] == "company"
+    # The editor cited only the company; the cluster's press source is added so it can stay in The News.
+    assert by_title["Reported"]["section"] == "top" and has_news(by_title["Reported"]["sources"])
+    assert [it["title"] for it in items if it["section"] == "top"] == ["Reported"]
+    assert not has_news([{"tier": "press", "publisher": "Podcast: Hard Fork"}, {"tier": "press", "publisher": "YouTube: X"}])
+
+
+def test_verifier_moves_unreported_items_out_of_the_news():
+    from pipeline.verify import lead_ok
+    assert lead_ok([{"tier": "press", "publisher": "NPR"}])
+    assert not lead_ok([{"tier": "primary", "publisher": "Anthropic"}, {"tier": "social", "publisher": "Bluesky @a"}])
+
+
+def test_hype_markdown_line():
+    from pipeline.assemble import hype_line, hype_position
+    assert hype_line({"news_outlets": 1, "hn_points": 1200, "podcast_episodes": 2}) == \
+        "1 news outlet · 1,200 Hacker News points · 2 podcast episodes"
+    assert hype_position([{"key": "top"}, {"key": "company"}, {"key": "research"}]) == 2
 
 
 def test_headline_is_about_handles_clipped_titles():

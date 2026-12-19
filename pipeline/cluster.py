@@ -21,9 +21,10 @@ FAMILY = {
     "lab_blogs": "lab", "press_rss": "press", "arxiv": "paper", "hf_papers": "paper",
     "github_trending": "code", "hf_spaces": "code", "hn": "forum", "reddit": "forum",
     "bluesky": "social", "threads": "social", "youtube": "video", "sec_filings": "filing", "policy": "policy",
+    "podcasts": "podcast",
 }
 CATALOG = {"paper", "code", "filing"}
-SOCIAL = {"social", "forum"}
+SOCIAL = {"social", "forum", "podcast"}
 
 
 def _site(host: str) -> str:

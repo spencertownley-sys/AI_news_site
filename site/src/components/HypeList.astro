@@ -1,0 +1,36 @@
+---
+// A numbered list of Hype entries: a story's headline, outlet and attention counts.
+import type { HypeEntry } from '../lib/data';
+
+interface Props {
+  entries: HypeEntry[];
+}
+const { entries } = Astro.props;
+---
+
+<ol class="mt-4 space-y-4">
+  {
+    entries.map((h, i) => (
+      <li class="relative pl-9">
+        <span aria-hidden="true" class="absolute top-0 left-0 font-serif text-2xl leading-none text-accent">
+          {i + 1}
+        </span>
+        <a href={h.url} rel="noopener" class="font-serif text-[1.2rem] leading-snug font-semibold">
+          {h.title}
+        </a>
+        {h.publisher && <span class="fine"> · {h.publisher}</span>}
+        <p class="fine mt-1">
+          {h.signals.map((s) => `${s.count.toLocaleString('en-US')} ${s.label}`).join(' · ')}
+          {h.discussionUrl && (
+            <span>
+              {' · '}
+              <a href={h.discussionUrl} rel="noopener">
+                discussion
+              </a>
+            </span>
+          )}
+        </p>
+      </li>
+    ))
+  }
+</ol>
