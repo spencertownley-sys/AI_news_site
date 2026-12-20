@@ -1,0 +1,87 @@
+{
+ "edition": "2026-12-20-am",
+ "severity": "nit",
+ "checked_at": "2026-12-20T13:36:15Z",
+ "model": "",
+ "mode": "digest",
+ "rounds": 0,
+ "counts": {
+  "ok": 10,
+  "nit": 2,
+  "hold": 0
+ },
+ "summary": "Headline digest: nothing was written by a model, so there was no AI verification. Links were checked (10 resolved, 0 dead and removed).",
+ "findings": [
+  {
+   "item_id": "2026-12-20-am-001",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-20-am-006",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://fiercebiotech.com/biotech/nvidia-backed-terray-pulls-157m-fuel-ai-drug-discovery-efforts",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  }
+ ],
+ "repairs": [],
+ "links": {
+  "https://ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://bsky.app/profile/tyleraking.com/post/3n53wrpecw22z": {
+   "link": "not_fetched",
+   "note": "social post; text comes from the platform API"
+  },
+  "https://marktechpost.com/2026/12/19/oogle-research-model-specializer-agentic-llm-fine-tuning": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/openai-claims-its-internal-ai-model-has-cracked-another-major-unsolved-problem-in-mathematics": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://fiercebiotech.com/biotech/nvidia-backed-terray-pulls-157m-fuel-ai-drug-discovery-efforts": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://calcalistech.com/ctechnews/article/46krmv61s": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://engadget.com/2345343/red-light-on-roku-player-meaning": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://engadget.com/2345352/what-blue-dot-on-android-texts-means": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/qwenlm/qwen-code": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/yetone/magpie": {
+   "link": "ok",
+   "note": ""
+  }
+ }
+}
