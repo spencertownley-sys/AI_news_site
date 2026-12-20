@@ -88,6 +88,11 @@ podcasts:
   - {name: The Vergecast, url: "https://feeds.megaphone.fm/vergecast", filter: true}
   - {name: Pivot, url: "https://feeds.megaphone.fm/pivot", filter: true}
 
+ainews:
+  # Latent Space's feed carries AINews (smol.ai): its daily AI Twitter and AI Reddit recaps are this
+  # site's only window onto X and Reddit. The X posts they cite are counted, never fetched.
+  url: https://www.latent.space/feed
+
 mastodon:
   # Public API, no key. Trending links: the articles most shared on each instance today.
   # sigmoid.social is the machine-learning community's instance. hachyderm.io's hashtag

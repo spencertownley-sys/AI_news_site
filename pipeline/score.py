@@ -45,7 +45,7 @@ def velocity_of(members: list[dict]) -> float:
     return max(best, total * 0.6)
 
 
-TALK_SOURCES = {"bluesky", "threads", "mastodon", "podcasts", "youtube"}
+TALK_SOURCES = {"bluesky", "threads", "mastodon", "podcasts", "youtube", "ainews", "techmeme"}
 
 
 def is_news(m: dict) -> bool:
@@ -116,6 +116,78 @@ SOCIAL_LINK_HOSTS = {"bsky.app", "threads.net", "threads.com", "x.com", "twitter
                      "reddit.com", "www.reddit.com", "youtube.com", "youtu.be", ""}
 
 
+def hype_name(members: list[dict], loud: dict) -> tuple[str, str, str, str] | None:
+    """(title, url, publisher, tier) naming a Hype entry, never from a social post's own words. In order:
+    a news report; Techmeme's headline; a company or project page; the article a post links to; a busy
+    Hacker News or Reddit thread's title; AINews' short topic label for a much-discussed recap item."""
+    def first(pred, key=None):
+        found = [m for m in members if pred(m)]
+        return sorted(found, key=key)[0] if found and key else (found[0] if found else None)
+
+    longest = lambda m: -len(m.get("summary") or "")
+    m = first(is_news, longest)
+    if m:
+        return m["title"], m["url"], publisher_of(m), "press"
+    m = first(lambda m: m["raw"].get("kind") == "techmeme")
+    if m:
+        return m["title"], m["url"], m["raw"].get("outlet") or outlet_name(domain_of(m["url"])), "techmeme"
+    m = first(lambda m: m["raw"].get("tier") in ("press", "primary") and m["source"] not in TALK_SOURCES, longest)
+    if m:
+        return m["title"], m["url"], publisher_of(m), m["raw"].get("tier", "press")
+    linked = next((h for h in (linked_headline(m) for m in members if m["source"] in ("bluesky", "threads", "mastodon"))
+                   if h), None)
+    if linked:
+        return (*linked, "linked")
+    # A busy forum thread with no article behind it (an Ask HN, say): its title names it.
+    m = first(lambda m: m["source"] in ("hn", "reddit") or m["raw"].get("kind") == "reddit_recap",
+              lambda m: -int(m["raw"].get("points") or 0))
+    if m:
+        pts = int(m["raw"].get("points") or 0)
+        if m["source"] == "hn" and pts >= loud["hn_points"] or m["source"] != "hn" and pts >= loud["reddit_points"]:
+            return (m["title"], m["raw"].get("discussion_url") or m["url"],
+                    "Hacker News" if m["source"] == "hn" else "Reddit", "forum")
+    m = first(lambda m: m["raw"].get("kind") == "x_recap", lambda m: -int(m["raw"].get("x_posts") or 0))
+    if m and int(m["raw"].get("x_posts") or 0) >= loud["x_posts"] and len(m["title"].split()) >= 2:
+        return m["title"], m["raw"].get("issue") or m["url"], "AINews: AI Twitter Recap", "recap"
+    return None
+
+
+# Kinds of attention; a story in The Hype needs two of them, or one loud one.
+CHANNELS = ("news_outlets", "social_posts", "mastodon_shares", "x_posts", "linkedin_posts", "hn_points",
+            "reddit_points", "videos", "podcast_episodes")
+
+
+def hype_signals(members: list[dict]) -> dict:
+    """Attention counts for one story, from its cluster's members.
+
+    X and LinkedIn posts are only ever counted from the links Techmeme's editors and AINews cite (this
+    site reads neither network); a post cited by both counts once. Reddit activity comes from Reddit
+    itself when reachable, or from AINews' Reddit recap.
+    """
+    raw = [m["raw"] for m in members]
+    tm = [r for r in raw if r.get("kind") == "techmeme"]
+    own_social = {m["url"] for m in members if m["source"] in ("bluesky", "threads", "mastodon")}
+    cited_social = {u for r in tm for u in r.get("social_links") or []} - own_social
+    return {
+        "news_outlets": max([len({publisher_of(m).lower() for m in members if is_news(m)})]
+                            + [int(r.get("outlets") or 0) for r in tm]),
+        "social_posts": sum(1 for m in members if m["source"] in ("bluesky", "threads")) + len(cited_social),
+        "social_engagement": sum(int(m["raw"].get("likes") or 0) + int(m["raw"].get("reposts") or 0)
+                                 for m in members if m["source"] in ("bluesky", "threads", "mastodon")),
+        # Posts sharing it on Mastodon: counted posts plus each instance's trending-link share count.
+        "mastodon_shares": sum(int(m["raw"].get("shares") or 0) if m["raw"].get("kind") == "trend" else 1
+                               for m in members if m["source"] == "mastodon"),
+        "x_posts": len({x for r in raw for x in r.get("x_ids") or []}),
+        "linkedin_posts": sum(int(r.get("linkedin_posts") or 0) for r in tm),
+        "hn_points": sum(int(m["raw"].get("points") or 0) for m in members if m["source"] == "hn"),
+        "hn_comments": sum(int(m["raw"].get("comments") or 0) for m in members if m["source"] == "hn"),
+        "reddit_points": sum(int(m["raw"].get("points") or 0) for m in members if m["source"] == "reddit")
+                         + sum(int(r.get("activity") or 0) for r in raw if r.get("kind") == "reddit_recap"),
+        "videos": sum(1 for m in members if m["source"] == "youtube"),
+        "podcast_episodes": sum(1 for m in members if m["source"] == "podcasts"),
+    }
+
+
 def hype_of(clusters: list[dict], limit: int, min_channels: int = 2, loud: dict | None = None) -> list[dict]:
     """The stories people are talking about most, across news, social posts, forums, videos and podcasts.
 
@@ -124,50 +196,25 @@ def hype_of(clusters: list[dict], limit: int, min_channels: int = 2, loud: dict 
     social post's own words), and either
     `min_channels` kinds of signal or one channel that is loud on its own (`loud` thresholds).
     """
-    loud = loud or {"social_engagement": 300, "mastodon_shares": 40, "hn_points": 150, "reddit_points": 300,
-                    "news_outlets": 3}
+    loud = loud or {"social_engagement": 300, "mastodon_shares": 40, "x_posts": 6, "hn_points": 150,
+                    "reddit_points": 300, "news_outlets": 3}
     out = []
     for c in clusters:
         members = c["members"]
-        named = sorted((m for m in members if m["raw"].get("tier") in ("press", "primary") and m["source"] not in TALK_SOURCES),
-                       key=lambda m: (not is_news(m), -len(m.get("summary") or "")))
-        if named:
-            title, url, publisher, tier = named[0]["title"], named[0]["url"], publisher_of(named[0]), named[0]["raw"].get("tier", "press")
-        else:
-            linked = next((h for h in (linked_headline(m) for m in members if m["source"] in ("bluesky", "threads", "mastodon")) if h), None)
-            forum = sorted((m for m in members if m["source"] in ("hn", "reddit")),
-                           key=lambda m: -int(m["raw"].get("points") or 0))
-            if linked:
-                (title, url, publisher), tier = linked, "linked"
-            elif forum and int(forum[0]["raw"].get("points") or 0) >= loud["hn_points"]:
-                # A busy forum thread with no article behind it (an Ask HN, say): its title names it.
-                f = forum[0]
-                title, url, tier = f["title"], f["raw"].get("discussion_url") or f["url"], "forum"
-                publisher = "Hacker News" if f["source"] == "hn" else "Reddit"
-            else:
-                continue
-        sig = {
-            "news_outlets": len({publisher_of(m).lower() for m in members if is_news(m)}),
-            "social_posts": sum(1 for m in members if m["source"] in ("bluesky", "threads")),
-            "social_engagement": sum(int(m["raw"].get("likes") or 0) + int(m["raw"].get("reposts") or 0)
-                                     for m in members if m["source"] in ("bluesky", "threads", "mastodon")),
-            # Posts sharing it on Mastodon: counted posts plus each instance's trending-link share count.
-            "mastodon_shares": sum(int(m["raw"].get("shares") or 0) if m["raw"].get("kind") == "trend" else 1
-                                   for m in members if m["source"] == "mastodon"),
-            "hn_points": sum(int(m["raw"].get("points") or 0) for m in members if m["source"] == "hn"),
-            "hn_comments": sum(int(m["raw"].get("comments") or 0) for m in members if m["source"] == "hn"),
-            "reddit_points": sum(int(m["raw"].get("points") or 0) for m in members if m["source"] == "reddit"),
-            "videos": sum(1 for m in members if m["source"] == "youtube"),
-            "podcast_episodes": sum(1 for m in members if m["source"] == "podcasts"),
-        }
-        channels = sum(1 for k in ("news_outlets", "social_posts", "mastodon_shares", "hn_points", "reddit_points", "videos",
-                                   "podcast_episodes") if sig[k])
+        name = hype_name(members, loud)
+        if not name:
+            continue
+        title, url, publisher, tier = name
+        sig = hype_signals(members)
+        channels = sum(1 for k in CHANNELS if sig[k])
         if channels < min_channels and not any(sig.get(k, 0) >= v for k, v in loud.items()):
             continue
-        score = (1.0 * sig["news_outlets"] + 0.5 * min(sig["social_posts"], 10)
-                 + 0.8 * math.log10(1 + sig["social_engagement"]) + 0.8 * math.log10(1 + sig["mastodon_shares"]) + 1.0 * math.log10(1 + sig["hn_points"])
-                 + 0.8 * math.log10(1 + sig["reddit_points"]) + 1.0 * sig["videos"] + 1.2 * sig["podcast_episodes"]
-                 + 0.5 * channels)
+        # Logs and caps keep one huge count (Techmeme can list 20 outlets) from swamping the rest.
+        score = (4.0 * math.log10(1 + sig["news_outlets"]) + 0.5 * min(sig["social_posts"], 10)
+                 + 0.8 * math.log10(1 + sig["social_engagement"]) + 0.8 * math.log10(1 + sig["mastodon_shares"])
+                 + 0.25 * min(sig["x_posts"], 20) + 0.3 * min(sig["linkedin_posts"], 5)
+                 + 1.0 * math.log10(1 + sig["hn_points"]) + 0.8 * math.log10(1 + sig["reddit_points"])
+                 + 1.0 * sig["videos"] + 1.2 * sig["podcast_episodes"] + 0.5 * channels)
         discussion = next((m["raw"].get("discussion_url") for m in members if m["raw"].get("discussion_url")), "")
         out.append({
             "cluster_id": c["id"], "title": clip(title, 140), "url": url, "tier": tier,

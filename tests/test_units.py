@@ -201,3 +201,44 @@ def test_headline_is_about_handles_clipped_titles():
     assert headline_is_about("Former employees say OpenAI…", "Former employees say OpenAI and Anthropic prioritized")
     assert not headline_is_about("Something else", "Former employees say OpenAI")
     assert not headline_is_about("", "Anything")
+
+
+def test_techmeme_front_page_counts_outlets_and_reactions():
+    from collectors.techmeme import parse
+    html = ('<DIV CLASS="clus"><CITE>A Writer / <A HREF="https://news.example/">News Co</A>:</CITE>'
+            '<STRONG><A CLASS="ourh" HREF="https://news.example/a">OpenAI does a thing</A></STRONG>'
+            '<SPAN CLASS="drhed">More:</SPAN>&nbsp;<span class="bls"><A HREF="https://b.example/x">B</A>, '
+            '<A HREF="https://c.example/y">C</A></span>'
+            '<SPAN CLASS="drhed">X:</SPAN>&nbsp;<span class="bls"><A HREF="https://x.com/u/status/11">@u</A>, '
+            '<A HREF="https://x.com/v/status/12">@v</A></span>'
+            '<SPAN CLASS="drhed">LinkedIn:</SPAN>&nbsp;<span class="bls"><A HREF="https://www.linkedin.com/posts/z">Z</A></span>'
+            '</DIV>')
+    [s] = parse(html)
+    assert (s["outlet"], s["url"], len(s["more"]), len(s["x"]), len(s["linkedin"])) == \
+        ("News Co", "https://news.example/a", 2, 2, 1)
+
+
+def test_ainews_recap_bullets_keep_x_links_and_reddit_activity():
+    from collectors.ainews import Bullets
+    p = Bullets()
+    p.feed('<h1>AI Twitter Recap</h1><ul><li><p><strong>Gemini Helium</strong> launched '
+           '(<a href="https://x.com/a/status/1">a</a>, <a href="https://x.com/b/status/2">b</a>)</p>'
+           '<ul><li>nested <a href="https://x.com/c/status/3">c</a></li></ul></li></ul>'
+           '<h1>AI Reddit Recap</h1><ul><li><a href="https://www.reddit.com/r/LocalLLaMA/comments/abc/x/">'
+           '<b>New model</b></a> (Activity: 1,204): details</li></ul>')
+    tw, rd = p.bullets
+    assert tw["section"] == "AI Twitter Recap" and len(tw["links"]) == 3 and "Gemini Helium" in "".join(tw["bold"])
+    assert rd["section"] == "AI Reddit Recap" and "(Activity: 1,204)" in "".join(rd["text"])
+
+
+def test_x_posts_cited_by_techmeme_and_ainews_count_once():
+    from pipeline.score import hype_signals, hype_name
+    members = [_member("press_rss", "press", "BBC News"),
+               _member("techmeme", "social", "Techmeme front page", kind="techmeme", outlets=12,
+                       x_ids=["1", "2"], linkedin_posts=1, outlet="News Co"),
+               _member("ainews", "social", "AINews: AI Twitter Recap", kind="x_recap", x_ids=["2", "3"])]
+    sig = hype_signals(members)
+    assert (sig["x_posts"], sig["news_outlets"], sig["linkedin_posts"]) == (3, 12, 1)
+    # No news report among the members: Techmeme's headline and outlet name it.
+    name = hype_name(members[1:], {"hn_points": 150, "reddit_points": 300, "x_posts": 6})
+    assert name[2] == "News Co" and name[3] == "techmeme"

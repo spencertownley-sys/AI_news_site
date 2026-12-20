@@ -43,8 +43,10 @@ SIGNAL_LABELS = [
     ("news_outlets", "news outlet", "news outlets"), ("social_posts", "Bluesky or Threads post", "Bluesky or Threads posts"),
     ("social_engagement", "like or repost", "likes and reposts"),
     ("mastodon_shares", "Mastodon share", "Mastodon shares"),
+    ("x_posts", "X post cited by Techmeme or AINews", "X posts cited by Techmeme or AINews"),
+    ("linkedin_posts", "LinkedIn post cited by Techmeme", "LinkedIn posts cited by Techmeme"),
     ("hn_points", "Hacker News point", "Hacker News points"),
-    ("hn_comments", "Hacker News comment", "Hacker News comments"), ("reddit_points", "Reddit point", "Reddit points"),
+    ("hn_comments", "Hacker News comment", "Hacker News comments"), ("reddit_points", "point of Reddit activity", "points of Reddit activity"),
     ("videos", "YouTube video", "YouTube videos"), ("podcast_episodes", "podcast episode", "podcast episodes"),
 ]
 

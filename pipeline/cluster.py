@@ -21,7 +21,7 @@ FAMILY = {
     "lab_blogs": "lab", "press_rss": "press", "arxiv": "paper", "hf_papers": "paper",
     "github_trending": "code", "hf_spaces": "code", "hn": "forum", "reddit": "forum",
     "bluesky": "social", "threads": "social", "mastodon": "social", "youtube": "video", "sec_filings": "filing", "policy": "policy",
-    "podcasts": "podcast",
+    "podcasts": "podcast", "ainews": "social", "techmeme": "social",
 }
 CATALOG = {"paper", "code", "filing"}
 SOCIAL = {"social", "forum", "podcast"}
@@ -66,7 +66,7 @@ def load_items(edition) -> list[dict]:
 def item_text(it: dict) -> list[str]:
     title = tokenize(it["title"])
     body = tokenize((it.get("summary") or "")[:400])
-    if it["source"] in ("bluesky", "threads", "mastodon"):
+    if it["source"] in ("bluesky", "threads", "mastodon", "ainews"):
         return title + tokenize((it["raw"].get("link_title") or "")) * 2 + body
     return title * 2 + body
 

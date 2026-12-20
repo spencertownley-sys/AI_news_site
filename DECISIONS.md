@@ -96,6 +96,18 @@ Choices made where the brief was silent or where reality forced a change. One li
   own URL so they join the news story and add "Mastodon shares" to The Hype; and AI hashtag posts on
   mastodon.social and sigmoid.social, skipping bots, replies and posts nobody engaged with. Everything is at the
   social tier: Mastodon never makes a story news.
+- **X, LinkedIn and Reddit attention is counted through Techmeme and AINews, not those networks (Dec 20, at
+  the owner's request: no new accounts, no spending).** The `techmeme` collector reads Techmeme's front page
+  (robots.txt allows it): for each AI story, the outlets in its "More" list and the X, Bluesky, Threads,
+  LinkedIn and Mastodon posts its editors list as reactions. The `ainews` collector reads the daily AINews
+  issues in Latent Space's feed: each AI Twitter Recap bullet with the X posts it cites, and each AI Reddit
+  Recap thread with its "Activity" number. Posts are counted by their links (an X post cited by both counts
+  once) and never fetched or quoted. Both are social tier, so neither can put a story in The News. AINews
+  issues cover the previous day and rarely match a window's headlines, so a recap topic with 6+ X posts can
+  appear in The Hype on its own, named by AINews' short topic label and linked to the issue. Hype scoring
+  takes logs of outlet counts and caps X counts so one long Techmeme list doesn't swamp the rest. The official
+  X counts API (~$0.005 a lookup) and Facebook's URL engagement counts (free, needs a Meta app) were
+  considered and left for later.
 - **Reddit stays off.** Its public endpoints refuse GitHub's servers, Reddit stopped issuing new Data API access
   on Oct 31, 2026 and ended RSS feeds in November, so new credentials can't be obtained. The collector is kept
   and uses `REDDIT_CLIENT_ID`/`REDDIT_CLIENT_SECRET` if an approved app's keys are ever set.
