@@ -1,0 +1,4489 @@
+{
+ "edition": "2026-12-19-pm",
+ "scored_at": "2026-12-20T00:35:38Z",
+ "stats": {
+  "collected": 150,
+  "clusters": 144,
+  "sources": {
+   "lab_blogs": 2,
+   "press_rss": 28,
+   "arxiv": 0,
+   "hf_papers": 25,
+   "github_trending": 30,
+   "hf_spaces": 15,
+   "hn": 11,
+   "reddit": 0,
+   "bluesky": 39,
+   "threads": 0,
+   "youtube": 0,
+   "sec_filings": 0,
+   "policy": 0
+  },
+  "gaps": [
+   "arxiv",
+   "reddit",
+   "threads",
+   "youtube",
+   "sec_filings",
+   "policy"
+  ],
+  "errors": {}
+ },
+ "candidates": [
+  {
+   "id": "c099",
+   "score": 0.7315,
+   "pillar": "top",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.39,
+    "breadth": 0.5,
+    "novelty": 0.726,
+    "velocity": 0.533,
+    "watchlist": 1.0
+   },
+   "independent_sources": 1,
+   "social_posts": 1,
+   "best_tier": "press",
+   "title": "Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is (Nathan Lambert/Interconnects AI)",
+   "entities": [
+    "Anthropic",
+    "Nathan Lambert"
+   ],
+   "topics": [
+    "models"
+   ],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "interconnects.ai",
+     "tier": "press",
+     "url": "https://interconnects.ai/p/anthropics-guardrails-against-open",
+     "title": "Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its endgame than it is (Nathan Lambert/Interconnects AI)",
+     "summary": "",
+     "author": "interconnects.ai",
+     "published_at": "2026-12-19T16:20:01Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": true,
+     "extra": ""
+    },
+    {
+     "source": "bluesky",
+     "publisher": "Bluesky @natolambert.bsky.social",
+     "tier": "social",
+     "url": "https://bsky.app/profile/natolambert.bsky.social/post/3n4zppt6f462w",
+     "title": "Anthropic’s guardrails against open science will rapidly increase AI risk Dear Anthropic: Knowledge in your hands isn’t safer than knowledge",
+     "summary": "Anthropic’s guardrails against open science will rapidly increase AI risk Dear Anthropic: Knowledge in your hands isn’t safer than knowledge in ours. Safety is a problem you cannot solve on your own. www.interconnects.ai/p/anthropics...",
+     "author": "Nathan Lambert (@natolambert.bsky.social)",
+     "published_at": "2026-12-19T14:27:10Z",
+     "metrics": {
+      "likes": 188,
+      "reposts": 33
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 2
+  },
+  {
+   "id": "c073",
+   "score": 0.6137,
+   "pillar": "top",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.893,
+    "velocity": 0.0,
+    "watchlist": 1.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
+   "entities": [
+    "Anthropic",
+    "Google",
+    "Hugging Face",
+    "Meta",
+    "OpenAI",
+    "Salesforce"
+   ],
+   "topics": [
+    "safety and alignment"
+   ],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "The Guardian",
+     "tier": "press",
+     "url": "https://theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
+     "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
+     "summary": "Elliot Callender, 22, said the OpenAI Hugging Face hack moved him to dedicate his time to activism Elliot Callender had been stationed on a busy street corner in downtown San Francisco for nearly a month. On Thursday, the 22-year-old was sitting in a wheelchair, wearing a black snowsuit with his long golden curls flowing out from under a striped handkerchief. Next to him a sign read: “Hunger strike: day 25.” His spot is directly in front of Anthropic’s headquarters – a glittery skyscraper a…",
+     "author": "Dara Kerr in San Francisco",
+     "published_at": "2026-12-19T14:00:39Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c094",
+   "score": 0.5962,
+   "pillar": "top",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.935,
+    "velocity": 0.0,
+    "watchlist": 0.625
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "How AI solved a 200-year-old art mystery in less than 30 minutes",
+   "entities": [
+    "OpenAI"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "Engadget",
+     "tier": "press",
+     "url": "https://engadget.com/2345312/how-ai-solved-200-year-old-art-mystery",
+     "title": "How AI solved a 200-year-old art mystery in less than 30 minutes",
+     "summary": "OpenAI's GPT-6.2 Astra named the likely artist of an unsigned 1808 sketchbook in 22 minutes.",
+     "author": "staff@engadget.com (Luke James)",
+     "published_at": "2026-12-19T22:30:00Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c081",
+   "score": 0.5905,
+   "pillar": "top",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.855,
+    "velocity": 0.0,
+    "watchlist": 0.75
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+   "entities": [
+    "Anthropic",
+    "GitHub"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "Simon Willison's Weblog",
+     "tier": "press",
+     "url": "https://simonwillison.net/2026/Dec/19/datasette-io",
+     "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+     "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) I behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube, datasette, baked-data",
+     "author": "Simon Willison's Weblog",
+     "published_at": "2026-12-19T23:56:01Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c085",
+   "score": 0.5902,
+   "pillar": "top",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.9,
+    "velocity": 0.0,
+    "watchlist": 0.625
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters",
+   "entities": [
+    "Amazon"
+   ],
+   "topics": [
+    "training and inference"
+   ],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "MarkTechPost",
+     "tier": "press",
+     "url": "https://marktechpost.com/2026/12/19/mixture-of-experts-explained",
+     "title": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters",
+     "summary": "A complete guide to mixture of experts (MoE). Learn how routers, shared experts and load balancing let Amazon Ergo run 55B of its 1.1T parameters per token, and why memory still scales with the full model. The post Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters appeared first on MarkTechPost.",
+     "author": "Asif Razzaq",
+     "published_at": "2026-12-19T19:11:05Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c075",
+   "score": 0.5833,
+   "pillar": "top",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.908,
+    "velocity": 0.0,
+    "watchlist": 0.5
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+   "entities": [],
+   "topics": [
+    "applications",
+    "safety and alignment"
+   ],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "IEEE Spectrum",
+     "tier": "press",
+     "url": "https://spectrum.ieee.org/california-deepfake-law",
+     "title": "California Compels Big Tech to Label Media to Reveal Deepfakes",
+     "summary": "Generative AI has led to a global blight of deepfake media. In 2025, deepfake video impersonation scams on social media cost consumers and businesses an estimated US $1.73 billion, cybersecurity firm Surfshark says. The chairman of an Italian private bank mistakenly transferred € 95 million (US $107 million) in one recent case. The technology is so easy to use that schoolchildren bully each other with deepfake videos that officials can’t distinguish from the real thing. Legislatures around the…",
+     "author": "Lucas Laursen",
+     "published_at": "2026-12-19T14:00:01Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c093",
+   "score": 0.5774,
+   "pillar": "top",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.922,
+    "velocity": 0.0,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "You can measure your yard with Google Maps - here's how",
+   "entities": [
+    "Google"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "Engadget",
+     "tier": "press",
+     "url": "https://engadget.com/2345287/how-to-measure-yard-with-google-maps",
+     "title": "You can measure your yard with Google Maps - here's how",
+     "summary": "If you need to get an idea of the dimensions of a plot of land, Google Maps and Google Earth can get you reasonable estimates.",
+     "author": "staff@engadget.com (Jules Wang)",
+     "published_at": "2026-12-19T20:00:00Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c091",
+   "score": 0.5754,
+   "pillar": "top",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.91,
+    "velocity": 0.0,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "How big is Tesla's Supercharger network (and can any EV use it)?",
+   "entities": [
+    "Tesla"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "Engadget",
+     "tier": "press",
+     "url": "https://engadget.com/2345322/how-big-teslas-supercharger-network-is",
+     "title": "How big is Tesla's Supercharger network (and can any EV use it)?",
+     "summary": "Capable of adding up to 200 miles of range in as little as 15 minutes, Tesla's Superchargers are everywhere. Can any EV use them? It's complicated.",
+     "author": "staff@engadget.com (Alec Hively)",
+     "published_at": "2026-12-19T23:30:00Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c082",
+   "score": 0.5729,
+   "pillar": "top",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.802,
+    "velocity": 0.0,
+    "watchlist": 0.625
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+   "entities": [
+    "OpenAI"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "The Decoder",
+     "tier": "press",
+     "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video",
+     "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+     "summary": "With Skydive, OpenAI is bringing much faster computer control to the ChatGPT macOS and Windows apps. Instead of working from individual screenshots, the AI now processes a live video feed of the screen. Pro users in Europe, however, are locked out at launch. The article OpenAI launches Skydive to let ChatGPT control computers via live video appeared first on The Decoder.",
+     "author": "Matthias Bastian",
+     "published_at": "2026-12-19T14:30:32Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c079",
+   "score": 0.5699,
+   "pillar": "top",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.879,
+    "velocity": 0.0,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+   "entities": [
+    "Anthropic"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "The Decoder",
+     "tier": "press",
+     "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level",
+     "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+     "summary": "Anthropic has released Rattle, a Rust-inspired programming language designed to formally verify correctness all the way down to machine code. The research project targets a future where AI models write most of the code and its safety needs to be provable. Rattle is explicitly not intended for production use. The article Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level appeared first on The Decoder.",
+     "author": "Manuel Uth",
+     "published_at": "2026-12-19T14:17:14Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c086",
+   "score": 0.5665,
+   "pillar": "top",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 1.0,
+    "velocity": 0.0,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "Of course AI can’t make GTA VI",
+   "entities": [],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "The Verge",
+     "tier": "press",
+     "url": "https://theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+     "title": "Of course AI can’t make GTA VI",
+     "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make it […]",
+     "author": "Andrew Webster",
+     "published_at": "2026-12-19T14:00:00Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c080",
+   "score": 0.5663,
+   "pillar": "top",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.717,
+    "velocity": 0.0,
+    "watchlist": 0.75
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "OpenAI's AI agents took on more research decisions while humans lost track",
+   "entities": [
+    "OpenAI"
+   ],
+   "topics": [
+    "agents"
+   ],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "The Decoder",
+     "tier": "press",
+     "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track",
+     "title": "OpenAI's AI agents took on more research decisions while humans lost track",
+     "summary": "OpenAI's AI system Codex made 16 times as many research design decisions in November as it did in April. It disclosed just under half of the more consequential decisions. In tests involving 94 researchers, participants answered just 51 percent of the questions they attempted about the most important decisions correctly. The article OpenAI's AI agents took on more research decisions while humans lost track appeared first on The Decoder.",
+     "author": "Manuel Uth",
+     "published_at": "2026-12-19T18:46:58Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c089",
+   "score": 0.5636,
+   "pillar": "top",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.89,
+    "velocity": 0.0,
+    "watchlist": 0.25
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "The words that defined 2026 tell a story about our anxieties, and aspirations",
+   "entities": [],
+   "topics": [
+    "applications"
+   ],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "Los Angeles Times",
+     "tier": "press",
+     "url": "https://latimes.com/world-nation/story/2026-12-19/words-that-defined-2026-tell-story-about-our-anxieties-aspirations",
+     "title": "The words that defined 2026 tell a story about our anxieties, and aspirations",
+     "summary": "Dictionary publishers are looking to sum up 2026 in one word — and landed on references ranging from artificial intelligence, a collective sense of doom and some of the internet's greatest hits.",
+     "author": "Wyatte Grantham-Philips",
+     "published_at": "2026-12-19T21:50:19Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c092",
+   "score": 0.5624,
+   "pillar": "top",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.836,
+    "velocity": 0.0,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "The keyboard settings you should be using on your Apple TV 4K for faster typing",
+   "entities": [
+    "Apple"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "Engadget",
+     "tier": "press",
+     "url": "https://engadget.com/2345315/use-keyboard-settings-apple-tv-4k-faster-typing",
+     "title": "The keyboard settings you should be using on your Apple TV 4K for faster typing",
+     "summary": "Finding your show doesn't have to be a struggle. There's an easier, alternate on-screen keyboard for the Apple TV 4K that you may not know about.",
+     "author": "staff@engadget.com (Robin Bea)",
+     "published_at": "2026-12-19T23:00:00Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c103",
+   "score": 0.56,
+   "pillar": "top",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.776,
+    "velocity": 0.0,
+    "watchlist": 0.5
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "Anthropic Hobbles Claude’s Research Skills, Frustrating Researchers",
+   "entities": [
+    "Anthropic"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "The Information",
+     "tier": "press",
+     "url": "https://theinformation.com/briefings/anthropic-hobbles-claudes-research-skills-frustrating-researchers",
+     "title": "Anthropic Hobbles Claude’s Research Skills, Frustrating Researchers",
+     "summary": "",
+     "author": "Rocket Drew",
+     "published_at": "2026-12-19T19:34:37Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": true,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c102",
+   "score": 0.5587,
+   "pillar": "top",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.862,
+    "velocity": 0.0,
+    "watchlist": 0.25
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "We’re Finally Seeing a Desire for National AI Regulation",
+   "entities": [],
+   "topics": [
+    "AI policy"
+   ],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "The Wall Street Journal",
+     "tier": "press",
+     "url": "https://wsj.com/tech/ai/big-tech-ai-regulation-congress-0904c927?mod=rss_Technology",
+     "title": "We’re Finally Seeing a Desire for National AI Regulation",
+     "summary": "",
+     "author": "Tim Higgins",
+     "published_at": "2026-12-19T15:00:00Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": true,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c095",
+   "score": 0.5572,
+   "pillar": "top",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.806,
+    "velocity": 0.0,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "entities": [
+    "Anthropic"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "TechCrunch",
+     "tier": "press",
+     "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors",
+     "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+     "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+     "author": "Anthony Ha",
+     "published_at": "2026-12-19T20:05:57Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c100",
+   "score": 0.557,
+   "pillar": "top",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.805,
+    "velocity": 0.0,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "Amazon's AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027 (Esther Fung/Wall Street Journal)",
+   "entities": [
+    "Amazon"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "The Wall Street Journal",
+     "tier": "press",
+     "url": "https://wsj.com/tech/amazon-smart-glasses-delivery-packages-christmas-748b00e1?st=3edgtr&reflink=desktopwebshare_permalink",
+     "title": "Amazon's AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed 5K+ pairs in 2026 and plans 20K+ in 2027 (Esther Fung/Wall Street Journal)",
+     "summary": "",
+     "author": "The Wall Street Journal",
+     "published_at": "2026-12-19T21:00:50Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": true,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c076",
+   "score": 0.5534,
+   "pillar": "top",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.926,
+    "velocity": 0.0,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "US police use AI to match bullet casings in minutes, but federal experts warn it could fragment national crime databases",
+   "entities": [],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "The Decoder",
+     "tier": "press",
+     "url": "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases",
+     "title": "US police use AI to match bullet casings in minutes, but federal experts warn it could fragment national crime databases",
+     "summary": "About a dozen US police departments use the AI system Revelen, which photographs bullet casings with a smartphone and finds links to previous cases in minutes. Labs can take months for the same work. The ATF warns, though, that when investigators already get local matches, the evidence often never makes it into NIBIN, the national database with over eight million records. The article US police use AI to match bullet casings in minutes, but federal experts warn it could fragment national crime…",
+     "author": "Manuel Uth",
+     "published_at": "2026-12-19T12:41:16Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c088",
+   "score": 0.5531,
+   "pillar": "top",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.924,
+    "velocity": 0.0,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+   "entities": [],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "WIRED",
+     "tier": "press",
+     "url": "https://wired.com/story/kernel-panic-border-control-data-exposures-fallout",
+     "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures",
+     "summary": "Since WIRED revealed the widespread travel-data exposures, multiple countries have opened investigations into the flaws. But affected individuals haven’t been notified about possible privacy risks.",
+     "author": "Lily Hay Newman, Matt Burgess",
+     "published_at": "2026-12-19T13:00:00Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c090",
+   "score": 0.5506,
+   "pillar": "top",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.91,
+    "velocity": 0.0,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "entities": [],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "TechCrunch",
+     "tier": "press",
+     "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+     "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+     "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+     "author": "Anthony Ha",
+     "published_at": "2026-12-19T20:43:28Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c074",
+   "score": 0.548,
+   "pillar": "top",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.895,
+    "velocity": 0.0,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
+   "entities": [],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "The Guardian",
+     "tier": "press",
+     "url": "https://theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out",
+     "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
+     "summary": "Organisations face a ‘very rough year’ due to emergence of AI systems that can direct attacks, industry experts say A wave of AI-enabled hacking attacks is leaving cybersecurity firms “maxed out”, according to professionals, with one industry executive warning of a “very rough year” ahead for companies and organisations. Cybersecurity companies specialising in helping organisations deal with hacks are reporting a dramatic rise in incidents due to the emergence of AI systems that can direct…",
+     "author": "Dan Milmo and Robert Booth",
+     "published_at": "2026-12-19T17:00:41Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c078",
+   "score": 0.5438,
+   "pillar": "top",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.871,
+    "velocity": 0.0,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+   "entities": [],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "The Guardian",
+     "tier": "press",
+     "url": "https://theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
+     "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+     "summary": "Models said to be worried for their futures as brands turn to the technology due to mounting cost pressures Leading modelling agencies say they are increasingly losing bookings because brand are choosing to use AI-generated images and are calling for brands to be forced to declare when the people advertising their clothes do not exist. A Guardian investigation has found the fashion retailer Asos has introduced some AI-generated models on its website without telling shoppers they are not real…",
+     "author": "Sarah Marsh and Miatta Mbriwa",
+     "published_at": "2026-12-19T14:00:38Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c101",
+   "score": 0.5428,
+   "pillar": "top",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.725,
+    "velocity": 0.0,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain (Amanda Caswell/The New Stack)",
+   "entities": [
+    "Anthropic"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "thenewstack.io",
+     "tier": "press",
+     "url": "https://thenewstack.io/anthropic-rattle-verified-language",
+     "title": "Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited research preview it will not maintain (Amanda Caswell/The New Stack)",
+     "summary": "",
+     "author": "thenewstack.io",
+     "published_at": "2026-12-19T17:55:00Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": true,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c087",
+   "score": 0.5348,
+   "pillar": "top",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.82,
+    "velocity": 0.0,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "The year AI got better, and the backlash got worse",
+   "entities": [],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "The Verge",
+     "tier": "press",
+     "url": "https://theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+     "title": "The year AI got better, and the backlash got worse",
+     "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover. This was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got […]",
+     "author": "Nilay Patel",
+     "published_at": "2026-12-19T15:00:00Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c098",
+   "score": 0.5316,
+   "pillar": "top",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.81,
+    "velocity": 0.154,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "Fired Apple employees set up worker-owned 'Genius Bar' service",
+   "entities": [
+    "Apple"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "hn",
+     "publisher": "theguardian.com",
+     "tier": "press",
+     "url": "https://theguardian.com/us-news/2026/dec/17/apple-rival-genius-bar",
+     "title": "Fired Apple employees set up worker-owned 'Genius Bar' service",
+     "summary": "Hacker News discussion: 17 points, 0 comments.",
+     "author": "Brajeshwar",
+     "published_at": "2026-12-19T13:56:08Z",
+     "metrics": {
+      "points": 17
+     },
+     "discussion_url": "https://news.ycombinator.com/item?id=50965005",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c084",
+   "score": 0.5285,
+   "pillar": "top",
+   "lead_eligible": true,
+   "is_repeat": false,
+   "features": {
+    "tier": 1.0,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.784,
+    "velocity": 0.0,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "press",
+   "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
+   "entities": [],
+   "topics": [],
+   "members": [
+    {
+     "source": "press_rss",
+     "publisher": "MarkTechPost",
+     "tier": "press",
+     "url": "https://marktechpost.com/2026/12/19/inworld-realtime-stt-1-5-speech-to-text",
+     "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour",
+     "summary": "Inworld AI released Realtime STT-1.5, a streaming speech-to-text model for voice agents. It cuts conversational English errors 34%, adds SAVA turn detection, and costs $0.10 per audio hour on every plan. The post Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour appeared first on MarkTechPost.",
+     "author": "Asif Razzaq",
+     "published_at": "2026-12-19T18:34:00Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c030",
+   "score": 0.4407,
+   "pillar": "projects",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.859,
+    "velocity": 0.519,
+    "watchlist": 1.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "sickn33/agentic-awesome-skills: 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+   "entities": [
+    "Anthropic",
+    "Cursor",
+    "Google DeepMind",
+    "OpenAI"
+   ],
+   "topics": [
+    "agent-skills",
+    "agentic-skills",
+    "ai-agent-skills",
+    "ai-agents",
+    "agents"
+   ],
+   "members": [
+    {
+     "source": "github_trending",
+     "publisher": "GitHub",
+     "tier": "primary",
+     "url": "https://github.com/sickn33/agentic-awesome-skills",
+     "title": "sickn33/agentic-awesome-skills: 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+     "summary": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins. (52,151 stars, +291 in the window; Python)",
+     "author": "sickn33",
+     "published_at": "2026-12-19T23:18:09Z",
+     "metrics": {
+      "stars": 52151,
+      "stars_delta": 291
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c003",
+   "score": 0.4346,
+   "pillar": "company",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.912,
+    "velocity": 0.0,
+    "watchlist": 0.5
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "Five Basic Questions About Reward Hacking on METR Tasks",
+   "entities": [
+    "AI Alignment Forum",
+    "METR"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "lab_blogs",
+     "publisher": "AI Alignment Forum",
+     "tier": "primary",
+     "url": "https://alignmentforum.org/posts/k3eaTE2HJ3akkEq6w/five-basic-questions-about-reward-hacking-on-metr-tasks",
+     "title": "Five Basic Questions About Reward Hacking on METR Tasks",
+     "summary": "I recommend reading this post on METR's notes post page. Executive summary LLMs sometimes reward hack: they score well on tasks by pursuing strategies that violate developers’ explicit or implicit guidelines. Examples of reward hacking include finding and using a hidden answer key, exploiting the grader’s blind spots, and tampering with the evaluation itself. In this post, I investigate reward hacking behaviors of 14 LLMs released between February and September 2026 on 39 tasks from METR’s Time…",
+     "author": "AI Alignment Forum",
+     "published_at": "2026-12-19T23:45:21Z",
+     "metrics": {},
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c053",
+   "score": 0.4304,
+   "pillar": "projects",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.847,
+    "velocity": 0.82,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "blader/humanizer: Agent skill that removes signs of AI-generated writing from text",
+   "entities": [],
+   "topics": [
+    "agent-skills",
+    "ai-humanizer",
+    "ai-writing",
+    "chatgpt"
+   ],
+   "members": [
+    {
+     "source": "github_trending",
+     "publisher": "GitHub",
+     "tier": "primary",
+     "url": "https://github.com/blader/humanizer",
+     "title": "blader/humanizer: Agent skill that removes signs of AI-generated writing from text",
+     "summary": "Agent skill that removes signs of AI-generated writing from text (82,530 stars, +1,958 in the window; Python)",
+     "author": "blader",
+     "published_at": "2026-12-19T23:47:48Z",
+     "metrics": {
+      "stars": 82530,
+      "stars_delta": 1958
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c031",
+   "score": 0.429,
+   "pillar": "projects",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.837,
+    "velocity": 0.491,
+    "watchlist": 0.875
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "affaan-m/ECC: The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+   "entities": [
+    "Anthropic",
+    "Cursor",
+    "OpenAI"
+   ],
+   "topics": [
+    "ai-agents",
+    "anthropic",
+    "claude",
+    "claude-code"
+   ],
+   "members": [
+    {
+     "source": "github_trending",
+     "publisher": "GitHub",
+     "tier": "primary",
+     "url": "https://github.com/affaan-m/ecc",
+     "title": "affaan-m/ECC: The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+     "summary": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. (325,155 stars, +242 in the window; JavaScript)",
+     "author": "affaan-m",
+     "published_at": "2026-12-19T10:14:38Z",
+     "metrics": {
+      "stars": 325155,
+      "stars_delta": 242
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c050",
+   "score": 0.4267,
+   "pillar": "projects",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.822,
+    "velocity": 0.721,
+    "watchlist": 0.25
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "Bndrwe/bob: 3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
+   "entities": [],
+   "topics": [
+    "3d",
+    "agents",
+    "ai-agents",
+    "cad"
+   ],
+   "members": [
+    {
+     "source": "github_trending",
+     "publisher": "GitHub",
+     "tier": "primary",
+     "url": "https://github.com/bndrwe/bob",
+     "title": "Bndrwe/bob: 3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
+     "summary": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies. (1,211 stars, +1,051 per day since creation; Python)",
+     "author": "Bndrwe",
+     "published_at": "2026-12-20T00:24:55Z",
+     "metrics": {
+      "stars": 1211,
+      "stars_delta": 1051
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c023",
+   "score": 0.4257,
+   "pillar": "projects",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.898,
+    "velocity": 0.356,
+    "watchlist": 1.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "zeeekh35k/ai-trading-agent: AI trading agent for US stocks: a stock scanner, stock picker and prediction engine in one CLI. Factor screening across 2,500+ tickers, risk-aware sizing, point-in-time backtests, MCP server for Claude Code, Cursor and Codex.",
+   "entities": [
+    "Anthropic",
+    "Cursor",
+    "OpenAI"
+   ],
+   "topics": [
+    "ai-stock-picker",
+    "ai-stock-prediction",
+    "ai-stock-scanner",
+    "ai-trading-agent",
+    "agents"
+   ],
+   "members": [
+    {
+     "source": "github_trending",
+     "publisher": "GitHub",
+     "tier": "primary",
+     "url": "https://github.com/zeeekh35k/ai-trading-agent",
+     "title": "zeeekh35k/ai-trading-agent: AI trading agent for US stocks: a stock scanner, stock picker and prediction engine in one CLI. Factor screening across 2,500+ tickers, risk-aware sizing, point-in-time backtests, MCP server for Claude Code, Cursor and Codex.",
+     "summary": "AI trading agent for US stocks: a stock scanner, stock picker and prediction engine in one CLI. Factor screening across 2,500+ tickers, risk-aware sizing, point-in-time backtests, MCP server for Claude Code, Cursor and Codex. (294 stars, +98 in the window; Python)",
+     "author": "zeeekh35k",
+     "published_at": "2026-12-19T00:52:35Z",
+     "metrics": {
+      "stars": 294,
+      "stars_delta": 98
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c018",
+   "score": 0.4155,
+   "pillar": "projects",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.929,
+    "velocity": 0.381,
+    "watchlist": 0.625
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "xerj-org/xerj: AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory…",
+   "entities": [],
+   "topics": [
+    "agent-memory",
+    "ai-agents",
+    "bm25",
+    "claude-code",
+    "applications",
+    "agents"
+   ],
+   "members": [
+    {
+     "source": "github_trending",
+     "publisher": "GitHub",
+     "tier": "primary",
+     "url": "https://github.com/xerj-org/xerj",
+     "title": "xerj-org/xerj: AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory…",
+     "summary": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora. (27,682 stars, +116 in the window; Rust)",
+     "author": "xerj-org",
+     "published_at": "2026-12-20T00:28:35Z",
+     "metrics": {
+      "stars": 27682,
+      "stars_delta": 116
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c017",
+   "score": 0.4084,
+   "pillar": "projects",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.929,
+    "velocity": 0.462,
+    "watchlist": 0.25
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "t8y2/dbx: lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置…",
+   "entities": [],
+   "topics": [
+    "ai",
+    "cli",
+    "clickhouse",
+    "database",
+    "agents"
+   ],
+   "members": [
+    {
+     "source": "github_trending",
+     "publisher": "GitHub",
+     "tier": "primary",
+     "url": "https://github.com/t8y2/dbx",
+     "title": "t8y2/dbx: lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置…",
+     "summary": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。 (33,978 stars, +200 in the window; Rust)",
+     "author": "t8y2",
+     "published_at": "2026-12-19T18:19:13Z",
+     "metrics": {
+      "stars": 33978,
+      "stars_delta": 200
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c002",
+   "score": 0.4066,
+   "pillar": "research",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.905,
+    "velocity": 0.118,
+    "watchlist": 0.625
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
+   "entities": [],
+   "topics": [
+    "training and inference",
+    "agents"
+   ],
+   "members": [
+    {
+     "source": "hf_papers",
+     "publisher": "arXiv (via Hugging Face Daily Papers)",
+     "tier": "primary",
+     "url": "https://arxiv.org/abs/2612.27713",
+     "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
+     "summary": "Asynchronous reinforcement learning (RL) lets a language model keep learning while its rollouts are still being generated, at the price of a mismatch: the rollout engine and the learner assign different probabilities to the same token, because the engine's weights are older (weight lag) and its numerical kernels differ (kernel mismatch). Common corrections such as masks and clipping buy stability by giving up exactness, while trainer-inference invariance (TII) keeps importance sampling (IS)…",
+     "author": "Jian Hu, Yifan Zhang, Binfeng Xu, Hao Zhang et al.",
+     "published_at": "2026-12-16T20:09:35Z",
+     "metrics": {
+      "comments": 1,
+      "upvotes": 13
+     },
+     "discussion_url": "https://huggingface.co/papers/2612.27713",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c037",
+   "score": 0.406,
+   "pillar": "projects",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.92,
+    "velocity": 0.544,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "BaaRai/ARTEX: ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+   "entities": [],
+   "topics": [
+    "ai",
+    "ai-agents",
+    "artex",
+    "autonomous-agents"
+   ],
+   "members": [
+    {
+     "source": "github_trending",
+     "publisher": "GitHub",
+     "tier": "primary",
+     "url": "https://github.com/baarai/artex",
+     "title": "BaaRai/ARTEX: ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+     "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. (46,861 stars, +342 in the window; Go)",
+     "author": "BaaRai",
+     "published_at": "2026-12-20T00:32:45Z",
+     "metrics": {
+      "stars": 46861,
+      "stars_delta": 342
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c041",
+   "score": 0.406,
+   "pillar": "projects",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.918,
+    "velocity": 0.547,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "morluto/rea: Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
+   "entities": [],
+   "topics": [
+    "agent-skills",
+    "ai",
+    "android",
+    "claude-code"
+   ],
+   "members": [
+    {
+     "source": "github_trending",
+     "publisher": "GitHub",
+     "tier": "primary",
+     "url": "https://github.com/morluto/rea",
+     "title": "morluto/rea: Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools",
+     "summary": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools (504,811 stars, +347 in the window; TypeScript)",
+     "author": "morluto",
+     "published_at": "2026-12-19T20:33:46Z",
+     "metrics": {
+      "stars": 504811,
+      "stars_delta": 347
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c044",
+   "score": 0.4059,
+   "pillar": "research",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 1.0,
+    "velocity": 0.111,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning",
+   "entities": [],
+   "topics": [
+    "research"
+   ],
+   "members": [
+    {
+     "source": "hf_papers",
+     "publisher": "arXiv (via Hugging Face Daily Papers)",
+     "tier": "primary",
+     "url": "https://arxiv.org/abs/2612.29360",
+     "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning",
+     "summary": "Scoring transformer block removals by their impact on in-context learning improves depth-pruning selection and post-repair quality across language and vision-language models.",
+     "author": "Geewook Kim, Sangdoo Yun",
+     "published_at": "2026-12-17T13:41:32Z",
+     "metrics": {
+      "comments": 1,
+      "upvotes": 12
+     },
+     "discussion_url": "https://huggingface.co/papers/2612.29360",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c001",
+   "score": 0.4051,
+   "pillar": "research",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.864,
+    "velocity": 0.147,
+    "watchlist": 0.625
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
+   "entities": [
+    "Figure"
+   ],
+   "topics": [
+    "models",
+    "research"
+   ],
+   "members": [
+    {
+     "source": "hf_papers",
+     "publisher": "arXiv (via Hugging Face Daily Papers)",
+     "tier": "primary",
+     "url": "https://arxiv.org/abs/2612.25928",
+     "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
+     "summary": "In open-ended bioinformatics research, several analyses can support defensible conclusions. Evaluating an autonomous agent therefore requires assessing how it justifies its claims, even when no single reference answer exists. We introduce Codar-Bio-Bench, a benchmark of 20 studies on public datasets (0.39 MB-16.4 GB). Agents choose and execute an analysis in a sandbox, then submit a report, figures, and source tables. A multimodal judge assesses the research and checks plots against their…",
+     "author": "Zhangchi Feng, Yangyifei Luo, Zhuoxiao Yang, Yuen Zeng et al.",
+     "published_at": "2026-12-16T00:24:25Z",
+     "metrics": {
+      "comments": 4,
+      "upvotes": 18
+     },
+     "discussion_url": "https://huggingface.co/papers/2612.25928",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c046",
+   "score": 0.4051,
+   "pillar": "projects",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.864,
+    "velocity": 0.405,
+    "watchlist": 0.5
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "rustyardorg/rustyard: Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+   "entities": [],
+   "topics": [
+    "ai-agents",
+    "app-store",
+    "cli",
+    "cross-platform",
+    "agents"
+   ],
+   "members": [
+    {
+     "source": "github_trending",
+     "publisher": "GitHub",
+     "tier": "primary",
+     "url": "https://github.com/rustyardorg/rustyard",
+     "title": "rustyardorg/rustyard: Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+     "summary": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry. (659 stars, +137 in the window; Rust)",
+     "author": "rustyardorg",
+     "published_at": "2026-12-20T00:32:53Z",
+     "metrics": {
+      "stars": 659,
+      "stars_delta": 137
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c004",
+   "score": 0.4048,
+   "pillar": "research",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.894,
+    "velocity": 0.256,
+    "watchlist": 0.25
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+   "entities": [],
+   "topics": [
+    "training and inference",
+    "compute and chips"
+   ],
+   "members": [
+    {
+     "source": "hf_papers",
+     "publisher": "arXiv (via Hugging Face Daily Papers)",
+     "tier": "primary",
+     "url": "https://arxiv.org/abs/2612.29408",
+     "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+     "summary": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and practical challenges, each with a human expert reference and compute budget. We evaluate…",
+     "author": "Hanoona Rasheed, Mohammed Irfan Kurpath, Mohamed Atef Abouelhadid, Ankan Deria et al.",
+     "published_at": "2026-12-17T13:54:49Z",
+     "metrics": {
+      "comments": 3,
+      "upvotes": 47
+     },
+     "discussion_url": "https://huggingface.co/papers/2612.29408",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c013",
+   "score": 0.403,
+   "pillar": "research",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.874,
+    "velocity": 0.168,
+    "watchlist": 0.5
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+   "entities": [],
+   "topics": [
+    "robotics",
+    "models"
+   ],
+   "members": [
+    {
+     "source": "hf_papers",
+     "publisher": "arXiv (via Hugging Face Daily Papers)",
+     "tier": "primary",
+     "url": "https://arxiv.org/abs/2612.28590",
+     "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+     "summary": "Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI. To support applications such as policy learning, evaluation, and planning, these models need to learn from diverse sources of physical interactions, faithfully follow commanded actions, and efficiently generate future observations. However, learning from diverse sources is challenging due to differences in their action spaces and camera configurations. We propose RoboForcing, a…",
+     "author": "Runjia Qian, Yunhan Zhou, Fan Wu, Jiaxing Li et al.",
+     "published_at": "2026-12-17T08:00:36Z",
+     "metrics": {
+      "comments": 2,
+      "upvotes": 22
+     },
+     "discussion_url": "https://huggingface.co/papers/2612.28590",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c019",
+   "score": 0.3982,
+   "pillar": "research",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.88,
+    "velocity": 0.124,
+    "watchlist": 0.5
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
+   "entities": [],
+   "topics": [
+    "models",
+    "research"
+   ],
+   "members": [
+    {
+     "source": "hf_papers",
+     "publisher": "arXiv (via Hugging Face Daily Papers)",
+     "tier": "primary",
+     "url": "https://arxiv.org/abs/2612.28983",
+     "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
+     "summary": "Pelican-Sim 2.0 is a unified world model simulator that predicts visual outcomes of actions or instructions across navigation, driving, manipulation, and mobile manipulation using composable action videos, a three-stream diffusion transformer, staged training, and keyframe memory to achieve top benchmark results.",
+     "author": "Shilong Zou, Qinghua Xing, Guoze Sun, Shilin Zhang et al.",
+     "published_at": "2026-12-17T10:52:42Z",
+     "metrics": {
+      "comments": 1,
+      "upvotes": 14
+     },
+     "discussion_url": "https://huggingface.co/papers/2612.28983",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c042",
+   "score": 0.3978,
+   "pillar": "projects",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.931,
+    "velocity": 0.372,
+    "watchlist": 0.25
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "KnockOutEZ/wigolo: The go-to web for your AI coding agent — local-first search, fetch, crawl & research over MCP. No API keys, no cloud, $0/query. Public beta.",
+   "entities": [],
+   "topics": [
+    "agent",
+    "ai",
+    "ai-agent",
+    "claude",
+    "agents"
+   ],
+   "members": [
+    {
+     "source": "github_trending",
+     "publisher": "GitHub",
+     "tier": "primary",
+     "url": "https://github.com/knockoutez/wigolo",
+     "title": "KnockOutEZ/wigolo: The go-to web for your AI coding agent — local-first search, fetch, crawl & research over MCP. No API keys, no cloud, $0/query. Public beta.",
+     "summary": "The go-to web for your AI coding agent — local-first search, fetch, crawl & research over MCP. No API keys, no cloud, $0/query. Public beta. (5,726 stars, +109 in the window; TypeScript)",
+     "author": "KnockOutEZ",
+     "published_at": "2026-12-19T10:43:45Z",
+     "metrics": {
+      "stars": 5726,
+      "stars_delta": 109
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c043",
+   "score": 0.3971,
+   "pillar": "research",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.881,
+    "velocity": 0.303,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+   "entities": [],
+   "topics": [],
+   "members": [
+    {
+     "source": "hf_papers",
+     "publisher": "arXiv (via Hugging Face Daily Papers)",
+     "tier": "primary",
+     "url": "https://arxiv.org/abs/2612.29160",
+     "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+     "summary": "ESPA enables large language models to run locally on consumer devices by co-optimizing memory, computation, and context handling while preserving privacy through sandboxed data access.",
+     "author": "Zhixuan Liu, Ziyue Xu, Yixing Zhang, Zhuoyu Wu et al.",
+     "published_at": "2026-12-17T12:08:15Z",
+     "metrics": {
+      "comments": 2,
+      "upvotes": 67
+     },
+     "discussion_url": "https://huggingface.co/papers/2612.29160",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c011",
+   "score": 0.3959,
+   "pillar": "research",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.91,
+    "velocity": 0.264,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+   "entities": [],
+   "topics": [],
+   "members": [
+    {
+     "source": "hf_papers",
+     "publisher": "arXiv (via Hugging Face Daily Papers)",
+     "tier": "primary",
+     "url": "https://arxiv.org/abs/2612.29132",
+     "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+     "summary": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization can mask poor generalization. We introduce Recurva, an infrastructure for…",
+     "author": "Yilong Xu, Zilin Wang, Hangyu Ran, Shuangjie Fan et al.",
+     "published_at": "2026-12-17T11:56:37Z",
+     "metrics": {
+      "comments": 1,
+      "upvotes": 50
+     },
+     "discussion_url": "https://huggingface.co/papers/2612.29132",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c055",
+   "score": 0.3959,
+   "pillar": "projects",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.841,
+    "velocity": 0.539,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "HKUDS/Vibe-Trading: \"Vibe-Trading: Your Personal Trading Agent\"",
+   "entities": [],
+   "topics": [
+    "ai-agent",
+    "algorithmic-trading",
+    "backtesting",
+    "fintech"
+   ],
+   "members": [
+    {
+     "source": "github_trending",
+     "publisher": "GitHub",
+     "tier": "primary",
+     "url": "https://github.com/hkuds/vibe-trading",
+     "title": "HKUDS/Vibe-Trading: \"Vibe-Trading: Your Personal Trading Agent\"",
+     "summary": "\"Vibe-Trading: Your Personal Trading Agent\" (40,704 stars, +331 in the window; Python)",
+     "author": "HKUDS",
+     "published_at": "2026-12-19T05:01:04Z",
+     "metrics": {
+      "stars": 40704,
+      "stars_delta": 331
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c056",
+   "score": 0.3944,
+   "pillar": "projects",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.863,
+    "velocity": 0.505,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "BitterSecurity/Decepticon: Autonomous Hacking Agent for Red Team",
+   "entities": [],
+   "topics": [
+    "agent",
+    "ai",
+    "ai-penetration-testing",
+    "autonomous-exploit-testing"
+   ],
+   "members": [
+    {
+     "source": "github_trending",
+     "publisher": "GitHub",
+     "tier": "primary",
+     "url": "https://github.com/bittersecurity/decepticon",
+     "title": "BitterSecurity/Decepticon: Autonomous Hacking Agent for Red Team",
+     "summary": "Autonomous Hacking Agent for Red Team (20,572 stars, +265 in the window; Python)",
+     "author": "BitterSecurity",
+     "published_at": "2026-12-19T12:07:51Z",
+     "metrics": {
+      "stars": 20572,
+      "stars_delta": 265
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c025",
+   "score": 0.3942,
+   "pillar": "research",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.899,
+    "velocity": 0.168,
+    "watchlist": 0.25
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+   "entities": [],
+   "topics": [
+    "models"
+   ],
+   "members": [
+    {
+     "source": "hf_papers",
+     "publisher": "arXiv (via Hugging Face Daily Papers)",
+     "tier": "primary",
+     "url": "https://arxiv.org/abs/2612.29130",
+     "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+     "summary": "StereoGraft converts frozen text-to-video models into stereo video generators without training by branching a right view from the left view's sampling trajectory via depth-guided latent warping and a donor chain that maintains cross-view agreement.",
+     "author": "Israel Ben David, Noam Issachar, Matan Levy, Dani Lischinski",
+     "published_at": "2026-12-17T11:53:57Z",
+     "metrics": {
+      "comments": 1,
+      "upvotes": 22
+     },
+     "discussion_url": "https://huggingface.co/papers/2612.29130",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c009",
+   "score": 0.3927,
+   "pillar": "research",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.903,
+    "velocity": 0.153,
+    "watchlist": 0.25
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
+   "entities": [],
+   "topics": [
+    "robotics"
+   ],
+   "members": [
+    {
+     "source": "hf_papers",
+     "publisher": "arXiv (via Hugging Face Daily Papers)",
+     "tier": "primary",
+     "url": "https://arxiv.org/abs/2612.29037",
+     "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
+     "summary": "Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising. Can direct prediction reduce computation while preserving control performance? We introduce DirectAct, a deterministic approach that preserves the architecture of both the conditioning backbone and the action expert. We set the projected action content embeddings to zero and directly supervise the full action chunk using robot…",
+     "author": "Yuanhao Guo, Junhao Tan, Hejun Zhang, Boxuan Dong et al.",
+     "published_at": "2026-12-17T11:11:43Z",
+     "metrics": {
+      "comments": 1,
+      "upvotes": 19
+     },
+     "discussion_url": "https://huggingface.co/papers/2612.29037",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c048",
+   "score": 0.3922,
+   "pillar": "projects",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.898,
+    "velocity": 0.358,
+    "watchlist": 0.25
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "yyexee/ai-stock-screener: AI stock screener for US equities - YAML factor strategies, MCP server, agent skill. 4 core dependencies.",
+   "entities": [],
+   "topics": [
+    "agent-skill",
+    "ai-stock-analysis",
+    "ai-stock-screener",
+    "claude-code",
+    "agents"
+   ],
+   "members": [
+    {
+     "source": "github_trending",
+     "publisher": "GitHub",
+     "tier": "primary",
+     "url": "https://github.com/yyexee/ai-stock-screener",
+     "title": "yyexee/ai-stock-screener: AI stock screener for US equities - YAML factor strategies, MCP server, agent skill. 4 core dependencies.",
+     "summary": "AI stock screener for US equities - YAML factor strategies, MCP server, agent skill. 4 core dependencies. (259 stars, +99 in the window; Python)",
+     "author": "yyexee",
+     "published_at": "2026-12-18T15:34:44Z",
+     "metrics": {
+      "stars": 259,
+      "stars_delta": 99
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c032",
+   "score": 0.3869,
+   "pillar": "research",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.852,
+    "velocity": 0.111,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+   "entities": [],
+   "topics": [
+    "training and inference",
+    "research"
+   ],
+   "members": [
+    {
+     "source": "hf_papers",
+     "publisher": "arXiv (via Hugging Face Daily Papers)",
+     "tier": "primary",
+     "url": "https://arxiv.org/abs/2612.28290",
+     "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+     "summary": "A 35B-parameter search agent is trained with self-generated questions and asynchronous reinforcement learning in a local web-like corpus, improving long-horizon search accuracy and achieving strong benchmark results.",
+     "author": "Siqi Miao, Xuehan Xiong, Youbao Tang, Bo Wu et al.",
+     "published_at": "2026-12-17T04:52:55Z",
+     "metrics": {
+      "comments": 2,
+      "upvotes": 12
+     },
+     "discussion_url": "https://huggingface.co/papers/2612.28290",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c049",
+   "score": 0.3868,
+   "pillar": "projects",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.914,
+    "velocity": 0.391,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "hg552/magpie-armor: Armor: prompt-hardening, refusal retry and optional best-of-N provider plugin for magpie / OpenCode",
+   "entities": [],
+   "topics": [
+    "ai-red-teaming",
+    "alignment-bypass",
+    "byok",
+    "guardrail-bypass"
+   ],
+   "members": [
+    {
+     "source": "github_trending",
+     "publisher": "GitHub",
+     "tier": "primary",
+     "url": "https://github.com/hg552/magpie-armor",
+     "title": "hg552/magpie-armor: Armor: prompt-hardening, refusal retry and optional best-of-N provider plugin for magpie / OpenCode",
+     "summary": "Armor: prompt-hardening, refusal retry and optional best-of-N provider plugin for magpie / OpenCode (421 stars, +124 in the window; JavaScript)",
+     "author": "hg552",
+     "published_at": "2026-12-19T12:40:22Z",
+     "metrics": {
+      "stars": 421,
+      "stars_delta": 124
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c028",
+   "score": 0.3866,
+   "pillar": "research",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.848,
+    "velocity": 0.253,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "PEAR-Go: Learning to Use Robots Efficiently",
+   "entities": [],
+   "topics": [],
+   "members": [
+    {
+     "source": "hf_papers",
+     "publisher": "arXiv (via Hugging Face Daily Papers)",
+     "tier": "primary",
+     "url": "https://arxiv.org/abs/2612.29072",
+     "title": "PEAR-Go: Learning to Use Robots Efficiently",
+     "summary": "PEAR-Go is an efficient post-training method that improves robot-use agents' success rates while cutting training and inference costs by using atomic-task training, a thinking allowance reward, and action-aware context dropping.",
+     "author": "Zigeng Chen, Zhenxiong Tan, Ruonan Yu, Xinchao Wang",
+     "published_at": "2026-12-17T11:26:37Z",
+     "metrics": {
+      "comments": 2,
+      "upvotes": 46
+     },
+     "discussion_url": "https://huggingface.co/papers/2612.29072",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c045",
+   "score": 0.3845,
+   "pillar": "projects",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.872,
+    "velocity": 0.414,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "Leonxlnx/taste-skill: Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+   "entities": [],
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "anti-slop",
+    "claude-code"
+   ],
+   "members": [
+    {
+     "source": "github_trending",
+     "publisher": "GitHub",
+     "tier": "primary",
+     "url": "https://github.com/leonxlnx/taste-skill",
+     "title": "Leonxlnx/taste-skill: Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+     "summary": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages (131,367 stars, +145 in the window; JavaScript)",
+     "author": "Leonxlnx",
+     "published_at": "2026-12-19T23:36:15Z",
+     "metrics": {
+      "stars": 131367,
+      "stars_delta": 145
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c022",
+   "score": 0.3833,
+   "pillar": "research",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.864,
+    "velocity": 0.118,
+    "watchlist": 0.25
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
+   "entities": [],
+   "topics": [
+    "models"
+   ],
+   "members": [
+    {
+     "source": "hf_papers",
+     "publisher": "arXiv (via Hugging Face Daily Papers)",
+     "tier": "primary",
+     "url": "https://arxiv.org/abs/2612.24235",
+     "title": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
+     "summary": "ARISE uses a vision-language model to rehearse and revise tool-center-point trajectories through a stage-structured skill tree evolved by offline recursive self-improvement, improving robot manipulation success and enabling zero-shot transfer to unseen action sources.",
+     "author": "Mu Huang, Yubin Hu, Liangjun Xing, Kerui Ren et al.",
+     "published_at": "2026-12-15T06:04:56Z",
+     "metrics": {
+      "comments": 2,
+      "upvotes": 13
+     },
+     "discussion_url": "https://huggingface.co/papers/2612.24235",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c014",
+   "score": 0.3818,
+   "pillar": "research",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.901,
+    "velocity": 0.163,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
+   "entities": [],
+   "topics": [],
+   "members": [
+    {
+     "source": "hf_papers",
+     "publisher": "arXiv (via Hugging Face Daily Papers)",
+     "tier": "primary",
+     "url": "https://arxiv.org/abs/2612.26210",
+     "title": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
+     "summary": "Answering spatial questions from monocular video requires inferring 3D relationships from a sequence of partial 2D views. The evidence for a question is scattered across time and viewpoints, so a model must identify the relevant observations and relate them in a common reference frame. Processing the entire video to gather this evidence consumes a large token budget, even though many frames add little new spatial information. We propose SceneCompiler, a training-free framework that answers…",
+     "author": "Yiming Zhang, Yixiang Hu, Peijun Dong, Shaofeng Zhang et al.",
+     "published_at": "2026-12-16T04:25:33Z",
+     "metrics": {
+      "comments": 2,
+      "upvotes": 21
+     },
+     "discussion_url": "https://huggingface.co/papers/2612.26210",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c034",
+   "score": 0.3818,
+   "pillar": "projects",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.862,
+    "velocity": 0.401,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "firecrawl/firecrawl: Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+   "entities": [],
+   "topics": [
+    "ai",
+    "ai-agents",
+    "ai-crawler",
+    "ai-scraping"
+   ],
+   "members": [
+    {
+     "source": "github_trending",
+     "publisher": "GitHub",
+     "tier": "primary",
+     "url": "https://github.com/firecrawl/firecrawl",
+     "title": "firecrawl/firecrawl: Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+     "summary": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. (222,006 stars, +133 in the window; TypeScript)",
+     "author": "firecrawl",
+     "published_at": "2026-12-18T23:07:23Z",
+     "metrics": {
+      "stars": 222006,
+      "stars_delta": 133
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c029",
+   "score": 0.3807,
+   "pillar": "research",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.898,
+    "velocity": 0.158,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models",
+   "entities": [],
+   "topics": [],
+   "members": [
+    {
+     "source": "hf_papers",
+     "publisher": "arXiv (via Hugging Face Daily Papers)",
+     "tier": "primary",
+     "url": "https://arxiv.org/abs/2612.22854",
+     "title": "Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models",
+     "summary": "AudioGram benchmark evaluates whether large language models can read spectrograms and write executable programs to synthesize sound, revealing domain-specific asymmetries and gaps between acoustic modeling and semantic recovery.",
+     "author": "Changhao Pan, Xueyi Pu, Yifu Chen, Ruiqi Li et al.",
+     "published_at": "2026-12-13T19:00:00Z",
+     "metrics": {
+      "comments": 2,
+      "upvotes": 20
+     },
+     "discussion_url": "https://huggingface.co/papers/2612.22854",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c057",
+   "score": 0.3804,
+   "pillar": "projects",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.823,
+    "velocity": 0.428,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "NousResearch/hermes-agent: The agent that grows with you",
+   "entities": [],
+   "topics": [
+    "ai",
+    "ai-agent",
+    "ai-agents",
+    "anthropic"
+   ],
+   "members": [
+    {
+     "source": "github_trending",
+     "publisher": "GitHub",
+     "tier": "primary",
+     "url": "https://github.com/nousresearch/hermes-agent",
+     "title": "NousResearch/hermes-agent: The agent that grows with you",
+     "summary": "The agent that grows with you (274,589 stars, +160 in the window; Python)",
+     "author": "NousResearch",
+     "published_at": "2026-12-20T00:10:01Z",
+     "metrics": {
+      "stars": 274589,
+      "stars_delta": 160
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c012",
+   "score": 0.3786,
+   "pillar": "research",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.897,
+    "velocity": 0.142,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "EMCoP: Efficient Multi-Task Cooperative Perception",
+   "entities": [],
+   "topics": [],
+   "members": [
+    {
+     "source": "hf_papers",
+     "publisher": "arXiv (via Hugging Face Daily Papers)",
+     "tier": "primary",
+     "url": "https://arxiv.org/abs/2612.29142",
+     "title": "EMCoP: Efficient Multi-Task Cooperative Perception",
+     "summary": "Cooperative perception helps connected agents understand their surroundings by exchanging information from different viewpoints. Existing cooperative perception methods often optimize sharing for individual perception tasks. However, agents need to run multiple tasks simultaneously to support safety-critical decisions such as path planning and obstacle avoidance. For instance, combining a surrounding object's position, its expected movement and road layout helps an agent plan a feasible path. A…",
+     "author": "Advait Gupta, Hasin Us Sami, Basak Guler, Hang Qiu et al.",
+     "published_at": "2026-12-16T19:00:00Z",
+     "metrics": {
+      "comments": 1,
+      "upvotes": 17
+     },
+     "discussion_url": "https://huggingface.co/papers/2612.29142",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c015",
+   "score": 0.3773,
+   "pillar": "research",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.746,
+    "velocity": 0.284,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+   "entities": [],
+   "topics": [],
+   "members": [
+    {
+     "source": "hf_papers",
+     "publisher": "arXiv (via Hugging Face Daily Papers)",
+     "tier": "primary",
+     "url": "https://arxiv.org/abs/2612.29238",
+     "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+     "summary": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D generation, and interactive world models are evaluated with different tasks, interfaces, and metrics, obscuring whether visual quality reflects a consistent world. We present WorldAtlas, a unified benchmark with 5,000 core…",
+     "author": "Juanxi Tian, Jiadong Hou, Xin Lin, Baiang Li et al.",
+     "published_at": "2026-12-17T12:43:42Z",
+     "metrics": {
+      "comments": 2,
+      "upvotes": 58
+     },
+     "discussion_url": "https://huggingface.co/papers/2612.29238",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c038",
+   "score": 0.3699,
+   "pillar": "research",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.835,
+    "velocity": 0.136,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "UE-Edit: Engine-Rendered High-Consistency Pairs for Instruction-Based Video Editing",
+   "entities": [],
+   "topics": [],
+   "members": [
+    {
+     "source": "hf_papers",
+     "publisher": "arXiv (via Hugging Face Daily Papers)",
+     "tier": "primary",
+     "url": "https://arxiv.org/abs/2612.21694",
+     "title": "UE-Edit: Engine-Rendered High-Consistency Pairs for Instruction-Based Video Editing",
+     "summary": "A controllable Unreal Engine-based data pipeline generates accurate instruction-guided video editing pairs, and a decoupled adaptation method transfers editing capabilities to real-world videos.",
+     "author": "Yangyi Cao, Yuanhang Li, Lan Chen, Yiren Song et al.",
+     "published_at": "2026-12-14T02:54:28Z",
+     "metrics": {
+      "comments": 2,
+      "upvotes": 16
+     },
+     "discussion_url": "https://huggingface.co/papers/2612.21694",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c040",
+   "score": 0.369,
+   "pillar": "research",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.866,
+    "velocity": 0.097,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+   "entities": [],
+   "topics": [],
+   "members": [
+    {
+     "source": "hf_papers",
+     "publisher": "arXiv (via Hugging Face Daily Papers)",
+     "tier": "primary",
+     "url": "https://arxiv.org/abs/2612.29445",
+     "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+     "summary": "A framework called OctoPhys improves the physical plausibility of generated videos with multiple simultaneous events by separating independent events and aligning each with plausible dynamics.",
+     "author": "Tahira Kazimi, Connor Dunlop, Shubhankar Borse, Munawar Hayat et al.",
+     "published_at": "2026-12-16T19:00:00Z",
+     "metrics": {
+      "comments": 1,
+      "upvotes": 10
+     },
+     "discussion_url": "https://huggingface.co/papers/2612.29445",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c051",
+   "score": 0.3567,
+   "pillar": "projects",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.678,
+    "velocity": 0.376,
+    "watchlist": 0.0
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "linshenkx/prompt-optimizer: An AI prompt optimizer for writing better prompts and getting better AI results.",
+   "entities": [],
+   "topics": [
+    "ai-prompts",
+    "ai-tools",
+    "llm",
+    "prompt"
+   ],
+   "members": [
+    {
+     "source": "github_trending",
+     "publisher": "GitHub",
+     "tier": "primary",
+     "url": "https://github.com/linshenkx/prompt-optimizer",
+     "title": "linshenkx/prompt-optimizer: An AI prompt optimizer for writing better prompts and getting better AI results.",
+     "summary": "An AI prompt optimizer for writing better prompts and getting better AI results. (43,861 stars, +112 in the window; TypeScript)",
+     "author": "linshenkx",
+     "published_at": "2026-12-19T15:09:52Z",
+     "metrics": {
+      "stars": 43861,
+      "stars_delta": 112
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c059",
+   "score": 0.3516,
+   "pillar": "projects",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.904,
+    "velocity": 0.082,
+    "watchlist": 0.625
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "Wan 2.2 I2V 14B Custom Lora (Hugging Face Space by Ridinthatjawn)",
+   "entities": [
+    "Hugging Face"
+   ],
+   "topics": [
+    "training and inference"
+   ],
+   "members": [
+    {
+     "source": "hf_spaces",
+     "publisher": "Hugging Face Spaces",
+     "tier": "primary",
+     "url": "https://huggingface.co/spaces/Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora",
+     "title": "Wan 2.2 I2V 14B Custom Lora (Hugging Face Space by Ridinthatjawn)",
+     "summary": "Trending demo on Hugging Face Spaces: 107 likes, trending score 62.",
+     "author": "Ridinthatjawn",
+     "published_at": "2026-12-20T00:34:38Z",
+     "metrics": {
+      "likes": 107,
+      "likes_delta": 8
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c060",
+   "score": 0.3477,
+   "pillar": "projects",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.877,
+    "velocity": 0.074,
+    "watchlist": 0.625
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "Qwen 2511 Plus Flux.2 klein (Hugging Face Space by AST-1320)",
+   "entities": [
+    "Alibaba",
+    "Hugging Face"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "hf_spaces",
+     "publisher": "Hugging Face Spaces",
+     "tier": "primary",
+     "url": "https://huggingface.co/spaces/AST-1320/Qwen-2511-Plus-Flux.2-klein",
+     "title": "Qwen 2511 Plus Flux.2 klein (Hugging Face Space by AST-1320)",
+     "summary": "Trending demo on Hugging Face Spaces: 528 likes, trending score 36.",
+     "author": "AST-1320",
+     "published_at": "2026-12-20T00:34:38Z",
+     "metrics": {
+      "likes": 528,
+      "likes_delta": 7
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c070",
+   "score": 0.3476,
+   "pillar": "projects",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.904,
+    "velocity": 0.046,
+    "watchlist": 0.625
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "Wan 2.2 I2V 14B Custom Lora (Hugging Face Space by Simzy)",
+   "entities": [
+    "Hugging Face"
+   ],
+   "topics": [
+    "training and inference"
+   ],
+   "members": [
+    {
+     "source": "hf_spaces",
+     "publisher": "Hugging Face Spaces",
+     "tier": "primary",
+     "url": "https://huggingface.co/spaces/Simzy/Wan_2.2_I2V_14B_Custom_Lora",
+     "title": "Wan 2.2 I2V 14B Custom Lora (Hugging Face Space by Simzy)",
+     "summary": "Trending demo on Hugging Face Spaces: 25 likes, trending score 24.",
+     "author": "Simzy",
+     "published_at": "2026-12-20T00:34:38Z",
+     "metrics": {
+      "likes": 25,
+      "likes_delta": 4
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c062",
+   "score": 0.3455,
+   "pillar": "projects",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.876,
+    "velocity": 0.056,
+    "watchlist": 0.625
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "Qwen Image 2.1 Studio (Hugging Face Space by xyzanonimous5)",
+   "entities": [
+    "Alibaba",
+    "Hugging Face"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "hf_spaces",
+     "publisher": "Hugging Face Spaces",
+     "tier": "primary",
+     "url": "https://huggingface.co/spaces/xyzanonimous5/Qwen-Image-2.1-Studio",
+     "title": "Qwen Image 2.1 Studio (Hugging Face Space by xyzanonimous5)",
+     "summary": "Trending demo on Hugging Face Spaces: 151 likes, trending score 12.",
+     "author": "xyzanonimous5",
+     "published_at": "2026-12-20T00:34:38Z",
+     "metrics": {
+      "likes": 151,
+      "likes_delta": 5
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c063",
+   "score": 0.3455,
+   "pillar": "projects",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.885,
+    "velocity": 0.046,
+    "watchlist": 0.625
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "Qwen Image Edit 2509 LoRAs Fast2 copy (Hugging Face Space by ivannm)",
+   "entities": [
+    "Alibaba",
+    "Hugging Face"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "hf_spaces",
+     "publisher": "Hugging Face Spaces",
+     "tier": "primary",
+     "url": "https://huggingface.co/spaces/ivannm/Qwen-Image-Edit-2509-LoRAs-Fast2-copy",
+     "title": "Qwen Image Edit 2509 LoRAs Fast2 copy (Hugging Face Space by ivannm)",
+     "summary": "Trending demo on Hugging Face Spaces: 145 likes, trending score 26.",
+     "author": "ivannm",
+     "published_at": "2026-12-20T00:34:38Z",
+     "metrics": {
+      "likes": 145,
+      "likes_delta": 4
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c066",
+   "score": 0.3417,
+   "pillar": "projects",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.88,
+    "velocity": 0.111,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "phare challenge (Hugging Face Space by openadmet)",
+   "entities": [
+    "Hugging Face"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "hf_spaces",
+     "publisher": "Hugging Face Spaces",
+     "tier": "primary",
+     "url": "https://huggingface.co/spaces/openadmet/phare-challenge",
+     "title": "phare challenge (Hugging Face Space by openadmet)",
+     "summary": "Trending demo on Hugging Face Spaces: 20 likes, trending score 12.",
+     "author": "openadmet",
+     "published_at": "2026-12-20T00:34:38Z",
+     "metrics": {
+      "likes": 20,
+      "likes_delta": 12
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c068",
+   "score": 0.3362,
+   "pillar": "projects",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.877,
+    "velocity": 0.065,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "MiniMax H3 Image MysticXXX V5 (Hugging Face Space by baka999)",
+   "entities": [
+    "Hugging Face"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "hf_spaces",
+     "publisher": "Hugging Face Spaces",
+     "tier": "primary",
+     "url": "https://huggingface.co/spaces/baka999/MiniMax-H3-Image-MysticXXX-V5",
+     "title": "MiniMax H3 Image MysticXXX V5 (Hugging Face Space by baka999)",
+     "summary": "Trending demo on Hugging Face Spaces: 80 likes, trending score 14.",
+     "author": "baka999",
+     "published_at": "2026-12-20T00:34:38Z",
+     "metrics": {
+      "likes": 80,
+      "likes_delta": 6
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c067",
+   "score": 0.3355,
+   "pillar": "projects",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.871,
+    "velocity": 0.065,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "Myspace (Hugging Face Space by Poij3012)",
+   "entities": [
+    "Hugging Face"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "hf_spaces",
+     "publisher": "Hugging Face Spaces",
+     "tier": "primary",
+     "url": "https://huggingface.co/spaces/Poij3012/Myspace",
+     "title": "Myspace (Hugging Face Space by Poij3012)",
+     "summary": "Trending demo on Hugging Face Spaces: 63 likes, trending score 46.",
+     "author": "Poij3012",
+     "published_at": "2026-12-20T00:34:38Z",
+     "metrics": {
+      "likes": 63,
+      "likes_delta": 6
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c071",
+   "score": 0.3346,
+   "pillar": "projects",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.882,
+    "velocity": 0.046,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "Krea2T Revamped (Hugging Face Space by unisper)",
+   "entities": [
+    "Hugging Face"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "hf_spaces",
+     "publisher": "Hugging Face Spaces",
+     "tier": "primary",
+     "url": "https://huggingface.co/spaces/unisper/Krea2T-Revamped",
+     "title": "Krea2T Revamped (Hugging Face Space by unisper)",
+     "summary": "Trending demo on Hugging Face Spaces: 30 likes, trending score 20.",
+     "author": "unisper",
+     "published_at": "2026-12-20T00:34:38Z",
+     "metrics": {
+      "likes": 30,
+      "likes_delta": 4
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c069",
+   "score": 0.3325,
+   "pillar": "projects",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.863,
+    "velocity": 0.046,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "diffusers.js (Hugging Face Space by webgpu-kernels)",
+   "entities": [
+    "Hugging Face"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "hf_spaces",
+     "publisher": "Hugging Face Spaces",
+     "tier": "primary",
+     "url": "https://huggingface.co/spaces/webgpu-kernels/diffusers.js",
+     "title": "diffusers.js (Hugging Face Space by webgpu-kernels)",
+     "summary": "Trending demo on Hugging Face Spaces: 39 likes, trending score 38.",
+     "author": "webgpu-kernels",
+     "published_at": "2026-12-20T00:34:38Z",
+     "metrics": {
+      "likes": 39,
+      "likes_delta": 4
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c072",
+   "score": 0.3323,
+   "pillar": "projects",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.872,
+    "velocity": 0.036,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "grog3d (Hugging Face Space by facebook)",
+   "entities": [
+    "Hugging Face"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "hf_spaces",
+     "publisher": "Hugging Face Spaces",
+     "tier": "primary",
+     "url": "https://huggingface.co/spaces/facebook/grog3d",
+     "title": "grog3d (Hugging Face Space by facebook)",
+     "summary": "Trending demo on Hugging Face Spaces: 59 likes, trending score 37.",
+     "author": "facebook",
+     "published_at": "2026-12-20T00:34:38Z",
+     "metrics": {
+      "likes": 59,
+      "likes_delta": 3
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c065",
+   "score": 0.3316,
+   "pillar": "projects",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.877,
+    "velocity": 0.025,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "Wan 2.2 pro Superb (Hugging Face Space by prashant-AI-ML)",
+   "entities": [
+    "Hugging Face"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "hf_spaces",
+     "publisher": "Hugging Face Spaces",
+     "tier": "primary",
+     "url": "https://huggingface.co/spaces/prashant-AI-ML/Wan-2.2-pro-Superb",
+     "title": "Wan 2.2 pro Superb (Hugging Face Space by prashant-AI-ML)",
+     "summary": "Trending demo on Hugging Face Spaces: 173 likes, trending score 26.",
+     "author": "prashant-AI-ML",
+     "published_at": "2026-12-20T00:34:38Z",
+     "metrics": {
+      "likes": 173,
+      "likes_delta": 2
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c061",
+   "score": 0.3314,
+   "pillar": "projects",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.844,
+    "velocity": 0.056,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "ACE Music V1 Flash (Hugging Face Space by ACE-Music)",
+   "entities": [
+    "Hugging Face"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "hf_spaces",
+     "publisher": "Hugging Face Spaces",
+     "tier": "primary",
+     "url": "https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash",
+     "title": "ACE Music V1 Flash (Hugging Face Space by ACE-Music)",
+     "summary": "Trending demo on Hugging Face Spaces: 117 likes, trending score 70.",
+     "author": "ACE-Music",
+     "published_at": "2026-12-20T00:34:38Z",
+     "metrics": {
+      "likes": 117,
+      "likes_delta": 5
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c058",
+   "score": 0.327,
+   "pillar": "projects",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.814,
+    "velocity": 0.046,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "smol training playbook (Hugging Face Space by HuggingFaceTB)",
+   "entities": [
+    "Hugging Face"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "hf_spaces",
+     "publisher": "Hugging Face Spaces",
+     "tier": "primary",
+     "url": "https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook",
+     "title": "smol training playbook (Hugging Face Space by HuggingFaceTB)",
+     "summary": "Trending demo on Hugging Face Spaces: 3,482 likes, trending score 45.",
+     "author": "HuggingFaceTB",
+     "published_at": "2026-12-20T00:34:38Z",
+     "metrics": {
+      "likes": 3482,
+      "likes_delta": 4
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  },
+  {
+   "id": "c064",
+   "score": 0.3263,
+   "pillar": "projects",
+   "lead_eligible": false,
+   "is_repeat": false,
+   "features": {
+    "tier": 0.8,
+    "sources": 0.333,
+    "breadth": 0.25,
+    "novelty": 0.818,
+    "velocity": 0.036,
+    "watchlist": 0.375
+   },
+   "independent_sources": 1,
+   "social_posts": 0,
+   "best_tier": "primary",
+   "title": "Wan 2.2 14B Image to Video Lightning (Hugging Face Space by AST-1320)",
+   "entities": [
+    "Hugging Face"
+   ],
+   "topics": [],
+   "members": [
+    {
+     "source": "hf_spaces",
+     "publisher": "Hugging Face Spaces",
+     "tier": "primary",
+     "url": "https://huggingface.co/spaces/AST-1320/Wan-2.2-14B-Image-to-Video-Lightning",
+     "title": "Wan 2.2 14B Image to Video Lightning (Hugging Face Space by AST-1320)",
+     "summary": "Trending demo on Hugging Face Spaces: 108 likes, trending score 27.",
+     "author": "AST-1320",
+     "published_at": "2026-12-20T00:34:38Z",
+     "metrics": {
+      "likes": 108,
+      "likes_delta": 3
+     },
+     "discussion_url": "",
+     "paywalled": false,
+     "extra": ""
+    }
+   ],
+   "member_count": 1
+  }
+ ],
+ "hype": [
+  {
+   "cluster_id": "c097",
+   "title": "Leading Google AI researcher resigns, warning of 'AI Chernobyl'",
+   "url": "https://theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+   "publisher": "theguardian.com",
+   "tier": "press",
+   "score": 6.789,
+   "channels": 3,
+   "signals": {
+    "news_outlets": 1,
+    "social_posts": 2,
+    "social_engagement": 286,
+    "hn_points": 20,
+    "hn_comments": 4
+   },
+   "discussion_url": "https://news.ycombinator.com/item?id=50967763"
+  },
+  {
+   "cluster_id": "c096",
+   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+   "url": "https://npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+   "publisher": "npr.org",
+   "tier": "press",
+   "score": 6.712,
+   "channels": 3,
+   "signals": {
+    "news_outlets": 1,
+    "social_posts": 1,
+    "social_engagement": 31,
+    "hn_points": 321,
+    "hn_comments": 205
+   },
+   "discussion_url": "https://news.ycombinator.com/item?id=50964854"
+  },
+  {
+   "cluster_id": "c138",
+   "title": "GitHub - the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+   "url": "https://github.com/the-shop/mitnc",
+   "publisher": "github.com",
+   "tier": "linked",
+   "score": 5.546,
+   "channels": 2,
+   "signals": {
+    "social_posts": 1,
+    "social_engagement": 10,
+    "hn_points": 1631,
+    "hn_comments": 400
+   },
+   "discussion_url": "https://news.ycombinator.com/item?id=50966598"
+  },
+  {
+   "cluster_id": "c099",
+   "title": "Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its…",
+   "url": "https://interconnects.ai/p/anthropics-guardrails-against-open",
+   "publisher": "interconnects.ai",
+   "tier": "press",
+   "score": 4.377,
+   "channels": 2,
+   "signals": {
+    "news_outlets": 1,
+    "social_posts": 1,
+    "social_engagement": 221
+   },
+   "discussion_url": ""
+  },
+  {
+   "cluster_id": "c137",
+   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+   "url": "https://news.ycombinator.com/item?id=50965083",
+   "publisher": "Hacker News",
+   "tier": "forum",
+   "score": 3.784,
+   "channels": 1,
+   "signals": {
+    "hn_points": 1924,
+    "hn_comments": 686
+   },
+   "discussion_url": "https://news.ycombinator.com/item?id=50965083"
+  },
+  {
+   "cluster_id": "c104",
+   "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+   "url": "https://news.ycombinator.com/item?id=50968353",
+   "publisher": "Hacker News",
+   "tier": "forum",
+   "score": 3.498,
+   "channels": 1,
+   "signals": {
+    "hn_points": 995,
+    "hn_comments": 343
+   },
+   "discussion_url": "https://news.ycombinator.com/item?id=50968353"
+  }
+ ],
+ "ranking": [
+  {
+   "id": "c099",
+   "score": 0.7315,
+   "pillar": "top",
+   "title": "Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is c"
+  },
+  {
+   "id": "c073",
+   "score": 0.6137,
+   "pillar": "top",
+   "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end"
+  },
+  {
+   "id": "c094",
+   "score": 0.5962,
+   "pillar": "top",
+   "title": "How AI solved a 200-year-old art mystery in less than 30 minutes"
+  },
+  {
+   "id": "c081",
+   "score": 0.5905,
+   "pillar": "top",
+   "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)"
+  },
+  {
+   "id": "c085",
+   "score": 0.5902,
+   "pillar": "top",
+   "title": "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters"
+  },
+  {
+   "id": "c075",
+   "score": 0.5833,
+   "pillar": "top",
+   "title": "California Compels Big Tech to Label Media to Reveal Deepfakes"
+  },
+  {
+   "id": "c093",
+   "score": 0.5774,
+   "pillar": "top",
+   "title": "You can measure your yard with Google Maps - here's how"
+  },
+  {
+   "id": "c091",
+   "score": 0.5754,
+   "pillar": "top",
+   "title": "How big is Tesla's Supercharger network (and can any EV use it)?"
+  },
+  {
+   "id": "c082",
+   "score": 0.5729,
+   "pillar": "top",
+   "title": "OpenAI launches Skydive to let ChatGPT control computers via live video"
+  },
+  {
+   "id": "c079",
+   "score": 0.5699,
+   "pillar": "top",
+   "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level"
+  },
+  {
+   "id": "c086",
+   "score": 0.5665,
+   "pillar": "top",
+   "title": "Of course AI can’t make GTA VI"
+  },
+  {
+   "id": "c080",
+   "score": 0.5663,
+   "pillar": "top",
+   "title": "OpenAI's AI agents took on more research decisions while humans lost track"
+  },
+  {
+   "id": "c089",
+   "score": 0.5636,
+   "pillar": "top",
+   "title": "The words that defined 2026 tell a story about our anxieties, and aspirations"
+  },
+  {
+   "id": "c092",
+   "score": 0.5624,
+   "pillar": "top",
+   "title": "The keyboard settings you should be using on your Apple TV 4K for faster typing"
+  },
+  {
+   "id": "c103",
+   "score": 0.56,
+   "pillar": "top",
+   "title": "Anthropic Hobbles Claude’s Research Skills, Frustrating Researchers"
+  },
+  {
+   "id": "c102",
+   "score": 0.5587,
+   "pillar": "top",
+   "title": "We’re Finally Seeing a Desire for National AI Regulation"
+  },
+  {
+   "id": "c095",
+   "score": 0.5572,
+   "pillar": "top",
+   "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?"
+  },
+  {
+   "id": "c100",
+   "score": 0.557,
+   "pillar": "top",
+   "title": "Amazon's AI smart glasses are helping its drivers reduce navigational errors and avoid unfriendly pets; Amazon deployed "
+  },
+  {
+   "id": "c076",
+   "score": 0.5534,
+   "pillar": "top",
+   "title": "US police use AI to match bullet casings in minutes, but federal experts warn it could fragment national crime databases"
+  },
+  {
+   "id": "c088",
+   "score": 0.5531,
+   "pillar": "top",
+   "title": "Celebrities Aren’t the Worst Part of the Border Control Data Exposures"
+  },
+  {
+   "id": "c090",
+   "score": 0.5506,
+   "pillar": "top",
+   "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’"
+  },
+  {
+   "id": "c074",
+   "score": 0.548,
+   "pillar": "top",
+   "title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’"
+  },
+  {
+   "id": "c138",
+   "score": 0.5471,
+   "pillar": "pulse",
+   "title": "MIT + NO CLAUDE License (MITNC-1.0)"
+  },
+  {
+   "id": "c078",
+   "score": 0.5438,
+   "pillar": "top",
+   "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models"
+  },
+  {
+   "id": "c101",
+   "score": 0.5428,
+   "pillar": "top",
+   "title": "Anthropic releases Rattle, a Rust-like language with built-in formal verification for AI-written code, as an unaudited r"
+  },
+  {
+   "id": "c087",
+   "score": 0.5348,
+   "pillar": "top",
+   "title": "The year AI got better, and the backlash got worse"
+  },
+  {
+   "id": "c098",
+   "score": 0.5316,
+   "pillar": "top",
+   "title": "Fired Apple employees set up worker-owned 'Genius Bar' service"
+  },
+  {
+   "id": "c084",
+   "score": 0.5285,
+   "pillar": "top",
+   "title": "Inworld AI Releases Realtime STT-1.5: 58 ms Speech-to-Text at $0.10 an Hour"
+  },
+  {
+   "id": "c104",
+   "score": 0.4885,
+   "pillar": "pulse",
+   "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code"
+  },
+  {
+   "id": "c137",
+   "score": 0.4571,
+   "pillar": "pulse",
+   "title": "Anthropic is becoming one of the greatest threats to scientific freedom"
+  },
+  {
+   "id": "c030",
+   "score": 0.4407,
+   "pillar": "projects",
+   "title": "sickn33/agentic-awesome-skills: 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core "
+  },
+  {
+   "id": "c003",
+   "score": 0.4346,
+   "pillar": "company",
+   "title": "Five Basic Questions About Reward Hacking on METR Tasks"
+  },
+  {
+   "id": "c053",
+   "score": 0.4304,
+   "pillar": "projects",
+   "title": "blader/humanizer: Agent skill that removes signs of AI-generated writing from text"
+  },
+  {
+   "id": "c031",
+   "score": 0.429,
+   "pillar": "projects",
+   "title": "affaan-m/ECC: The agent harness performance optimization system. Skills, instincts, memory, security, and research-first"
+  },
+  {
+   "id": "c139",
+   "score": 0.4289,
+   "pillar": "pulse",
+   "title": "Fuck Dario Amodei"
+  },
+  {
+   "id": "c110",
+   "score": 0.428,
+   "pillar": "pulse",
+   "title": "Neel Nanda led the Google DeepMind team that reads the minds of AI. On Thursday he quit, warning of an \"AI Chernobyl.\" 8"
+  },
+  {
+   "id": "c050",
+   "score": 0.4267,
+   "pillar": "projects",
+   "title": "Bndrwe/bob: 3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies."
+  },
+  {
+   "id": "c023",
+   "score": 0.4257,
+   "pillar": "projects",
+   "title": "zeeekh35k/ai-trading-agent: AI trading agent for US stocks: a stock scanner, stock picker and prediction engine in one C"
+  },
+  {
+   "id": "c126",
+   "score": 0.4243,
+   "pillar": "pulse",
+   "title": "Thanks, Anthropic You've helped me realize how important power concentration is to AI safety timkellogg1.substack.com/p/"
+  },
+  {
+   "id": "c018",
+   "score": 0.4155,
+   "pillar": "projects",
+   "title": "xerj-org/xerj: AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV "
+  },
+  {
+   "id": "c115",
+   "score": 0.4087,
+   "pillar": "pulse",
+   "title": "Open weights have largely caught up to Opus 4.8 from 7 mo ago (Inkling, DeepSeek, Kimi, Tencent, Mistral). Several close"
+  },
+  {
+   "id": "c017",
+   "score": 0.4084,
+   "pillar": "projects",
+   "title": "t8y2/dbx: lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, Mon"
+  },
+  {
+   "id": "c124",
+   "score": 0.4071,
+   "pillar": "pulse",
+   "title": "“By an incredible stroke of good fortune, modern LLMs reason aloud in English” Of course they do. What are you talking a"
+  },
+  {
+   "id": "c002",
+   "score": 0.4066,
+   "pillar": "research",
+   "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling"
+  },
+  {
+   "id": "c037",
+   "score": 0.406,
+   "pillar": "projects",
+   "title": "BaaRai/ARTEX: ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Co"
+  },
+  {
+   "id": "c041",
+   "score": 0.406,
+   "pillar": "projects",
+   "title": "morluto/rea: Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Dis"
+  },
+  {
+   "id": "c044",
+   "score": 0.4059,
+   "pillar": "research",
+   "title": "In-Context Learning as a Rehearsal of Recovery for Depth Pruning"
+  },
+  {
+   "id": "c001",
+   "score": 0.4051,
+   "pillar": "research",
+   "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Sco"
+  },
+  {
+   "id": "c046",
+   "score": 0.4051,
+   "pillar": "projects",
+   "title": "rustyardorg/rustyard: Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agent"
+  },
+  {
+   "id": "c004",
+   "score": 0.4048,
+   "pillar": "research",
+   "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?"
+  },
+  {
+   "id": "c013",
+   "score": 0.403,
+   "pillar": "research",
+   "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments"
+  },
+  {
+   "id": "c105",
+   "score": 0.4,
+   "pillar": "pulse",
+   "title": "So I'm not even *mad* or even disappointed. Anthropic *obviously* doesn't want my business (or ever did) I want to chat "
+  },
+  {
+   "id": "c125",
+   "score": 0.3983,
+   "pillar": "pulse",
+   "title": "Won't get any points but I think anthropic is being genuine about their belief that restricting how Claude is used is fo"
+  },
+  {
+   "id": "c019",
+   "score": 0.3982,
+   "pillar": "research",
+   "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction"
+  },
+  {
+   "id": "c042",
+   "score": 0.3978,
+   "pillar": "projects",
+   "title": "KnockOutEZ/wigolo: The go-to web for your AI coding agent — local-first search, fetch, crawl & research over MCP. No API"
+  },
+  {
+   "id": "c043",
+   "score": 0.3971,
+   "pillar": "research",
+   "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices"
+  },
+  {
+   "id": "c011",
+   "score": 0.3959,
+   "pillar": "research",
+   "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops"
+  },
+  {
+   "id": "c055",
+   "score": 0.3959,
+   "pillar": "projects",
+   "title": "HKUDS/Vibe-Trading: \"Vibe-Trading: Your Personal Trading Agent\""
+  },
+  {
+   "id": "c140",
+   "score": 0.3948,
+   "pillar": "pulse",
+   "title": "Google releases an open-source tool that reduces coding agent token usage"
+  },
+  {
+   "id": "c056",
+   "score": 0.3944,
+   "pillar": "projects",
+   "title": "BitterSecurity/Decepticon: Autonomous Hacking Agent for Red Team"
+  },
+  {
+   "id": "c025",
+   "score": 0.3942,
+   "pillar": "research",
+   "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching"
+  },
+  {
+   "id": "c116",
+   "score": 0.3933,
+   "pillar": "pulse",
+   "title": "A second engineer has left, with concerns over the speed at which AI is moving. And recall that Geoffrey Hinton quit his"
+  },
+  {
+   "id": "c009",
+   "score": 0.3927,
+   "pillar": "research",
+   "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising"
+  },
+  {
+   "id": "c048",
+   "score": 0.3922,
+   "pillar": "projects",
+   "title": "yyexee/ai-stock-screener: AI stock screener for US equities - YAML factor strategies, MCP server, agent skill. 4 core de"
+  },
+  {
+   "id": "c122",
+   "score": 0.3919,
+   "pillar": "pulse",
+   "title": "Another leading Google engineer resigns, warning AI is 'going too fast'. Neel Nanda says industry needs to shift away fr"
+  },
+  {
+   "id": "c114",
+   "score": 0.391,
+   "pillar": "pulse",
+   "title": "‼️ Signal's president Meredith Whittaker warns the app may not be able to keep users' chats private within a year or two"
+  },
+  {
+   "id": "c136",
+   "score": 0.3881,
+   "pillar": "pulse",
+   "title": "open source open weights grind anthropic and openai to dust"
+  },
+  {
+   "id": "c117",
+   "score": 0.3879,
+   "pillar": "pulse",
+   "title": "‘About two dozen senior safety researchers, engineers and ethics leaders have left top U.S. AI companies since June, an "
+  },
+  {
+   "id": "c032",
+   "score": 0.3869,
+   "pillar": "research",
+   "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis"
+  },
+  {
+   "id": "c049",
+   "score": 0.3868,
+   "pillar": "projects",
+   "title": "hg552/magpie-armor: Armor: prompt-hardening, refusal retry and optional best-of-N provider plugin for magpie / OpenCode"
+  },
+  {
+   "id": "c028",
+   "score": 0.3866,
+   "pillar": "research",
+   "title": "PEAR-Go: Learning to Use Robots Efficiently"
+  },
+  {
+   "id": "c131",
+   "score": 0.3863,
+   "pillar": "pulse",
+   "title": "temped to dump my anthropic sub and instead move to deepseek on alibaba cloud just to maximally horrify dario"
+  },
+  {
+   "id": "c045",
+   "score": 0.3845,
+   "pillar": "projects",
+   "title": "Leonxlnx/taste-skill: Agent skills that give coding agents taste: art direction, reference images and a browser check in"
+  },
+  {
+   "id": "c128",
+   "score": 0.3844,
+   "pillar": "pulse",
+   "title": "i have no idea whats up with anthropic but this might be an excuse to swap subs to finally test out the newish gemini mo"
+  },
+  {
+   "id": "c022",
+   "score": 0.3833,
+   "pillar": "research",
+   "title": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree"
+  },
+  {
+   "id": "c112",
+   "score": 0.3827,
+   "pillar": "pulse",
+   "title": "Anthropic’s new blog is straight out of 1984 They're blocking LLM pretraining, tokenization, and scaling research at all"
+  },
+  {
+   "id": "c014",
+   "score": 0.3818,
+   "pillar": "research",
+   "title": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos"
+  },
+  {
+   "id": "c034",
+   "score": 0.3818,
+   "pillar": "projects",
+   "title": "firecrawl/firecrawl: Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to t"
+  },
+  {
+   "id": "c029",
+   "score": 0.3807,
+   "pillar": "research",
+   "title": "Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models"
+  },
+  {
+   "id": "c057",
+   "score": 0.3804,
+   "pillar": "projects",
+   "title": "NousResearch/hermes-agent: The agent that grows with you"
+  },
+  {
+   "id": "c120",
+   "score": 0.3803,
+   "pillar": "pulse",
+   "title": "Anthropic is banning pretraining yes, we got absurdly focused on post after reasoning models and then agents. It’s still"
+  },
+  {
+   "id": "c109",
+   "score": 0.3798,
+   "pillar": "pulse",
+   "title": "This is where we start asking serious questions about whether rogue AI might be more aligned with humanity than billiona"
+  },
+  {
+   "id": "c141",
+   "score": 0.3797,
+   "pillar": "pulse",
+   "title": "Why Anthropic is in panic now"
+  },
+  {
+   "id": "c012",
+   "score": 0.3786,
+   "pillar": "research",
+   "title": "EMCoP: Efficient Multi-Task Cooperative Perception"
+  },
+  {
+   "id": "c015",
+   "score": 0.3773,
+   "pillar": "research",
+   "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence"
+  },
+  {
+   "id": "c121",
+   "score": 0.3768,
+   "pillar": "pulse",
+   "title": "‘The natural gas pipeline needed to power a massive data center that Oracle Corp. is building for OpenAI in New Mexico h"
+  },
+  {
+   "id": "c142",
+   "score": 0.3759,
+   "pillar": "pulse",
+   "title": "Why is the kid facing charges but OpenAI isn’t"
+  },
+  {
+   "id": "c106",
+   "score": 0.3756,
+   "pillar": "pulse",
+   "title": "I think that Anthropic has clearly drank the kool aid that there are a ton of amazing compute multipliers that humans+to"
+  },
+  {
+   "id": "c118",
+   "score": 0.3753,
+   "pillar": "pulse",
+   "title": "I reduced my ChatGPT usage because OpenAI seemed sketchy. Now I'd like to reduce my Claude usage since Anthropic is look"
+  },
+  {
+   "id": "c107",
+   "score": 0.3742,
+   "pillar": "pulse",
+   "title": "apnews.com/article/goog... Second Google engineer has resigned because of concerns about artificial intelligence safety."
+  },
+  {
+   "id": "c038",
+   "score": 0.3699,
+   "pillar": "research",
+   "title": "UE-Edit: Engine-Rendered High-Consistency Pairs for Instruction-Based Video Editing"
+  },
+  {
+   "id": "c040",
+   "score": 0.369,
+   "pillar": "research",
+   "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation"
+  },
+  {
+   "id": "c130",
+   "score": 0.3677,
+   "pillar": "pulse",
+   "title": "Announcing Google Oxygen. We've integrated Gemini into how you breathe air and we're making you pay us for it."
+  },
+  {
+   "id": "c132",
+   "score": 0.3672,
+   "pillar": "pulse",
+   "title": "NVIDIA researchers may have found a surprisingly simple fix for async LLM training and inferencing mismatch."
+  },
+  {
+   "id": "c134",
+   "score": 0.3672,
+   "pillar": "pulse",
+   "title": "I will put money on anthropic lobbying to have Kimi barred the way automakers Chinese cars blah blah"
+  },
+  {
+   "id": "c123",
+   "score": 0.3661,
+   "pillar": "pulse",
+   "title": "Anthropic's taking authoritarian-style actions around knowledge control in order to stop authoritarian countries from be"
+  },
+  {
+   "id": "c129",
+   "score": 0.3641,
+   "pillar": "pulse",
+   "title": "It’s funny how people still don’t get that chat gpt, Google Gemini etc are all just a huge data collection scam"
+  },
+  {
+   "id": "c111",
+   "score": 0.3627,
+   "pillar": "pulse",
+   "title": "Build 16 preview — Local LLM Tycoon isn't only solo anymore. Hackathons, teams, and Open Prism: pool GPU power with play"
+  },
+  {
+   "id": "c133",
+   "score": 0.3591,
+   "pillar": "pulse",
+   "title": "Is it required to write an op-ed when resigning from an AI company? www.theguardian.com/commentisfre..."
+  },
+  {
+   "id": "c051",
+   "score": 0.3567,
+   "pillar": "projects",
+   "title": "linshenkx/prompt-optimizer: An AI prompt optimizer for writing better prompts and getting better AI results."
+  },
+  {
+   "id": "c144",
+   "score": 0.3539,
+   "pillar": "pulse",
+   "title": "Everyone Is Leaving Anthropic Claude cannot be trusted [video]"
+  },
+  {
+   "id": "c108",
+   "score": 0.3536,
+   "pillar": "pulse",
+   "title": "First pass. I've gotten Claude AI to create a skill to transform City of Toronto detailed budget spreadsheets to normali"
+  },
+  {
+   "id": "c127",
+   "score": 0.3525,
+   "pillar": "pulse",
+   "title": "🐭getting taught how to block Claude on github and I knew exactly where to find claude so I could block it... the gamemak"
+  },
+  {
+   "id": "c059",
+   "score": 0.3516,
+   "pillar": "projects",
+   "title": "Wan 2.2 I2V 14B Custom Lora (Hugging Face Space by Ridinthatjawn)"
+  },
+  {
+   "id": "c143",
+   "score": 0.3516,
+   "pillar": "pulse",
+   "title": "Are Alibaba's B300s in China?"
+  },
+  {
+   "id": "c060",
+   "score": 0.3477,
+   "pillar": "projects",
+   "title": "Qwen 2511 Plus Flux.2 klein (Hugging Face Space by AST-1320)"
+  },
+  {
+   "id": "c070",
+   "score": 0.3476,
+   "pillar": "projects",
+   "title": "Wan 2.2 I2V 14B Custom Lora (Hugging Face Space by Simzy)"
+  },
+  {
+   "id": "c062",
+   "score": 0.3455,
+   "pillar": "projects",
+   "title": "Qwen Image 2.1 Studio (Hugging Face Space by xyzanonimous5)"
+  },
+  {
+   "id": "c063",
+   "score": 0.3455,
+   "pillar": "projects",
+   "title": "Qwen Image Edit 2509 LoRAs Fast2 copy (Hugging Face Space by ivannm)"
+  },
+  {
+   "id": "c066",
+   "score": 0.3417,
+   "pillar": "projects",
+   "title": "phare challenge (Hugging Face Space by openadmet)"
+  },
+  {
+   "id": "c135",
+   "score": 0.3408,
+   "pillar": "pulse",
+   "title": "Anthropic is making the best case possible for open weights models."
+  },
+  {
+   "id": "c068",
+   "score": 0.3362,
+   "pillar": "projects",
+   "title": "MiniMax H3 Image MysticXXX V5 (Hugging Face Space by baka999)"
+  },
+  {
+   "id": "c067",
+   "score": 0.3355,
+   "pillar": "projects",
+   "title": "Myspace (Hugging Face Space by Poij3012)"
+  },
+  {
+   "id": "c071",
+   "score": 0.3346,
+   "pillar": "projects",
+   "title": "Krea2T Revamped (Hugging Face Space by unisper)"
+  },
+  {
+   "id": "c069",
+   "score": 0.3325,
+   "pillar": "projects",
+   "title": "diffusers.js (Hugging Face Space by webgpu-kernels)"
+  },
+  {
+   "id": "c072",
+   "score": 0.3323,
+   "pillar": "projects",
+   "title": "grog3d (Hugging Face Space by facebook)"
+  },
+  {
+   "id": "c065",
+   "score": 0.3316,
+   "pillar": "projects",
+   "title": "Wan 2.2 pro Superb (Hugging Face Space by prashant-AI-ML)"
+  },
+  {
+   "id": "c061",
+   "score": 0.3314,
+   "pillar": "projects",
+   "title": "ACE Music V1 Flash (Hugging Face Space by ACE-Music)"
+  },
+  {
+   "id": "c119",
+   "score": 0.3304,
+   "pillar": "pulse",
+   "title": "I think what Mistral's NemoChonk LLMs show is that you don't need to expensively train LLMs from scratch and don't even "
+  },
+  {
+   "id": "c058",
+   "score": 0.327,
+   "pillar": "projects",
+   "title": "smol training playbook (Hugging Face Space by HuggingFaceTB)"
+  },
+  {
+   "id": "c064",
+   "score": 0.3263,
+   "pillar": "projects",
+   "title": "Wan 2.2 14B Image to Video Lightning (Hugging Face Space by AST-1320)"
+  },
+  {
+   "id": "c113",
+   "score": 0.3246,
+   "pillar": "pulse",
+   "title": "A DeepMind safety researcher quit, warning we may have 3 to 12 months left of reading how these models reason. Our gover"
+  },
+  {
+   "id": "c096",
+   "score": 0.0836,
+   "pillar": "top",
+   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety"
+  },
+  {
+   "id": "c097",
+   "score": 0.082,
+   "pillar": "top",
+   "title": "Leading Google AI researcher resigns, warning of 'AI Chernobyl'"
+  },
+  {
+   "id": "c077",
+   "score": 0.0685,
+   "pillar": "top",
+   "title": "Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows"
+  },
+  {
+   "id": "c083",
+   "score": 0.0623,
+   "pillar": "top",
+   "title": "Our favorite Installer things of 2026"
+  },
+  {
+   "id": "c036",
+   "score": 0.053,
+   "pillar": "projects",
+   "title": "stablyai/orca: Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Availa"
+  },
+  {
+   "id": "c047",
+   "score": 0.0506,
+   "pillar": "projects",
+   "title": "walidboulanouar/freefall: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for ma"
+  },
+  {
+   "id": "c039",
+   "score": 0.0501,
+   "pillar": "projects",
+   "title": "lymvista/DeskDive: Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, Deep"
+  },
+  {
+   "id": "c020",
+   "score": 0.0494,
+   "pillar": "projects",
+   "title": "mksglu/context-mode: Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQ"
+  },
+  {
+   "id": "c054",
+   "score": 0.0489,
+   "pillar": "projects",
+   "title": "ccch1mneyyy/dsh-Go: dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。"
+  },
+  {
+   "id": "c024",
+   "score": 0.0479,
+   "pillar": "projects",
+   "title": "tt-a1i/archify: Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Archi"
+  },
+  {
+   "id": "c027",
+   "score": 0.0479,
+   "pillar": "projects",
+   "title": "web-casa/divemakeup: Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voic"
+  },
+  {
+   "id": "c016",
+   "score": 0.0478,
+   "pillar": "projects",
+   "title": "langbot-app/LangBot: AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Disco"
+  },
+  {
+   "id": "c021",
+   "score": 0.0476,
+   "pillar": "projects",
+   "title": "Ebony-Vinyl/dsh-our-free-model: 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用"
+  },
+  {
+   "id": "c035",
+   "score": 0.0475,
+   "pillar": "company",
+   "title": "Expanding our safeguards on AI research"
+  },
+  {
+   "id": "c033",
+   "score": 0.0472,
+   "pillar": "projects",
+   "title": "heygen-com/hyperframes: Open-source AI video editor: edit your own footage, or create and remake any video with Claude C"
+  },
+  {
+   "id": "c052",
+   "score": 0.047,
+   "pillar": "projects",
+   "title": "shanraisshan/claude-code-best-practice: from vibe coding to agentic engineering - practice makes claude perfect"
+  },
+  {
+   "id": "c006",
+   "score": 0.0459,
+   "pillar": "research",
+   "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments"
+  },
+  {
+   "id": "c007",
+   "score": 0.0457,
+   "pillar": "research",
+   "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks"
+  },
+  {
+   "id": "c008",
+   "score": 0.0456,
+   "pillar": "research",
+   "title": "FEAL: The First Exam for Agentic Laboratories"
+  },
+  {
+   "id": "c005",
+   "score": 0.0442,
+   "pillar": "research",
+   "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction"
+  },
+  {
+   "id": "c026",
+   "score": 0.0441,
+   "pillar": "research",
+   "title": "ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models"
+  },
+  {
+   "id": "c010",
+   "score": 0.0437,
+   "pillar": "research",
+   "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks"
+  }
+ ]
+}

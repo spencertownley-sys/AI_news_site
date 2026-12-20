@@ -1,0 +1,183 @@
+{
+ "id": "2026-12-19-pm",
+ "kind": "pm",
+ "label": "Evening Edition",
+ "date": "2026-12-19",
+ "title": "Evening Edition · Saturday, December 19, 2026",
+ "headline": "Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and…",
+ "published_at": "2026-12-20T00:35:43Z",
+ "window": {
+  "start": "2026-12-19T12:34:38Z",
+  "end": "2026-12-20T00:34:38Z"
+ },
+ "status": "published",
+ "mode": "digest",
+ "sixty_second_read": [
+  "Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its… (interconnects.ai)",
+  "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end (The Guardian)",
+  "How AI solved a 200-year-old art mystery in less than 30 minutes (Engadget)",
+  "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) (Simon Willison's Weblog)",
+  "Mixture of Experts Explained: Why a 1.1T Model Only Uses 55B Parameters (MarkTechPost)"
+ ],
+ "sections": [
+  {
+   "key": "top",
+   "title": "The News",
+   "item_ids": [
+    "2026-12-19-pm-001",
+    "2026-12-19-pm-002",
+    "2026-12-19-pm-003",
+    "2026-12-19-pm-004",
+    "2026-12-19-pm-005",
+    "2026-12-19-pm-006",
+    "2026-12-19-pm-007",
+    "2026-12-19-pm-008",
+    "2026-12-19-pm-009",
+    "2026-12-19-pm-010"
+   ]
+  },
+  {
+   "key": "company",
+   "title": "From the Companies",
+   "item_ids": [
+    "2026-12-19-pm-011"
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "item_ids": [
+    "2026-12-19-pm-012",
+    "2026-12-19-pm-013"
+   ]
+  },
+  {
+   "key": "projects",
+   "title": "Projects & Open Source",
+   "item_ids": [
+    "2026-12-19-pm-014",
+    "2026-12-19-pm-015"
+   ]
+  }
+ ],
+ "podcast": {
+  "status": "skipped",
+  "reason": "no AI-drafted edition to read"
+ },
+ "verifier": {
+  "severity": "ok",
+  "summary": "Headline digest: nothing was written by a model, so there was no AI verification. Links were checked (15 resolved, 0 dead and removed).",
+  "counts": {
+   "ok": 15,
+   "nit": 0,
+   "hold": 0
+  },
+  "notes": []
+ },
+ "stats": {
+  "collected": 150,
+  "clusters": 144,
+  "sources": {
+   "lab_blogs": 2,
+   "press_rss": 28,
+   "arxiv": 0,
+   "hf_papers": 25,
+   "github_trending": 30,
+   "hf_spaces": 15,
+   "hn": 11,
+   "reddit": 0,
+   "bluesky": 39,
+   "threads": 0,
+   "youtube": 0,
+   "sec_filings": 0,
+   "policy": 0
+  },
+  "gaps": [
+   "arxiv",
+   "reddit",
+   "threads",
+   "youtube",
+   "sec_filings",
+   "policy"
+  ],
+  "errors": {
+   "draft": "ANTHROPIC_API_KEY is not set"
+  }
+ },
+ "cost": {
+  "anthropic_usd": 0.0,
+  "elevenlabs_usd": 0.0,
+  "total_usd": 0.0
+ },
+ "hype": [
+  {
+   "title": "Leading Google AI researcher resigns, warning of 'AI Chernobyl'",
+   "url": "https://theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+   "publisher": "theguardian.com",
+   "signals": {
+    "news_outlets": 1,
+    "social_posts": 2,
+    "social_engagement": 286,
+    "hn_points": 20,
+    "hn_comments": 4
+   },
+   "discussion_url": "https://news.ycombinator.com/item?id=50967763"
+  },
+  {
+   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+   "url": "https://npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+   "publisher": "npr.org",
+   "signals": {
+    "news_outlets": 1,
+    "social_posts": 1,
+    "social_engagement": 31,
+    "hn_points": 321,
+    "hn_comments": 205
+   },
+   "discussion_url": "https://news.ycombinator.com/item?id=50964854"
+  },
+  {
+   "title": "GitHub - the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+   "url": "https://github.com/the-shop/mitnc",
+   "publisher": "github.com",
+   "signals": {
+    "social_posts": 1,
+    "social_engagement": 10,
+    "hn_points": 1631,
+    "hn_comments": 400
+   },
+   "discussion_url": "https://news.ycombinator.com/item?id=50966598"
+  },
+  {
+   "title": "Anthropic's plan to block Claude from LLM pretraining research presumes AI knowledge is a societal risk and that AI is closer to its…",
+   "url": "https://interconnects.ai/p/anthropics-guardrails-against-open",
+   "publisher": "interconnects.ai",
+   "signals": {
+    "news_outlets": 1,
+    "social_posts": 1,
+    "social_engagement": 221
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+   "url": "https://news.ycombinator.com/item?id=50965083",
+   "publisher": "Hacker News",
+   "signals": {
+    "hn_points": 1924,
+    "hn_comments": 686
+   },
+   "discussion_url": "https://news.ycombinator.com/item?id=50965083"
+  },
+  {
+   "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+   "url": "https://news.ycombinator.com/item?id=50968353",
+   "publisher": "Hacker News",
+   "signals": {
+    "hn_points": 995,
+    "hn_comments": 343
+   },
+   "discussion_url": "https://news.ycombinator.com/item?id=50968353"
+  }
+ ]
+}
