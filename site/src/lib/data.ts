@@ -161,6 +161,7 @@ const SIGNALS: [string, string, string][] = [
   ['news_outlets', 'news outlet', 'news outlets'],
   ['social_posts', 'Bluesky or Threads post', 'Bluesky or Threads posts'],
   ['social_engagement', 'like or repost', 'likes and reposts'],
+  ['mastodon_shares', 'Mastodon share', 'Mastodon shares'],
   ['hn_points', 'Hacker News point', 'Hacker News points'],
   ['hn_comments', 'Hacker News comment', 'Hacker News comments'],
   ['reddit_points', 'Reddit point', 'Reddit points'],

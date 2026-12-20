@@ -198,7 +198,7 @@ def tier_confidence(sources: list[dict], wanted: str) -> str:
     return wanted
 
 
-TALK = {"bluesky", "threads", "podcasts", "youtube"}
+TALK = {"bluesky", "threads", "mastodon", "podcasts", "youtube"}
 
 
 def has_news(sources: list[dict]) -> bool:

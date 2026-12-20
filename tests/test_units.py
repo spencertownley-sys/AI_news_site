@@ -149,6 +149,16 @@ def test_hype_counts_attention_across_channels_and_needs_a_real_headline():
     assert hype_of([hn_link], limit=1)[0]["publisher"] == "NPR"
 
 
+def test_mastodon_trending_links_and_posts_count_as_mastodon_shares():
+    from pipeline.score import hype_of
+    c = _cluster(_member("press_rss", "press", "BBC News"),
+                 _member("mastodon", "social", "Mastodon trending on mastodon.social", kind="trend", shares=30),
+                 _member("mastodon", "social", "Mastodon @a@b.social", kind="post", likes=8, reposts=2))
+    h = hype_of([c], limit=1)[0]
+    assert h["signals"]["mastodon_shares"] == 31 and h["signals"]["social_engagement"] == 10
+    assert h["channels"] == 2
+
+
 def test_the_news_only_holds_press_reported_items():
     from types import SimpleNamespace
     from pipeline.draft import build_items, has_news

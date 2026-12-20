@@ -88,4 +88,12 @@ podcasts:
   - {name: The Vergecast, url: "https://feeds.megaphone.fm/vergecast", filter: true}
   - {name: Pivot, url: "https://feeds.megaphone.fm/pivot", filter: true}
 
+mastodon:
+  # Public API, no key. Trending links: the articles most shared on each instance today.
+  # sigmoid.social is the machine-learning community's instance. hachyderm.io's hashtag
+  # timelines need a login, so it is used for trending links only.
+  trend_instances: [mastodon.social, sigmoid.social, hachyderm.io, fosstodon.org]
+  tag_instances: [mastodon.social, sigmoid.social]
+  hashtags: [AI, LLM, LLMs, MachineLearning, GenerativeAI, OpenAI, Anthropic, ChatGPT, Claude]
+
 subreddits: [LocalLLaMA, MachineLearning, OpenAI, ClaudeAI, singularity]

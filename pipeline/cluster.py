@@ -20,7 +20,7 @@ TIER_RANK = {"primary": 0, "press": 1, "social": 2}
 FAMILY = {
     "lab_blogs": "lab", "press_rss": "press", "arxiv": "paper", "hf_papers": "paper",
     "github_trending": "code", "hf_spaces": "code", "hn": "forum", "reddit": "forum",
-    "bluesky": "social", "threads": "social", "youtube": "video", "sec_filings": "filing", "policy": "policy",
+    "bluesky": "social", "threads": "social", "mastodon": "social", "youtube": "video", "sec_filings": "filing", "policy": "policy",
     "podcasts": "podcast",
 }
 CATALOG = {"paper", "code", "filing"}
@@ -66,7 +66,7 @@ def load_items(edition) -> list[dict]:
 def item_text(it: dict) -> list[str]:
     title = tokenize(it["title"])
     body = tokenize((it.get("summary") or "")[:400])
-    if it["source"] in ("bluesky", "threads"):
+    if it["source"] in ("bluesky", "threads", "mastodon"):
         return title + tokenize((it["raw"].get("link_title") or "")) * 2 + body
     return title * 2 + body
 

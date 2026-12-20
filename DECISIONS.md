@@ -90,6 +90,15 @@ Choices made where the brief was silent or where reality forced a change. One li
     because Bluesky, Hacker News and podcasts are the only live talk sources.
   - The Social Pulse and Releases sections are retired (quota 0); old editions keep them. /pulse now shows The
     Hype, under the nav label "Hype".
+- **Mastodon was added as a social source (Dec 20, at the owner's request; the brief named Bluesky and Threads
+  only).** Its public API needs no key and the instances' robots.txt allow it. Two reads: each instance's trending
+  links (mastodon.social, sigmoid.social, hachyderm.io, fosstodon.org), kept when AI-related, with the article's
+  own URL so they join the news story and add "Mastodon shares" to The Hype; and AI hashtag posts on
+  mastodon.social and sigmoid.social, skipping bots, replies and posts nobody engaged with. Everything is at the
+  social tier: Mastodon never makes a story news.
+- **Reddit stays off.** Its public endpoints refuse GitHub's servers, Reddit stopped issuing new Data API access
+  on Oct 31, 2026 and ended RSS feeds in November, so new credentials can't be obtained. The collector is kept
+  and uses `REDDIT_CLIENT_ID`/`REDDIT_CLIENT_SECRET` if an approved app's keys are ever set.
 - **Podcasts are collected from public RSS feeds** (Hard Fork, Latent Space, No Priors, The AI Daily Brief, The
   Cognitive Revolution, TWIML, Dwarkesh, Last Week in AI, and AI episodes of Lex Fridman, Decoder, The Vergecast and
   Pivot), only to count which stories they discuss. Episode titles and links are stored; no audio or transcript.

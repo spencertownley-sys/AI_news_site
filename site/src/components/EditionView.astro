@@ -16,7 +16,7 @@ const { edition, permalink = false } = Astro.props;
 const time = pacificTime(edition.publishedAt);
 
 const PULSE_NOTE =
-  'What people are discussing on Bluesky, Threads, Hacker News and Reddit. This is chatter, not confirmed news.';
+  'What people are discussing on Bluesky, Threads, Mastodon, Hacker News and Reddit. This is chatter, not confirmed news.';
 const NOTES: Record<string, string> = {
   top: 'Stories reported by news organisations. The first is the lead.',
   company: 'Announcements companies published themselves, not yet reported by the press. Their claims, in their words.',
@@ -107,7 +107,7 @@ const groups = [leading, rest];
               The Hype
             </h2>
             <p class="fine mt-3">
-              What people are talking about most right now, counted across news outlets, Bluesky, Hacker News, Reddit,
+              What people are talking about most right now, counted across news outlets, Bluesky, Mastodon, Hacker News, Reddit,
               YouTube and podcasts. These are counts of attention, not a judgement that a story matters.
             </p>
             <HypeList entries={edition.hype} />

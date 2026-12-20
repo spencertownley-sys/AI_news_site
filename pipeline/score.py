@@ -45,7 +45,7 @@ def velocity_of(members: list[dict]) -> float:
     return max(best, total * 0.6)
 
 
-TALK_SOURCES = {"bluesky", "threads", "podcasts", "youtube"}
+TALK_SOURCES = {"bluesky", "threads", "mastodon", "podcasts", "youtube"}
 
 
 def is_news(m: dict) -> bool:
@@ -124,7 +124,8 @@ def hype_of(clusters: list[dict], limit: int, min_channels: int = 2, loud: dict 
     social post's own words), and either
     `min_channels` kinds of signal or one channel that is loud on its own (`loud` thresholds).
     """
-    loud = loud or {"social_engagement": 300, "hn_points": 150, "reddit_points": 300, "news_outlets": 3}
+    loud = loud or {"social_engagement": 300, "mastodon_shares": 40, "hn_points": 150, "reddit_points": 300,
+                    "news_outlets": 3}
     out = []
     for c in clusters:
         members = c["members"]
@@ -133,7 +134,7 @@ def hype_of(clusters: list[dict], limit: int, min_channels: int = 2, loud: dict 
         if named:
             title, url, publisher, tier = named[0]["title"], named[0]["url"], publisher_of(named[0]), named[0]["raw"].get("tier", "press")
         else:
-            linked = next((h for h in (linked_headline(m) for m in members if m["source"] in ("bluesky", "threads")) if h), None)
+            linked = next((h for h in (linked_headline(m) for m in members if m["source"] in ("bluesky", "threads", "mastodon")) if h), None)
             forum = sorted((m for m in members if m["source"] in ("hn", "reddit")),
                            key=lambda m: -int(m["raw"].get("points") or 0))
             if linked:
@@ -149,19 +150,22 @@ def hype_of(clusters: list[dict], limit: int, min_channels: int = 2, loud: dict 
             "news_outlets": len({publisher_of(m).lower() for m in members if is_news(m)}),
             "social_posts": sum(1 for m in members if m["source"] in ("bluesky", "threads")),
             "social_engagement": sum(int(m["raw"].get("likes") or 0) + int(m["raw"].get("reposts") or 0)
-                                     for m in members if m["source"] in ("bluesky", "threads")),
+                                     for m in members if m["source"] in ("bluesky", "threads", "mastodon")),
+            # Posts sharing it on Mastodon: counted posts plus each instance's trending-link share count.
+            "mastodon_shares": sum(int(m["raw"].get("shares") or 0) if m["raw"].get("kind") == "trend" else 1
+                                   for m in members if m["source"] == "mastodon"),
             "hn_points": sum(int(m["raw"].get("points") or 0) for m in members if m["source"] == "hn"),
             "hn_comments": sum(int(m["raw"].get("comments") or 0) for m in members if m["source"] == "hn"),
             "reddit_points": sum(int(m["raw"].get("points") or 0) for m in members if m["source"] == "reddit"),
             "videos": sum(1 for m in members if m["source"] == "youtube"),
             "podcast_episodes": sum(1 for m in members if m["source"] == "podcasts"),
         }
-        channels = sum(1 for k in ("news_outlets", "social_posts", "hn_points", "reddit_points", "videos",
+        channels = sum(1 for k in ("news_outlets", "social_posts", "mastodon_shares", "hn_points", "reddit_points", "videos",
                                    "podcast_episodes") if sig[k])
         if channels < min_channels and not any(sig.get(k, 0) >= v for k, v in loud.items()):
             continue
         score = (1.0 * sig["news_outlets"] + 0.5 * min(sig["social_posts"], 10)
-                 + 0.8 * math.log10(1 + sig["social_engagement"]) + 1.0 * math.log10(1 + sig["hn_points"])
+                 + 0.8 * math.log10(1 + sig["social_engagement"]) + 0.8 * math.log10(1 + sig["mastodon_shares"]) + 1.0 * math.log10(1 + sig["hn_points"])
                  + 0.8 * math.log10(1 + sig["reddit_points"]) + 1.0 * sig["videos"] + 1.2 * sig["podcast_episodes"]
                  + 0.5 * channels)
         discussion = next((m["raw"].get("discussion_url") for m in members if m["raw"].get("discussion_url")), "")
