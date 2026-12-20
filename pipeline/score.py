@@ -166,7 +166,8 @@ def hype_of(clusters: list[dict], limit: int, min_channels: int = 2, loud: dict 
                  + 0.5 * channels)
         discussion = next((m["raw"].get("discussion_url") for m in members if m["raw"].get("discussion_url")), "")
         out.append({
-            "cluster_id": c["id"], "title": clip(title, 140), "url": url, "publisher": publisher, "tier": tier,
+            "cluster_id": c["id"], "title": clip(title, 140), "url": url, "tier": tier,
+            "publisher": outlet_name(publisher) if "." in publisher and " " not in publisher else publisher,
             "score": round(score, 3), "channels": channels,
             "signals": {k: v for k, v in sig.items() if v}, "discussion_url": discussion,
         })

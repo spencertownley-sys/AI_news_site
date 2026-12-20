@@ -144,6 +144,9 @@ def test_hype_counts_attention_across_channels_and_needs_a_real_headline():
     by_id = {h["cluster_id"]: h for h in hype}
     assert (by_id["c004"]["title"], by_id["c004"]["publisher"]) == ("Op-ed title", "The Guardian")
     assert by_id["c005"]["publisher"] == "Hacker News"
+    # A forum link post credited by its domain still shows the outlet's name.
+    hn_link = dict(_cluster(_member("hn", "press", "npr.org", points=500)), id="c006")
+    assert hype_of([hn_link], limit=1)[0]["publisher"] == "NPR"
 
 
 def test_the_news_only_holds_press_reported_items():
