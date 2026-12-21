@@ -8,136 +8,2672 @@
    "owner": "SpaceXAI",
    "users": "Anthropic, Cursor, SpaceXAI, Reflection",
    "country": "United States",
+   "address": "5420 Tulane Rd, Memphis, TN 38109",
    "h100e": 1475493,
    "power_mw": 1246.0,
-   "capex_busd": 47.200972
+   "capex_busd": 47.200972,
+   "chips": "B200, B300",
+   "energy": "",
+   "water_mgd": null,
+   "lat": 34.99798,
+   "lon": -90.03487,
+   "state": "Tennessee",
+   "precise": true,
+   "nearby_power": [
+    {
+     "lat": 35.06871,
+     "lon": -90.14335,
+     "name": "Thomas H. Allen Power Plant",
+     "source": "gas",
+     "mw": 1791.7,
+     "operator": "Memphis Light, Gas and Water"
+    },
+    {
+     "lat": 34.99378,
+     "lon": -90.03904,
+     "name": "Southaven Combined-Cycle Plant",
+     "source": "gas",
+     "mw": 903.9,
+     "operator": "Tennessee Valley Authority"
+    },
+    {
+     "lat": 35.15894,
+     "lon": -90.31933,
+     "name": "West Memphis Solar Station",
+     "source": "solar",
+     "mw": 180.0,
+     "operator": "Entergy Arkansas LLC"
+    },
+    {
+     "lat": 35.06015,
+     "lon": -90.15808,
+     "name": "xAI",
+     "source": "battery",
+     "mw": 150.0,
+     "operator": "xAI"
+    },
+    {
+     "lat": 35.05833,
+     "lon": -90.15693,
+     "name": "xAI",
+     "source": "battery",
+     "mw": 150.0,
+     "operator": "xAI"
+    },
+    {
+     "lat": 34.95552,
+     "lon": -90.17128,
+     "name": "Wildflower Solar",
+     "source": "solar",
+     "mw": 100.0,
+     "operator": "Duke Energy Renewables Services"
+    },
+    {
+     "lat": 35.0605,
+     "lon": -90.16032,
+     "name": "",
+     "source": "solar",
+     "mw": 30.0,
+     "operator": ""
+    },
+    {
+     "lat": 35.23422,
+     "lon": -89.96254,
+     "name": "Nike PV",
+     "source": "solar",
+     "mw": 1.5,
+     "operator": "SR Innovation, LLC"
+    }
+   ],
+   "nearby_water": [
+    {
+     "lat": 35.1812,
+     "lon": -89.99037,
+     "name": "Trezevant Pumping Station",
+     "kind": "water"
+    },
+    {
+     "lat": 35.17842,
+     "lon": -89.96842,
+     "name": "Fairfax Pumping Station",
+     "kind": "water"
+    },
+    {
+     "lat": 35.18094,
+     "lon": -89.95586,
+     "name": "Workhouse Bayou Pumping Station",
+     "kind": "water"
+    },
+    {
+     "lat": 35.11945,
+     "lon": -89.9309,
+     "name": "James Sheahan Pumping Station",
+     "kind": "water"
+    },
+    {
+     "lat": 34.92328,
+     "lon": -90.18718,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 35.187,
+     "lon": -90.05311,
+     "name": "Maynard C. Stiles Wastewater Treatment Plant",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 35.12407,
+     "lon": -90.18156,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 34.8377,
+     "lon": -90.28754,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 34.99386,
+     "lon": -89.78902,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 35.2154,
+     "lon": -90.19485,
+     "name": "",
+     "kind": "water"
+    },
+    {
+     "lat": 35.05722,
+     "lon": -90.14176,
+     "name": "T.E. Maxon Wastewater Treatment Facility",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 35.16014,
+     "lon": -90.04865,
+     "name": "",
+     "kind": "water"
+    },
+    {
+     "lat": 35.16109,
+     "lon": -90.04826,
+     "name": "Gayoso Pumping Station",
+     "kind": "water"
+    },
+    {
+     "lat": 35.15358,
+     "lon": -90.03011,
+     "name": "Wilson Mallory Pumping Station",
+     "kind": "water"
+    },
+    {
+     "lat": 34.80791,
+     "lon": -89.89691,
+     "name": "",
+     "kind": "wastewater"
+    }
+   ]
   },
   {
    "name": "OpenAI Stargate Abilene",
    "owner": "Oracle",
    "users": "OpenAI",
    "country": "United States",
+   "address": "5502 Spinks Rd, Abilene, TX 79601",
    "h100e": 1018696,
    "power_mw": 824.0,
-   "capex_busd": 31.214768
+   "capex_busd": 31.214768,
+   "chips": "B200, B300",
+   "energy": "American Electric Power",
+   "water_mgd": null,
+   "lat": 32.49423,
+   "lon": -99.80091,
+   "state": "Texas",
+   "precise": true,
+   "nearby_power": [
+    {
+     "lat": 32.46085,
+     "lon": -99.48775,
+     "name": "Mesquite Sky Wind Project",
+     "source": "wind",
+     "mw": 293.3,
+     "operator": "BMP Wind LLC"
+    },
+    {
+     "lat": 32.60974,
+     "lon": -99.50595,
+     "name": "Lone Star Mesquite Wind",
+     "source": "wind",
+     "mw": 200.0,
+     "operator": "EDP"
+    },
+    {
+     "lat": 32.52812,
+     "lon": -99.50717,
+     "name": "Lone Star Post Oak Wind",
+     "source": "wind",
+     "mw": 200.0,
+     "operator": "EDP"
+    },
+    {
+     "lat": 32.32823,
+     "lon": -100.01159,
+     "name": "Callahan Divide Wind Energy Center",
+     "source": "wind",
+     "mw": 114.0,
+     "operator": "NextEra Energy"
+    },
+    {
+     "lat": 32.41749,
+     "lon": -100.18704,
+     "name": "South Trent Wind Farm",
+     "source": "wind",
+     "mw": 101.2,
+     "operator": "NRG Energy"
+    }
+   ],
+   "nearby_water": [
+    {
+     "lat": 32.23855,
+     "lon": -99.87651,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 32.44907,
+     "lon": -99.72496,
+     "name": "Abilene Water Treatment Plant",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 32.50502,
+     "lon": -99.69308,
+     "name": "Northeast Abilene Water Treatment Plant",
+     "kind": "water"
+    },
+    {
+     "lat": 32.29575,
+     "lon": -99.76523,
+     "name": "",
+     "kind": "wastewater"
+    }
+   ]
   },
   {
    "name": "Meta Prometheus",
    "owner": "Meta",
    "users": "Meta",
    "country": "United States",
+   "address": "1 Community Cir, New Albany, OH 43054",
    "h100e": 962035,
    "power_mw": 833.0,
-   "capex_busd": 31.555706
+   "capex_busd": 31.555706,
+   "chips": "B200, B300",
+   "energy": "Williams, American Electric Power",
+   "water_mgd": null,
+   "lat": 40.08117,
+   "lon": -82.80879,
+   "state": "Ohio",
+   "precise": false,
+   "nearby_power": [
+    {
+     "lat": 39.92953,
+     "lon": -83.01178,
+     "name": "Renick Run Pumping Station 03-04",
+     "source": "oil",
+     "mw": 2.8,
+     "operator": "City of Columbus - (OH)"
+    },
+    {
+     "lat": 40.07872,
+     "lon": -82.51283,
+     "name": "Denison Solar Array",
+     "source": "solar",
+     "mw": 1.9,
+     "operator": "AEP Onsite Partners, LLC"
+    },
+    {
+     "lat": 40.20207,
+     "lon": -83.06556,
+     "name": "Del-Co Water Olentangy WTP Floating Solar",
+     "source": "solar",
+     "mw": 1.6,
+     "operator": ""
+    },
+    {
+     "lat": 40.0768,
+     "lon": -82.76132,
+     "name": "Amgen Solar Field",
+     "source": "solar",
+     "mw": null,
+     "operator": "Amgen"
+    }
+   ],
+   "nearby_water": [
+    {
+     "lat": 40.1841,
+     "lon": -82.96497,
+     "name": "Alum Creek Raw Water Pump Station",
+     "kind": "water"
+    },
+    {
+     "lat": 40.18394,
+     "lon": -82.96619,
+     "name": "Del-Co Ralph E. Scott Water Treatment Facility",
+     "kind": "water"
+    },
+    {
+     "lat": 40.28898,
+     "lon": -82.88607,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 39.91085,
+     "lon": -83.01488,
+     "name": "Jackson Pike Waste Water Treatment",
+     "kind": "water"
+    },
+    {
+     "lat": 39.99663,
+     "lon": -83.02141,
+     "name": "South Campus Central Chiller Plant",
+     "kind": "water"
+    },
+    {
+     "lat": 40.16241,
+     "lon": -82.97068,
+     "name": "",
+     "kind": "water"
+    },
+    {
+     "lat": 40.06321,
+     "lon": -82.51708,
+     "name": "",
+     "kind": "water"
+    },
+    {
+     "lat": 40.08612,
+     "lon": -82.60911,
+     "name": "",
+     "kind": "water"
+    },
+    {
+     "lat": 40.29729,
+     "lon": -82.69892,
+     "name": "",
+     "kind": "water"
+    },
+    {
+     "lat": 40.08356,
+     "lon": -82.91967,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 39.92791,
+     "lon": -82.79066,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 40.23179,
+     "lon": -82.86052,
+     "name": "Sunbury Wastewater Treatment Plant",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 39.98826,
+     "lon": -82.66831,
+     "name": "",
+     "kind": "water"
+    },
+    {
+     "lat": 40.1274,
+     "lon": -82.94477,
+     "name": "",
+     "kind": "water"
+    },
+    {
+     "lat": 40.06135,
+     "lon": -82.89256,
+     "name": "",
+     "kind": "wastewater"
+    }
+   ]
   },
   {
    "name": "Anthropic-Amazon New Carlisle",
    "owner": "Amazon",
    "users": "Anthropic",
    "country": "United States",
+   "address": "55001 Larrison Blvd, New Carlisle, IN 46552",
    "h100e": 818428,
    "power_mw": 1037.0,
-   "capex_busd": 39.283634
+   "capex_busd": 39.283634,
+   "chips": "Trainium2",
+   "energy": "",
+   "water_mgd": 21.0,
+   "lat": 41.70569,
+   "lon": -86.50982,
+   "state": "Indiana",
+   "precise": false,
+   "nearby_power": [
+    {
+     "lat": 41.86243,
+     "lon": -86.22077,
+     "name": "Indeck Niles Energy Center",
+     "source": "gas",
+     "mw": 1174.4,
+     "operator": "Indeck Niles, LLC"
+    },
+    {
+     "lat": 41.69835,
+     "lon": -86.48066,
+     "name": "St. Joseph Energy Center",
+     "source": "gas",
+     "mw": 780.0,
+     "operator": "St Joseph Energy Center LLC"
+    },
+    {
+     "lat": 41.72665,
+     "lon": -86.44795,
+     "name": "Honeysuckle Solar",
+     "source": "solar",
+     "mw": 150.0,
+     "operator": "Lightsource BP"
+    },
+    {
+     "lat": 41.70569,
+     "lon": -86.23656,
+     "name": "Notre Dame Power Plant",
+     "source": "oil;gas",
+     "mw": 39.6,
+     "operator": "University of Notre Dame"
+    },
+    {
+     "lat": 41.71322,
+     "lon": -86.48706,
+     "name": "Olive Solar Farm",
+     "source": "solar",
+     "mw": 5.0,
+     "operator": "Indiana Michigan Power Company"
+    },
+    {
+     "lat": 41.80875,
+     "lon": -86.32407,
+     "name": "Southeast Berrien",
+     "source": "biogas",
+     "mw": 4.8,
+     "operator": ""
+    },
+    {
+     "lat": 41.45554,
+     "lon": -86.48792,
+     "name": "Walkerton",
+     "source": "solar",
+     "mw": 1.1,
+     "operator": "Indiana Municipal Power Agency"
+    },
+    {
+     "lat": 41.83906,
+     "lon": -86.35128,
+     "name": "Buchanan Dam",
+     "source": "hydro",
+     "mw": null,
+     "operator": ""
+    }
+   ],
+   "nearby_water": [
+    {
+     "lat": 41.84133,
+     "lon": -86.26564,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 41.80813,
+     "lon": -86.70996,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 41.69481,
+     "lon": -86.47033,
+     "name": "Town of New Carlisle",
+     "kind": "water"
+    },
+    {
+     "lat": 41.94457,
+     "lon": -86.48715,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 41.94467,
+     "lon": -86.48422,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 41.58371,
+     "lon": -86.68681,
+     "name": "La Porte Wastewater Treatment Facility",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 41.61184,
+     "lon": -86.72988,
+     "name": "City of La Porte Water Works",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 41.76515,
+     "lon": -86.72052,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 41.66253,
+     "lon": -86.28552,
+     "name": "Oliver Park Pumping Station",
+     "kind": "water"
+    },
+    {
+     "lat": 41.72846,
+     "lon": -86.18162,
+     "name": "",
+     "kind": "water"
+    },
+    {
+     "lat": 41.46641,
+     "lon": -86.48604,
+     "name": "Walkerton Water Treatment Plant",
+     "kind": "water"
+    },
+    {
+     "lat": 41.47261,
+     "lon": -86.47947,
+     "name": "",
+     "kind": "water"
+    },
+    {
+     "lat": 41.53623,
+     "lon": -86.43564,
+     "name": "North Liberty Wastewater Treatment Plant",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 41.53182,
+     "lon": -86.42449,
+     "name": "",
+     "kind": "water"
+    },
+    {
+     "lat": 41.66505,
+     "lon": -86.1536,
+     "name": "",
+     "kind": "water"
+    }
+   ]
   },
   {
    "name": "Microsoft Fairwater Atlanta",
    "owner": "Microsoft",
    "users": "OpenAI, Microsoft",
    "country": "United States",
+   "address": "1435 Hwy 54 W, Fayetteville, GA 30214",
    "h100e": 768769,
    "power_mw": 636.0,
-   "capex_busd": 24.092952
+   "capex_busd": 24.092952,
+   "chips": "B200",
+   "energy": "Georgia Power",
+   "water_mgd": null,
+   "lat": 33.44535,
+   "lon": -84.52548,
+   "state": "Georgia",
+   "precise": true,
+   "nearby_power": [
+    {
+     "lat": 33.65493,
+     "lon": -84.39431,
+     "name": "MAS ASB Cogen Plant",
+     "source": "gas",
+     "mw": 6.6,
+     "operator": "Cube District Energy"
+    }
+   ],
+   "nearby_water": [
+    {
+     "lat": 33.57291,
+     "lon": -84.25785,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 33.34729,
+     "lon": -84.56488,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 33.36442,
+     "lon": -84.57516,
+     "name": "Crosstown Water Treatment Facility",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 33.34029,
+     "lon": -84.54309,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 33.51599,
+     "lon": -84.37164,
+     "name": "Clayton County Wastewater Plant",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 33.37925,
+     "lon": -84.57154,
+     "name": "WASA Lift Station",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 33.62616,
+     "lon": -84.41742,
+     "name": "Flint River Wastewater Pump Station",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 33.67847,
+     "lon": -84.63352,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 33.41408,
+     "lon": -84.38569,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 33.43149,
+     "lon": -84.48111,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 33.40871,
+     "lon": -84.38336,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 33.31793,
+     "lon": -84.54506,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 33.30109,
+     "lon": -84.56458,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 33.64437,
+     "lon": -84.4186,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 33.29958,
+     "lon": -84.53787,
+     "name": "Keg Creek Water Pollution Control Plant",
+     "kind": "wastewater"
+    }
+   ]
   },
   {
    "name": "Google Pryor (North)",
    "owner": "Google",
    "users": "Google DeepMind",
    "country": "United States",
+   "address": "4581 Webb St, Pryor, OK 74361",
    "h100e": 636685,
    "power_mw": 368.0,
-   "capex_busd": 13.940576
+   "capex_busd": 13.940576,
+   "chips": "TPU v5p, TPU v5e",
+   "energy": "",
+   "water_mgd": 2.282739726,
+   "lat": 36.24117,
+   "lon": -95.33005,
+   "state": "Oklahoma",
+   "precise": true,
+   "nearby_power": [
+    {
+     "lat": 36.19151,
+     "lon": -95.29078,
+     "name": "Grand River Energy Center",
+     "source": "gas;coal",
+     "mw": 1194.3,
+     "operator": "Grand River Dam Authority"
+    },
+    {
+     "lat": 36.2218,
+     "lon": -95.27621,
+     "name": "Siemens Energy AECI Chouteau - KAMO Power Plant",
+     "source": "gas",
+     "mw": 1069.6,
+     "operator": "Associated Electric Coop, Inc"
+    },
+    {
+     "lat": 36.26643,
+     "lon": -95.10503,
+     "name": "Salina Power Plant",
+     "source": "hydro",
+     "mw": 259.2,
+     "operator": "Grand River Dam Authority"
+    },
+    {
+     "lat": 36.33733,
+     "lon": -95.23928,
+     "name": "Salt Branch Solar",
+     "source": "solar",
+     "mw": 146.0,
+     "operator": ""
+    },
+    {
+     "lat": 36.23008,
+     "lon": -95.18242,
+     "name": "Markham Power Plant",
+     "source": "hydro",
+     "mw": 128.4,
+     "operator": "Grand River Dam Authority"
+    },
+    {
+     "lat": 36.28243,
+     "lon": -95.36381,
+     "name": "Huckleberry Solar",
+     "source": "solar",
+     "mw": 124.7,
+     "operator": ""
+    },
+    {
+     "lat": 36.22698,
+     "lon": -95.35435,
+     "name": "Mayes Solar",
+     "source": "solar",
+     "mw": 101.5,
+     "operator": ""
+    },
+    {
+     "lat": 36.11697,
+     "lon": -95.54982,
+     "name": "Sofidel America Inola Plant Floating Solar",
+     "source": "solar",
+     "mw": 1.8,
+     "operator": ""
+    }
+   ],
+   "nearby_water": [
+    {
+     "lat": 36.22514,
+     "lon": -95.27042,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 36.42882,
+     "lon": -95.28241,
+     "name": "Adair Municipal Authority",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 36.0689,
+     "lon": -95.57846,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 36.42515,
+     "lon": -95.51875,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 36.37316,
+     "lon": -95.55702,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 36.14585,
+     "lon": -95.50048,
+     "name": "City of Inola",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 36.27223,
+     "lon": -95.34196,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 36.18639,
+     "lon": -95.33159,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 36.28224,
+     "lon": -95.14732,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 36.2945,
+     "lon": -95.61027,
+     "name": "",
+     "kind": "wastewater"
+    }
+   ]
   },
   {
    "name": "DayOne Nusajaya",
    "owner": "",
    "users": "",
    "country": "Malaysia",
+   "address": "Iskandar Puteri, Johor, Malaysia",
    "h100e": 583837,
    "power_mw": 473.0,
-   "capex_busd": 17.918186
+   "capex_busd": 17.918186,
+   "chips": "H100, B300",
+   "energy": "",
+   "water_mgd": null,
+   "lat": 1.45227,
+   "lon": 103.61447,
+   "state": "Johor",
+   "precise": false,
+   "nearby_power": [],
+   "nearby_water": []
   },
   {
    "name": "DayOne Kempas",
    "owner": "",
    "users": "",
    "country": "Malaysia",
+   "address": "Kempas, Johor Bahru, Johor, Malaysia",
    "h100e": 480639,
    "power_mw": 421.691664,
-   "capex_busd": 15.974523615648
+   "capex_busd": 15.974523615648,
+   "chips": "B300",
+   "energy": "",
+   "water_mgd": null,
+   "lat": 1.52877,
+   "lon": 103.70505,
+   "state": "Johor",
+   "precise": false,
+   "nearby_power": [],
+   "nearby_water": [
+    {
+     "lat": 1.83254,
+     "lon": 103.33054,
+     "name": "Loji Rawatan Air",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 1.84418,
+     "lon": 103.34276,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 1.83282,
+     "lon": 103.29746,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 2.05535,
+     "lon": 103.34821,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 1.89119,
+     "lon": 103.2419,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 1.82595,
+     "lon": 103.29642,
+     "name": "",
+     "kind": "water"
+    },
+    {
+     "lat": 1.8277,
+     "lon": 103.30059,
+     "name": "Loji Rawatan Air Simpang Renggam",
+     "kind": "water"
+    },
+    {
+     "lat": 2.01584,
+     "lon": 103.0518,
+     "name": "Loji Rawatan Air Yong Peng 2 & 3",
+     "kind": "water"
+    },
+    {
+     "lat": 2.00876,
+     "lon": 103.32066,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 1.80513,
+     "lon": 103.3347,
+     "name": "Tangki Ladang Hay",
+     "kind": "water"
+    },
+    {
+     "lat": 1.93284,
+     "lon": 103.34765,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 2.02355,
+     "lon": 103.26283,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 1.9634,
+     "lon": 103.43315,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 1.98852,
+     "lon": 103.30285,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 2.09871,
+     "lon": 103.42499,
+     "name": "Loji Rawatan Air Kahang",
+     "kind": "water"
+    }
+   ]
   },
   {
    "name": "Microsoft Fairwater Wisconsin",
    "owner": "Microsoft",
    "users": "OpenAI, Microsoft",
    "country": "United States",
+   "address": "4800 90th St, Mount Pleasant, WI 53403",
    "h100e": 445680,
    "power_mw": 369.0,
-   "capex_busd": 13.978458
+   "capex_busd": 13.978458,
+   "chips": "B200",
+   "energy": "WE Energies",
+   "water_mgd": 0.00771,
+   "lat": 42.67487,
+   "lon": -87.89489,
+   "state": "Wisconsin",
+   "precise": true,
+   "nearby_power": [
+    {
+     "lat": 42.84588,
+     "lon": -87.83971,
+     "name": "Oak Creek Power Plant",
+     "source": "coal",
+     "mw": 2642.6,
+     "operator": "Wisconsin Electric Power Co"
+    },
+    {
+     "lat": 42.47765,
+     "lon": -87.89563,
+     "name": "Zion Energy Center",
+     "source": "gas",
+     "mw": 596.7,
+     "operator": "Zion Energy LLC"
+    },
+    {
+     "lat": 42.6649,
+     "lon": -88.01338,
+     "name": "Paris Generating Station",
+     "source": "gas",
+     "mw": 381.6,
+     "operator": "Wisconsin Electric Power Co"
+    },
+    {
+     "lat": 42.64768,
+     "lon": -88.02494,
+     "name": "Paris Solar Park",
+     "source": "solar;battery",
+     "mw": 300.0,
+     "operator": "Wisconsin Electric Power Co"
+    },
+    {
+     "lat": 42.85118,
+     "lon": -88.06831,
+     "name": "Metro Gas Recovery",
+     "source": "biogas",
+     "mw": 9.2,
+     "operator": "WM Renewable Energy LLC"
+    },
+    {
+     "lat": 42.57657,
+     "lon": -88.19024,
+     "name": "Silver Lake Solar WI, LLC",
+     "source": "solar",
+     "mw": 7.5,
+     "operator": "Wisconsin Electric Power Co"
+    },
+    {
+     "lat": 42.52598,
+     "lon": -87.9933,
+     "name": "Bristol Woods Solar WI, LLC",
+     "source": "solar",
+     "mw": 6.0,
+     "operator": "Wisconsin Electric Power Company"
+    },
+    {
+     "lat": 42.77334,
+     "lon": -87.91904,
+     "name": "Adams Road Solar",
+     "source": "solar",
+     "mw": 4.0,
+     "operator": "Wisconsin Electric Power Company"
+    },
+    {
+     "lat": 42.71217,
+     "lon": -87.888,
+     "name": "Waxdale Wind",
+     "source": "wind",
+     "mw": 3.0,
+     "operator": "S.C. Johnson & Son, Inc."
+    },
+    {
+     "lat": 42.94165,
+     "lon": -87.86353,
+     "name": "ATI",
+     "source": "solar",
+     "mw": 2.3,
+     "operator": "Wisconsin Electric Power Co"
+    },
+    {
+     "lat": 42.9365,
+     "lon": -87.88849,
+     "name": "City of Milwaukee Landfill",
+     "source": "solar",
+     "mw": 2.2,
+     "operator": "WE Energies"
+    },
+    {
+     "lat": 42.46591,
+     "lon": -87.84648,
+     "name": "Cenergy IL - Zion",
+     "source": "solar",
+     "mw": 2.0,
+     "operator": "Standard Solar"
+    },
+    {
+     "lat": 42.90772,
+     "lon": -87.9387,
+     "name": "IKEA Oak Creek Rooftop PV System",
+     "source": "solar",
+     "mw": 1.2,
+     "operator": "IKEA Property Inc"
+    },
+    {
+     "lat": 42.84416,
+     "lon": -87.82896,
+     "name": "South Oak Creek Generating Station",
+     "source": "",
+     "mw": null,
+     "operator": ""
+    },
+    {
+     "lat": 42.84983,
+     "lon": -87.8329,
+     "name": "Elm Road Generating Station",
+     "source": "coal",
+     "mw": null,
+     "operator": ""
+    }
+   ],
+   "nearby_water": [
+    {
+     "lat": 42.73706,
+     "lon": -87.78085,
+     "name": "Racine Water Department",
+     "kind": "water"
+    },
+    {
+     "lat": 42.70189,
+     "lon": -87.78596,
+     "name": "Racine Wastewater Treatment Plant",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 42.88857,
+     "lon": -87.84819,
+     "name": "South Shore Wastewater Treatment Plant",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 42.55979,
+     "lon": -87.81644,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 42.69033,
+     "lon": -88.03504,
+     "name": "Union Grove Wastewater Treatment Plant",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 42.70819,
+     "lon": -88.14323,
+     "name": "Eagle Lake Sewer Utility District",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 42.70467,
+     "lon": -88.04722,
+     "name": "",
+     "kind": "water"
+    },
+    {
+     "lat": 42.68051,
+     "lon": -88.03232,
+     "name": "",
+     "kind": "water"
+    },
+    {
+     "lat": 42.69036,
+     "lon": -88.03473,
+     "name": "Union Grove Wastewater Treatment Plant",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 42.8094,
+     "lon": -88.15939,
+     "name": "Wind Lake Water Treatment Plant",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 42.64998,
+     "lon": -88.25298,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 42.48214,
+     "lon": -88.09957,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 42.50569,
+     "lon": -88.15538,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 42.58958,
+     "lon": -87.81424,
+     "name": "O. Fred Nelson Water Production Plant",
+     "kind": "water"
+    },
+    {
+     "lat": 42.7259,
+     "lon": -88.22503,
+     "name": "",
+     "kind": "wastewater"
+    }
+   ]
   },
   {
    "name": "Google Fort Wayne",
    "owner": "Google",
    "users": "Google DeepMind",
    "country": "United States",
+   "address": "6015 Adams Center Road, Fort Wayne, IN 46806",
    "h100e": 383022,
    "power_mw": 173.0,
-   "capex_busd": 6.553585999999999
+   "capex_busd": 6.553585999999999,
+   "chips": "",
+   "energy": "",
+   "water_mgd": null,
+   "lat": 41.03093,
+   "lon": -85.05363,
+   "state": "Indiana",
+   "precise": true,
+   "nearby_power": [
+    {
+     "lat": 40.92965,
+     "lon": -84.7396,
+     "name": "Robert P. Mone Generating Station",
+     "source": "gas",
+     "mw": 594.0,
+     "operator": "National Power Coop Inc"
+    },
+    {
+     "lat": 41.08573,
+     "lon": -84.66128,
+     "name": "Timber Road IV Wind Farm",
+     "source": "wind",
+     "mw": 125.1,
+     "operator": "Paulding Wind Farm IV LLC"
+    },
+    {
+     "lat": 41.12208,
+     "lon": -84.75847,
+     "name": "Paulding Wind Farm III",
+     "source": "wind",
+     "mw": 100.8,
+     "operator": "Paulding Wind Farm III LLC"
+    },
+    {
+     "lat": 41.033,
+     "lon": -84.75037,
+     "name": "Paulding Wind Farm II",
+     "source": "wind",
+     "mw": 99.0,
+     "operator": "Paulding Wind Farm II LLC"
+    }
+   ],
+   "nearby_water": [
+    {
+     "lat": 41.08364,
+     "lon": -85.1013,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 41.08482,
+     "lon": -85.13284,
+     "name": "Three Rivers Water Filtration Plant",
+     "kind": "water"
+    },
+    {
+     "lat": 41.03998,
+     "lon": -85.23302,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 40.87744,
+     "lon": -85.17183,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 41.20772,
+     "lon": -85.17578,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 40.96975,
+     "lon": -84.85564,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 40.84815,
+     "lon": -84.93013,
+     "name": "City of Decatur",
+     "kind": "wastewater"
+    }
+   ]
   },
   {
    "name": "Google Columbus",
    "owner": "Google",
    "users": "Google DeepMind",
    "country": "United States",
+   "address": "5076 S High St, Columbus, OH 43207",
    "h100e": 331986,
    "power_mw": 303.0,
-   "capex_busd": 11.478245999999999
+   "capex_busd": 11.478245999999999,
+   "chips": "TPU v5e, TPU v5p, TPU v6e, TPU v7",
+   "energy": "",
+   "water_mgd": null,
+   "lat": 39.86145,
+   "lon": -83.004,
+   "state": "Ohio",
+   "precise": true,
+   "nearby_power": [
+    {
+     "lat": 39.79123,
+     "lon": -83.36708,
+     "name": "Fox Squirrel Solar",
+     "source": "solar",
+     "mw": 577.0,
+     "operator": "EDF Renewable Asset Holdings, Inc."
+    },
+    {
+     "lat": 39.7129,
+     "lon": -83.1771,
+     "name": "Darby Generating Station",
+     "source": "gas",
+     "mw": 564.0,
+     "operator": "Lightstone Generation LLC"
+    },
+    {
+     "lat": 39.84474,
+     "lon": -83.33098,
+     "name": "Big Plain Solar",
+     "source": "solar",
+     "mw": 196.0,
+     "operator": "Leeward Asset Management, LLC"
+    },
+    {
+     "lat": 39.94376,
+     "lon": -83.318,
+     "name": "IGS CMH4, LLC",
+     "source": "solar",
+     "mw": 4.2,
+     "operator": "Greenbacker Renewable Energy Company"
+    },
+    {
+     "lat": 39.92953,
+     "lon": -83.01178,
+     "name": "Renick Run Pumping Station 03-04",
+     "source": "oil",
+     "mw": 2.8,
+     "operator": "City of Columbus - (OH)"
+    }
+   ],
+   "nearby_water": [
+    {
+     "lat": 39.91085,
+     "lon": -83.01488,
+     "name": "Jackson Pike Waste Water Treatment",
+     "kind": "water"
+    },
+    {
+     "lat": 39.6,
+     "lon": -82.96072,
+     "name": "Circleville Wastewater Treatment Plant",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 39.81604,
+     "lon": -83.00642,
+     "name": "Southerly Wastewater Treatment Plant",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 39.6102,
+     "lon": -82.95577,
+     "name": "Circleville Water Treatment Plant",
+     "kind": "water"
+    },
+    {
+     "lat": 39.77448,
+     "lon": -83.00895,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 39.6898,
+     "lon": -82.97168,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 39.71089,
+     "lon": -82.9583,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 39.99663,
+     "lon": -83.02141,
+     "name": "South Campus Central Chiller Plant",
+     "kind": "water"
+    },
+    {
+     "lat": 40.08356,
+     "lon": -82.91967,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 39.92791,
+     "lon": -82.79066,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 40.1274,
+     "lon": -82.94477,
+     "name": "",
+     "kind": "water"
+    },
+    {
+     "lat": 40.06135,
+     "lon": -82.89256,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 39.91045,
+     "lon": -83.01523,
+     "name": "",
+     "kind": "water"
+    },
+    {
+     "lat": 39.94058,
+     "lon": -82.9515,
+     "name": "City of Columbus Sewerage and Drainage Division",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 39.721,
+     "lon": -82.95923,
+     "name": "Water Resource Recovery Facility",
+     "kind": "wastewater"
+    }
+   ]
   },
   {
    "name": "Google New Albany",
    "owner": "Google",
    "users": "Google DeepMind",
    "country": "United States",
+   "address": "1101 Beech Rd SW, New Albany, OH 43054",
    "h100e": 323901,
    "power_mw": 333.0,
-   "capex_busd": 12.614706
+   "capex_busd": 12.614706,
+   "chips": "TPU v5e, TPU v5p, TPU v6e",
+   "energy": "",
+   "water_mgd": 0.966,
+   "lat": 40.07005,
+   "lon": -82.75404,
+   "state": "Ohio",
+   "precise": true,
+   "nearby_power": [
+    {
+     "lat": 39.92953,
+     "lon": -83.01178,
+     "name": "Renick Run Pumping Station 03-04",
+     "source": "oil",
+     "mw": 2.8,
+     "operator": "City of Columbus - (OH)"
+    },
+    {
+     "lat": 40.07872,
+     "lon": -82.51283,
+     "name": "Denison Solar Array",
+     "source": "solar",
+     "mw": 1.9,
+     "operator": "AEP Onsite Partners, LLC"
+    },
+    {
+     "lat": 40.0768,
+     "lon": -82.76132,
+     "name": "Amgen Solar Field",
+     "source": "solar",
+     "mw": null,
+     "operator": "Amgen"
+    }
+   ],
+   "nearby_water": [
+    {
+     "lat": 40.1841,
+     "lon": -82.96497,
+     "name": "Alum Creek Raw Water Pump Station",
+     "kind": "water"
+    },
+    {
+     "lat": 40.18394,
+     "lon": -82.96619,
+     "name": "Del-Co Ralph E. Scott Water Treatment Facility",
+     "kind": "water"
+    },
+    {
+     "lat": 40.28898,
+     "lon": -82.88607,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 39.91085,
+     "lon": -83.01488,
+     "name": "Jackson Pike Waste Water Treatment",
+     "kind": "water"
+    },
+    {
+     "lat": 39.99663,
+     "lon": -83.02141,
+     "name": "South Campus Central Chiller Plant",
+     "kind": "water"
+    },
+    {
+     "lat": 40.16241,
+     "lon": -82.97068,
+     "name": "",
+     "kind": "water"
+    },
+    {
+     "lat": 40.08803,
+     "lon": -82.41276,
+     "name": "",
+     "kind": "water"
+    },
+    {
+     "lat": 40.06321,
+     "lon": -82.51708,
+     "name": "",
+     "kind": "water"
+    },
+    {
+     "lat": 40.08612,
+     "lon": -82.60911,
+     "name": "",
+     "kind": "water"
+    },
+    {
+     "lat": 40.29729,
+     "lon": -82.69892,
+     "name": "",
+     "kind": "water"
+    },
+    {
+     "lat": 40.08356,
+     "lon": -82.91967,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 39.92791,
+     "lon": -82.79066,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 40.23179,
+     "lon": -82.86052,
+     "name": "Sunbury Wastewater Treatment Plant",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 39.93333,
+     "lon": -82.4866,
+     "name": "",
+     "kind": "water"
+    },
+    {
+     "lat": 39.98826,
+     "lon": -82.66831,
+     "name": "",
+     "kind": "water"
+    }
+   ]
   },
   {
    "name": "Anthropic Lake Mariner",
    "owner": "AI XPV Platform",
    "users": "Anthropic",
    "country": "United States",
+   "address": "7725 Lake Rd, Barker, NY 14012",
    "h100e": 292830,
    "power_mw": 210.0,
-   "capex_busd": 7.955219999999999
+   "capex_busd": 7.955219999999999,
+   "chips": "TPU v7",
+   "energy": "",
+   "water_mgd": 0.0,
+   "lat": 43.35865,
+   "lon": -78.60413,
+   "state": "New York",
+   "precise": true,
+   "nearby_power": [
+    {
+     "lat": 43.16192,
+     "lon": -78.74519,
+     "name": "Lockport Energy Associates Power Plant",
+     "source": "gas",
+     "mw": 221.3,
+     "operator": "Lockport Energy Associates LP"
+    },
+    {
+     "lat": 43.21545,
+     "lon": -78.90284,
+     "name": "Moore Road Community Solar",
+     "source": "solar",
+     "mw": 5.0,
+     "operator": "OYA 2643 Moore Road LLC"
+    },
+    {
+     "lat": 43.2202,
+     "lon": -78.35883,
+     "name": "Allis Medina Solar LLC CSG",
+     "source": "solar",
+     "mw": 5.0,
+     "operator": "AES Distributed Energy"
+    },
+    {
+     "lat": 43.23004,
+     "lon": -78.28773,
+     "name": "Albion A",
+     "source": "solar",
+     "mw": 5.0,
+     "operator": "NY USLE Albion Long Bridge A LLC"
+    },
+    {
+     "lat": 43.32711,
+     "lon": -78.23889,
+     "name": "Waterport Hydro Power Plant",
+     "source": "hydro",
+     "mw": 4.0,
+     "operator": "Erie Boulevard Hydropower LP"
+    },
+    {
+     "lat": 43.22529,
+     "lon": -78.35764,
+     "name": "Beals Medina Solar LLC CSG",
+     "source": "solar",
+     "mw": 3.5,
+     "operator": "AES Distributed Energy"
+    },
+    {
+     "lat": 43.17094,
+     "lon": -78.69162,
+     "name": "Spalding Mill Electric Building",
+     "source": "hydro",
+     "mw": 3.0,
+     "operator": "Erie Boulevard Hydropower LP"
+    },
+    {
+     "lat": 43.27992,
+     "lon": -78.37121,
+     "name": "NY Ridgeway I CSG",
+     "source": "solar",
+     "mw": 3.0,
+     "operator": "DG Empire Shine, LLC"
+    },
+    {
+     "lat": 43.23592,
+     "lon": -78.3904,
+     "name": "Glenwood Hydro",
+     "source": "hydro",
+     "mw": 1.5,
+     "operator": "Erie Boulevard Hydropower LP"
+    }
+   ],
+   "nearby_water": [
+    {
+     "lat": 43.18543,
+     "lon": -78.70611,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 43.34242,
+     "lon": -78.68622,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 43.2245,
+     "lon": -78.47896,
+     "name": "",
+     "kind": "wastewater"
+    }
+   ]
   },
   {
    "name": "Google Mesa",
    "owner": "Google",
    "users": "",
    "country": "United States",
+   "address": "East Elliot Road & S Sossaman Rd, Arizona 85212",
    "h100e": 289540,
    "power_mw": 183.0,
-   "capex_busd": 6.932405999999999
+   "capex_busd": 6.932405999999999,
+   "chips": "TPU v6e, TPU v5p",
+   "energy": "",
+   "water_mgd": null,
+   "lat": 33.33494,
+   "lon": -111.61999,
+   "state": "Arizona",
+   "precise": false,
+   "nearby_power": [
+    {
+     "lat": 33.33144,
+     "lon": -111.75055,
+     "name": "Santan Generating Station",
+     "source": "gas",
+     "mw": 1193.0,
+     "operator": "Salt River Project"
+    },
+    {
+     "lat": 33.42559,
+     "lon": -111.91343,
+     "name": "APS Ocotillo Power Plant",
+     "source": "gas",
+     "mw": 653.0,
+     "operator": "Arizona Public Service"
+    },
+    {
+     "lat": 33.35496,
+     "lon": -111.9375,
+     "name": "Kyrene Generating Station",
+     "source": "gas",
+     "mw": 521.0,
+     "operator": "Salt River Project"
+    },
+    {
+     "lat": 33.15769,
+     "lon": -111.37082,
+     "name": "Box Canyon Solar",
+     "source": "solar",
+     "mw": 300.0,
+     "operator": "BOCA bn, LLC"
+    },
+    {
+     "lat": 33.35589,
+     "lon": -111.60215,
+     "name": "Pediment BESS I",
+     "source": "battery",
+     "mw": 250.0,
+     "operator": "Pediment BESS I LLC"
+    },
+    {
+     "lat": 33.15316,
+     "lon": -111.47123,
+     "name": "Copper Crossing Energy and Research Cent",
+     "source": "gas",
+     "mw": 99.8,
+     "operator": "Salt River Project"
+    },
+    {
+     "lat": 33.35893,
+     "lon": -111.83099,
+     "name": "Superstition Energy Storage",
+     "source": "battery",
+     "mw": 90.0,
+     "operator": "Superstition Energy Storage, LLC"
+    },
+    {
+     "lat": 33.55365,
+     "lon": -111.44358,
+     "name": "Mormon Flat Power Station",
+     "source": "hydro",
+     "mw": 63.5,
+     "operator": "Salt River Project"
+    },
+    {
+     "lat": 33.15474,
+     "lon": -111.48346,
+     "name": "Copper Crossing Solar Ranch",
+     "source": "solar",
+     "mw": 55.0,
+     "operator": "Iberdrola"
+    },
+    {
+     "lat": 33.26674,
+     "lon": -111.61327,
+     "name": "Queen Creek Solar Farm",
+     "source": "solar",
+     "mw": 19.0,
+     "operator": "juwi solar"
+    },
+    {
+     "lat": 33.5663,
+     "lon": -111.53629,
+     "name": "Stewart Mountain Power Plant",
+     "source": "hydro",
+     "mw": 13.0,
+     "operator": "Salt River Project"
+    },
+    {
+     "lat": 33.3467,
+     "lon": -111.60265,
+     "name": "Mesa Carport PV",
+     "source": "solar",
+     "mw": 4.6,
+     "operator": "Apple, Inc"
+    },
+    {
+     "lat": 33.35583,
+     "lon": -111.8025,
+     "name": "Gilbert Solar Facility I",
+     "source": "solar",
+     "mw": 2.0,
+     "operator": "Gilbert Solar Facility I, LLC"
+    },
+    {
+     "lat": 33.46647,
+     "lon": -111.78107,
+     "name": "South Consolidated Power Plant",
+     "source": "hydro",
+     "mw": 1.4,
+     "operator": "Salt River Project"
+    },
+    {
+     "lat": 33.2126,
+     "lon": -111.5666,
+     "name": "Banner Solar Ironwood",
+     "source": "solar",
+     "mw": 1.4,
+     "operator": "Banner Solar Ironwood LLC"
+    },
+    {
+     "lat": 33.29351,
+     "lon": -111.67707,
+     "name": "Polytechnic Ground Mount South",
+     "source": "solar",
+     "mw": null,
+     "operator": ""
+    },
+    {
+     "lat": 33.30172,
+     "lon": -111.68345,
+     "name": "Polytechnic Ground Mount North",
+     "source": "solar",
+     "mw": null,
+     "operator": ""
+    },
+    {
+     "lat": 33.27984,
+     "lon": -111.66196,
+     "name": "First Solar Research Facility",
+     "source": "solar",
+     "mw": null,
+     "operator": "First Solar"
+    }
+   ],
+   "nearby_water": [
+    {
+     "lat": 33.28486,
+     "lon": -111.71613,
+     "name": "",
+     "kind": "water"
+    },
+    {
+     "lat": 33.37993,
+     "lon": -111.82249,
+     "name": "Glacier Water Services",
+     "kind": "water"
+    },
+    {
+     "lat": 33.4463,
+     "lon": -111.725,
+     "name": "Fortiline Waterworks",
+     "kind": "water"
+    },
+    {
+     "lat": 33.38147,
+     "lon": -111.69569,
+     "name": "Southeast WRF",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 33.35952,
+     "lon": -111.89734,
+     "name": "South Tempe Water Plant",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 33.3631,
+     "lon": -111.72854,
+     "name": "Gilbert Wastewater Treatment Plant",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 33.43389,
+     "lon": -111.88067,
+     "name": "Mesa Northwest Water Reclamation Plant",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 33.35849,
+     "lon": -111.7995,
+     "name": "City of Gilbert",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 33.52433,
+     "lon": -111.85348,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 33.52434,
+     "lon": -111.84929,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 33.5243,
+     "lon": -111.84031,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 33.30489,
+     "lon": -111.67894,
+     "name": "Chilled Water Plant",
+     "kind": "water"
+    },
+    {
+     "lat": 33.25793,
+     "lon": -111.89105,
+     "name": "Chandler Ocotillo Water Reclamation Plant",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 33.44193,
+     "lon": -111.66398,
+     "name": "Brown Road Water Treatment Plant",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 33.47076,
+     "lon": -111.76414,
+     "name": "Val Vista, Salt River and Verde River, Fresh Water Source Plant",
+     "kind": "water"
+    }
+   ]
   },
   {
    "name": "Google Red Oak",
    "owner": "Google",
    "users": "",
    "country": "United States",
+   "address": "330 Austin Blvd, Red Oak, TX 75154",
    "h100e": 279434,
    "power_mw": 154.0,
-   "capex_busd": 5.8338280000000005
+   "capex_busd": 5.8338280000000005,
+   "chips": "TPU v6e",
+   "energy": "",
+   "water_mgd": null,
+   "lat": 32.53763,
+   "lon": -96.79667,
+   "state": "Texas",
+   "precise": true,
+   "nearby_power": [
+    {
+     "lat": 32.42998,
+     "lon": -97.05437,
+     "name": "Midlothian Energy Facility",
+     "source": "gas",
+     "mw": 1650.0,
+     "operator": ""
+    },
+    {
+     "lat": 32.72518,
+     "lon": -96.93643,
+     "name": "Mountain Creek Generating Station",
+     "source": "gas",
+     "mw": 808.0,
+     "operator": "Exelon"
+    },
+    {
+     "lat": 32.31976,
+     "lon": -96.67542,
+     "name": "Ennis Power Company",
+     "source": "gas",
+     "mw": 392.9,
+     "operator": "Ennis Power Company LLC"
+    },
+    {
+     "lat": 32.55179,
+     "lon": -96.53993,
+     "name": "Anole Energy Storage",
+     "source": "battery",
+     "mw": 240.0,
+     "operator": "Anole Energy Storage, LLC"
+    },
+    {
+     "lat": 32.45211,
+     "lon": -97.07237,
+     "name": "Desert Willow Energy Storage",
+     "source": "battery",
+     "mw": 150.0,
+     "operator": "Desert Willow Energy Storage"
+    },
+    {
+     "lat": 32.46599,
+     "lon": -97.04416,
+     "name": "Ellis Solar",
+     "source": "solar",
+     "mw": 80.0,
+     "operator": "174 Power Global Corp."
+    },
+    {
+     "lat": 32.7768,
+     "lon": -96.66416,
+     "name": "SMT Dallas BESS",
+     "source": "battery",
+     "mw": 10.0,
+     "operator": "SMT Dallas LLC"
+    },
+    {
+     "lat": 32.69065,
+     "lon": -97.0221,
+     "name": "IKEA Grand Prairie Rooftop PV System",
+     "source": "solar",
+     "mw": 1.2,
+     "operator": "IKEA Property Inc"
+    }
+   ],
+   "nearby_water": [
+    {
+     "lat": 32.73402,
+     "lon": -96.77201,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 32.77245,
+     "lon": -96.93391,
+     "name": "Central Regional Wastewater System",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 32.36603,
+     "lon": -96.84006,
+     "name": "Waxahachie Wastewater Treatment Plant",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 32.64806,
+     "lon": -96.63694,
+     "name": "Dallas Water Utilities Southside Wastewater Treatment Plant",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 32.46288,
+     "lon": -96.82799,
+     "name": "Sokoll Water Treatment Plant",
+     "kind": "water"
+    },
+    {
+     "lat": 32.36977,
+     "lon": -96.84581,
+     "name": "Waxahachie Water Treatment Plant",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 32.42841,
+     "lon": -96.6602,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 32.48547,
+     "lon": -96.79847,
+     "name": "",
+     "kind": "wastewater"
+    },
+    {
+     "lat": 32.77397,
+     "lon": -96.93252,
+     "name": "",
+     "kind": "water"
+    }
+   ]
   }
  ],
+ "others": [
+  {
+   "name": "Colossus 1",
+   "owner": "SpaceXAI",
+   "country": "United States",
+   "state": "Tennessee",
+   "h100e": 275796,
+   "power_mw": 340.0,
+   "lat": 35.07355,
+   "lon": -90.08731
+  },
+  {
+   "name": "Google Council Bluffs (East)",
+   "owner": "Google",
+   "country": "United States",
+   "state": "Iowa",
+   "h100e": 255685,
+   "power_mw": 237.0,
+   "lat": 41.16665,
+   "lon": -95.79774
+  },
+  {
+   "name": "CoreWeave Denton TX",
+   "owner": "CoreWeave",
+   "country": "United States",
+   "state": "Texas",
+   "h100e": 252653,
+   "power_mw": 262.0,
+   "lat": 33.21927,
+   "lon": -97.17472
+  },
+  {
+   "name": "OpenAI Stargate UAE",
+   "owner": "G42",
+   "country": "United Arab Emirates",
+   "state": "Abu Dhabi Emirate",
+   "h100e": 252653,
+   "power_mw": 200.0,
+   "lat": 24.47929,
+   "lon": 52.31395
+  },
+  {
+   "name": "QTS Richmond 1",
+   "owner": "",
+   "country": "United States",
+   "state": "Virginia",
+   "h100e": 242547,
+   "power_mw": 238.0,
+   "lat": 37.48883,
+   "lon": -77.24749
+  },
+  {
+   "name": "Bridge Data Centres MY06",
+   "owner": "ByteDance",
+   "country": "Malaysia",
+   "state": "Johor",
+   "h100e": 221052,
+   "power_mw": 243.0,
+   "lat": 1.71266,
+   "lon": 103.52573
+  },
+  {
+   "name": "Meta Rosemount",
+   "owner": "Meta",
+   "country": "United States",
+   "state": "Minnesota",
+   "h100e": 215675,
+   "power_mw": 178.0,
+   "lat": 44.73919,
+   "lon": -93.12611
+  },
+  {
+   "name": "Google Bristow",
+   "owner": "Google",
+   "country": "United States",
+   "state": "Virginia",
+   "h100e": 209861,
+   "power_mw": 238.0,
+   "lat": 38.73116,
+   "lon": -77.54802
+  },
+  {
+   "name": "Microsoft Goodyear",
+   "owner": "Microsoft",
+   "country": "United States",
+   "state": "Arizona",
+   "h100e": 205154,
+   "power_mw": 202.0,
+   "lat": 33.40899,
+   "lon": -112.3648
+  },
+  {
+   "name": "Meta Jeffersonville",
+   "owner": "Meta",
+   "country": "United States",
+   "state": "Indiana",
+   "h100e": 203133,
+   "power_mw": 178.0,
+   "lat": 38.27913,
+   "lon": -85.73901
+  },
+  {
+   "name": "Meta Temple",
+   "owner": "Meta",
+   "country": "United States",
+   "state": "Texas",
+   "h100e": 202473,
+   "power_mw": 178.0,
+   "lat": 31.12602,
+   "lon": -97.36
+  },
+  {
+   "name": "AWS New Albany",
+   "owner": "Amazon",
+   "country": "United States",
+   "state": "Ohio",
+   "h100e": 201112,
+   "power_mw": 213.0,
+   "lat": 40.11578,
+   "lon": -82.73902
+  },
+  {
+   "name": "Google Omaha",
+   "owner": "Google",
+   "country": "United States",
+   "state": "Nebraska",
+   "h100e": 198585,
+   "power_mw": 237.0,
+   "lat": 41.33568,
+   "lon": -96.05236
+  },
+  {
+   "name": "Google Lincoln",
+   "owner": "Google",
+   "country": "United States",
+   "state": "Nebraska",
+   "h100e": 197575,
+   "power_mw": 141.0,
+   "lat": 40.90747,
+   "lon": -96.64578
+  },
+  {
+   "name": "QTS Richmond 2",
+   "owner": "",
+   "country": "United States",
+   "state": "Virginia",
+   "h100e": 182921,
+   "power_mw": 180.0,
+   "lat": 37.52348,
+   "lon": -77.31581
+  },
+  {
+   "name": "Google The Dalles",
+   "owner": "Google",
+   "country": "United States",
+   "state": "Oregon",
+   "h100e": 175341,
+   "power_mw": 154.0,
+   "lat": 45.62539,
+   "lon": -121.20239
+  },
+  {
+   "name": "QTS Richmond 3",
+   "owner": "",
+   "country": "United States",
+   "state": "Virginia",
+   "h100e": 174836,
+   "power_mw": 144.0,
+   "lat": 37.52348,
+   "lon": -77.31581
+  },
+  {
+   "name": "Meta Montgomery",
+   "owner": "Meta",
+   "country": "United States",
+   "state": "Alabama",
+   "h100e": 174517,
+   "power_mw": 153.0,
+   "lat": 32.36941,
+   "lon": -86.23221
+  },
+  {
+   "name": "Meta Kuna",
+   "owner": "Meta",
+   "country": "United States",
+   "state": "Idaho",
+   "h100e": 173248,
+   "power_mw": 152.0,
+   "lat": 43.45921,
+   "lon": -116.42111
+  },
+  {
+   "name": "Meta Cheyenne",
+   "owner": "Meta",
+   "country": "United States",
+   "state": "Wyoming",
+   "h100e": 172815,
+   "power_mw": 152.0,
+   "lat": 41.13998,
+   "lon": -104.82025
+  },
+  {
+   "name": "Amazon Ridgeland",
+   "owner": "Amazon",
+   "country": "United States",
+   "state": "Mississippi",
+   "h100e": 171299,
+   "power_mw": 228.0,
+   "lat": 32.40003,
+   "lon": -90.19717
+  },
+  {
+   "name": "Meta Huntsville",
+   "owner": "Meta",
+   "country": "United States",
+   "state": "Alabama",
+   "h100e": 166761,
+   "power_mw": 146.0,
+   "lat": 34.89814,
+   "lon": -86.73357
+  },
+  {
+   "name": "Coreweave Helios",
+   "owner": "CoreWeave",
+   "country": "United States",
+   "state": "Texas",
+   "h100e": 159552,
+   "power_mw": 132.0,
+   "lat": 33.76286,
+   "lon": -100.8168
+  },
+  {
+   "name": "Microsoft Project Osmium",
+   "owner": "Microsoft",
+   "country": "United States",
+   "state": "Iowa",
+   "h100e": 155634,
+   "power_mw": 190.0,
+   "lat": 41.48332,
+   "lon": -93.76244
+  },
+  {
+   "name": "YTL Johor",
+   "owner": "",
+   "country": "Malaysia",
+   "state": "Johor",
+   "h100e": 153532,
+   "power_mw": 113.0,
+   "lat": 1.66667,
+   "lon": 103.6
+  },
+  {
+   "name": "Meta Eagle Mountain",
+   "owner": "Meta",
+   "country": "United States",
+   "state": "Utah",
+   "h100e": 151354,
+   "power_mw": 133.0,
+   "lat": 40.30935,
+   "lon": -112.01198
+  },
+  {
+   "name": "Meta Aiken",
+   "owner": "Meta",
+   "country": "United States",
+   "state": "South Carolina",
+   "h100e": 147044,
+   "power_mw": 129.0,
+   "lat": 33.74166,
+   "lon": -81.84234
+  },
+  {
+   "name": "Google Midlothian",
+   "owner": "Google",
+   "country": "United States",
+   "state": "Texas",
+   "h100e": 143581,
+   "power_mw": 103.0,
+   "lat": 32.43893,
+   "lon": -97.0508
+  },
+  {
+   "name": "Meta Los Lunas",
+   "owner": "Meta",
+   "country": "United States",
+   "state": "New Mexico",
+   "h100e": 133906,
+   "power_mw": 118.0,
+   "lat": 34.83016,
+   "lon": -106.78383
+  },
+  {
+   "name": "Google Lancaster",
+   "owner": "Google",
+   "country": "United States",
+   "state": "Ohio",
+   "h100e": 130369,
+   "power_mw": 137.0,
+   "lat": 39.72704,
+   "lon": -82.68314
+  },
+  {
+   "name": "Meta-QTS Hillsboro 2",
+   "owner": "Meta",
+   "country": "United States",
+   "state": "Oregon",
+   "h100e": 123839,
+   "power_mw": 180.0,
+   "lat": 45.55888,
+   "lon": -122.92961
+  },
+  {
+   "name": "Google Waltham Cross",
+   "owner": "Google",
+   "country": "United Kingdom",
+   "state": "England",
+   "h100e": 123800,
+   "power_mw": 88.0,
+   "lat": 51.69682,
+   "lon": -0.04464
+  },
+  {
+   "name": "Google Arcola",
+   "owner": "Google",
+   "country": "United States",
+   "state": "Virginia",
+   "h100e": 108135,
+   "power_mw": 77.0,
+   "lat": 39.00175,
+   "lon": -77.40333
+  },
+  {
+   "name": "VNET Bayin Ulanqab",
+   "owner": "ByteDance",
+   "country": "China",
+   "state": "Inner Mongolia",
+   "h100e": 107630,
+   "power_mw": 221.0,
+   "lat": 41.62415,
+   "lon": 112.6325
+  },
+  {
+   "name": "Google Papillion",
+   "owner": "Google",
+   "country": "United States",
+   "state": "Nebraska",
+   "h100e": 100556,
+   "power_mw": 237.0,
+   "lat": 41.17988,
+   "lon": -96.1353
+  },
+  {
+   "name": "Meta Gallatin",
+   "owner": "Meta",
+   "country": "United States",
+   "state": "Tennessee",
+   "h100e": 99545,
+   "power_mw": 87.0,
+   "lat": 36.3883,
+   "lon": -86.44759
+  },
+  {
+   "name": "CoreWeave Ellendale ND",
+   "owner": "CoreWeave",
+   "country": "United States",
+   "state": "North Dakota",
+   "h100e": 93482,
+   "power_mw": 68.0,
+   "lat": 46.01026,
+   "lon": -98.56869
+  },
+  {
+   "name": "Meta Sarpy",
+   "owner": "Meta",
+   "country": "United States",
+   "state": "Nebraska",
+   "h100e": 91966,
+   "power_mw": 80.0,
+   "lat": 41.08184,
+   "lon": -96.13109
+  },
+  {
+   "name": "CoreWeave Chester VA",
+   "owner": "CoreWeave",
+   "country": "United States",
+   "state": "Virginia",
+   "h100e": 88428,
+   "power_mw": 82.0,
+   "lat": 37.34895,
+   "lon": -77.43838
+  },
+  {
+   "name": "AWS Berwick",
+   "owner": "Amazon",
+   "country": "United States",
+   "state": "Pennsylvania",
+   "h100e": 81354,
+   "power_mw": 108.0,
+   "lat": 41.08385,
+   "lon": -76.14353
+  },
+  {
+   "name": "Huawei Horinger",
+   "owner": "Huawei",
+   "country": "China",
+   "state": "Inner Mongolia",
+   "h100e": 81044,
+   "power_mw": 169.9,
+   "lat": 40.29525,
+   "lon": 111.9045
+  },
+  {
+   "name": "CoreWeave Marble NC",
+   "owner": "CoreWeave",
+   "country": "United States",
+   "state": "North Carolina",
+   "h100e": 78828,
+   "power_mw": 65.0,
+   "lat": 35.18499,
+   "lon": -83.91412
+  },
+  {
+   "name": "Core42 Lake Mariner",
+   "owner": "Core42",
+   "country": "United States",
+   "state": "New York",
+   "h100e": 71753,
+   "power_mw": 58.0,
+   "lat": 43.35865,
+   "lon": -78.60413
+  },
+  {
+   "name": "Microsoft SAT40",
+   "owner": "Microsoft",
+   "country": "United States",
+   "state": "Texas",
+   "h100e": 64679,
+   "power_mw": 75.0,
+   "lat": 29.4246,
+   "lon": -98.49514
+  },
+  {
+   "name": "STACK Infrastructure NVA02",
+   "owner": "",
+   "country": "United States",
+   "state": "Virginia",
+   "h100e": 61142,
+   "power_mw": 85.0,
+   "lat": 38.74637,
+   "lon": -77.53687
+  },
+  {
+   "name": "Microsoft-Nebius New Jersey",
+   "owner": "Nebius",
+   "country": "United States",
+   "state": "New Jersey",
+   "h100e": 56847,
+   "power_mw": 50.0,
+   "lat": 39.4282,
+   "lon": -75.01841
+  },
+  {
+   "name": "Huawei Wuhu",
+   "owner": "Huawei",
+   "country": "China",
+   "state": "Anhui",
+   "h100e": 52831,
+   "power_mw": 197.0,
+   "lat": 31.18006,
+   "lon": 118.21418
+  },
+  {
+   "name": "CoreWeave Norway",
+   "owner": "CoreWeave",
+   "country": "Norway",
+   "state": "",
+   "h100e": 50773,
+   "power_mw": 42.0,
+   "lat": 58.25757,
+   "lon": 7.89205
+  },
+  {
+   "name": "Stream Phoenix",
+   "owner": "",
+   "country": "United States",
+   "state": "Arizona",
+   "h100e": 46134,
+   "power_mw": 64.0,
+   "lat": 33.41949,
+   "lon": -112.35999
+  },
+  {
+   "name": "Microsoft SAT14",
+   "owner": "Microsoft",
+   "country": "United States",
+   "state": "Texas",
+   "h100e": 45174,
+   "power_mw": 47.0,
+   "lat": 29.47548,
+   "lon": -98.68665
+  },
+  {
+   "name": "Vantage TX1",
+   "owner": "",
+   "country": "United States",
+   "state": "Texas",
+   "h100e": 38706,
+   "power_mw": 32.0,
+   "lat": 29.41686,
+   "lon": -98.79019
+  },
+  {
+   "name": "China Mobile Horinger",
+   "owner": "China Mobile",
+   "country": "China",
+   "state": "Inner Mongolia",
+   "h100e": 34917,
+   "power_mw": 72.0,
+   "lat": 40.29525,
+   "lon": 111.9045
+  },
+  {
+   "name": "Mistral Bruyères-le-Châtel",
+   "owner": "Mistral AI",
+   "country": "France",
+   "state": "Ile-de-France",
+   "h100e": 34866,
+   "power_mw": 31.0,
+   "lat": 48.59855,
+   "lon": 2.19522
+  },
+  {
+   "name": "CoreWeave Dalton 1 & 2",
+   "owner": "CoreWeave",
+   "country": "United States",
+   "state": "Georgia",
+   "h100e": 32239,
+   "power_mw": 28.0,
+   "lat": 34.71344,
+   "lon": -84.95215
+  },
+  {
+   "name": "Alibaba Zhangbei",
+   "owner": "Alibaba",
+   "country": "China",
+   "state": "Hebei",
+   "h100e": 31885,
+   "power_mw": 169.0,
+   "lat": 41.28778,
+   "lon": 114.76929
+  },
+  {
+   "name": "Start Campus Sines Data Campus",
+   "owner": "Nscale",
+   "country": "Portugal",
+   "state": "",
+   "h100e": 31834,
+   "power_mw": 33.0,
+   "lat": 37.95655,
+   "lon": -8.86896
+  },
+  {
+   "name": "xAI QTS Atlanta",
+   "owner": "SpaceXAI",
+   "country": "United States",
+   "state": "Georgia",
+   "h100e": 11470,
+   "power_mw": 17.32971,
+   "lat": 33.77719,
+   "lon": -84.41955
+  },
+  {
+   "name": "Nscale Keflavik",
+   "owner": "Nscale",
+   "country": "Iceland",
+   "state": "",
+   "h100e": 5821,
+   "power_mw": 5.11,
+   "lat": 63.97699,
+   "lon": -22.57548
+  }
+ ],
+ "infra_radius_km": 30,
  "updated": "2026-12-21"
 }

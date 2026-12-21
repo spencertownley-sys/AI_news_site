@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import DataCenterMap from '../components/DataCenterMap.astro';
 import { anchorId, getEdition } from '../lib/data';
 import { url } from '../lib/url';
 import {
@@ -7,6 +8,8 @@ import {
   compact,
   dataCenterCount,
   dataCenters,
+  infraRadiusKm,
+  otherSites,
   flop,
   money,
   releases,
@@ -222,7 +225,8 @@ const covLinks = (cov: { id: string; edition: string; title: string }[]) =>
             chips would match its current chips. The top {dataCenters.length} of {dataCenterCount} that Epoch
             tracks.
           </p>
-          <div class="mt-5 overflow-x-auto">
+          <DataCenterMap top={dataCenters} others={otherSites} radiusKm={infraRadiusKm} />
+          <div class="mt-8 overflow-x-auto">
             <table class="w-full min-w-[600px] text-sm">
               <thead>
                 <tr class="text-left text-muted">

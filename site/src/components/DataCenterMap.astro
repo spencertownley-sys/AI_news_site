@@ -1,0 +1,271 @@
+---
+// Interactive map of AI data centers (Epoch AI) with power plants and water works near the top sites
+// (OpenStreetMap). Rendered client-side with Leaflet; every label is set as text, never as HTML.
+import type { DataCenter, MapSite, Facility } from '../lib/trackers';
+
+interface Props {
+  top: DataCenter[];
+  others: MapSite[];
+  radiusKm: number;
+}
+const { top, others, radiusKm } = Astro.props;
+const payload = JSON.stringify({ top, others, radiusKm });
+// Zoom-to choices: states (US) or countries that hold a mapped site, then each top site.
+const places = new Map<string, { lat: number; lon: number }[]>();
+for (const s of [...top, ...others]) {
+  if (s.lat == null || s.lon == null) continue;
+  const label = s.country === 'United States' && s.state ? `${s.state}, US` : s.country || s.state;
+  if (!label) continue;
+  places.set(label, [...(places.get(label) ?? []), { lat: s.lat, lon: s.lon }]);
+}
+const placeList = [...places.entries()].sort((a, b) => a[0].localeCompare(b[0]));
+const facilityCount = (f: Facility[][]) => f.reduce((n, x) => n + x.length, 0);
+const powerCount = facilityCount(top.map((t) => t.nearbyPower));
+const waterCount = facilityCount(top.map((t) => t.nearbyWater));
+---
+
+<div class="dc-map-wrap mt-5">
+  <div class="mb-3 flex flex-wrap items-center gap-x-4 gap-y-2">
+    <label class="fine flex items-center gap-2">
+      Zoom to
+      <select id="dc-zoom" class="dc-select">
+        <option value="us">United States</option>
+        <option value="world">All sites worldwide</option>
+        <optgroup label="States and countries">
+          {placeList.map(([label, pts]) => <option value={JSON.stringify(pts)}>{label}</option>)}
+        </optgroup>
+        <optgroup label="Top 15 data centers">
+          {top.filter((t) => t.lat != null).map((t) => <option value={JSON.stringify([{ lat: t.lat, lon: t.lon }])}>{t.name}</option>)}
+        </optgroup>
+      </select>
+    </label>
+    <fieldset class="fine flex flex-wrap items-center gap-x-4 gap-y-1" aria-label="Show on the map">
+      <label class="flex items-center gap-1.5"><input type="checkbox" data-layer="top" checked /> <span class="dc-key dc-key-top"></span>Top 15 data centers</label>
+      <label class="flex items-center gap-1.5"><input type="checkbox" data-layer="others" checked /> <span class="dc-key dc-key-other"></span>Other data centers ({others.length})</label>
+      <label class="flex items-center gap-1.5"><input type="checkbox" data-layer="power" checked /> <svg class="dc-sym" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 1 L11 11 L1 11 Z" class="dc-power" /></svg>Power plants ({powerCount})</label>
+      <label class="flex items-center gap-1.5"><input type="checkbox" data-layer="water" checked /> <svg class="dc-sym" viewBox="0 0 12 12" aria-hidden="true"><rect x="2" y="2" width="8" height="8" rx="1" class="dc-water" /></svg>Water and wastewater works ({waterCount})</label>
+    </fieldset>
+  </div>
+  <p id="dc-hint" class="fine mb-2" hidden>Zoom in on a region, or pick a site under Zoom to, to see nearby power plants and water works.</p>
+  <div id="dc-map" class="dc-map" role="region" aria-label="Map of AI data centers. Use the Zoom to menu to move between places; the table below has the same figures."></div>
+  <p class="fine mt-2">
+    Hover over or tap a site for its figures. Drag to move; use + and −, a double-click or a pinch to zoom (scroll
+    zoom turns on once you click the map). Power plants and water works are those within {radiusKm} km of a top-15
+    site: they show what is nearby, not which plant or utility actually supplies it. Hollow markers are approximate
+    locations (town or postal code).
+  </p>
+</div>
+
+<script type="application/json" id="dc-data" set:html={payload.replace(/</g, '\\u003c')} />
+
+<script>
+  import L from 'leaflet';
+  import 'leaflet/dist/leaflet.css';
+
+  type Fac = { lat: number; lon: number; name: string; source?: string; mw?: number | null; operator?: string; kind?: string };
+  type Site = {
+    name: string; owner: string; users?: string; country: string; state?: string; lat?: number | null; lon?: number | null;
+    h100e: number; powerMw: number | null; capexBusd?: number | null; chips?: string; energy?: string;
+    waterMgd?: number | null; precise?: boolean; nearbyPower?: Fac[]; nearbyWater?: Fac[];
+  };
+
+  const el = document.getElementById('dc-map');
+  const raw = document.getElementById('dc-data')?.textContent;
+  if (el && raw) {
+    const data = JSON.parse(raw) as { top: Site[]; others: Site[]; radiusKm: number };
+    const css = (v: string) => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+    const isDark = () => (document.documentElement.dataset.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light')) === 'dark';
+
+    const map = L.map(el, { scrollWheelZoom: false, worldCopyJump: true, minZoom: 2, maxZoom: 15 });
+    map.on('click focus', () => map.scrollWheelZoom.enable());
+    map.on('mouseout blur', () => map.scrollWheelZoom.disable());
+
+    // OpenStreetMap's own tiles (free with attribution, light use). Dark mode dims them with a CSS filter.
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution:
+        '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors · Sites: <a href="https://epoch.ai/data/ai-data-centers">Epoch AI</a> (CC BY 4.0)',
+      maxZoom: 19,
+      className: 'dc-tiles',
+    }).addTo(map);
+    new MutationObserver(() => restyle()).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+
+    const fmtMoney = (b?: number | null) => (b == null ? '' : b >= 1 ? `$${b.toFixed(1).replace(/\.0$/, '')}B` : `$${Math.round(b * 1000)}M`);
+    const fmtNum = (n: number) => (n >= 1e6 ? `${(n / 1e6).toFixed(2)}M` : n >= 1e3 ? `${Math.round(n / 1e3)}k` : `${Math.round(n)}`);
+
+    // Tooltips are built from text nodes only: names come from third-party data.
+    const card = (title: string, rows: [string, string][], note?: string) => {
+      const box = document.createElement('div');
+      box.className = 'dc-tip';
+      const h = document.createElement('strong');
+      h.textContent = title;
+      box.append(h);
+      const dl = document.createElement('dl');
+      for (const [k, v] of rows) {
+        if (!v) continue;
+        const dt = document.createElement('dt');
+        dt.textContent = k;
+        const dd = document.createElement('dd');
+        dd.textContent = v;
+        dl.append(dt, dd);
+      }
+      box.append(dl);
+      if (note) {
+        const p = document.createElement('p');
+        p.textContent = note;
+        box.append(p);
+      }
+      return box;
+    };
+
+    const maxH = Math.max(1, ...data.top.map((t) => t.h100e));
+    const layers = { top: L.layerGroup(), others: L.layerGroup(), power: L.layerGroup(), water: L.layerGroup() };
+    const styled: { m: L.CircleMarker; kind: 'top' | 'other'; precise: boolean }[] = [];
+    const ok = (s: { lat?: number | null; lon?: number | null }) => s.lat != null && s.lon != null;
+
+    const symbol = (kind: 'power' | 'water') =>
+      L.divIcon({
+        className: 'dc-icon',
+        iconSize: [12, 12],
+        html:
+          kind === 'power'
+            ? '<svg viewBox="0 0 12 12" width="12" height="12"><path d="M6 1 L11 11 L1 11 Z" class="dc-power"/></svg>'
+            : '<svg viewBox="0 0 12 12" width="12" height="12"><rect x="2" y="2" width="8" height="8" rx="1" class="dc-water"/></svg>',
+      });
+
+    for (const s of data.others.filter(ok)) {
+      const m = L.circleMarker([s.lat!, s.lon!], { radius: 4.5, weight: 1.5 });
+      m.bindTooltip(card(s.name, [['Owner', s.owner], ['H100 equivalents', fmtNum(s.h100e)], ['Power', s.powerMw ? `${Math.round(s.powerMw)} MW` : '']]), { direction: 'top', offset: [0, -4] });
+      m.addTo(layers.others);
+      styled.push({ m, kind: 'other', precise: s.precise !== false });
+    }
+    for (const s of data.top.filter(ok)) {
+      for (const f of s.nearbyPower ?? []) {
+        L.marker([f.lat, f.lon], { icon: symbol('power'), keyboard: false })
+          .bindTooltip(card(f.name || 'Power plant', [['Source', f.source ?? ''], ['Capacity', f.mw ? `${f.mw.toLocaleString('en-US')} MW` : ''], ['Operator', f.operator ?? ''], ['Near', s.name]]), { direction: 'top' })
+          .addTo(layers.power);
+      }
+      for (const f of s.nearbyWater ?? []) {
+        L.marker([f.lat, f.lon], { icon: symbol('water'), keyboard: false })
+          .bindTooltip(card(f.name || (f.kind === 'wastewater' ? 'Wastewater plant' : 'Water works'), [['Type', f.kind === 'wastewater' ? 'Wastewater treatment' : 'Water supply or pumping'], ['Near', s.name]]), { direction: 'top' })
+          .addTo(layers.water);
+      }
+    }
+    data.top.filter(ok).forEach((s, i) => {
+      const m = L.circleMarker([s.lat!, s.lon!], { radius: 6 + 10 * Math.sqrt(s.h100e / maxH), weight: 2 });
+      m.bindTooltip(
+        card(`${i + 1}. ${s.name}`, [
+          ['Owner', s.owner],
+          ['Used by', s.users && s.users !== s.owner ? s.users : ''],
+          ['H100 equivalents', fmtNum(s.h100e)],
+          ['Chips', s.chips ?? ''],
+          ['Power', s.powerMw ? `${Math.round(s.powerMw).toLocaleString('en-US')} MW` : ''],
+          ['Cost', fmtMoney(s.capexBusd)],
+          ['Water use', s.waterMgd ? `${s.waterMgd.toFixed(2)} million gallons a day` : ''],
+          ['Energy companies', s.energy ?? ''],
+          ['Location', [s.state, s.country].filter(Boolean).join(', ')],
+        ], s.precise === false ? 'Approximate location.' : undefined),
+        { direction: 'top', offset: [0, -6], className: 'dc-tooltip' },
+      );
+      m.on('click', () => map.flyTo(m.getLatLng(), Math.max(map.getZoom(), 10)));
+      m.addTo(layers.top);
+      styled.push({ m, kind: 'top', precise: s.precise !== false });
+    });
+
+    function restyle() {
+      const chart = css('--chart') || '#9a2f1c';
+      const muted = css('--muted') || '#625a4e';
+      const paper = css('--paper') || '#faf7f0';
+      for (const { m, kind, precise } of styled) {
+        const color = kind === 'top' ? chart : muted;
+        m.setStyle(precise ? { color: paper, fillColor: color, fillOpacity: kind === 'top' ? 0.9 : 0.75 } : { color, fillColor: color, fillOpacity: 0.12 });
+      }
+    }
+    restyle();
+
+    // Power plants and water works are local detail: show them once the map is zoomed in to a region.
+    const DETAIL_ZOOM = 7;
+    const want: Record<keyof typeof layers, boolean> = { top: true, others: true, power: true, water: true };
+    const hint = document.getElementById('dc-hint');
+    function sync() {
+      for (const k of Object.keys(layers) as (keyof typeof layers)[]) {
+        const show = want[k] && (k === 'top' || k === 'others' || map.getZoom() >= DETAIL_ZOOM);
+        if (show && !map.hasLayer(layers[k])) layers[k].addTo(map);
+        if (!show && map.hasLayer(layers[k])) map.removeLayer(layers[k]);
+      }
+      layers.top.eachLayer((l) => (l as L.CircleMarker).bringToFront());
+      if (hint) hint.hidden = map.getZoom() >= DETAIL_ZOOM || !(want.power || want.water);
+    }
+    map.on('zoomend', sync);
+
+    const all = [...data.top, ...data.others].filter(ok).map((s) => L.latLng(s.lat!, s.lon!));
+    const world = () => (all.length ? map.fitBounds(L.latLngBounds(all), { padding: [24, 24] }) : map.setView([30, 0], 2));
+    // Most of the largest sites are in the United States: start there.
+    const us = data.top.filter((s) => ok(s) && s.country === 'United States').map((s) => L.latLng(s.lat!, s.lon!));
+    const home = () => (us.length > 2 ? map.fitBounds(L.latLngBounds(us), { padding: [30, 30] }) : world());
+    home();
+    sync();
+
+    for (const box of document.querySelectorAll<HTMLInputElement>('input[data-layer]')) {
+      box.addEventListener('change', () => {
+        want[box.dataset.layer as keyof typeof layers] = box.checked;
+        sync();
+      });
+    }
+    document.getElementById('dc-zoom')?.addEventListener('change', (e) => {
+      const v = (e.target as HTMLSelectElement).value;
+      if (v === 'world') return void world();
+      if (v === 'us') return void home();
+      const pts = (JSON.parse(v) as { lat: number; lon: number }[]).map((p) => L.latLng(p.lat, p.lon));
+      if (pts.length === 1) map.flyTo(pts[0], 11);
+      else map.flyToBounds(L.latLngBounds(pts), { padding: [40, 40], maxZoom: 10 });
+    });
+  }
+</script>
+
+<style is:global>
+  .dc-map {
+    height: min(70vh, 560px);
+    border: 1px solid var(--color-rule, #d9d2c3);
+    border-radius: 4px;
+    background: var(--surface);
+  }
+  .dc-select {
+    border: 1px solid var(--color-rule, #d9d2c3);
+    background: var(--paper);
+    color: inherit;
+    padding: 2px 6px;
+    border-radius: 3px;
+    max-width: 16rem;
+  }
+  .dc-key {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+  }
+  .dc-key-top { background: var(--chart); }
+  .dc-key-other { background: var(--muted); }
+  .dc-sym { width: 12px; height: 12px; }
+  .dc-power { fill: #7046b8; stroke: var(--paper); stroke-width: 1.2; }
+  .dc-water { fill: #008a74; stroke: var(--paper); stroke-width: 1.2; }
+  :root[data-theme='dark'] .dc-power { fill: #a98ae6; }
+  :root[data-theme='dark'] .dc-water { fill: #1fae9f; }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme='light']) .dc-power { fill: #a98ae6; }
+    :root:not([data-theme='light']) .dc-water { fill: #1fae9f; }
+  }
+  .dc-icon { background: none; border: 0; }
+  .leaflet-tooltip.dc-tooltip, .leaflet-tooltip { background: var(--paper); color: var(--ink, #1d1a16); border-color: var(--color-rule, #d9d2c3); }
+  .dc-tip { min-width: 230px; max-width: 280px; white-space: normal; font-size: 12.5px; line-height: 1.35; }
+  .dc-tip strong { display: block; font-size: 13.5px; margin-bottom: 4px; }
+  .dc-tip dl { display: grid; grid-template-columns: auto 1fr; gap: 1px 8px; margin: 0; }
+  .dc-tip dt { color: var(--muted); }
+  .dc-tip dd { margin: 0; font-variant-numeric: tabular-nums; }
+  .dc-tip p { margin: 4px 0 0; color: var(--muted); }
+  .leaflet-container { font: inherit; }
+  :root[data-theme='dark'] .dc-tiles { filter: invert(1) hue-rotate(180deg) brightness(0.85) contrast(0.9) saturate(0.6); }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme='light']) .dc-tiles { filter: invert(1) hue-rotate(180deg) brightness(0.85) contrast(0.9) saturate(0.6); }
+  }
+  .dc-tiles { filter: saturate(0.55); }
+</style>

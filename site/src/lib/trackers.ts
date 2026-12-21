@@ -36,14 +36,34 @@ export interface Revenue {
   revenue: number;
   source: string;
 }
-export interface DataCenter {
+export interface Facility {
+  lat: number;
+  lon: number;
+  name: string;
+  source?: string;
+  mw?: number | null;
+  operator?: string;
+  kind?: string;
+}
+export interface MapSite {
   name: string;
   owner: string;
-  users: string;
   country: string;
+  state: string;
   h100e: number;
   powerMw: number | null;
+  lat: number | null;
+  lon: number | null;
+  precise?: boolean;
+}
+export interface DataCenter extends MapSite {
+  users: string;
   capexBusd: number | null;
+  chips: string;
+  energy: string;
+  waterMgd: number | null;
+  nearbyPower: Facility[];
+  nearbyWater: Facility[];
 }
 
 type Rec = Record<string, unknown>;
@@ -96,17 +116,35 @@ export const revenue: Revenue[] = list(f.revenue)
   .map((r) => ({ company: s(r.company), date: s(r.date), revenue: n(r.revenue) ?? 0, source: httpUrl(r.source) }))
   .filter((r) => r.company && r.revenue > 0);
 
+const facilities = (v: unknown): Facility[] =>
+  list(v)
+    .map((f) => ({ lat: n(f.lat) ?? NaN, lon: n(f.lon) ?? NaN, name: s(f.name), source: s(f.source), mw: n(f.mw), operator: s(f.operator), kind: s(f.kind) }))
+    .filter((f) => Number.isFinite(f.lat) && Number.isFinite(f.lon));
+const site = (r: Rec): MapSite => ({
+  name: s(r.name),
+  owner: s(r.owner),
+  country: s(r.country),
+  state: s(r.state),
+  h100e: n(r.h100e) ?? 0,
+  powerMw: n(r.power_mw),
+  lat: n(r.lat),
+  lon: n(r.lon),
+  precise: r.precise !== false,
+});
 export const dataCenters: DataCenter[] = list(d.datacenters)
   .map((r) => ({
-    name: s(r.name),
-    owner: s(r.owner),
+    ...site(r),
     users: s(r.users),
-    country: s(r.country),
-    h100e: n(r.h100e) ?? 0,
-    powerMw: n(r.power_mw),
     capexBusd: n(r.capex_busd),
+    chips: s(r.chips),
+    energy: s(r.energy),
+    waterMgd: n(r.water_mgd),
+    nearbyPower: facilities(r.nearby_power),
+    nearbyWater: facilities(r.nearby_water),
   }))
   .filter((r) => r.name && r.h100e > 0);
+export const otherSites: MapSite[] = list(d.others).map(site).filter((r) => r.name && r.lat != null);
+export const infraRadiusKm = n(d.infra_radius_km) ?? 30;
 export const dataCenterCount = n(d.count) ?? dataCenters.length;
 
 /** $1.5T, $91.6B, $500M */

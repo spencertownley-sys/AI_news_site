@@ -213,3 +213,14 @@ Choices made where the brief was silent or where reality forced a change. One li
   four groups: origins of the ideas, the warnings (AI 2027, Situational Awareness, Superintelligence Strategy …),
   Dario Amodei's essays (through "We Must Pace the Frontier, Part 2", Nov 2026), and papers and reports that
   shaped the industry. Every link was checked when added; notes are our own one-line summaries, never quotes.
+- **Data-centre map on the Trackers page** (owner's request). Leaflet with OpenStreetMap's own tiles (CARTO's
+  basemap now needs a key); drag, +/−, double-click and pinch zoom, scroll zoom only after a click so the page
+  still scrolls. A "Zoom to" list covers the US, every state or country with a site, and each top-15 site; layer
+  toggles for top-15 sites, the other Epoch sites, power plants and water works. Hovering a top-15 site shows
+  owner, H100-equivalents, chips, power, cost, water use and energy companies from Epoch. Sites are geocoded once
+  with Nominatim (1.2 s between calls, results cached in `data/trackers/geocache.json`, a US result in the wrong
+  state rejected); `data/watchlists/datacenter_locations.yaml` overrides bad matches and those sites are drawn
+  hollow as approximate. Power plants (≥1 MW or with a capacity tag) and water or wastewater works come from
+  OpenStreetMap via Overpass within 30 km of each top-15 site, refreshed every 30 days. They show what is
+  **nearby, not which plant or utility supplies the site**: no public source maps that, and the page says so.
+  They appear only from zoom 7, so the national view stays readable.
