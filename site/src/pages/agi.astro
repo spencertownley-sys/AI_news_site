@@ -1,0 +1,393 @@
+---
+import Base from '../layouts/Base.astro';
+import {
+  forecasts,
+  metr,
+  mentionWeeks,
+  mentionTerms,
+  monthYear,
+  dayMonthYear,
+  duration,
+  yearOf,
+  t,
+} from '../lib/agi';
+
+// ------------------------------------------------------------ chart frame
+const W = 680;
+const H = 300;
+const M = { top: 16, right: 92, bottom: 30, left: 52 };
+const PW = W - M.left - M.right;
+const PH = H - M.top - M.bottom;
+const pct = (p: number | null | undefined) => (p == null ? '–' : `${Math.round(p * 100)}%`);
+
+// ------------------------------------------------------------ 1. forecasts
+const rows = forecasts.filter((r) => r.median);
+const latest = forecasts[forecasts.length - 1];
+const first = rows[0];
+const CAP = 2049; // "after 2048" plots at the top edge
+const Y0 = 2026;
+const fx0 = rows.length ? t(rows[0].date) : 0;
+const fx1 = rows.length ? t(rows[rows.length - 1].date) : 1;
+const fx = (d: string) => M.left + ((t(d) - fx0) / Math.max(1, fx1 - fx0)) * PW;
+const fyv = (d: string | null) => Math.min(CAP, Math.max(Y0, d ? yearOf(d) : CAP));
+const fyY = (y: number) => M.top + PH - ((y - Y0) / (CAP - Y0)) * PH;
+const fy = (d: string | null) => fyY(fyv(d));
+const medianPath = rows.map((r, i) => `${i ? 'L' : 'M'}${fx(r.date).toFixed(1)},${fy(r.median).toFixed(1)}`).join('');
+// The band edges come from thin markets and jump day to day: draw them as a
+// 15-day rolling median so the shape reads, while the table keeps raw values.
+const roll = (k: 'p25' | 'p75') => {
+  const v = rows.map((r) => fyv(r[k]));
+  return v.map((_, i) => {
+    const w = v.slice(Math.max(0, i - 7), i + 8).sort((a, b) => a - b);
+    return w[Math.floor(w.length / 2)];
+  });
+};
+const band75 = roll('p75');
+const band25 = roll('p25');
+const bandPath = rows.length
+  ? rows.map((r, i) => `${i ? 'L' : 'M'}${fx(r.date).toFixed(1)},${fyY(band75[i]).toFixed(1)}`).join('') +
+    [...rows].map((r, i) => [r, i] as const).reverse().map(([r, i]) => `L${fx(r.date).toFixed(1)},${fyY(band25[i]).toFixed(1)}`).join('') +
+    'Z'
+  : '';
+const fYTicks = [2026, 2030, 2035, 2040, 2045];
+const fXTicks = rows.length
+  ? Array.from({ length: Number(rows[rows.length - 1].date.slice(0, 4)) - Number(rows[0].date.slice(0, 4)) + 1 }, (_, i) => `${Number(rows[0].date.slice(0, 4)) + i}-01-01`)
+      .filter((d) => t(d) >= fx0 && t(d) <= fx1)
+  : [];
+const yearsEarlier = first && latest?.median ? yearOf(first.median!) - yearOf(latest.median) : 0;
+const fPoints = rows
+  .filter((_, i) => i % 3 === 0 || i === rows.length - 1)
+  .map((r) => ({
+    x: +fx(r.date).toFixed(1),
+    y: +fy(r.median).toFixed(1),
+    l: `${dayMonthYear(r.date)}: median ${monthYear(r.median)} (middle half ${monthYear(r.p25)} – ${monthYear(r.p75)})`,
+  }));
+const cum = (y: number) => latest?.probs?.[String(y)];
+
+// ------------------------------------------------------------ 2. METR
+const models = metr.models;
+const sota = models.filter((m) => m.sota);
+const lastSota = sota[sota.length - 1];
+const projDays = 365;
+const projMinutes = lastSota && metr.doublingDays ? lastSota.minutes * 2 ** (projDays / metr.doublingDays) : null;
+const projDate = lastSota ? new Date(t(lastSota.date) + projDays * 864e5).toISOString().slice(0, 10) : '';
+const mx0 = t('2019-01-01');
+const mx1 = projDate ? t(projDate) : t('2027-06-01');
+const mx = (d: string) => M.left + ((t(d) - mx0) / (mx1 - mx0)) * PW;
+const LMIN = Math.log10(0.03);
+const LMAX = Math.log10(Math.max(2400, (projMinutes ?? 0) * 1.3));
+const my = (min: number) => M.top + PH - ((Math.log10(min) - LMIN) / (LMAX - LMIN)) * PH;
+const mYTicks = [
+  [0.1, '6 sec'],
+  [1, '1 min'],
+  [10, '10 min'],
+  [60, '1 hr'],
+  [480, '8 hr'],
+  [2400, '40 hr'],
+  [9600, '160 hr'],
+].filter(([v]) => Math.log10(v as number) <= LMAX) as [number, string][];
+const mXTicks = ['2019', '2020', '2021', '2022', '2023', '2024', '2025', '2026', '2027'].map((y) => `${y}-01-01`).filter((d) => t(d) <= mx1);
+const frontier = sota.map((m, i) => `${i ? 'L' : 'M'}${mx(m.date).toFixed(1)},${my(m.minutes).toFixed(1)}`).join('');
+const mPoints = models.map((m) => ({
+  x: +mx(m.date).toFixed(1),
+  y: +my(m.minutes).toFixed(1),
+  l: `${m.name} (${monthYear(m.date)}): ${duration(m.minutes)} (range ${duration(m.low)} – ${duration(m.high)})${m.sota ? ', a new best' : ''}`,
+}));
+
+// ------------------------------------------------------------ 3. mentions
+const weeks = mentionWeeks;
+const totalMentions = weeks.reduce((a, w) => a + w.mentions, 0);
+const totalItems = weeks.reduce((a, w) => a + w.items, 0);
+const BH = 180;
+const BM = { top: 16, right: 16, bottom: 30, left: 44 };
+const maxShare = Math.max(0.02, ...weeks.map((w) => (w.items ? w.mentions / w.items : 0)));
+const slot = weeks.length ? (W - BM.left - BM.right) / weeks.length : 0;
+const bw = Math.min(24, slot * 0.6);
+const by = (s: number) => BM.top + (BH - BM.top - BM.bottom) * (1 - s / maxShare);
+const bTicks = [0, maxShare / 2, maxShare];
+const bars = weeks.map((w, i) => {
+  const share = w.items ? w.mentions / w.items : 0;
+  const x = BM.left + slot * i + (slot - bw) / 2;
+  const y = by(share);
+  const h = Math.max(0, BH - BM.bottom - y);
+  const r = Math.min(4, h);
+  const path =
+    h > 0
+      ? `M${x},${BH - BM.bottom}V${y + r}Q${x},${y} ${x + r},${y}H${x + bw - r}Q${x + bw},${y} ${x + bw},${y + r}V${BH - BM.bottom}Z`
+      : '';
+  return { ...w, share, x, path, l: `Week of ${dayMonthYear(w.week)}: ${w.mentions} of ${w.items} items (${(share * 100).toFixed(1)}%)` };
+});
+---
+
+<Base
+  title="Road to AGI"
+  description="Forecasts of when artificial general intelligence arrives, how fast AI's capabilities are growing, and how often the news mentions it."
+  path="agi/"
+  section="agi"
+>
+  <header>
+    <p class="kicker">Road to AGI</p>
+    <h1 class="mt-3 font-serif text-4xl leading-tight font-semibold tracking-tight sm:text-5xl">
+      How close is artificial general intelligence?
+    </h1>
+    <p class="mt-4 text-ink-soft">
+      Nobody knows, and this page does not count down to a date. It tracks three things that can be measured: when
+      forecasters expect AGI, how quickly AI is getting more capable, and how often the news talks about it. It
+      updates with every edition.
+    </p>
+  </header>
+
+  <!-- ---------------------------------------------------------------- forecasts -->
+  <section aria-labelledby="forecast" class="mt-12">
+    <h2 id="forecast" class="section-head">When forecasters expect it</h2>
+    {
+      latest?.median ? (
+        <>
+          <p class="mt-5 text-sm text-muted">Forecasters' median date for AGI, as of {dayMonthYear(latest.date)}</p>
+          <p class="mt-1 text-5xl font-semibold tracking-tight">{monthYear(latest.median)}</p>
+          {first && yearsEarlier > 0.5 && (
+            <p class="mt-2 text-sm text-ink-soft">
+              {yearsEarlier.toFixed(1)} years earlier than in {monthYear(first.date)}, when the median was{' '}
+              {monthYear(first.median)}.
+            </p>
+          )}
+          <dl class="mt-6 grid grid-cols-3 gap-4 border-y border-rule py-4">
+            {[2028, 2030, 2035].map((y) => (
+              <div>
+                <dt class="text-sm text-muted">Chance of AGI before {y}</dt>
+                <dd class="mt-1 text-2xl font-semibold">{pct(cum(y))}</dd>
+              </div>
+            ))}
+          </dl>
+          <figure class="mt-6">
+            <figcaption class="text-sm text-ink-soft">
+              The median date over time, with the middle half of the forecast shaded (25% to 75% likely by then).
+            </figcaption>
+            <div class="chart relative mt-3" data-mode="x" data-points={JSON.stringify(fPoints)}>
+              <svg viewBox={`0 0 ${W} ${H}`} class="w-full" role="img" aria-label={`Line chart: the forecast median date for AGI moved from ${monthYear(first?.median ?? null)} in ${monthYear(first?.date ?? null)} to ${monthYear(latest.median)} now.`}>
+                {fYTicks.map((y) => (
+                  <g>
+                    <line x1={M.left} x2={M.left + PW} y1={fy(`${y}-01-01`)} y2={fy(`${y}-01-01`)} class="stroke-rule" stroke-width="1" />
+                    <text x={M.left - 8} y={fy(`${y}-01-01`) + 4} text-anchor="end" class="fill-muted text-[12px]">{y}</text>
+                  </g>
+                ))}
+                <text x={M.left - 8} y={M.top + 4} text-anchor="end" class="fill-muted text-[12px]">later</text>
+                {fXTicks.map((d) => (
+                  <text x={fx(d)} y={H - 8} text-anchor="middle" class="fill-muted text-[12px]">{d.slice(0, 4)}</text>
+                ))}
+                <path d={bandPath} class="fill-chart" fill-opacity="0.1" />
+                <path d={medianPath} fill="none" class="stroke-chart" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+                <circle cx={fx(latest.date)} cy={fy(latest.median)} r="4.5" class="fill-chart stroke-paper" stroke-width="2" />
+                <text x={fx(latest.date) + 10} y={fy(latest.median) + 4} class="fill-ink text-[13px] font-semibold">{monthYear(latest.median)}</text>
+                <line class="crosshair stroke-muted" y1={M.top} y2={M.top + PH} stroke-width="1" visibility="hidden" />
+              </svg>
+              <div class="tip" hidden></div>
+            </div>
+          </figure>
+          <p class="fine mt-4">
+            Source:{' '}
+            <a href="https://manifold.markets/RemNi" rel="noopener">
+              a series of Manifold markets
+            </a>{' '}
+            asking "Will we get AGI before 2024?" through "…before 2048?", read together as one forecast. Manifold uses
+            play money, and each market's creator decides what counts as AGI. For a forecast with real-money stakes or a
+            larger crowd, see{' '}
+            <a href="https://www.metaculus.com/questions/5121/date-of-artificial-general-intelligence/" rel="noopener">
+              Metaculus</a>, whose terms do not allow us to copy its numbers.
+          </p>
+          <details class="mt-3">
+            <summary class="fine cursor-pointer">Show the data</summary>
+            <table class="mt-3 w-full text-sm">
+              <thead>
+                <tr class="text-left text-muted"><th class="py-1 font-normal">Date</th><th class="font-normal">Median</th><th class="font-normal">Middle half</th><th class="font-normal">Before 2030</th></tr>
+              </thead>
+              <tbody>
+                {rows.filter((r, i) => r.date.endsWith('-01') || i === rows.length - 1).map((r) => (
+                  <tr class="border-t border-rule"><td class="py-1">{dayMonthYear(r.date)}</td><td>{monthYear(r.median)}</td><td>{monthYear(r.p25)} – {monthYear(r.p75)}</td><td>{pct(r.pBefore2030)}</td></tr>
+                ))}
+              </tbody>
+            </table>
+          </details>
+        </>
+      ) : (
+        <p class="mt-4 text-ink-soft">Forecast data will appear after the next edition.</p>
+      )
+    }
+  </section>
+
+  <!-- ---------------------------------------------------------------- METR -->
+  <section aria-labelledby="capability" class="mt-14">
+    <h2 id="capability" class="section-head">How fast AI is getting more capable</h2>
+    {
+      lastSota ? (
+        <>
+          <p class="mt-4 text-ink-soft">
+            The research group METR measures the length of task, in a skilled person's working time, that an AI system can
+            finish on its own half the time. The best result so far is <strong>{duration(lastSota.minutes)}</strong>{' '}
+            ({lastSota.name}, {monthYear(lastSota.date)}).
+            {metr.doublingDays && (
+              <>
+                {' '}
+                Since 2023 that length has doubled about every <strong>{Math.round(metr.doublingDays)} days</strong>
+                {metr.doublingLow && metr.doublingHigh && <> (likely between {Math.round(metr.doublingLow)} and {Math.round(metr.doublingHigh)})</>}.
+              </>
+            )}
+          </p>
+          <figure class="mt-6">
+            <figcaption class="text-sm text-ink-soft">
+              Each dot is a model, by release date. Filled dots set a new best; the line joins them. The scale is
+              logarithmic: each step up is several times longer.
+            </figcaption>
+            <div class="chart relative mt-3" data-mode="xy" data-points={JSON.stringify(mPoints)}>
+              <svg viewBox={`0 0 ${W} ${H}`} class="w-full" role="img" aria-label={`Scatter chart of ${models.length} models: task length grew from ${duration(models[0].minutes)} in ${models[0].date.slice(0, 4)} to ${duration(lastSota.minutes)} in ${lastSota.date.slice(0, 4)}.`}>
+                {mYTicks.map(([v, label]) => (
+                  <g>
+                    <line x1={M.left} x2={M.left + PW} y1={my(v)} y2={my(v)} class="stroke-rule" stroke-width="1" />
+                    <text x={M.left - 8} y={my(v) + 4} text-anchor="end" class="fill-muted text-[12px]">{label}</text>
+                  </g>
+                ))}
+                {mXTicks.map((d) => (
+                  <text x={mx(d)} y={H - 8} text-anchor="middle" class="fill-muted text-[12px]">{d.slice(0, 4)}</text>
+                ))}
+                {projMinutes && (
+                  <g>
+                    <line x1={mx(lastSota.date)} y1={my(lastSota.minutes)} x2={mx(projDate)} y2={my(projMinutes)} class="stroke-muted" stroke-width="1.5" stroke-dasharray="6 4" />
+                    <text x={mx(projDate) - 4} y={my(projMinutes) - 8} text-anchor="end" class="fill-muted text-[12px]">If the trend holds: {duration(projMinutes)} by {monthYear(projDate)}</text>
+                  </g>
+                )}
+                <path d={frontier} fill="none" class="stroke-chart" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+                {models.filter((m) => !m.sota).map((m) => (
+                  <circle cx={mx(m.date)} cy={my(m.minutes)} r="4" class="fill-paper stroke-muted" stroke-width="1.5" />
+                ))}
+                {sota.map((m) => (
+                  <circle cx={mx(m.date)} cy={my(m.minutes)} r="4.5" class="fill-chart stroke-paper" stroke-width="2" />
+                ))}
+                <text x={mx(lastSota.date) + 10} y={my(lastSota.minutes) + 4} class="fill-ink text-[13px] font-semibold">{duration(lastSota.minutes)}</text>
+              </svg>
+              <div class="tip" hidden></div>
+            </div>
+          </figure>
+          <p class="fine mt-4">
+            Source: <a href="https://metr.org/time-horizons/" rel="noopener">METR, Time Horizon 1.1</a>, licensed CC BY 4.0.
+            The dashed line only extends the trend; it is not a forecast. Longer tasks are not the same as general
+            intelligence, but they are one of the few capability trends measured the same way for years.
+          </p>
+          <details class="mt-3">
+            <summary class="fine cursor-pointer">Show the data</summary>
+            <table class="mt-3 w-full text-sm">
+              <thead>
+                <tr class="text-left text-muted"><th class="py-1 font-normal">Model</th><th class="font-normal">Released</th><th class="font-normal">Task length</th><th class="font-normal">Range</th></tr>
+              </thead>
+              <tbody>
+                {[...models].reverse().map((m) => (
+                  <tr class="border-t border-rule"><td class="py-1">{m.name}{m.sota && ' ★'}</td><td>{monthYear(m.date)}</td><td>{duration(m.minutes)}</td><td>{duration(m.low)} – {duration(m.high)}</td></tr>
+                ))}
+              </tbody>
+            </table>
+            <p class="fine mt-2">★ a new best at release.</p>
+          </details>
+        </>
+      ) : (
+        <p class="mt-4 text-ink-soft">Capability data will appear after the next edition.</p>
+      )
+    }
+  </section>
+
+  <!-- ---------------------------------------------------------------- mentions -->
+  <section aria-labelledby="coverage" class="mt-14">
+    <h2 id="coverage" class="section-head">How often the news talks about it</h2>
+    <p class="mt-4 text-ink-soft">
+      The share of items in this site's editions that mention AGI, superintelligence, recursive self-improvement or an
+      intelligence explosion: {totalMentions} of {totalItems} so far.
+    </p>
+    {
+      weeks.length > 0 && (
+        <figure class="mt-6">
+          <figcaption class="text-sm text-ink-soft">Share of each week's items.</figcaption>
+          <div class="chart relative mt-3" data-mode="x" data-points={JSON.stringify(bars.map((b) => ({ x: +(b.x + bw / 2).toFixed(1), y: +by(b.share).toFixed(1), l: b.l })))}>
+            <svg viewBox={`0 0 ${W} ${BH}`} class="w-full" role="img" aria-label={`Column chart of ${weeks.length} weeks of AGI mentions.`}>
+              {bTicks.map((s) => (
+                <g>
+                  <line x1={BM.left} x2={W - BM.right} y1={by(s)} y2={by(s)} class="stroke-rule" stroke-width="1" />
+                  <text x={BM.left - 8} y={by(s) + 4} text-anchor="end" class="fill-muted text-[12px]">{(s * 100).toFixed(s && s < 0.1 ? 1 : 0)}%</text>
+                </g>
+              ))}
+              {bars.map((b) => (
+                <g>
+                  {b.path && <path d={b.path} class="fill-chart" />}
+                  <text x={b.x + bw / 2} y={BH - 8} text-anchor="middle" class="fill-muted text-[12px]">{dayMonthYear(b.week).replace(/, \d{4}$/, '')}</text>
+                </g>
+              ))}
+              <line class="crosshair stroke-muted" y1={BM.top} y2={BH - BM.bottom} stroke-width="1" visibility="hidden" />
+            </svg>
+            <div class="tip" hidden></div>
+          </div>
+        </figure>
+      )
+    }
+    <p class="fine mt-4">Terms counted: {mentionTerms}. Weekly roll-ups are not counted twice.</p>
+  </section>
+
+  <p class="fine mt-14 border-t border-rule pt-4">
+    "AGI" has no agreed definition: each source above uses its own. These are forecasts and measurements, not
+    predictions by The Context Window.
+  </p>
+</Base>
+
+<style>
+  .tip {
+    position: absolute;
+    pointer-events: none;
+    max-width: 18rem;
+    padding: 0.4rem 0.6rem;
+    font-size: 0.8rem;
+    line-height: 1.3;
+    background: var(--surface);
+    color: var(--ink);
+    border: 1px solid var(--rule);
+    border-radius: 4px;
+    transform: translate(-50%, calc(-100% - 10px));
+    white-space: normal;
+  }
+</style>
+
+<script>
+  // Hover readouts: nearest point by x (line and column charts) or by distance (scatter).
+  for (const chart of document.querySelectorAll<HTMLElement>('.chart')) {
+    const pts: { x: number; y: number; l: string }[] = JSON.parse(chart.dataset.points || '[]');
+    const svg = chart.querySelector('svg');
+    const tip = chart.querySelector<HTMLElement>('.tip');
+    const cross = chart.querySelector<SVGLineElement>('.crosshair');
+    if (!svg || !tip || !pts.length) continue;
+    const byX = chart.dataset.mode === 'x';
+    const show = (ev: PointerEvent) => {
+      const box = svg.getBoundingClientRect();
+      const vb = svg.viewBox.baseVal;
+      const k = box.width / vb.width;
+      const px = (ev.clientX - box.left) / k;
+      const py = (ev.clientY - box.top) / k;
+      let best = pts[0];
+      let bd = Infinity;
+      for (const p of pts) {
+        const d = byX ? Math.abs(p.x - px) : Math.hypot(p.x - px, p.y - py);
+        if (d < bd) [best, bd] = [p, d];
+      }
+      if (!byX && bd > 24) return hide();
+      tip.textContent = best.l;
+      tip.hidden = false;
+      tip.style.left = `${Math.min(Math.max(best.x * k, 90), box.width - 90)}px`;
+      tip.style.top = `${best.y * k}px`;
+      if (cross) {
+        cross.setAttribute('x1', String(best.x));
+        cross.setAttribute('x2', String(best.x));
+        cross.setAttribute('visibility', 'visible');
+      }
+    };
+    const hide = () => {
+      tip.hidden = true;
+      cross?.setAttribute('visibility', 'hidden');
+    };
+    svg.addEventListener('pointermove', show);
+    svg.addEventListener('pointerleave', hide);
+  }
+</script>

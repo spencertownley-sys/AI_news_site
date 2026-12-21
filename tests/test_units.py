@@ -250,3 +250,16 @@ def test_every_collector_module_is_in_the_configured_run_list():
     listed = set(core.load_yaml(core.ROOT / "pipeline" / "config.yaml", {})["collect"]["collectors"])
     modules = {p.stem for p in (core.ROOT / "collectors").glob("*.py") if p.stem not in ("__init__", "common")}
     assert modules <= listed, f"collectors that never run: {sorted(modules - listed)}"
+
+
+def test_agi_forecast_quantiles_from_yearly_markets():
+    from datetime import date
+    from pipeline.agi import make_cdf, quantile_date, row_for
+    probs = {2025: 0.9, 2027: 0.2, 2028: 0.15, 2030: 0.6, 2035: 0.8}
+    cdf = make_cdf(probs, date(2026, 6, 1))
+    # past years dropped; a later year can't be less likely than an earlier one
+    assert cdf == [(date(2027, 1, 1), 0.2), (date(2028, 1, 1), 0.2), (date(2030, 1, 1), 0.6), (date(2035, 1, 1), 0.8)]
+    assert quantile_date(cdf, 0.4) == date(2029, 1, 1)  # halfway between 2028 and 2030
+    assert quantile_date(cdf, 0.9) is None  # beyond the last market
+    row = row_for(date(2026, 6, 1), probs)
+    assert row["median"] == "2029-07-02" and row["p_before_2030"] == 0.6

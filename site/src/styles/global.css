@@ -23,6 +23,7 @@
   --warn: #7b5708;
   --alert: #a12b1b;
   --focus: #1d4ed8;
+  --chart: #9a2f1c;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -41,6 +42,7 @@
     --warn: #dcb765;
     --alert: #f09a86;
     --focus: #93b4ff;
+    --chart: #e0806a;
   }
 }
 
@@ -59,6 +61,7 @@
   --warn: #dcb765;
   --alert: #f09a86;
   --focus: #93b4ff;
+  --chart: #e0806a;
 }
 
 @theme inline {
@@ -74,6 +77,7 @@
   --color-ok: var(--ok);
   --color-warn: var(--warn);
   --color-alert: var(--alert);
+  --color-chart: var(--chart);
 
   --font-serif: 'Newsreader Variable', 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
   --font-sans: 'Inter Variable', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;

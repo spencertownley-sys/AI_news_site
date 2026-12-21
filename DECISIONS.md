@@ -175,3 +175,14 @@ Choices made where the brief was silent or where reality forced a change. One li
 - **Search is Pagefind, built at deploy time.** Static, no server, no third-party service.
 - **`npm audit` reports advisories that need Astro 7.** Not upgraded: they affect the dev server and SSR, which a
   static build does not ship.
+- **Road to AGI page (`/agi/`), no countdown.** A countdown would claim a certainty nobody has. The page shows
+  three measured things instead, refreshed by `pipeline/agi.py` before each edition commit (it never fails a run):
+  - *Forecasts:* the Manifold series "Will we get AGI before 2024?" … "before 2048?" (one creator, so one
+    definition), read together as a cumulative curve; median and middle half per day, back-filled from each
+    market's bet history. Play money, said on the page. The band edges are drawn as a 15-day rolling median
+    because thin markets jump; the data table keeps raw values. Metaculus is linked, not copied: its terms forbid
+    automated collection and its aggregates are hidden without a login.
+  - *Capability:* METR's Time Horizon 1.1 results (CC BY 4.0, credited), with a dashed one-year extension of the
+    fitted doubling time, labelled as an extension, not a forecast.
+  - *Our own coverage:* the weekly share of edition items mentioning AGI, superintelligence, recursive
+    self-improvement or an intelligence explosion.

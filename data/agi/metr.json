@@ -1,0 +1,217 @@
+{
+ "source": "METR, Time Horizon 1.1 (CC BY 4.0)",
+ "url": "https://metr.org/time-horizons/",
+ "doubling_days": 128.744,
+ "doubling_low": 104.428,
+ "doubling_high": 158.012,
+ "models": [
+  {
+   "model": "gpt2",
+   "release_date": "2019-02-14",
+   "minutes": 0.05,
+   "low": 0.01,
+   "high": 0.14,
+   "sota": true
+  },
+  {
+   "model": "davinci_002",
+   "release_date": "2020-05-28",
+   "minutes": 0.14,
+   "low": 0.09,
+   "high": 0.22,
+   "sota": true
+  },
+  {
+   "model": "gpt_3_5_turbo_instruct",
+   "release_date": "2022-03-15",
+   "minutes": 0.6,
+   "low": 0.26,
+   "high": 1.12,
+   "sota": true
+  },
+  {
+   "model": "gpt_4",
+   "release_date": "2023-03-14",
+   "minutes": 3.99,
+   "low": 1.93,
+   "high": 8.0,
+   "sota": true
+  },
+  {
+   "model": "gpt_4_1106_inspect",
+   "release_date": "2023-11-06",
+   "minutes": 4.04,
+   "low": 1.87,
+   "high": 8.44,
+   "sota": true
+  },
+  {
+   "model": "claude_3_opus_inspect",
+   "release_date": "2024-03-04",
+   "minutes": 3.95,
+   "low": 1.71,
+   "high": 8.76,
+   "sota": false
+  },
+  {
+   "model": "gpt_4_turbo_inspect",
+   "release_date": "2024-04-09",
+   "minutes": 3.73,
+   "low": 1.98,
+   "high": 6.74,
+   "sota": false
+  },
+  {
+   "model": "gpt_4o_inspect",
+   "release_date": "2024-05-13",
+   "minutes": 6.99,
+   "low": 4.0,
+   "high": 12.91,
+   "sota": true
+  },
+  {
+   "model": "claude_3_5_sonnet_20240620_inspect",
+   "release_date": "2024-06-20",
+   "minutes": 11.4,
+   "low": 5.49,
+   "high": 22.38,
+   "sota": true
+  },
+  {
+   "model": "o1_preview",
+   "release_date": "2024-09-12",
+   "minutes": 20.33,
+   "low": 11.72,
+   "high": 33.38,
+   "sota": true
+  },
+  {
+   "model": "claude_3_5_sonnet_20241022_inspect",
+   "release_date": "2024-10-22",
+   "minutes": 20.52,
+   "low": 10.14,
+   "high": 40.82,
+   "sota": true
+  },
+  {
+   "model": "o1_inspect",
+   "release_date": "2024-12-05",
+   "minutes": 38.83,
+   "low": 21.16,
+   "high": 64.95,
+   "sota": true
+  },
+  {
+   "model": "claude_3_7_sonnet_inspect",
+   "release_date": "2025-02-24",
+   "minutes": 60.39,
+   "low": 33.01,
+   "high": 104.23,
+   "sota": true
+  },
+  {
+   "model": "o3_inspect",
+   "release_date": "2025-04-16",
+   "minutes": 119.73,
+   "low": 74.62,
+   "high": 190.94,
+   "sota": true
+  },
+  {
+   "model": "claude_4_opus_inspect",
+   "release_date": "2025-05-22",
+   "minutes": 100.37,
+   "low": 59.99,
+   "high": 163.45,
+   "sota": false
+  },
+  {
+   "model": "claude_4_1_opus_inspect",
+   "release_date": "2025-08-05",
+   "minutes": 100.47,
+   "low": 59.27,
+   "high": 159.45,
+   "sota": false
+  },
+  {
+   "model": "gpt_5_2025_08_07_inspect",
+   "release_date": "2025-08-07",
+   "minutes": 203.01,
+   "low": 112.64,
+   "high": 405.55,
+   "sota": true
+  },
+  {
+   "model": "gemini_3_pro",
+   "release_date": "2025-11-18",
+   "minutes": 224.33,
+   "low": 139.57,
+   "high": 379.24,
+   "sota": true
+  },
+  {
+   "model": "gpt_5_1_codex_max_inspect",
+   "release_date": "2025-11-19",
+   "minutes": 223.71,
+   "low": 134.31,
+   "high": 396.21,
+   "sota": false
+  },
+  {
+   "model": "claude_opus_4_5_inspect",
+   "release_date": "2025-11-24",
+   "minutes": 292.99,
+   "low": 161.72,
+   "high": 623.7,
+   "sota": true
+  },
+  {
+   "model": "gpt_5_2",
+   "release_date": "2025-12-11",
+   "minutes": 352.25,
+   "low": 198.07,
+   "high": 815.18,
+   "sota": true
+  },
+  {
+   "model": "claude_opus_4_6_inspect",
+   "release_date": "2026-02-05",
+   "minutes": 718.81,
+   "low": 316.69,
+   "high": 3633.79,
+   "sota": true
+  },
+  {
+   "model": "gpt_5_3_codex",
+   "release_date": "2026-02-05",
+   "minutes": 349.53,
+   "low": 194.91,
+   "high": 816.35,
+   "sota": false
+  },
+  {
+   "model": "gemini_3_1_pro",
+   "release_date": "2026-02-19",
+   "minutes": 384.15,
+   "low": 233.5,
+   "high": 694.75,
+   "sota": false
+  },
+  {
+   "model": "gpt_5_4",
+   "release_date": "2026-03-05",
+   "minutes": 341.74,
+   "low": 186.58,
+   "high": 768.78,
+   "sota": false
+  },
+  {
+   "model": "claude_mythos_preview_early_inspect",
+   "release_date": "2026-04-07",
+   "minutes": 1044.78,
+   "low": 508.88,
+   "high": 3304.26,
+   "sota": true
+  }
+ ]
+}

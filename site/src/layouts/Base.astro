@@ -15,7 +15,7 @@ interface Props {
   /** Path of this page relative to the base, for the canonical link and nav state. */
   path?: string;
   /** Nav entry to mark as current. */
-  section?: 'today' | 'archive' | 'topics' | 'projects' | 'pulse' | 'podcast' | 'search' | '';
+  section?: 'today' | 'archive' | 'topics' | 'projects' | 'pulse' | 'agi' | 'podcast' | 'search' | '';
   /** Whether Pagefind should index the main content of this page. */
   index?: boolean;
   /** Keep search engines away (404). */
@@ -34,6 +34,7 @@ const nav = [
   { key: 'topics', label: 'Topics', href: url('topics') },
   { key: 'projects', label: 'Projects', href: url('projects') },
   { key: 'pulse', label: 'Hype', href: url('pulse') },
+  { key: 'agi', label: 'AGI', href: url('agi') },
   { key: 'podcast', label: 'Podcast', href: url('podcast') },
   { key: 'search', label: 'Search', href: url('search') },
 ];
