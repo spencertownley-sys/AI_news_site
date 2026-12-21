@@ -198,3 +198,10 @@ Choices made where the brief was silent or where reality forced a change. One li
   previous files on any failure. Each model release links to this site's items whose headline names the model
   (whole-name match, names under 5 characters skipped). Our own "money" items were considered as the funding
   source but carry no structured amounts in digest mode; Epoch's rounds have amounts, valuations and a source link.
+- **Hype vs. news (top of the Hype page).** A rolling 7-day note rather than one tied to the Sunday roll-up, which
+  is empty until the model key is set. `pipeline/hypegap.py` reads the week's Hype entries and The News items:
+  *loud, not reported* = Hype entries with no news-outlet signal whose own link isn't a press article or a source
+  of a News item; *reported, hardly discussed* = News items with two or more press outlets, no social source, and
+  no link in that week's Hype. Counts only, as in The Hype. Coverage of one story under several URLs (an HN
+  thread and a BBC report) isn't merged in digest mode, so a story can show as loud here and still have been
+  reported elsewhere; the model editor's grouping fixes most of that once the key is set.

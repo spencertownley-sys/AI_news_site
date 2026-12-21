@@ -188,6 +188,17 @@ def hype_signals(members: list[dict]) -> dict:
     }
 
 
+def hype_score(signals: dict) -> float:
+    """How loud a story is. Logs and caps keep one huge count (Techmeme can list 20 outlets) from swamping the rest."""
+    sig = {k: signals.get(k, 0) or 0 for k in (*CHANNELS, "social_engagement")}
+    channels = sum(1 for k in CHANNELS if sig[k])
+    return (4.0 * math.log10(1 + sig["news_outlets"]) + 0.5 * min(sig["social_posts"], 10)
+            + 0.8 * math.log10(1 + sig["social_engagement"]) + 0.8 * math.log10(1 + sig["mastodon_shares"])
+            + 0.25 * min(sig["x_posts"], 20) + 0.3 * min(sig["linkedin_posts"], 5)
+            + 1.0 * math.log10(1 + sig["hn_points"]) + 0.8 * math.log10(1 + sig["reddit_points"])
+            + 1.0 * sig["videos"] + 1.2 * sig["podcast_episodes"] + 0.5 * channels)
+
+
 def hype_of(clusters: list[dict], limit: int, min_channels: int = 2, loud: dict | None = None) -> list[dict]:
     """The stories people are talking about most, across news, social posts, forums, videos and podcasts.
 
@@ -209,12 +220,7 @@ def hype_of(clusters: list[dict], limit: int, min_channels: int = 2, loud: dict 
         channels = sum(1 for k in CHANNELS if sig[k])
         if channels < min_channels and not any(sig.get(k, 0) >= v for k, v in loud.items()):
             continue
-        # Logs and caps keep one huge count (Techmeme can list 20 outlets) from swamping the rest.
-        score = (4.0 * math.log10(1 + sig["news_outlets"]) + 0.5 * min(sig["social_posts"], 10)
-                 + 0.8 * math.log10(1 + sig["social_engagement"]) + 0.8 * math.log10(1 + sig["mastodon_shares"])
-                 + 0.25 * min(sig["x_posts"], 20) + 0.3 * min(sig["linkedin_posts"], 5)
-                 + 1.0 * math.log10(1 + sig["hn_points"]) + 0.8 * math.log10(1 + sig["reddit_points"])
-                 + 1.0 * sig["videos"] + 1.2 * sig["podcast_episodes"] + 0.5 * channels)
+        score = hype_score(sig)
         discussion = next((m["raw"].get("discussion_url") for m in members if m["raw"].get("discussion_url")), "")
         out.append({
             "cluster_id": c["id"], "title": clip(title, 140), "url": url, "tier": tier,

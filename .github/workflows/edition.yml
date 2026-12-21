@@ -178,6 +178,10 @@ jobs:
         if: steps.need.outputs.run == 'true' && env.TCW_DRY_RUN != '1'
         continue-on-error: true
         run: python -m pipeline.trackers
+      - name: Hype vs. news (past 7 days)
+        if: steps.need.outputs.run == 'true'
+        continue-on-error: true
+        run: python -m pipeline.hypegap
       - name: Commit the edition (main, or a draft pull request if held)
         id: commit
         if: steps.need.outputs.run == 'true'

@@ -600,6 +600,23 @@ export const PULSE_EDITIONS = 10;
  * The Hype from the most recent editions, grouped by edition. Editions from before The Hype existed show their
  * Social Pulse items instead.
  */
+/** The past week's gap between attention and reporting (data/hype/gap.json, from pipeline/hypegap.py). */
+export interface HypeGap {
+  from: string;
+  to: string;
+  loud: HypeEntry[];
+  quiet: { id: string; edition: string; title: string; outlets: string[] }[];
+}
+export const hypeGap: HypeGap | null = (() => {
+  const g = obj(readJson(path.join(DATA_DIR, 'hype', 'gap.json')));
+  if (!str(g.to)) return null;
+  const quiet = arr(g.reported_quiet)
+    .map((q) => obj(q))
+    .map((q) => ({ id: str(q.id), edition: str(q.edition), title: str(q.title), outlets: strList(q.outlets) }))
+    .filter((q) => q.id && q.title);
+  return { from: str(g.from), to: str(g.to), loud: parseHype(g.loud_unreported).slice(0, 5), quiet: quiet.slice(0, 5) };
+})();
+
 export const pulse: { edition: Edition; hype: HypeEntry[]; items: Item[] }[] = editions
   .slice(0, PULSE_EDITIONS)
   .map((edition) => ({

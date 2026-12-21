@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import Item from '../components/Item.astro';
 import HypeList from '../components/HypeList.astro';
 import Sources from '../components/Sources.astro';
-import { pulse, sourcesOf, PULSE_EDITIONS } from '../lib/data';
+import { anchorId, hypeGap, pulse, sourcesOf, PULSE_EDITIONS } from '../lib/data';
 import { shortDate } from '../lib/format';
 import { url } from '../lib/url';
 ---
@@ -29,6 +29,43 @@ import { url } from '../lib/url';
       that does not make it true or important. Follow the links before relying on any of it.
     </p>
   </header>
+
+  {
+    hypeGap && (hypeGap.loud.length > 0 || hypeGap.quiet.length > 0) && (
+      <section aria-labelledby="gap" class="mt-12">
+        <h2 id="gap" class="section-head">Hype vs. news, past 7 days</h2>
+        <p class="mt-4 text-ink-soft">
+          Where attention and reporting split between {shortDate(hypeGap.from)} and {shortDate(hypeGap.to)}. Being
+          loud doesn't make a story true, and being quiet doesn't make it unimportant.
+        </p>
+        <div class="mt-6 grid gap-10 md:grid-cols-2">
+          <div>
+            <h3 class="font-serif text-xl font-semibold">Loud, but not in the news</h3>
+            <p class="fine mt-1">Drew attention online; no news organisation on our list reported it.</p>
+            {hypeGap.loud.length ? <HypeList entries={hypeGap.loud} /> : <p class="mt-4 text-ink-soft">Nothing this week.</p>}
+          </div>
+          <div>
+            <h3 class="font-serif text-xl font-semibold">Reported, but hardly discussed</h3>
+            <p class="fine mt-1">Covered by two or more news outlets; never made The Hype or drew posts we track.</p>
+            {hypeGap.quiet.length ? (
+              <ol class="mt-4 space-y-4">
+                {hypeGap.quiet.map((q) => (
+                  <li>
+                    <a href={url(`editions/${q.edition}#${anchorId(q.id)}`)} class="font-serif text-[1.2rem] leading-snug font-semibold">
+                      {q.title}
+                    </a>
+                    <p class="fine mt-1">{q.outlets.join(', ')}</p>
+                  </li>
+                ))}
+              </ol>
+            ) : (
+              <p class="mt-4 text-ink-soft">Nothing this week.</p>
+            )}
+          </div>
+        </div>
+      </section>
+    )
+  }
 
   {
     pulse.length === 0 && (

@@ -296,3 +296,27 @@ def test_trackers_coverage_matches_whole_model_names_only():
     assert [i["id"] for i in coverage("GPT-6.3 Astra", items)] == ["a", "c"]
     assert coverage("o3", items) == []  # too short to match safely
     assert untag("Anthropic #confident, Cursor #likely") == "Anthropic, Cursor"
+
+
+def test_hype_gap_splits_loud_from_reported(tmp_path, monkeypatch):
+    from datetime import date
+    from pipeline import core, hypegap
+    monkeypatch.setattr(core, "EDITIONS", tmp_path)
+    ed = tmp_path / "2026-12-20-am"
+    ed.mkdir()
+    core.write_json(ed / "edition.json", {"status": "published", "hype": [
+        {"title": "Ask HN: a busy thread", "url": "https://news.ycombinator.com/item?id=1", "publisher": "Hacker News",
+         "signals": {"hn_points": 900}},
+        {"title": "Reported and loud", "url": "https://www.bbc.co.uk/news/x", "publisher": "BBC News",
+         "signals": {"news_outlets": 3, "social_posts": 4}},
+    ]})
+    core.write_jsonl(ed / "items.jsonl", [
+        {"id": "2026-12-20-am-001", "section": "top", "title": "Quiet story",
+         "sources": [{"url": "https://ft.com/a", "publisher": "Financial Times", "tier": "press"},
+                     {"url": "https://bloomberg.com/a", "publisher": "Bloomberg", "tier": "press"}]},
+        {"id": "2026-12-20-am-002", "section": "top", "title": "Single-outlet story",
+         "sources": [{"url": "https://ft.com/b", "publisher": "Financial Times", "tier": "press"}]},
+    ])
+    gap = hypegap.build(date(2026, 12, 21), ["2026-12-20-am"])
+    assert [h["title"] for h in gap["loud_unreported"]] == ["Ask HN: a busy thread"]
+    assert [q["title"] for q in gap["reported_quiet"]] == ["Quiet story"]
