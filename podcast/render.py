@@ -115,6 +115,26 @@ def set_podcast(edition, **fields) -> dict:
     return pod
 
 
+def check_voice_key(pcfg: dict) -> None:
+    """Dry runs voice the episode offline to save credits; this voices one short line with the real
+    provider instead, so a dry run still shows whether the key works. Never fails the run."""
+    import os
+    if str(pcfg.get("provider", "elevenlabs")).lower() != "elevenlabs" or not os.environ.get("ELEVENLABS_API_KEY"):
+        log("voice key check skipped: ELEVENLABS_API_KEY is not set", stage="audio")
+        core.job_summary("### Voice key\n\n**ELEVENLABS_API_KEY is not set.**")
+        return
+    out = core.RAW / "voice-key-check.mp3"
+    try:
+        get_adapter(pcfg).synth("Testing.", "A", out)
+        size = out.stat().st_size
+        out.unlink(missing_ok=True)
+        log(f"voice key check: ElevenLabs returned {size} bytes of audio for one word", stage="audio")
+        core.job_summary(f"### Voice key\n\nElevenLabs key works: one test word voiced ({size} bytes).")
+    except Exception as e:  # noqa: BLE001 - a key check must never stop the run
+        log(f"voice key check FAILED: {e}", stage="audio")
+        core.job_summary(f"### Voice key\n\n**ElevenLabs key check failed:** {e}")
+
+
 def render_edition(edition, pcfg: dict) -> str:
     """Returns the podcast status it left behind: ready | pending | skipped."""
     meta, items = assemble.load(edition)
@@ -148,6 +168,8 @@ def render_edition(edition, pcfg: dict) -> str:
     script = core.read_json(edition.dir / "script.json", {}) or {}
     lines = [dict(l, chapter=ci) for ci, ch in enumerate(script["chapters"]) for l in ch["lines"]]
 
+    if offline and core.is_dry_run():
+        check_voice_key(pcfg)
     try:
         adapter = get_adapter(pcfg, offline=offline)
         budget = llm.Budget(edition.id)
