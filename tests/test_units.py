@@ -242,3 +242,11 @@ def test_x_posts_cited_by_techmeme_and_ainews_count_once():
     # No news report among the members: Techmeme's headline and outlet name it.
     name = hype_name(members[1:], {"hn_points": 150, "reddit_points": 300, "x_posts": 6})
     assert name[2] == "News Co" and name[3] == "techmeme"
+
+
+def test_every_collector_module_is_in_the_configured_run_list():
+    from pathlib import Path
+    from pipeline import core
+    listed = set(core.load_yaml(core.ROOT / "pipeline" / "config.yaml", {})["collect"]["collectors"])
+    modules = {p.stem for p in (core.ROOT / "collectors").glob("*.py") if p.stem not in ("__init__", "common")}
+    assert modules <= listed, f"collectors that never run: {sorted(modules - listed)}"
