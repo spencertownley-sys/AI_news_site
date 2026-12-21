@@ -1,0 +1,103 @@
+{
+ "edition": "2026-12-20-pm",
+ "severity": "nit",
+ "checked_at": "2026-12-21T01:58:21Z",
+ "model": "",
+ "mode": "digest",
+ "rounds": 0,
+ "counts": {
+  "ok": 9,
+  "nit": 3,
+  "hold": 0
+ },
+ "summary": "Headline digest: nothing was written by a model, so there was no AI verification. Links were checked (12 resolved, 0 dead and removed).",
+ "findings": [
+  {
+   "item_id": "2026-12-20-pm-003",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-20-pm-004",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/articles/spacex-struggles-keep-users-locked-grok-ai-coding-tool",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-20-pm-005",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://marktechpost.com/2026/12/20/best-ai-agent-frameworks",
+   "note": "Could not re-fetch the page: HTTP 202 (the site refused an automated fetch)."
+  }
+ ],
+ "repairs": [],
+ "links": {
+  "https://thenewstack.io/bun-javascript-aot-compiler": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://semafor.com/article/12/20/2026/us-senate-unanimously-passes-bill-tightening-ai-export-controls": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://theinformation.com/articles/spacex-struggles-keep-users-locked-grok-ai-coding-tool": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://marktechpost.com/2026/12/20/best-ai-agent-frameworks": {
+   "link": "blocked",
+   "note": "HTTP 202 (the site refused an automated fetch)"
+  },
+  "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://zdnet.com/tech/google-fitbit-air-lowest-price-deal": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://engadget.com/2345313/apple-carplay-workarounds-for-lost-iphone-internet-service": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://engadget.com/2345278/why-ios-27-hides-invisible-watermark-ai-photos": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/mvanhorn/last30days-skill": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/walidboulanouar/freefall": {
+   "link": "ok",
+   "note": ""
+  }
+ }
+}
