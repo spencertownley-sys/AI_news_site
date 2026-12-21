@@ -1,0 +1,259 @@
+{
+ "edition": "2026-12-21-am",
+ "severity": "nit",
+ "checked_at": "2026-12-21T13:37:49Z",
+ "model": "claude-opus-5-5",
+ "mode": "full",
+ "rounds": 1,
+ "counts": {
+  "ok": 13,
+  "nit": 10,
+  "hold": 0
+ },
+ "summary": "The edition is well supported overall: numbers, quotes and claims match the linked sources, and no item has a hold-level problem. The findings are minor: one attribution where Semafor reports critics' view, small editorial additions in two why_it_matters lines, and two items that rest on a single headline-only source that could not be re-fetched. All 11 items are supported by their sources, and every number, name and quote checks out against the stored or fetched material. The only issues are four headline-only press items whose pages could not be re-fetched, and their stored headlines still support what the draft says.\"}",
+ "findings": [
+  {
+   "item_id": "2026-12-21-am-001",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/videos/2026-12-21/openai-pauses-experimental-ai-model-video",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-21-am-002",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/videos/2026-12-21/daybreak-europe-12-21-2026-video",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-21-am-005",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://washingtonpost.com/technology/2026/12/21/top-democrats-warn-nvidias-13-billion-deal-could-cement-its-ai-dominance",
+   "note": "Could not re-fetch the page: ReadTimeout: HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=15)."
+  },
+  {
+   "item_id": "2026-12-21-am-007",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/articles/2026-12-21/amazon-nvidia-among-tech-firms-competing-to-hire-energy-experts-for-ai-boom",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-21-am-017",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://washingtonpost.com/technology/2026/12/20/ai-agents-were-told-research-computer-chips-they-made-music-staged-wedding-instead",
+   "note": "Could not re-fetch the page: ReadTimeout: HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=15)."
+  },
+  {
+   "item_id": "2026-12-21-am-023",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/9a13f226-2d90-4e5c-88bf-c7ed5d59f8e9?syn-25a6b1a6=1",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-21-am-004",
+   "severity": "nit",
+   "kind": "attribution",
+   "claim": "while Semafor notes it would also keep rivals from its technological breakthroughs",
+   "note": "Semafor's page attributes this to critics: the move 'opponents said would block rivals from technological breakthroughs.' Semafor is reporting the critics' view, not stating it as its own. The word 'its' is also added.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-21-am-004",
+   "severity": "nit",
+   "kind": "unsupported",
+   "claim": "Developers and competitors may lose access to some of Anthropic's most advanced models.",
+   "note": "The source says Anthropic will release 'some new models' internally only. It does not describe them as its most advanced models.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-21-am-003",
+   "severity": "nit",
+   "kind": "unsupported",
+   "claim": "scrutiny of chip diversion that is already driving new export legislation",
+   "note": "None of the three linked WSJ headlines mentions export legislation, and no other material is available for this item. The link to legislation comes from item 002's sources, not this item's.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-21-am-005",
+   "severity": "nit",
+   "kind": "link",
+   "claim": "Top Democrats warned that a $13 billion Nvidia deal could cement the company's dominance in AI",
+   "note": "The only source, The Washington Post, timed out on re-fetch and the stored copy is headline only. The headline does support the summary as written, but nothing beyond it can be verified.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-21-am-007",
+   "severity": "nit",
+   "kind": "link",
+   "claim": "Nvidia, Oracle, Anthropic, OpenAI, Alphabet, Amazon and Microsoft are hiring energy traders, negotiators and engineers",
+   "note": "The only source, Bloomberg, returned HTTP 403 and the stored copy is headline only. The headline supports the summary, but nothing beyond it can be verified.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-21-am-016",
+   "severity": "nit",
+   "kind": "link",
+   "claim": "The Wall Street Journal recaps DC's week on AI regulation",
+   "note": "The page was not fetched (robots.txt). The stored headline supports the whole item: Jeffries' roadmap, Altman's visit and Trump signaling the need for regulation.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-21-am-017",
+   "severity": "nit",
+   "kind": "link",
+   "claim": "The Washington Post reports that AI agents told to research computer chips made music and staged a wedding instead.",
+   "note": "The link timed out on re-fetch (ReadTimeout), so it is unreachable rather than confirmed dead. The stored headline matches the item word for word.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-21-am-018",
+   "severity": "nit",
+   "kind": "link",
+   "claim": "OpenAI will have to walk an IPO tightrope in 2027",
+   "note": "The page was not fetched (robots.txt). The stored headline 'OpenAI Will Have to Walk an IPO Tightrope in 2027' supports the item.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-21-am-023",
+   "severity": "nit",
+   "kind": "link",
+   "claim": "A Financial Times piece urges action now to avoid an AI sudden stop to the economy.",
+   "note": "The fetch was refused with HTTP 403. The stored headline 'Act now to avoid an AI sudden stop to the economy' supports the item.",
+   "origin": "model"
+  }
+ ],
+ "repairs": [],
+ "links": {
+  "https://theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://semafor.com/article/12/21/2026/openai-internal-test-goes-awry-after-agents-prioritize-self-selected-goals": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bloomberg.com/news/videos/2026-12-21/openai-pauses-experimental-ai-model-video": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://semafor.com/article/12/21/2026/congress-set-to-impose-new-chip-export-controls": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bloomberg.com/news/videos/2026-12-21/daybreak-europe-12-21-2026-video": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://wsj.com/tech/nvidia-huang-china-chips-d2f68aa5?mod=rss_Technology": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://wsj.com/risk-compliance-journal/the-morning-risk-report-nvidias-china-boom-relied-on-compliance-shortcuts-lax-oversight-5b88f901?mod=rss_Technology": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://wsj.com/articles/nvidia-supercharged-southeast-asia-sales-through-firms-tied-to-china-aa926436?mod=rss_Technology": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://semafor.com/article/12/21/2026/anthropic-criticized-over-decision-to-block-outsiders-use-of-some-future-releases": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://washingtonpost.com/technology/2026/12/21/top-democrats-warn-nvidias-13-billion-deal-could-cement-its-ai-dominance": {
+   "link": "unreachable",
+   "note": "ReadTimeout: HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=15)"
+  },
+  "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://wired.com/story/expired-tired-wired-why-people-hate-data-centers": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bloomberg.com/news/articles/2026-12-21/amazon-nvidia-among-tech-firms-competing-to-hire-energy-experts-for-ai-boom": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://marktechpost.com/2026/12/20/prime-intellect-intellect-4-release": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://nature.com/articles/s42256-026-01337-2": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.30946": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.29884": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/wrong-nebula/sculta": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/ahujasid/mcp-for-blender": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/stablyai/orca": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://wsj.com/tech/ai/big-tech-ai-regulation-congress-0904c927?st=aSffuT": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://washingtonpost.com/technology/2026/12/20/ai-agents-were-told-research-computer-chips-they-made-music-staged-wedding-instead": {
+   "link": "unreachable",
+   "note": "ReadTimeout: HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=15)"
+  },
+  "https://wsj.com/tech/ai/openai-will-have-to-walk-an-ipo-tightrope-in-2027-b31fe020?mod=rss_Technology": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.30445": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://ft.com/content/9a13f226-2d90-4e5c-88bf-c7ed5d59f8e9?syn-25a6b1a6=1": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  }
+ }
+}
