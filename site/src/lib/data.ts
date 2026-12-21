@@ -244,6 +244,13 @@ function readJson(file: string): unknown {
   }
 }
 
+/** Owner's choice: trending repositories link to a Google search for "owner/repo", not to GitHub itself. */
+export function repoSearchUrl(url: string): string {
+  const m = /^https?:\/\/(?:www\.)?github\.com\/([\w.-]+)\/([\w.-]+)/i.exec(url);
+  if (!m) return url;
+  return `https://www.google.com/search?q=${encodeURIComponent(`${m[1]}/${m[2].replace(/\.git$/, '')} GitHub`)}`;
+}
+
 function parseItem(raw: unknown, editionId: string): Item | null {
   const r = obj(raw);
   const id = str(r.id);
@@ -258,7 +265,16 @@ function parseItem(raw: unknown, editionId: string): Item | null {
     title,
     summary: str(r.summary),
     why: str(r.why_it_matters),
-    sources: dedupeSources(arr(r.sources).map(parseSource).filter((s): s is SourceRef => s !== null)),
+    sources: dedupeSources(
+      arr(r.sources)
+        .map(parseSource)
+        .filter((s): s is SourceRef => s !== null)
+        .map((s) =>
+          str(r.type).toLowerCase() === 'project' && s.url && repoSearchUrl(s.url) !== s.url
+            ? { url: repoSearchUrl(s.url), publisher: 'Google search', tier: 'other' as Tier }
+            : s,
+        ),
+    ),
     entities: [...new Set(strList(r.entities))],
     topics: [...new Set(strList(r.topics))],
     confidence:

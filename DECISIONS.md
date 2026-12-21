@@ -205,3 +205,7 @@ Choices made where the brief was silent or where reality forced a change. One li
   no link in that week's Hype. Counts only, as in The Hype. Coverage of one story under several URLs (an HN
   thread and a BBC report) isn't merged in digest mode, so a story can show as loud here and still have been
   reported elsewhere; the model editor's grouping fixes most of that once the key is set.
+- **Podcast for the Evening Edition only** (owner's request, Dec 21). `podcast/config.yaml` `editions: [pm]`; the
+  Morning Brief and the Weekly Roll-up record "skipped: the podcast is made for the Evening Edition only".
+- **Trending repositories link to a Google search for "owner/repo GitHub"** (owner's request), on the site and in
+  the feeds, labelled "Google search". Stored items keep the GitHub URL, so this can be reversed in one place.

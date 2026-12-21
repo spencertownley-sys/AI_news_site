@@ -123,6 +123,13 @@ def render_edition(edition, pcfg: dict) -> str:
         set_podcast(edition, status="skipped", reason=f"edition status is {status}")
         log(f"skipped: edition status is {status}", stage="audio")
         return "skipped"
+    kinds = [str(k).lower() for k in (pcfg.get("editions") or ["am", "pm", "weekly"])]
+    if edition.kind not in kinds:
+        names = {"am": "Morning Brief", "pm": "Evening Edition", "weekly": "Weekly Roll-up"}
+        only = " and ".join(names.get(k, k) for k in kinds) or "no edition"
+        set_podcast(edition, status="skipped", reason=f"the podcast is made for the {only} only")
+        log(f"skipped: no episode for this edition (podcast editions: {', '.join(kinds)})", stage="audio")
+        return "skipped"
     if core.PAUSE_FILE.exists() and status != "published":
         set_podcast(edition, status="skipped", reason="publishing is paused")
         log("skipped: data/PAUSE is present", stage="audio")
@@ -256,7 +263,9 @@ def pending_editions(pcfg: dict, skip: str = "") -> list:
             continue
         meta = core.read_json(core.EDITIONS / eid / "edition.json", {}) or {}
         when = core.parse_iso(meta.get("published_at"))
-        if (meta.get("podcast") or {}).get("status") == "pending" and meta.get("mode") != "digest" and when and when >= cutoff:
+        kinds = pcfg.get("editions") or ["am", "pm", "weekly"]
+        if (meta.get("podcast") or {}).get("status") == "pending" and meta.get("mode") != "digest" and when and when >= cutoff \
+                and eid.rsplit("-", 1)[-1] in kinds:
             out.append(core.resolve_edition(eid))
     return out
 

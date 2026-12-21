@@ -47,4 +47,5 @@ audio:
 # release: the MP3 is uploaded as a GitHub release asset (needs the gh CLI and a token).
 storage: repo
 max_repo_mb: 25                   # larger files always go to a release
+editions: [pm]                    # which editions get an episode: am, pm, weekly (owner's choice: evening only)
 retry_pending_hours: 36           # how long a later run keeps trying to make missing audio

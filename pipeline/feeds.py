@@ -12,8 +12,10 @@ from __future__ import annotations
 
 import html
 import json
+import re
 import sys
 from email.utils import format_datetime
+from urllib.parse import quote_plus
 from xml.sax.saxutils import escape, quoteattr
 
 from . import core
@@ -58,7 +60,7 @@ def edition_html(meta: dict) -> str:
             it = meta["_items"].get(iid)
             if not it:
                 continue
-            links = ", ".join(f'<a href="{e(s["url"], quote=True)}">{e(s.get("publisher") or "source")}</a>'
+            links = ", ".join(f'<a href="{e(repo_search(s["url"]) if it.get("type") == "project" else s["url"], quote=True)}">{e(s.get("publisher") or "source")}</a>'
                               for s in it.get("sources") or [] if str(s.get("url", "")).startswith("http"))
             why = f" <em>Why it matters:</em> {e(it['why_it_matters'])}" if it.get("why_it_matters") else ""
             rows.append(f"<h3>{e(it['title'])}</h3><p>{e(it.get('summary', ''))}{why}</p>"
@@ -76,6 +78,14 @@ def summary_text(meta: dict) -> str:
 def duration_hms(seconds: float) -> str:
     s = int(round(seconds))
     return f"{s // 3600:02d}:{s % 3600 // 60:02d}:{s % 60:02d}"
+
+
+def repo_search(url: str) -> str:
+    """Owner's choice: trending repositories link to a Google search for "owner/repo", not to GitHub itself."""
+    m = re.match(r"https?://(?:www\.)?github\.com/([\w.-]+)/([\w.-]+)", url or "", re.I)
+    if not m:
+        return url
+    return "https://www.google.com/search?q=" + quote_plus(f"{m.group(1)}/{m.group(2).removesuffix('.git')} GitHub")
 
 
 def audio_url(root: str, value: str) -> str:
