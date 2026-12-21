@@ -1,0 +1,277 @@
+---
+import Base from '../layouts/Base.astro';
+import { anchorId, getEdition } from '../lib/data';
+import { url } from '../lib/url';
+import {
+  access,
+  compact,
+  dataCenterCount,
+  dataCenters,
+  flop,
+  money,
+  releases,
+  revenue,
+  rounds,
+  updated,
+} from '../lib/trackers';
+
+const thisYear = (updated || new Date().toISOString()).slice(0, 4);
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+// "Dec 17", with the year only when it isn't this year: the tables are scanned, not read.
+const day = (d: string) => {
+  const [y, m, dd] = d.split('-');
+  return `${MONTHS[Number(m) - 1] ?? ''} ${Number(dd)}${y === thisYear ? '' : `, ${y}`}`;
+};
+const orgs = new Set(releases.map((r) => r.org.split(',')[0].trim()));
+const openCount = releases.filter((r) => r.access.toLowerCase().startsWith('open weights')).length;
+const raised = rounds.filter((r) => r.status === 'Closed').reduce((a, r) => a + (r.equity ?? 0), 0);
+const maxH = Math.max(1, ...dataCenters.map((d) => d.h100e));
+const covLinks = (cov: { id: string; edition: string; title: string }[]) =>
+  cov
+    .map((c) => ({ c, ed: getEdition(c.edition) }))
+    .filter((x, i, all) => x.ed && all.findIndex((y) => y.c.edition === x.c.edition) === i)
+    .slice(0, 3)
+    .map(({ c, ed }) => ({
+      href: url(`editions/${c.edition}#${anchorId(c.id)}`),
+      text: `${day(ed!.date)}${ed!.kind === 'am' ? ' AM' : ed!.kind === 'pm' ? ' PM' : ''}`,
+      title: c.title,
+    }));
+---
+
+<Base
+  title="Trackers"
+  description="Model releases, AI funding rounds and revenue, and the largest AI data centers, from Epoch AI's public data."
+  path="trackers/"
+  section="trackers"
+>
+  <header>
+    <p class="kicker">Trackers</p>
+    <h1 class="mt-3 font-serif text-4xl leading-tight font-semibold tracking-tight sm:text-5xl">
+      Models, money and compute
+    </h1>
+    <p class="mt-4 text-ink-soft">
+      Three running records behind the news: which notable models came out, who raised money and at what valuation,
+      and where the largest AI data centers are. The data comes from
+      <a href="https://epoch.ai/data" rel="noopener">Epoch AI</a>, a research group that publishes it under a Creative
+      Commons licence (CC BY 4.0), and refreshes with every edition{updated && <>; last on {day(updated)}, {thisYear}</>}.
+    </p>
+  </header>
+
+  <nav aria-label="On this page" class="fine mt-6 flex flex-wrap gap-x-5 gap-y-1">
+    <a href="#models">Model releases</a><a href="#money">Money</a><a href="#compute">Compute</a>
+  </nav>
+
+  <!-- ------------------------------------------------------------- models -->
+  <section aria-labelledby="models" class="mt-10">
+    <h2 id="models" class="section-head">Model releases</h2>
+    {
+      releases.length ? (
+        <>
+          <p class="mt-4 text-ink-soft">
+            {releases.length} notable models from {orgs.size} organizations in the past year; {openCount} released
+            their weights. Epoch counts a model as notable for things like state-of-the-art results, wide use or
+            historical importance. "In our editions" links to where this site covered it.
+          </p>
+          <div class="mt-5 overflow-x-auto">
+            <table class="w-full min-w-[560px] text-sm">
+              <thead>
+                <tr class="text-left text-muted">
+                  <th class="py-1.5 pr-3 font-normal">Released</th>
+                  <th class="pr-3 font-normal">Model</th>
+                  <th class="pr-3 font-normal">By</th>
+                  <th class="pr-3 font-normal">Access</th>
+                  <th class="font-normal">In our editions</th>
+                </tr>
+              </thead>
+              <tbody>
+                {releases.slice(0, 60).map((r) => (
+                  <tr class="border-t border-rule align-top">
+                    <td class="py-1.5 pr-3 whitespace-nowrap tabular-nums">{day(r.date)}</td>
+                    <td class="pr-3">
+                      {r.link ? (
+                        <a href={r.link} rel="noopener noreferrer">
+                          {r.model}
+                        </a>
+                      ) : (
+                        r.model
+                      )}
+                      {r.computeFlop && <div class="fine">{flop(r.computeFlop)} FLOP to train</div>}
+                    </td>
+                    <td class="pr-3">{r.org}</td>
+                    <td class="pr-3">{access(r.access)}</td>
+                    <td>
+                      {covLinks(r.coverage).map((l, i) => (
+                        <>{i > 0 && ', '}<a href={l.href} title={l.title}>{l.text}</a></>
+                      ))}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          {releases.length > 60 && <p class="fine mt-2">Showing the 60 most recent of {releases.length}.</p>}
+          <p class="fine mt-3">
+            Source: <a href="https://epoch.ai/data/ai-models" rel="noopener">Epoch AI, Data on AI models</a>, CC BY 4.0.
+            Training compute is shown where Epoch has an estimate.
+          </p>
+        </>
+      ) : (
+        <p class="mt-4 text-ink-soft">Model data will appear after the next edition.</p>
+      )
+    }
+  </section>
+
+  <!-- ------------------------------------------------------------- money -->
+  <section aria-labelledby="money" class="mt-14">
+    <h2 id="money" class="section-head">Money</h2>
+    {
+      rounds.length ? (
+        <>
+          <p class="mt-4 text-ink-soft">
+            Funding rounds for leading AI developers over the past two years: {money(raised)} in closed equity rounds.
+            Valuations are after the money came in.
+          </p>
+          <div class="mt-5 overflow-x-auto">
+            <table class="w-full min-w-[520px] text-sm">
+              <thead>
+                <tr class="text-left text-muted">
+                  <th class="py-1.5 pr-3 font-normal">Date</th>
+                  <th class="pr-3 font-normal">Company</th>
+                  <th class="pr-3 text-right font-normal">Raised</th>
+                  <th class="pr-3 text-right font-normal">Valuation</th>
+                  <th class="font-normal">Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                {rounds.map((r) => (
+                  <tr class="border-t border-rule">
+                    <td class="py-1.5 pr-3 whitespace-nowrap tabular-nums">{day(r.date)}</td>
+                    <td class="pr-3">
+                      {r.source ? (
+                        <a href={r.source} rel="noopener noreferrer">
+                          {r.company}
+                        </a>
+                      ) : (
+                        r.company
+                      )}
+                    </td>
+                    <td class="pr-3 text-right tabular-nums">
+                      {r.equity != null ? money(r.equity) : r.debt != null ? `${money(r.debt)} debt` : '–'}
+                    </td>
+                    <td class="pr-3 text-right tabular-nums">{money(r.valuation)}</td>
+                    <td>{r.status === 'Closed' ? 'Closed' : 'In talks'}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+
+          {revenue.length > 0 && (
+            <>
+              <h3 class="mt-10 font-serif text-xl font-semibold">Revenue</h3>
+              <p class="mt-2 text-ink-soft">Each company's latest reported annual revenue rate (yearly pace of its most recent month or quarter).</p>
+              <div class="mt-4 overflow-x-auto">
+                <table class="w-full min-w-[420px] text-sm">
+                  <thead>
+                    <tr class="text-left text-muted">
+                      <th class="py-1.5 pr-3 font-normal">Company</th>
+                      <th class="pr-3 text-right font-normal">Revenue rate</th>
+                      <th class="font-normal">As of</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {revenue.map((r) => (
+                      <tr class="border-t border-rule">
+                        <td class="py-1.5 pr-3">
+                          {r.source ? (
+                            <a href={r.source} rel="noopener noreferrer">
+                              {r.company}
+                            </a>
+                          ) : (
+                            r.company
+                          )}
+                        </td>
+                        <td class="pr-3 text-right tabular-nums">{money(r.revenue)}/yr</td>
+                        <td class="tabular-nums">{day(r.date)}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </>
+          )}
+          <p class="fine mt-3">
+            Source: <a href="https://epoch.ai/data/ai-companies" rel="noopener">Epoch AI, Data on AI companies</a>, CC BY
+            4.0. Each company name links to the report Epoch used. Cancelled deals are left out.
+          </p>
+        </>
+      ) : (
+        <p class="mt-4 text-ink-soft">Funding data will appear after the next edition.</p>
+      )
+    }
+  </section>
+
+  <!-- ------------------------------------------------------------- compute -->
+  <section aria-labelledby="compute" class="mt-14">
+    <h2 id="compute" class="section-head">Compute</h2>
+    {
+      dataCenters.length ? (
+        <>
+          <p class="mt-4 text-ink-soft">
+            The largest AI data centers by computing power, measured in H100 equivalents: how many of Nvidia's H100
+            chips would match its current chips. The top {dataCenters.length} of {dataCenterCount} that Epoch
+            tracks.
+          </p>
+          <div class="mt-5 overflow-x-auto">
+            <table class="w-full min-w-[600px] text-sm">
+              <thead>
+                <tr class="text-left text-muted">
+                  <th class="py-1.5 pr-3 font-normal">Data center</th>
+                  <th class="pr-3 font-normal">Owner · used by</th>
+                  <th class="w-[34%] pr-3 font-normal">H100 equivalents</th>
+                  <th class="pr-3 text-right font-normal">Power</th>
+                  <th class="text-right font-normal">Cost</th>
+                </tr>
+              </thead>
+              <tbody>
+                {dataCenters.map((d) => (
+                  <tr class="border-t border-rule align-middle">
+                    <td class="py-2 pr-3">
+                      {d.name}
+                      <div class="fine">{d.country}</div>
+                    </td>
+                    <td class="pr-3">
+                      {d.owner}
+                      {d.users && d.users !== d.owner && <div class="fine">{d.users}</div>}
+                    </td>
+                    <td class="pr-3">
+                      <div class="flex items-center gap-2">
+                        <svg class="h-3 flex-1" viewBox="0 0 100 12" preserveAspectRatio="none" aria-hidden="true">
+                          <rect x="0" y="0" width={Math.max(1, (d.h100e / maxH) * 100)} height="12" rx="2" class="fill-chart" />
+                        </svg>
+                        <span class="w-12 text-right tabular-nums">{compact(d.h100e)}</span>
+                      </div>
+                    </td>
+                    <td class="pr-3 text-right whitespace-nowrap tabular-nums">
+                      {d.powerMw != null ? `${Math.round(d.powerMw).toLocaleString('en-US')} MW` : '–'}
+                    </td>
+                    <td class="text-right whitespace-nowrap tabular-nums">
+                      {d.capexBusd != null ? money(d.capexBusd * 1e9) : '–'}
+                    </td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p class="fine mt-3">
+            Source: <a href="https://epoch.ai/data/ai-data-centers" rel="noopener">Epoch AI, Frontier data centers</a>,
+            CC BY 4.0. Chip counts and users are often Epoch's estimates from satellite imagery, permits and reporting.
+            Cost is total capital cost in 2025 dollars.
+          </p>
+        </>
+      ) : (
+        <p class="mt-4 text-ink-soft">Data center figures will appear after the next edition.</p>
+      )
+    }
+  </section>
+</Base>

@@ -28,12 +28,7 @@ const label = thread.day > 1 ? `Day ${thread.day} of this story` : 'Follow-up';
       <span aria-hidden="true"> · </span>
       Earlier:{' '}
       {links.map((l, i) => (
-        <>
-          {i > 0 && ', '}
-          <a href={l.href} title={l.title}>
-            {l.text}
-          </a>
-        </>
+        <>{i > 0 && ', '}<a href={l.href} title={l.title}>{l.text}</a></>
       ))}
     </p>
   )

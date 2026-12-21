@@ -192,3 +192,9 @@ Choices made where the brief was silent or where reality forced a change. One li
   threaded: they recur without being developing stories. Tuned for precision on the archive: a wrong "Day 3"
   link misleads more than a missing one. Past editions were back-filled once (`--backfill`), adding only the
   `thread` field.
+- **Trackers page (`/trackers/`): model releases, money, compute.** Built from Epoch AI's public datasets (notable
+  models, AI companies, frontier data centers), which are CC BY 4.0 and allowed by its robots.txt (`/data/`); the
+  page credits Epoch on each table. `pipeline/trackers.py` refreshes them before each edition commit and keeps the
+  previous files on any failure. Each model release links to this site's items whose headline names the model
+  (whole-name match, names under 5 characters skipped). Our own "money" items were considered as the funding
+  source but carry no structured amounts in digest mode; Epoch's rounds have amounts, valuations and a source link.

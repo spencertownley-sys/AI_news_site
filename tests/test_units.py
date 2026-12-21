@@ -286,3 +286,13 @@ def test_threads_link_follow_ups_and_skip_repos():
     d2[0]["sources"] = [{"url": "https://www.ft.com/x?utm_source=rss", "tier": "press"}]
     threads.link("2026-12-13-am", d3, d1 + d2)
     assert d3[0]["thread"]["day"] == 4 and [e["edition"] for e in d3[0]["thread"]["earlier"]] == ["2026-12-10-am", "2026-12-11-pm"]
+
+
+def test_trackers_coverage_matches_whole_model_names_only():
+    from pipeline.trackers import coverage, untag
+    items = [{"id": "a", "edition": "e", "title": "OpenAI launches GPT-6.3 Astra"},
+             {"id": "b", "edition": "e", "title": "GPT-6.3 Astra-Mini beats its sibling"},
+             {"id": "c", "edition": "e", "title": "gpt-6.3 astra review"}]
+    assert [i["id"] for i in coverage("GPT-6.3 Astra", items)] == ["a", "c"]
+    assert coverage("o3", items) == []  # too short to match safely
+    assert untag("Anthropic #confident, Cursor #likely") == "Anthropic, Cursor"
