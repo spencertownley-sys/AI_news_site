@@ -5,6 +5,7 @@ import {
   metr,
   mentionWeeks,
   mentionTerms,
+  readingGroups,
   monthYear,
   dayMonthYear,
   duration,
@@ -327,6 +328,40 @@ const bars = weeks.map((w, i) => {
     }
     <p class="fine mt-4">Terms counted: {mentionTerms}. Weekly roll-ups are not counted twice.</p>
   </section>
+
+  <!-- ---------------------------------------------------------------- reading -->
+  {
+    readingGroups.length > 0 && (
+      <section aria-labelledby="reading" class="mt-14">
+        <h2 id="reading" class="section-head">Key reading</h2>
+        <p class="mt-4 text-ink-soft">
+          The papers, essays and reports behind the AGI debate, from the first ideas to this year's warnings. Each
+          note is our one-line summary; follow the link for the work itself.
+        </p>
+        <nav aria-label="Reading list sections" class="fine mt-4 flex flex-wrap gap-x-5 gap-y-1">
+          {readingGroups.map((g) => <a href={`#read-${g.key}`}>{g.title}</a>)}
+        </nav>
+        {readingGroups.map((g) => (
+          <div class="mt-9">
+            <h3 id={`read-${g.key}`} class="font-serif text-xl font-semibold">{g.title}</h3>
+            <p class="fine mt-1">{g.intro}</p>
+            <ol class="mt-4 space-y-3.5">
+              {g.items.map((r) => (
+                <li class="grid grid-cols-[3.25rem_1fr] gap-x-3">
+                  <span class="pt-0.5 text-sm text-muted tabular-nums">{r.year}</span>
+                  <div>
+                    <a href={r.url} rel="noopener noreferrer" class="font-serif text-[1.08rem] leading-snug font-semibold">{r.title}</a>
+                    <span class="fine"> · {r.by}</span>
+                    <p class="mt-0.5 text-[0.98rem] leading-normal text-ink-soft">{r.note}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
+          </div>
+        ))}
+      </section>
+    )
+  }
 
   <p class="fine mt-14 border-t border-rule pt-4">
     "AGI" has no agreed definition: each source above uses its own. These are forecasts and measurements, not

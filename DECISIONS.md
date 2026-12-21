@@ -209,3 +209,7 @@ Choices made where the brief was silent or where reality forced a change. One li
   Morning Brief and the Weekly Roll-up record "skipped: the podcast is made for the Evening Edition only".
 - **Trending repositories link to a Google search for "owner/repo GitHub"** (owner's request), on the site and in
   the feeds, labelled "Google search". Stored items keep the GitHub URL, so this can be reversed in one place.
+- **Key reading on the Road to AGI page** (owner's request). A hand-curated list in `data/reading/agi.yaml`, in
+  four groups: origins of the ideas, the warnings (AI 2027, Situational Awareness, Superintelligence Strategy …),
+  Dario Amodei's essays (through "We Must Pace the Frontier, Part 2", Nov 2026), and papers and reports that
+  shaped the industry. Every link was checked when added; notes are our own one-line summaries, never quotes.

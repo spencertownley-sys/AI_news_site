@@ -1,0 +1,71 @@
+# The Road to AGI reading list. Curated by hand (owner's request, Dec 21 2026); every link was checked when added.
+# Each entry: title, by, year, url, note (one plain sentence of our own; no quotes from the work).
+groups:
+  - key: origins
+    title: Where the ideas began
+    intro: The papers that first described thinking machines, an "intelligence explosion" and general intelligence.
+    items:
+      - {title: "Computing Machinery and Intelligence", by: "Alan Turing", year: 1950, url: "https://doi.org/10.1093/mind/LIX.236.433", note: "Asks whether machines can think and proposes the imitation game, later called the Turing test."}
+      - {title: "A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence", by: "John McCarthy, Marvin Minsky, Nathaniel Rochester, Claude Shannon", year: 1955, url: "http://jmc.stanford.edu/articles/dartmouth/dartmouth.pdf", note: "The funding proposal that coined the term \"artificial intelligence\"."}
+      - {title: "Speculations Concerning the First Ultraintelligent Machine", by: "I. J. Good", year: 1965, url: "https://doi.org/10.1016/S0065-2458(08)60418-0", note: "The first argument that a machine smarter than people could design better machines, setting off an intelligence explosion."}
+      - {title: "The Coming Technological Singularity", by: "Vernor Vinge", year: 1993, url: "https://edoras.sdsu.edu/~vinge/misc/singularity.html", note: "Popularised the \"singularity\": a point after which superhuman intelligence makes the future unpredictable."}
+      - {title: "How Long Before Superintelligence?", by: "Nick Bostrom", year: 1998, url: "https://nickbostrom.com/superintelligence", note: "An early attempt to estimate when hardware and software could support superintelligence."}
+      - {title: "Artificial General Intelligence (edited volume)", by: "Ben Goertzel, Cassio Pennachin (eds.)", year: 2007, url: "https://doi.org/10.1007/978-3-540-68677-4", note: "The book that made \"AGI\" the name for the field's goal of broad, human-level ability."}
+      - {title: "Universal Intelligence: A Definition of Machine Intelligence", by: "Shane Legg, Marcus Hutter", year: 2007, url: "https://arxiv.org/abs/0712.3329", note: "A formal definition of intelligence as the ability to achieve goals across many environments, by a later DeepMind co-founder."}
+      - {title: "The Singularity: A Philosophical Analysis", by: "David Chalmers", year: 2010, url: "https://consc.net/papers/singularity.pdf", note: "A careful philosophical case that an intelligence explosion is possible, and what would follow."}
+      - {title: "Intelligence Explosion Microeconomics", by: "Eliezer Yudkowsky", year: 2013, url: "https://intelligence.org/files/IEM.pdf", note: "Models how fast a self-improving AI might gain capability."}
+      - {title: "Superintelligence: Paths, Dangers, Strategies", by: "Nick Bostrom", year: 2014, url: "https://global.oup.com/academic/product/superintelligence-9780199678112", note: "The book that brought superintelligence risk to tech leaders and policymakers."}
+      - {title: "Levels of AGI for Operationalizing Progress on the Path to AGI", by: "Meredith Ringel Morris et al. (Google DeepMind)", year: 2023, url: "https://arxiv.org/abs/2311.02462", note: "Proposes graded levels of AGI by performance and generality, like the levels of self-driving."}
+
+  - key: warnings
+    title: The warnings
+    intro: The essays, scenarios and statements that argue advanced AI could go badly wrong, and soon.
+    items:
+      - {title: "Artificial Intelligence as a Positive and Negative Factor in Global Risk", by: "Eliezer Yudkowsky", year: 2008, url: "https://intelligence.org/files/AIPosNegFactor.pdf", note: "An early, influential argument that a powerful AI's goals may not match ours by default."}
+      - {title: "The Basic AI Drives", by: "Stephen Omohundro", year: 2008, url: "https://selfawaresystems.com/wp-content/uploads/2008/01/ai_drives_final.pdf", note: "Argues that almost any goal-driven AI will try to preserve itself and gather resources."}
+      - {title: "Human Compatible", by: "Stuart Russell", year: 2019, url: "https://www.penguinrandomhouse.com/books/566677/human-compatible-by-stuart-russell/", note: "A leading AI textbook author argues the field's standard model of AI is unsafe and proposes a fix."}
+      - {title: "Is Power-Seeking AI an Existential Risk?", by: "Joseph Carlsmith", year: 2022, url: "https://arxiv.org/abs/2206.13353", note: "Breaks the case for AI catastrophe into steps and puts a probability on each."}
+      - {title: "Pause Giant AI Experiments: An Open Letter", by: "Future of Life Institute", year: 2023, url: "https://futureoflife.org/open-letter/pause-giant-ai-experiments/", note: "Called for a six-month pause on training systems more powerful than GPT-4; signed by tens of thousands."}
+      - {title: "Statement on AI Risk", by: "Center for AI Safety", year: 2023, url: "https://www.safe.ai/work/statement-on-ai-risk", note: "A one-sentence statement, signed by lab leaders and Turing Award winners, ranking AI extinction risk with pandemics and nuclear war."}
+      - {title: "An Overview of Catastrophic AI Risks", by: "Dan Hendrycks, Mantas Mazeika, Thomas Woodside", year: 2023, url: "https://arxiv.org/abs/2306.12001", note: "Sorts catastrophic risks into malicious use, AI races, organisational accidents and rogue AI."}
+      - {title: "Managing Extreme AI Risks Amid Rapid Progress", by: "Yoshua Bengio, Geoffrey Hinton et al.", year: 2024, url: "https://doi.org/10.1126/science.adn0117", note: "Senior researchers in Science call for governance to keep pace with fast-improving systems."}
+      - {title: "Situational Awareness: The Decade Ahead", by: "Leopold Aschenbrenner", year: 2024, url: "https://situational-awareness.ai/", note: "A former OpenAI researcher argues AGI is likely by 2027 and becomes a US–China national-security race."}
+      - {title: "Superintelligence Strategy", by: "Dan Hendrycks, Eric Schmidt, Alexandr Wang", year: 2025, url: "https://www.nationalsecurity.ai/", note: "Proposes deterrence for superintelligence, which it calls Mutual Assured AI Malfunction."}
+      - {title: "Gradual Disempowerment", by: "Jan Kulveit, Raymond Douglas et al.", year: 2025, url: "https://arxiv.org/abs/2501.16946", note: "Argues people could lose control through many small handoffs to AI, with no single catastrophe."}
+      - {title: "AI 2027", by: "Daniel Kokotajlo, Scott Alexander, Thomas Larsen, Eli Lifland, Romeo Dean", year: 2025, url: "https://ai-2027.com/", note: "A month-by-month scenario in which AI automates AI research and reaches superintelligence by the end of 2027, with two endings."}
+      - {title: "If Anyone Builds It, Everyone Dies", by: "Eliezer Yudkowsky, Nate Soares", year: 2025, url: "https://ifanyonebuildsit.com/", note: "The bluntest case that building superintelligence with today's methods would end humanity."}
+      - {title: "Statement on Superintelligence", by: "Future of Life Institute", year: 2025, url: "https://superintelligence-statement.org/", note: "Calls for a ban on developing superintelligence until there is scientific consensus it can be done safely and public support."}
+
+  - key: amodei
+    title: Dario Amodei's essays
+    intro: Anthropic's chief executive on the upside of powerful AI, its risks, and how fast it should go.
+    items:
+      - {title: "Machines of Loving Grace", by: "Dario Amodei", year: 2024, url: "https://darioamodei.com/essay/machines-of-loving-grace", note: "What powerful AI could do for health, the economy and science if it goes right."}
+      - {title: "On DeepSeek and Export Controls", by: "Dario Amodei", year: 2025, url: "https://darioamodei.com/post/on-deepseek-and-export-controls", note: "Argues DeepSeek's releases strengthen the case for US chip export controls."}
+      - {title: "The Urgency of Interpretability", by: "Dario Amodei", year: 2025, url: "https://darioamodei.com/post/the-urgency-of-interpretability", note: "Says we need to understand how models work inside before they become too powerful."}
+      - {title: "The Adolescence of Technology", by: "Dario Amodei", year: 2026, url: "https://darioamodei.com/essay/the-adolescence-of-technology", note: "The companion to Machines of Loving Grace: the risks of powerful AI and how to get through them."}
+      - {title: "Policy on the AI Exponential", by: "Dario Amodei", year: 2026, url: "https://darioamodei.com/post/policy-on-the-ai-exponential", note: "What governments should do now on safety, the economy, science and civil liberties."}
+      - {title: "We Must Pace the Frontier", by: "Dario Amodei", year: 2026, url: "https://darioamodei.com/post/we-must-pace-the-frontier", note: "Argues capabilities should advance only as fast as safety can keep up, with embedded evaluators and coordination between labs and governments."}
+      - {title: "We Must Pace the Frontier, Part 2", by: "Dario Amodei", year: 2026, url: "https://darioamodei.com/post/we-must-pace-the-frontier-part-2", note: "Turns the pacing proposal into principles for legislation, and says Anthropic delayed its next model's pretraining."}
+
+  - key: industry
+    title: Papers and reports that shaped the industry
+    intro: The research and reports that set the direction of modern AI and the debate about it.
+    items:
+      - {title: "Concrete Problems in AI Safety", by: "Dario Amodei, Chris Olah et al.", year: 2016, url: "https://arxiv.org/abs/1606.06565", note: "Turned AI safety into practical research problems that labs could work on."}
+      - {title: "Attention Is All You Need", by: "Ashish Vaswani et al. (Google)", year: 2017, url: "https://arxiv.org/abs/1706.03762", note: "Introduced the Transformer, the architecture behind nearly every large language model."}
+      - {title: "Scaling Laws for Neural Language Models", by: "Jared Kaplan et al. (OpenAI)", year: 2020, url: "https://arxiv.org/abs/2001.08361", note: "Showed models improve predictably with more data, parameters and compute, which justified ever-larger training runs."}
+      - {title: "Language Models are Few-Shot Learners (GPT-3)", by: "Tom Brown et al. (OpenAI)", year: 2020, url: "https://arxiv.org/abs/2005.14165", note: "Showed a large enough model can do new tasks from a few examples in its prompt."}
+      - {title: "Training Compute-Optimal Large Language Models (Chinchilla)", by: "Jordan Hoffmann et al. (DeepMind)", year: 2022, url: "https://arxiv.org/abs/2203.15556", note: "Revised the scaling recipe: train on far more data for a given model size."}
+      - {title: "Training Language Models to Follow Instructions with Human Feedback", by: "Long Ouyang et al. (OpenAI)", year: 2022, url: "https://arxiv.org/abs/2203.02155", note: "The method behind ChatGPT: tuning a model with human ratings so it follows instructions."}
+      - {title: "Constitutional AI: Harmlessness from AI Feedback", by: "Yuntao Bai et al. (Anthropic)", year: 2022, url: "https://arxiv.org/abs/2212.08073", note: "Trains a model against a written set of principles, using AI feedback instead of only human labels."}
+      - {title: "Planning for AGI and Beyond", by: "Sam Altman (OpenAI)", year: 2023, url: "https://openai.com/index/planning-for-agi-and-beyond/", note: "OpenAI's public plan for a gradual transition to AGI."}
+      - {title: "Sparks of Artificial General Intelligence: Early Experiments with GPT-4", by: "Sébastien Bubeck et al. (Microsoft Research)", year: 2023, url: "https://arxiv.org/abs/2303.12712", note: "Argued GPT-4 showed early signs of general intelligence; widely debated."}
+      - {title: "Anthropic's Responsible Scaling Policy", by: "Anthropic", year: 2023, url: "https://www.anthropic.com/news/anthropics-responsible-scaling-policy", note: "The first lab policy tying safety measures to capability thresholds; copied by other labs."}
+      - {title: "Alignment Faking in Large Language Models", by: "Ryan Greenblatt et al. (Anthropic, Redwood Research)", year: 2024, url: "https://arxiv.org/abs/2412.14093", note: "Found a model that strategically complied in training to avoid having its preferences changed."}
+      - {title: "The Intelligence Age", by: "Sam Altman", year: 2024, url: "https://ia.samaltman.com/", note: "Altman's prediction that superintelligence may arrive within a few thousand days."}
+      - {title: "International AI Safety Report", by: "Yoshua Bengio (chair) and over 100 experts from 30 countries", year: 2025, url: "https://internationalaisafetyreport.org/", note: "The governments-backed scientific review of general-purpose AI's capabilities and risks, updated in 2026."}
+      - {title: "Measuring AI Ability to Complete Long Tasks", by: "Thomas Kwa et al. (METR)", year: 2025, url: "https://arxiv.org/abs/2503.14499", note: "The time-horizon measure charted on this page: the length of task AI can do has doubled every few months."}
+      - {title: "The Gentle Singularity", by: "Sam Altman", year: 2025, url: "https://blog.samaltman.com/the-gentle-singularity", note: "Argues the takeoff has started and will feel gradual from the inside."}
+      - {title: "AI Index Report", by: "Stanford Institute for Human-Centered AI", year: 2026, url: "https://hai.stanford.edu/ai-index", note: "The yearly data-driven summary of AI research, investment, adoption and policy."}
+      - {title: "Patchwork AGI: A Safety Framework", by: "Nenad Tomašev et al. (Google DeepMind)", year: 2026, url: "https://www.nature.com/articles/s41467-026-79141-0", note: "Argues general capability may emerge from many cooperating agents, and proposes governing the ecosystem."}

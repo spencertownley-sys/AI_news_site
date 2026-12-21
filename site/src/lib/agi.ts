@@ -4,6 +4,7 @@
  */
 import fs from 'node:fs';
 import path from 'node:path';
+import { load as yamlLoad } from 'js-yaml';
 import { DATA_DIR } from './data';
 
 export interface ForecastRow {
@@ -117,3 +118,35 @@ export function duration(minutes: number): string {
 }
 /** Decimal year of an ISO date, for the forecast chart's y axis. */
 export const yearOf = (d: string) => 1970 + t(d) / (365.2425 * 864e5);
+
+// ------------------------------------------------------------ reading list (data/reading/agi.yaml)
+export interface Reading {
+  title: string;
+  by: string;
+  year: number;
+  url: string;
+  note: string;
+}
+export interface ReadingGroup {
+  key: string;
+  title: string;
+  intro: string;
+  items: Reading[];
+}
+export const readingGroups: ReadingGroup[] = (() => {
+  try {
+    const doc = yamlLoad(fs.readFileSync(path.join(DATA_DIR, 'reading', 'agi.yaml'), 'utf8')) as { groups?: unknown };
+    const groups = Array.isArray(doc?.groups) ? (doc.groups as Record<string, unknown>[]) : [];
+    return groups.map((g) => ({
+      key: String(g.key ?? ''),
+      title: String(g.title ?? ''),
+      intro: String(g.intro ?? ''),
+      items: (Array.isArray(g.items) ? (g.items as Record<string, unknown>[]) : [])
+        .map((r) => ({ title: String(r.title ?? ''), by: String(r.by ?? ''), year: Number(r.year) || 0, url: String(r.url ?? ''), note: String(r.note ?? '') }))
+        .filter((r) => r.title && /^https?:\/\//.test(r.url))
+        .sort((a, b) => a.year - b.year),
+    })).filter((g) => g.key && g.items.length);
+  } catch {
+    return [];
+  }
+})();
