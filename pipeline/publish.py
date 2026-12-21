@@ -14,7 +14,7 @@ import argparse
 import sys
 from datetime import timedelta
 
-from . import assemble, core
+from . import assemble, core, threads
 from .core import log
 
 SECRETS = [
@@ -78,6 +78,8 @@ def main(argv: list[str] | None = None) -> int:
             meta["published_at"] = core.to_iso(core.now_utc())
     if status == "published" and not items:
         status = "empty"
+    if status == "published":
+        threads.safe_link(edition.id, items)
     if meta:
         meta["status"] = status
         if status != "published" and (meta.get("podcast") or {}).get("status") == "pending":

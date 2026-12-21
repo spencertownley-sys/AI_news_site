@@ -7,6 +7,7 @@ import { shortDate } from '../lib/format';
 import { url } from '../lib/url';
 import ConfidenceBadge from './ConfidenceBadge.astro';
 import SourceLinks from './SourceLinks.astro';
+import ThreadLine from './ThreadLine.astro';
 
 interface Props {
   item: Item;
@@ -43,6 +44,11 @@ const titleClass = {
         {item.title}
       </Heading>
       {item.summary && <p class="mt-1 line-clamp-2 text-[1rem] leading-normal text-ink-soft">{item.summary}</p>}
+      {item.thread && (
+        <div class="mt-1">
+          <ThreadLine thread={item.thread} />
+        </div>
+      )}
       <div class="mt-1.5 flex flex-wrap items-baseline gap-x-4 gap-y-1">
         <SourceLinks sources={item.sources} label={item.sources.length === 1 ? 'Source' : 'Sources'} />
         <ConfidenceBadge confidence={item.confidence} />
@@ -55,9 +61,10 @@ const titleClass = {
     </article>
   ) : (
     <article id={anchor} class:list={['item', variant === 'lead' ? 'py-7' : 'py-6']}>
-      {(item.confidence || edition) && (
+      {(item.confidence || edition || item.thread) && (
         <div class="mb-2 flex flex-wrap items-center gap-x-4 gap-y-1">
           <ConfidenceBadge confidence={item.confidence} />
+          {item.thread && <ThreadLine thread={item.thread} />}
           {edition && (
             <a class="fine" href={permalink}>
               {edition.label}, {shortDate(edition.date)}

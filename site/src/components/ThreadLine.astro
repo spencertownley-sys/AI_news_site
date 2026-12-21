@@ -1,0 +1,40 @@
+---
+// "Day 3 of this story", with links to the earlier items. Titles are collected
+// or model-written data and render as escaped text only.
+import type { Thread } from '../lib/data';
+import { anchorId, getEdition } from '../lib/data';
+import { shortDate } from '../lib/format';
+import { url } from '../lib/url';
+
+interface Props {
+  thread: Thread;
+}
+const { thread } = Astro.props;
+const links = thread.earlier
+  .map((e) => ({ e, ed: getEdition(e.edition) }))
+  .filter((x) => x.ed)
+  .map(({ e, ed }) => ({
+    href: url(`editions/${e.edition}#${anchorId(e.id)}`),
+    text: `${shortDate(ed!.date)} ${ed!.kind === 'pm' ? 'PM' : ed!.kind === 'am' ? 'AM' : ''}`.trim(),
+    title: e.title,
+  }));
+const label = thread.day > 1 ? `Day ${thread.day} of this story` : 'Follow-up';
+---
+
+{
+  links.length > 0 && (
+    <p class="fine thread-line">
+      <span class="font-semibold text-ink">{label}</span>
+      <span aria-hidden="true"> · </span>
+      Earlier:{' '}
+      {links.map((l, i) => (
+        <>
+          {i > 0 && ', '}
+          <a href={l.href} title={l.title}>
+            {l.text}
+          </a>
+        </>
+      ))}
+    </p>
+  )
+}

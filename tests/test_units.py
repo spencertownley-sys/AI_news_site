@@ -263,3 +263,26 @@ def test_agi_forecast_quantiles_from_yearly_markets():
     assert quantile_date(cdf, 0.9) is None  # beyond the last market
     row = row_for(date(2026, 6, 1), probs)
     assert row["median"] == "2029-07-02" and row["p_before_2030"] == 0.6
+
+
+def test_threads_link_follow_ups_and_skip_repos():
+    from pipeline import threads
+    def it(i, ed, title, ents=(), url="", typ="story"):
+        return {"id": f"{ed}-{i:03d}", "edition": ed, "type": typ, "title": title, "entities": list(ents),
+                "sources": [{"url": url, "tier": "press"}] if url else []}
+    d1 = [it(1, "2026-12-10-am", "Nvidia CEO Jensen Huang faces US lawmakers over chip exports", ["Nvidia"]),
+          it(2, "2026-12-10-am", "Meta launches Muse Video 2 model", ["Meta"]),
+          it(3, "2026-12-10-am", "acme/agent: a fleet of bots", typ="project", url="https://github.com/acme/agent")]
+    threads.link("2026-12-10-am", d1, [])
+    d2 = [it(1, "2026-12-11-pm", "Lawmakers grill Jensen Huang again over Nvidia chip exports", ["Nvidia"]),
+          it(2, "2026-12-11-pm", "Meta opens WhatsApp to rival chatbots in the UK", ["Meta"]),
+          it(3, "2026-12-11-pm", "acme/agent: a fleet of bots", typ="project", url="https://github.com/acme/agent")]
+    assert threads.link("2026-12-11-pm", d2, d1) == 1
+    assert d2[0]["thread"] == {"started": "2026-12-10-am", "day": 2,
+                               "earlier": [{"id": "2026-12-10-am-001", "edition": "2026-12-10-am",
+                                            "title": d1[0]["title"]}]}
+    assert "thread" not in d2[1] and "thread" not in d2[2]  # same company, different story; trending repo
+    d3 = [it(1, "2026-12-13-am", "Different headline entirely", url="https://ft.com/x")]
+    d2[0]["sources"] = [{"url": "https://www.ft.com/x?utm_source=rss", "tier": "press"}]
+    threads.link("2026-12-13-am", d3, d1 + d2)
+    assert d3[0]["thread"]["day"] == 4 and [e["edition"] for e in d3[0]["thread"]["earlier"]] == ["2026-12-10-am", "2026-12-11-pm"]

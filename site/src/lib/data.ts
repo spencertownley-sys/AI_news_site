@@ -40,6 +40,15 @@ export interface Item {
   topics: string[];
   confidence: Confidence | null;
   edition: string;
+  /** Set when the item continues a story from an earlier edition. */
+  thread: Thread | null;
+}
+
+export interface Thread {
+  /** Day of the story, counting the day it first appeared as day 1. */
+  day: number;
+  /** Earlier items in the story, oldest first. */
+  earlier: { id: string; edition: string; title: string }[];
 }
 
 export interface Section {
@@ -255,7 +264,18 @@ function parseItem(raw: unknown, editionId: string): Item | null {
     confidence:
       confidence === 'confirmed' || confidence === 'reported' || confidence === 'unconfirmed' ? confidence : null,
     edition: editionId,
+    thread: parseThread(r.thread),
   };
+}
+
+function parseThread(raw: unknown): Thread | null {
+  const r = obj(raw);
+  const earlier = arr(r.earlier)
+    .map((e) => obj(e))
+    .map((e) => ({ id: str(e.id), edition: str(e.edition), title: str(e.title) }))
+    .filter((e) => e.id && e.edition);
+  if (!earlier.length) return null;
+  return { day: Math.max(1, num(r.day) || 1), earlier };
 }
 
 function readItems(file: string, editionId: string): Item[] {

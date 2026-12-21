@@ -186,3 +186,9 @@ Choices made where the brief was silent or where reality forced a change. One li
     fitted doubling time, labelled as an extension, not a forecast.
   - *Our own coverage:* the weekly share of edition items mentioning AGI, superintelligence, recursive
     self-improvement or an intelligence explosion.
+- **Story threads ("Day N of this story").** At publish, each item is matched against the last 10 days of
+  published editions (`pipeline/threads.py`): same cited article, or a close headline (TF-IDF cosine ≥ 0.55, or
+  ≥ 0.45 with a shared named entity, after dropping generic launch words). Trending repos and papers are never
+  threaded: they recur without being developing stories. Tuned for precision on the archive: a wrong "Day 3"
+  link misleads more than a missing one. Past editions were back-filled once (`--backfill`), adding only the
+  `thread` field.
