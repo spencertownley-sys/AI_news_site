@@ -224,3 +224,14 @@ Choices made where the brief was silent or where reality forced a change. One li
   OpenStreetMap via Overpass within 30 km of each top-15 site, refreshed every 30 days. They show what is
   **nearby, not which plant or utility supplies the site**: no public source maps that, and the page says so.
   They appear only from zoom 7, so the national view stays readable.
+- **Podcast through NotebookLM, uploaded by hand** (owner's choice, Dec 22; ElevenLabs credits did not stretch to
+  a daily episode). `podcast/config.yaml` `provider: notebooklm`, `editions: [pm, weekly]`. NotebookLM has no
+  consumer API and its enterprise API has no documented audio download, so the repository does the parts around the
+  manual step: `podcast/notebooklm.py` writes `data/notebooklm/<id>/{source.md,prompt.txt}` for each full
+  edition and marks its podcast `awaiting`; `podcast/ingest.py` (run by the Site workflow when a file lands in
+  `data/audio/inbox/`, or on the `inbox` release for files over GitHub's 25 MB web-upload limit) converts any audio
+  format to a mono 64 kbps MP3, tags it, stores it, marks the edition `ready` and removes the upload. Episodes carry
+  no chapters (timestamps are unknown) and a description that says NotebookLM generated them. The weekly roll-up is
+  included because it is the natural single weekly episode. Headline digests get no pack. The ElevenLabs code is
+  kept; `ELEVENLABS_API_KEY` is only reported missing when `provider: elevenlabs`. The Dec 21 Evening Edition's
+  ElevenLabs episode stayed `pending` (quota exhausted) and is no longer retried once it is 36 hours old.

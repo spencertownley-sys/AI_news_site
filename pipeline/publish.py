@@ -25,12 +25,18 @@ SECRETS = [
 ]
 
 
+def _needed_secrets() -> list[tuple[str, str]]:
+    """All of SECRETS, minus the ElevenLabs key when the podcast is not voiced by ElevenLabs."""
+    provider = str((core.load_yaml(core.ROOT / "podcast" / "config.yaml", {}) or {}).get("provider", "elevenlabs")).lower()
+    return [(n, w) for n, w in SECRETS if not (n == "ELEVENLABS_API_KEY" and provider != "elevenlabs")]
+
+
 def missing_secrets() -> list[str]:
-    return [name for name, _ in SECRETS if not core.env(name)]
+    return [name for name, _ in _needed_secrets() if not core.env(name)]
 
 
 def report_secrets() -> None:
-    lines = [f"- `{name}` is not set: running without {what}." for name, what in SECRETS if not core.env(name)]
+    lines = [f"- `{name}` is not set: running without {what}." for name, what in _needed_secrets() if not core.env(name)]
     if lines:
         core.job_summary("### Missing secrets\n\n" + "\n".join(lines))
         for line in lines:

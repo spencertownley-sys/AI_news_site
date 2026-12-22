@@ -12,7 +12,7 @@ const pending = editions.filter((e) => e.podcast.status === 'pending').length;
 
 <Base
   title="Podcast"
-  description="The Context Window podcast: each Evening Edition read as a short conversation between two AI-generated voices."
+  description="The Context Window podcast: selected editions as a conversation between two AI-generated voices."
   path="podcast/"
   section="podcast"
   index
@@ -25,8 +25,9 @@ const pending = editions.filter((e) => e.podcast.status === 'pending').length;
       The Context Window, out loud
     </h1>
     <p class="mt-4 text-ink-soft">
-      Each Evening Edition has a companion episode: a short conversation that walks through the briefing. The script is written
-      by AI from the edition, and the two hosts are AI-generated voices, not real people.
+      Some editions have a companion episode: a conversation that walks through the briefing. Episodes are generated with
+      Google NotebookLM from the text of the edition and published by hand, so they appear after the edition rather than with
+      it, and not every edition has one. The two hosts are AI-generated voices, not real people.
     </p>
   </header>
 
@@ -45,7 +46,7 @@ const pending = editions.filter((e) => e.podcast.status === 'pending').length;
         ) : (
           <p class="notice" role="status">
             {pending > 0
-              ? 'Audio for the latest edition is still being generated. The first episode will appear here when it is ready.'
+              ? 'The first episode has not been published yet. It will appear here when it is ready.'
               : 'No episodes yet. The first one will appear here when the first edition is published.'}
           </p>
         )

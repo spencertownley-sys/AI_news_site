@@ -136,7 +136,7 @@ def check_voice_key(pcfg: dict) -> None:
 
 
 def render_edition(edition, pcfg: dict) -> str:
-    """Returns the podcast status it left behind: ready | pending | skipped."""
+    """Returns the podcast status it left behind: ready | pending | awaiting | skipped."""
     meta, items = assemble.load(edition)
     status = meta.get("status")
     if status not in ("verified", "published"):
@@ -154,6 +154,10 @@ def render_edition(edition, pcfg: dict) -> str:
         set_podcast(edition, status="skipped", reason="publishing is paused")
         log("skipped: data/PAUSE is present", stage="audio")
         return "skipped"
+
+    if str(pcfg.get("provider", "")).lower() == "notebooklm":
+        from . import notebooklm   # the manual route: a source pack now, the audio uploaded later
+        return notebooklm.prepare(edition, pcfg)
 
     offline = core.is_dry_run() or str(pcfg.get("provider", "")).lower() == "offline"
     try:

@@ -1,17 +1,19 @@
 # Podcast settings. Safe to edit by hand; read at the start of every run.
 
-# elevenlabs: two-voice speech, one API call per line.
+# notebooklm: the manual route (owner's choice, Dec 22). Each edition in `editions:` gets a source pack in
+#             data/notebooklm/<id>/; the owner makes the Audio Overview in NotebookLM and uploads the file
+#             (README, "Podcast"). Nothing is voiced here, so no speech credits are used.
+# elevenlabs: two-voice speech, one API call per line (the earlier route; needs ELEVENLABS_API_KEY and credits).
 # offline:    no speech, a placeholder tone per line (dry runs and tests).
-# notebooklm: placeholder for a future adapter, see podcast/tts.py.
-provider: elevenlabs
+provider: notebooklm
 
 show:
   title: The Context Window
   author: The Context Window
   description: >-
-    The twice-daily AI news briefing, read by two AI hosts. Every story links to its
-    sources on the site. This show is generated automatically: the script is written
-    and checked by AI models and the voices are synthetic.
+    The Context Window's AI news briefing as a conversation between two AI hosts. Every
+    story links to its sources on the site. Episodes are generated with Google NotebookLM
+    from the edition text and published by hand; the voices are synthetic.
   category: Technology
   subcategory: ""
   explicit: false
@@ -47,5 +49,14 @@ audio:
 # release: the MP3 is uploaded as a GitHub release asset (needs the gh CLI and a token).
 storage: repo
 max_repo_mb: 25                   # larger files always go to a release
-editions: [pm]                    # which editions get an episode: am, pm, weekly (owner's choice: evening only)
+editions: [pm, weekly]            # which editions get a source pack / episode: am, pm, weekly
+
+notebooklm:
+  # Pasted into NotebookLM's "Customize" box. Leave out to use the default in podcast/notebooklm.py.
+  prompt: >-
+    Two hosts give a calm, precise news briefing. Start with The News, then briefly cover what the companies
+    announced, then what people are talking about. Say who reported each story, and keep confirmed, reported and
+    unconfirmed claims apart. No hype, no speculation beyond the text. Do not read out links.
+  bitrate: 64k
+  loudness_lufs: -16
 retry_pending_hours: 36           # how long a later run keeps trying to make missing audio
