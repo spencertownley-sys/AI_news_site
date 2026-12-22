@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-22T00:40:48Z",
+ "updated_at": "2026-12-22T13:38:45Z",
  "first_run_at": "2026-12-06T01:32:23Z",
  "paused": false,
  "missing_secrets": [
@@ -7,92 +7,92 @@
   "THREADS_ACCESS_TOKEN"
  ],
  "last_run": {
-  "edition": "2026-12-21-pm",
-  "kind": "pm",
-  "slot": "2026-12-22T01:00:00Z",
-  "at": "2026-12-22T00:40:48Z",
+  "edition": "2026-12-22-am",
+  "kind": "am",
+  "slot": "2026-12-22T14:00:00Z",
+  "at": "2026-12-22T13:38:45Z",
   "outcome": "published",
   "mode": "full",
-  "items": 28,
+  "items": 25,
   "verifier": "nit",
-  "audio": "pending",
-  "audio_reason": "ElevenLabs quota exceeded: quota_exceeded This request exceeds your quota of 10000. You have 38 credits remaining, while 114 credits are required for this request.",
-  "cost_usd": 1.66,
+  "audio": "skipped",
+  "audio_reason": "the podcast is made for the Evening Edition and Weekly Roll-up only",
+  "cost_usd": 0.54,
   "deployed": "true",
-  "collected": 319,
+  "collected": 343,
   "draft_error": "",
   "attempts": 1,
-  "run_url": "https://github.com/spencertownley-sys/AI_news_site/actions/runs/50936227469"
+  "run_url": "https://github.com/spencertownley-sys/AI_news_site/actions/runs/51070609814"
  },
  "latest_published": {
-  "id": "2026-12-21-pm",
-  "published_at": "2026-12-22T00:39:27Z",
+  "id": "2026-12-22-am",
+  "published_at": "2026-12-22T13:38:03Z",
   "mode": "full",
-  "audio": "pending"
+  "audio": "skipped"
  },
  "collectors": {
   "lab_blogs": {
    "state": "ok",
-   "last_count": 20,
+   "last_count": 3,
    "note": "",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-22T00:40:48Z"
+   "last_ok_at": "2026-12-22T13:38:45Z"
   },
   "press_rss": {
    "state": "ok",
-   "last_count": 95,
+   "last_count": 60,
    "note": "Don't Worry About the Vase: feed failed (HTTP 403 for https://thezvi.substack.com/feed)",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-22T00:40:48Z"
+   "last_ok_at": "2026-12-22T13:38:45Z"
   },
   "arxiv": {
    "state": "ok",
-   "last_count": 0,
-   "note": "0 newly announced papers, 0 match the watchlists",
+   "last_count": 60,
+   "note": "1200 newly announced papers, 465 match the watchlists",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-22T00:40:48Z"
+   "last_ok_at": "2026-12-22T13:38:45Z"
   },
   "hf_papers": {
    "state": "ok",
    "last_count": 25,
-   "note": "2026-12-22: HTTP 400 for https://huggingface.co/api/daily_papers?date=2026-12-22&limit=100",
+   "note": "",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-22T00:40:48Z"
+   "last_ok_at": "2026-12-22T13:38:45Z"
   },
   "github_trending": {
    "state": "ok",
    "last_count": 30,
    "note": "",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-22T00:40:48Z"
+   "last_ok_at": "2026-12-22T13:38:45Z"
   },
   "hf_spaces": {
    "state": "ok",
    "last_count": 15,
    "note": "",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-22T00:40:48Z"
+   "last_ok_at": "2026-12-22T13:38:45Z"
   },
   "hn": {
    "state": "ok",
-   "last_count": 14,
+   "last_count": 9,
    "note": "",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-22T00:40:48Z"
+   "last_ok_at": "2026-12-22T13:38:45Z"
   },
   "reddit": {
    "state": "failing",
    "last_count": 0,
    "note": "Reddit is refusing this network (HTTP 403/429); skipping the remaining subreddits. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use the OAuth API (see .env.example).",
-   "consecutive_failures": 33,
+   "consecutive_failures": 34,
    "last_ok_at": ""
   },
   "bluesky": {
    "state": "ok",
-   "last_count": 51,
+   "last_count": 23,
    "note": "",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-22T00:40:48Z"
+   "last_ok_at": "2026-12-22T13:38:45Z"
   },
   "threads": {
    "state": "skipped",
@@ -112,46 +112,64 @@
    "state": "failing",
    "last_count": 0,
    "note": "SEC EDGAR refused the request (HTTP 403). It asks for a User-Agent with a contact address: set SEC_USER_AGENT, for example 'The Context Window you@example.com' (see .env.example).",
-   "consecutive_failures": 33,
+   "consecutive_failures": 34,
    "last_ok_at": ""
   },
   "policy": {
    "state": "ok",
-   "last_count": 3,
+   "last_count": 1,
    "note": "",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-22T00:40:48Z"
+   "last_ok_at": "2026-12-22T13:38:45Z"
   },
   "podcasts": {
    "state": "ok",
    "last_count": 5,
    "note": "Dwarkesh Podcast: feed failed (HTTP 403 for https://api.substack.com/feed/podcast/69345.rss)",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-22T00:40:48Z"
+   "last_ok_at": "2026-12-22T13:38:45Z"
   },
   "mastodon": {
    "state": "ok",
-   "last_count": 45,
+   "last_count": 35,
    "note": "",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-22T00:40:48Z"
+   "last_ok_at": "2026-12-22T13:38:45Z"
   },
   "ainews": {
    "state": "ok",
-   "last_count": 0,
+   "last_count": 65,
    "note": "",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-22T00:40:48Z"
+   "last_ok_at": "2026-12-22T13:38:45Z"
   },
   "techmeme": {
    "state": "ok",
-   "last_count": 16,
+   "last_count": 12,
    "note": "",
    "consecutive_failures": 0,
-   "last_ok_at": "2026-12-22T00:40:48Z"
+   "last_ok_at": "2026-12-22T13:38:45Z"
   }
  },
  "history": [
+  {
+   "edition": "2026-12-22-am",
+   "kind": "am",
+   "slot": "2026-12-22T14:00:00Z",
+   "at": "2026-12-22T13:38:45Z",
+   "outcome": "published",
+   "mode": "full",
+   "items": 25,
+   "verifier": "nit",
+   "audio": "skipped",
+   "audio_reason": "the podcast is made for the Evening Edition and Weekly Roll-up only",
+   "cost_usd": 0.54,
+   "deployed": "true",
+   "collected": 343,
+   "draft_error": "",
+   "attempts": 1,
+   "run_url": "https://github.com/spencertownley-sys/AI_news_site/actions/runs/51070609814"
+  },
   {
    "edition": "2026-12-21-pm",
    "kind": "pm",
@@ -673,24 +691,6 @@
    "draft_error": "ANTHROPIC_API_KEY is not set",
    "attempts": 1,
    "run_url": "https://github.com/spencertownley-sys/AI_news_site/actions/runs/48197118471"
-  },
-  {
-   "edition": "2026-12-08-am",
-   "kind": "am",
-   "slot": "2026-12-08T14:00:00Z",
-   "at": "2026-12-08T13:36:42Z",
-   "outcome": "published",
-   "mode": "digest",
-   "items": 18,
-   "verifier": "nit",
-   "audio": "skipped",
-   "audio_reason": "no AI-drafted edition to read",
-   "cost_usd": 0.0,
-   "deployed": "true",
-   "collected": 190,
-   "draft_error": "ANTHROPIC_API_KEY is not set",
-   "attempts": 1,
-   "run_url": "https://github.com/spencertownley-sys/AI_news_site/actions/runs/48071461582"
   }
  ]
 }
