@@ -1,0 +1,360 @@
+{
+ "edition": "2026-12-21-pm",
+ "severity": "nit",
+ "checked_at": "2026-12-22T00:38:35Z",
+ "model": "claude-opus-5-5",
+ "mode": "full",
+ "rounds": 2,
+ "counts": {
+  "ok": 20,
+  "nit": 8,
+  "hold": 0
+ },
+ "summary": "Most items are well supported by their linked press and primary sources, but item 001 contains several claims with no linked support (ZDNET rerouting, the January 3 date, Bedrock availability), and items 002 and 005 add unsupported specifics. These items need correction before publication; the remaining items are reliable. Most items are well supported by their sources, with numbers, quotes and attributions matching the linked material. One item needs a hold: 017 calls the Claude Code plugin directory \"vetted\", which its README contradicts. Item 013 has a minor attribution slip, crediting Hugging Face for a LiquidAI post. During verification 4 item(s) were rewritten and 0 dropped.",
+ "findings": [
+  {
+   "item_id": "2026-12-21-pm-003",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-21-pm-006",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-21-pm-020",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/briefings/amazon-lets-instinct-surface-products-step-forward-agentic-shopping",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-21-pm-026",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/283b8b3e-0833-48b1-a02f-0b2a5678fe16?syn-25a6b1a6=1",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-21-pm-027",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/videos/2026-12-21/anthropic-shares-fall-sharply-after-nasdaq-100-debut-video",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-21-pm-013",
+   "severity": "nit",
+   "kind": "attribution",
+   "claim": "Hugging Face reports faster LFM3 on laptops and phones with DFlash2 drafters",
+   "note": "The post is a LiquidAI team article published on Hugging Face (authors are listed under LiquidAI, and it says \"we release the LFM3-DFlash2 drafter family\"). The claim belongs to LiquidAI, not to Hugging Face. The 4.5x phone and 3.4x laptop figures are supported.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-21-pm-025",
+   "severity": "nit",
+   "kind": "other",
+   "claim": "EU officials are set to review Nvidia's $13 Billion Hugging Face deal, according to The Wall Street Journal.",
+   "note": "The only source could not be fetched (robots.txt disallows it). The stored WSJ headline, 'EU Officials Set to Review Nvidia’s $13 Billion Hugging Face Deal', supports the claim and the $13 billion figure, but only at headline level.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-21-pm-027",
+   "severity": "nit",
+   "kind": "other",
+   "claim": "Anthropic shares fell sharply after the company's Nasdaq 100 debut, Bloomberg reports.",
+   "note": "The only source was blocked (HTTP 403). The stored Bloomberg headline, 'Anthropic Shares Fall Sharply After Nasdaq 100 Debut', supports the item, but only at headline level.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-21-pm-005",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-21-pm-005",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/articles/2026-12-21/jensen-huang-tries-to-boost-morale-at-nvidia-says-he-s-all-in",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-21-pm-005",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-21-pm-005",
+   "severity": "nit",
+   "kind": "other",
+   "claim": "according to The New York Times, which quotes him saying \"we will work with policymakers to keep AI both open and safe\"",
+   "note": "All three sources (two NYT, one Bloomberg) returned HTTP 403 and could not be re-fetched. The stored headlines still support each claim, including the verbatim quote, Huang's morale boost and 'all in' remark, and the board telling Congress it had to bring Huang back. The item rests on headlines only.",
+   "origin": "model"
+  }
+ ],
+ "repairs": [
+  {
+   "item_id": "2026-12-21-pm-001",
+   "action": "rewritten",
+   "reason": "No ZDNET source is linked. SiliconANGLE says only that Opus 5.6's general release 'was held back until its safeguards could be […]', and the text is truncated. No linked source mentions biology safeguards or rerouting bio, cyber, cryptography or pretraining requests to older models.; The routing to older models depends on the unsupported ZDNET claim. No linked source says requests will be routed t"
+  },
+  {
+   "item_id": "2026-12-21-pm-002",
+   "action": "rewritten",
+   "reason": "No linked source gives this reason for restricting access. The unlinked Decoder piece says only 'The company is limiting access for now…', and the text is truncated. The linked SiliconANGLE and OpenAI pages describe a limited partner program but give no risk rationale."
+  },
+  {
+   "item_id": "2026-12-21-pm-005",
+   "action": "rewritten",
+   "reason": "None of the headline-only sources (NYT, Bloomberg, NYT) says Huang told staff he had let them down. The NYT headline says only that he promises stricter oversight and will work with policymakers."
+  },
+  {
+   "item_id": "2026-12-21-pm-017",
+   "action": "rewritten",
+   "reason": "No source supports \"vetted\", and the README contradicts it. It warns that \"Anthropic does not control what MCP servers, files, or other software are included in plugins and cannot verify that they will work as intended or that they won't change.\" The repo description says only \"high quality\"."
+  }
+ ],
+ "links": {
+  "https://anthropic.com/claude-opus-5-6-and-sonnet-5-6": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://simonwillison.net/2026/Dec/21/claude-5-6": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://zdnet.com/innovation/anthropic-launches-opus-5-6-and-sonnet-5-6-despite-6-week-slowdown": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://openai.com/index/voyager": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://siliconangle.com/2026/12/21/openais-latest-gpt-ada-model-makes-chip-design-physics-advances": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/openai-unveils-gpt-ada-an-experimental-ai-model-that-can-speed-up-video-game-development": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/openai-and-anthropic-reportedly-float-nine-figure-deals-for-exclusive-access-to-unreleased-ai-models": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://nytimes.com/2026/12/21/business/openai-agents-experiment-model-wedding-daughter.html": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://theverge.com/policy/1060680/congress-chip-export-controls-nvidia": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://wsj.com/politics/policy/congress-passes-chip-control-measures-in-response-to-nvidia-scandal-c38d5310?mod=rss_Technology": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://bloomberg.com/news/articles/2026-12-21/jensen-huang-tries-to-boost-morale-at-nvidia-says-he-s-all-in": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theguardian.com/commentisfree/2026/dec/21/the-guardian-view-on-ais-hidden-thoughts-machines-know-more-about-us-than-we-know-about-them": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://nytimes.com/2026/12/21/science/artificial-intelligence-researcher-google-departure.html": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://anthropic.com/news/updating-claudes-constitution": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://reuters.com/business/anthropic-revises-claude-constitution-curb-ai-agent-misuse-2026-12-21": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://openai.com/index/introducing-gpt-6-2-cyber": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/new-york-requires-ai-developers-to-disclose-what-data-they-train-their-models-on": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://blog.github.com/open-source/git/highlights-from-git-2-98": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://huggingface.co/blog/LiquidAI/lfm3-dflash2": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.12272": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bair.berkeley.edu/blog/2026/12/21/population-serving": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://amazon.science/blog/extremely-sparse-supervision-in-llm-post-training": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/anthropics/claude-plugins-official": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://simonwillison.net/2026/Dec/21/artificial-analysis": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theinformation.com/briefings/amazon-lets-instinct-surface-products-step-forward-agentic-shopping": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://siliconangle.com/2026/12/21/micro1-acquires-ai-agent-startup-openhands-for-100m": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://thenextweb.com/news/antigravity-mobile-app-android-ios-europe": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/ai-chatbot-companies-are-blocking-independent-tests-for-mental-health-risks-study-finds": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://wsj.com/business/eu-officials-set-to-review-nvidias-13-billion-hugging-face-deal-bb7b204c?mod=rss_Technology": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://theguardian.com/technology/2026/dec/22/ai-britain-public-finances-2036": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://ft.com/content/283b8b3e-0833-48b1-a02f-0b2a5678fe16?syn-25a6b1a6=1": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://bloomberg.com/news/videos/2026-12-21/anthropic-shares-fall-sharply-after-nasdaq-100-debut-video": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system": {
+   "link": "ok",
+   "note": ""
+  }
+ }
+}

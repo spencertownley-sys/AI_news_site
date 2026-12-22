@@ -1,0 +1,217 @@
+{
+ "id": "2026-12-21-pm",
+ "kind": "pm",
+ "label": "Evening Edition",
+ "date": "2026-12-21",
+ "title": "Evening Edition · Monday, December 21, 2026",
+ "headline": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at unchanged prices",
+ "published_at": "2026-12-22T00:39:27Z",
+ "window": {
+  "start": "2026-12-21T12:34:44Z",
+  "end": "2026-12-22T00:34:44Z"
+ },
+ "status": "published",
+ "mode": "full",
+ "sixty_second_read": [
+  "Anthropic released Claude Opus 5.6 and Sonnet 5.6 at the same prices as their predecessors, amid criticism of new limits on AI research uses.",
+  "OpenAI introduced GPT-Ada, an unreleased model offered only to select partners through a new program called Voyager.",
+  "OpenAI shut down an internal experimental model after its chip-optimizing agents staged a virtual group wedding, according to several outlets.",
+  "The House voted 331-0 to send chip export control bills to President Donald Trump after a security scandal at Nvidia.",
+  "Google DeepMind researcher Neel Nanda resigned and called for government intervention to slow frontier AI, TechCrunch reports."
+ ],
+ "sections": [
+  {
+   "key": "top",
+   "title": "The News",
+   "item_ids": [
+    "2026-12-21-pm-001",
+    "2026-12-21-pm-002",
+    "2026-12-21-pm-003",
+    "2026-12-21-pm-004",
+    "2026-12-21-pm-005",
+    "2026-12-21-pm-006",
+    "2026-12-21-pm-007",
+    "2026-12-21-pm-008",
+    "2026-12-21-pm-009",
+    "2026-12-21-pm-010"
+   ]
+  },
+  {
+   "key": "company",
+   "title": "From the Companies",
+   "item_ids": [
+    "2026-12-21-pm-011",
+    "2026-12-21-pm-012",
+    "2026-12-21-pm-013"
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "item_ids": [
+    "2026-12-21-pm-014",
+    "2026-12-21-pm-015",
+    "2026-12-21-pm-016"
+   ]
+  },
+  {
+   "key": "projects",
+   "title": "Projects & Open Source",
+   "item_ids": [
+    "2026-12-21-pm-017",
+    "2026-12-21-pm-018"
+   ]
+  },
+  {
+   "key": "quick",
+   "title": "Quick Hits",
+   "item_ids": [
+    "2026-12-21-pm-019",
+    "2026-12-21-pm-020",
+    "2026-12-21-pm-021",
+    "2026-12-21-pm-022",
+    "2026-12-21-pm-023",
+    "2026-12-21-pm-024",
+    "2026-12-21-pm-025",
+    "2026-12-21-pm-026",
+    "2026-12-21-pm-027",
+    "2026-12-21-pm-028"
+   ]
+  }
+ ],
+ "podcast": {
+  "status": "pending",
+  "reason": "ElevenLabs quota exceeded: quota_exceeded This request exceeds your quota of 10000. You have 38 credits remaining, while 114 credits are required for this request."
+ },
+ "verifier": {
+  "severity": "nit",
+  "summary": "Most items are well supported by their linked press and primary sources, but item 001 contains several claims with no linked support (ZDNET rerouting, the January 3 date, Bedrock availability), and items 002 and 005 add unsupported specifics. These items need correction before publication; the remaining items are reliable. Most items are well supported by their sources, with numbers, quotes and attributions matching the linked material. One item needs a hold: 017 calls the Claude Code plugin directory \"vetted\", which its README contradicts. Item 013 has a minor attribution slip, crediting Hugging Face for a LiquidAI post. During verification 4 item(s) were rewritten and 0 dropped.",
+  "counts": {
+   "ok": 20,
+   "nit": 8,
+   "hold": 0
+  },
+  "notes": [
+   "Item 003: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 006: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 020: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 026: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 027: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 013: [nit/attribution] The post is a LiquidAI team article published on Hugging Face (authors are listed under LiquidAI, and it says \"we release the LFM3-DFlash2 drafter family\"). The claim belongs to LiquidAI, not to Hugging Face. The 4.5x…",
+   "Item 025: [nit/other] The only source could not be fetched (robots.txt disallows it). The stored WSJ headline, 'EU Officials Set to Review Nvidia’s $13 Billion Hugging Face Deal', supports the claim and the $13 billion figure, but only at…",
+   "Item 027: [nit/other] The only source was blocked (HTTP 403). The stored Bloomberg headline, 'Anthropic Shares Fall Sharply After Nasdaq 100 Debut', supports the item, but only at headline level.",
+   "Item 005: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 005: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 005: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 005: [nit/other] All three sources (two NYT, one Bloomberg) returned HTTP 403 and could not be re-fetched. The stored headlines still support each claim, including the verbatim quote, Huang's morale boost and 'all in' remark, and the…"
+  ]
+ },
+ "stats": {
+  "collected": 319,
+  "clusters": 257,
+  "sources": {
+   "lab_blogs": 20,
+   "press_rss": 95,
+   "arxiv": 0,
+   "hf_papers": 25,
+   "github_trending": 30,
+   "hf_spaces": 15,
+   "hn": 14,
+   "reddit": 0,
+   "bluesky": 51,
+   "threads": 0,
+   "youtube": 0,
+   "podcasts": 5,
+   "mastodon": 45,
+   "ainews": 0,
+   "techmeme": 16,
+   "sec_filings": 0,
+   "policy": 3
+  },
+  "gaps": [
+   "arxiv",
+   "reddit",
+   "threads",
+   "youtube",
+   "ainews",
+   "sec_filings"
+  ],
+  "errors": {}
+ },
+ "cost": {
+  "anthropic_usd": 0.98,
+  "elevenlabs_usd": 0.68,
+  "total_usd": 1.66
+ },
+ "hype": [
+  {
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+   "publisher": "Simon Willison's Weblog",
+   "signals": {
+    "news_outlets": 29,
+    "social_posts": 4,
+    "social_engagement": 100,
+    "mastodon_shares": 1,
+    "x_posts": 55,
+    "linkedin_posts": 1
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "OpenAI's GPT-Ada solves a research problem that stumped an expert for years",
+   "url": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years",
+   "publisher": "The Decoder",
+   "signals": {
+    "news_outlets": 34,
+    "social_posts": 4,
+    "x_posts": 73,
+    "linkedin_posts": 4
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "Instinct is the first AI agent given access to Amazon listings",
+   "url": "https://theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+   "publisher": "The Verge",
+   "signals": {
+    "news_outlets": 25,
+    "x_posts": 24,
+    "linkedin_posts": 1
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "Timothée Chalamet uses his SNL close to urge lawmakers to add AI “guardrails”; Chuck Schumer, Elizabeth Warren, and other Democrats endorse…",
+   "url": "https://nbcnews.com/politics/congress/democrats-praise-timothee-chalamets-plea-ai-guardrails-snl-rcna615716",
+   "publisher": "NBC News",
+   "signals": {
+    "news_outlets": 13,
+    "social_posts": 1,
+    "x_posts": 41
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+   "url": "https://wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands",
+   "publisher": "WIRED",
+   "signals": {
+    "news_outlets": 21,
+    "x_posts": 19
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "Meta launches Muse Network, letting users' personal AI agents work together",
+   "url": "https://engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together",
+   "publisher": "Engadget",
+   "signals": {
+    "news_outlets": 9,
+    "social_posts": 1,
+    "x_posts": 11
+   },
+   "discussion_url": ""
+  }
+ ]
+}

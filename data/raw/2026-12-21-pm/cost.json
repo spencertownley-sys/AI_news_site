@@ -1,0 +1,86 @@
+{
+ "anthropic_usd": 0.9784,
+ "elevenlabs_usd": 0.6831,
+ "calls": [
+  {
+   "provider": "anthropic",
+   "usd": 0.3463,
+   "stage": "draft",
+   "model": "claude-opus-5-5",
+   "input_tokens": 29651,
+   "output_tokens": 11384,
+   "stop_reason": "end_turn"
+  },
+  {
+   "provider": "anthropic",
+   "usd": 0.1746,
+   "stage": "verify",
+   "model": "claude-opus-5-5",
+   "input_tokens": 30742,
+   "output_tokens": 2580,
+   "stop_reason": "end_turn"
+  },
+  {
+   "provider": "anthropic",
+   "usd": 0.0984,
+   "stage": "verify",
+   "model": "claude-opus-5-5",
+   "input_tokens": 17223,
+   "output_tokens": 1477,
+   "stop_reason": "end_turn"
+  },
+  {
+   "provider": "anthropic",
+   "usd": 0.0322,
+   "stage": "verify",
+   "model": "claude-opus-5-5",
+   "input_tokens": 4652,
+   "output_tokens": 678,
+   "stop_reason": "end_turn"
+  },
+  {
+   "provider": "anthropic",
+   "usd": 0.0328,
+   "stage": "verify",
+   "model": "claude-opus-5-5",
+   "input_tokens": 6151,
+   "output_tokens": 409,
+   "stop_reason": "end_turn"
+  },
+  {
+   "provider": "anthropic",
+   "usd": 0.0836,
+   "stage": "draft",
+   "model": "claude-opus-5-5",
+   "input_tokens": 12618,
+   "output_tokens": 1658,
+   "stop_reason": "end_turn"
+  },
+  {
+   "provider": "anthropic",
+   "usd": 0.0701,
+   "stage": "verify",
+   "model": "claude-opus-5-5",
+   "input_tokens": 12440,
+   "output_tokens": 1016,
+   "stop_reason": "end_turn"
+  },
+  {
+   "provider": "anthropic",
+   "usd": 0.1404,
+   "stage": "script",
+   "model": "claude-opus-5-5",
+   "input_tokens": 6809,
+   "output_tokens": 5658,
+   "stop_reason": "end_turn"
+  },
+  {
+   "provider": "elevenlabs",
+   "usd": 0.6831,
+   "stage": "audio",
+   "characters": 4554,
+   "note": "partial; lines are cached"
+  }
+ ],
+ "total_usd": 1.6615
+}
