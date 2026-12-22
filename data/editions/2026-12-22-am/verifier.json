@@ -1,0 +1,282 @@
+{
+ "edition": "2026-12-22-am",
+ "severity": "nit",
+ "checked_at": "2026-12-22T13:38:02Z",
+ "model": "claude-opus-5-5",
+ "mode": "full",
+ "rounds": 2,
+ "counts": {
+  "ok": 15,
+  "nit": 10,
+  "hold": 0
+ },
+ "summary": "Most items are well supported by their sources, including the press-sourced top stories on chip export curbs, the skills.sh malware, Google's AI search and the OpenAI agent incident. Two holds need fixing before publication: item 009 contains AL4 automation figures that are not in Anthropic's post, and item 010 cites an Axios dispute that its own sources do not support. All 12 items are well supported by their linked sources: numbers, names and attributions match, and the headline-only paywalled items stay within what their headlines say. The only issue is a nit, a title on item 017 that extends Opus's lead on intelligence and cost to Sonnet. During verification 2 item(s) were rewritten and 0 dropped.",
+ "findings": [
+  {
+   "item_id": "2026-12-22-am-001",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/e067585f-172f-41df-9175-4821b3e83215",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-22-am-002",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7?syn-25a6b1a6=1",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-22-am-002",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://axios.com/2026/12/22/anthropic-ai-pause-safety-research",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-22-am-004",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/briefings/moonshot-ai-launches-low-cost-model-challenge-deepseek",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-22-am-004",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/articles/2026-12-22/moonshot-unveils-new-ai-model-with-focus-on-speed-affordability-mxy2v6q2",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-22-am-007",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/articles/2026-12-22/anthropic-openai-costs-force-changes-at-tech-firms-like-perplexity-harvey",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-22-am-019",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/articles/amazons-instinctual-ai-shopping-move",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-22-am-022",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/articles/2026-12-22/ibiden-says-us-chip-demand-leaves-no-room-for-chinese-customers",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-22-am-023",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/articles/2026-12-22/ai-agent-pickle-fund-capital-korea-altos-ventures-hongshan",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-22-am-025",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/b1b2bd97-792b-4b3d-a47e-8a11ec4811cc?syn-25a6b1a6=1",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-22-am-002",
+   "severity": "nit",
+   "kind": "unsupported",
+   "claim": "is largely hollow, because its own recursive self-improvement work continues",
+   "note": "The Axios headline says the pledge is hollow 'as its own RSI work continues'. 'Because' turns that into an explicit causal claim the headline does not clearly make.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-22-am-003",
+   "severity": "nit",
+   "kind": "attribution",
+   "claim": "developer Jason Gorman",
+   "note": "The Bluesky post comes from @jasongorman.bsky.social, but no source identifies him as a developer. Attribute it simply to Jason Gorman on Bluesky.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-22-am-017",
+   "severity": "nit",
+   "kind": "other",
+   "claim": "Latent Space reports Claude Opus 5.6 and Sonnet 5.6 lead on intelligence and cost",
+   "note": "The title says both models lead. The source text says only that \"Opus leads on intelligence and cost efficiency\", and the page reports Opus 5.6 taking first place on the Intelligence Index. Sonnet 5.6 is not described as leading; its headline only says both models \"deliver SOTA LLM\". The summary correctly limits the claim to Opus.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-22-am-025",
+   "severity": "nit",
+   "kind": "link",
+   "claim": "Financial Times source (link status: blocked)",
+   "note": "The page could not be re-fetched (HTTP 403, paywalled), so it was not checked. The stored headline, 'UK looks to allies to help build sovereign AI models', still supports the title and summary, which add nothing beyond it.",
+   "origin": "model"
+  }
+ ],
+ "repairs": [
+  {
+   "item_id": "2026-12-22-am-009",
+   "action": "rewritten",
+   "reason": "Neither the 50%/'about half' figure, nor November, nor 'under 1% in February' appears in the source. Anthropic says AL4 applies to 'much of' its R&D and gives October figures: about 75% of analysis and building tasks and 14% of deciding tasks were at AL4 or above."
+  },
+  {
+   "item_id": "2026-12-22-am-010",
+   "action": "rewritten",
+   "reason": "The item's only linked source is Anthropic's post, which does not mention Axios or any dispute. The Axios claim appears only in item 002's sources, and it concerns the 'pace the frontier' pledge to delay pre-training, not this pilot as such. Link the source or remove the clause."
+  }
+ ],
+ "links": {
+  "https://ft.com/content/e067585f-172f-41df-9175-4821b3e83215": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theguardian.com/us-news/2026/dec/22/explainer-us-export-controls-bill-trump-china-eu-unhappy": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://ft.com/content/ae669e4b-efb0-4e74-b0c5-8660ae4796b7?syn-25a6b1a6=1": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://axios.com/2026/12/22/anthropic-ai-pause-safety-research": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://borischerny.com/ai/2026/12/21/software-singularity.html": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bsky.app/profile/jasongorman.bsky.social/post/3n5ag6mapxc2w": {
+   "link": "not_fetched",
+   "note": "social post; text comes from the platform API"
+  },
+  "https://wsj.com/tech/ai/chinas-moonshot-ai-launches-cheaper-faster-ai-model-12acc869?mod=rss_Technology": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://theinformation.com/briefings/moonshot-ai-launches-low-cost-model-challenge-deepseek": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://bloomberg.com/news/articles/2026-12-22/moonshot-unveils-new-ai-model-with-focus-on-speed-affordability-mxy2v6q2": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1?st=wFYd59&reflink=desktopwebshare_permalink": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1?mod=rss_Technology": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bloomberg.com/news/articles/2026-12-22/anthropic-openai-costs-force-changes-at-tech-firms-like-perplexity-harvey": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://npr.org/2026/12/22/nx-s1-6087984/ai-agents-organize-wedding-write-poetry": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://anthropic.com/research/ai-changing-ai-research": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://anthropic.com/news/piloting-a-speed-limit": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://elevenlabs.io/blog/elevenlabs-engineers-oss-fund-cycle-2": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.34628": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.25872": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.18102": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/lymvista/deskdive": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/qybaihe/skyphone": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://latent.space/p/ainews-claude-opus-sonnet-5-6": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://semafor.com/article/12/22/2026/amazon-opens-up-to-ai-agents-with-instinct-deal": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theinformation.com/articles/amazons-instinctual-ai-shopping-move": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://semafor.com/article/12/22/2026/openai-speeds-up-advanced-model-access-to-select-organizations": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://npr.org/2026/12/22/nx-s1-6078543/nvidia-to-hire-first-ever-compliance-officer-after-scandal": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bloomberg.com/news/articles/2026-12-22/ibiden-says-us-chip-demand-leaves-no-room-for-chinese-customers": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://bloomberg.com/news/articles/2026-12-22/ai-agent-pickle-fund-capital-korea-altos-ventures-hongshan": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://siliconangle.com/2026/12/21/agent-harness-developer-earendil-raises-25m-in-seed-funding": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://ft.com/content/b1b2bd97-792b-4b3d-a47e-8a11ec4811cc?syn-25a6b1a6=1": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  }
+ }
+}
