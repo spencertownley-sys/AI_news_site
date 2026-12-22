@@ -80,8 +80,9 @@
   }
  ],
  "podcast": {
-  "status": "pending",
-  "reason": "ElevenLabs quota exceeded: quota_exceeded This request exceeds your quota of 10000. You have 38 credits remaining, while 114 credits are required for this request."
+  "status": "awaiting",
+  "reason": "waiting for a NotebookLM episode: add data/audio/inbox/2026-12-21-pm.mp3 (see README, 'Podcast')",
+  "provider": "notebooklm"
  },
  "verifier": {
   "severity": "nit",

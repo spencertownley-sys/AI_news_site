@@ -36,6 +36,7 @@ def source_text(markdown: str, label: str, date: str) -> str:
     text = markdown.split("\n## Sources", 1)[0]
     text = re.sub(r"\[([^\]]+)\]\((?:https?://|/)[^)\s]*\)", r"\1", text)   # [text](url) -> text
     text = re.sub(r"<[^>]+>", "", text)                                     # stray html
+    text = re.sub(r"\A\s*# [^\n]*\n", "", text)                            # the edition's own title line
     text = re.sub(r"\n{3,}", "\n\n", text).strip()
     return f"# The Context Window: {label}, {date}\n\n{text}\n"
 
