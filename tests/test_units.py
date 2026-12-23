@@ -320,3 +320,26 @@ def test_hype_gap_splits_loud_from_reported(tmp_path, monkeypatch):
     gap = hypegap.build(date(2026, 12, 21), ["2026-12-20-am"])
     assert [h["title"] for h in gap["loud_unreported"]] == ["Ask HN: a busy thread"]
     assert [q["title"] for q in gap["reported_quiet"]] == ["Quiet story"]
+
+
+def test_aggregator_links_to_a_research_org_or_a_blog_are_not_press(sandbox, monkeypatch):
+    from datetime import timedelta
+
+    from collectors import press_rss
+    from collectors.common import Ctx, Watchlists
+
+    ed = core.resolve_edition("pm", fresh=True)
+    when = core.parse_iso(ed.window_end) - timedelta(hours=1)
+    links = {"epoch": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+             "blog": "https://someone.substack.com/p/ai-agents-and-oversight",
+             "news": "https://www.theguardian.com/technology/2026/dec/23/ai-chips",
+             "other": "https://example-news.org/ai-model-launch"}
+    entries = [{"title": f"AI model news {k}", "link": "https://www.techmeme.com/x",
+                "summary": f'<a href="{u}">story</a>'} for k, u in links.items()]
+    monkeypatch.setattr(press_rss, "read_feed", lambda ctx, url: entries)
+    monkeypatch.setattr(press_rss, "entry_date", lambda e: when)
+    ctx = Ctx(name="press_rss", edition=ed, window_start=core.parse_iso(ed.window_start),
+              window_end=core.parse_iso(ed.window_end), watch=Watchlists())
+    feed = {"name": "Techmeme", "url": "https://www.techmeme.com/feed.xml", "aggregator": True}
+    tiers = {i["title"].rsplit(" ", 1)[1]: i["raw"]["tier"] for i in press_rss.collect_feeds(ctx, [feed], "press_rss")}
+    assert tiers == {"epoch": "primary", "blog": "social", "news": "press", "other": "press"}

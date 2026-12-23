@@ -235,3 +235,9 @@ Choices made where the brief was silent or where reality forced a change. One li
   included because it is the natural single weekly episode. Headline digests get no pack. The ElevenLabs code is
   kept; `ELEVENLABS_API_KEY` is only reported missing when `provider: elevenlabs`. The Dec 21 Evening Edition's
   ElevenLabs episode stayed `pending` (quota exhausted) and is no longer retried once it is 36 hours old.
+- **Aggregator links to research orgs and blogs are not press** (Dec 23). The Dec 23 Morning Brief was held because
+  Techmeme linked to Epoch AI's own analysis and every aggregator link was tiered `press`; the verifier rightly said
+  it was not a news report. `press_rss` now tiers an aggregator's link as primary when the domain is in `orgs.yaml`
+  (Epoch AI added), and as unvetted social when it is a personal blog, preprint or code host (Substack, Medium,
+  github.io, arXiv, LessWrong, `.edu`, `.gov` and similar); other unknown domains stay press so niche newsrooms are
+  not lost.

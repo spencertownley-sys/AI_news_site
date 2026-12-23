@@ -36,6 +36,10 @@ OUTLETS = {
     "9to5mac.com": "9to5Mac", "macrumors.com": "MacRumors", "theregister.com": "The Register",
     "x.com": "X", "twitter.com": "X", "bsky.app": "Bluesky", "threads.com": "Threads",
 }
+# Where an aggregator links to a personal blog, a preprint or a code host, the page is the author's own, not a
+# newsroom's report, so it is not press. (A research organisation's site goes in orgs.yaml as a primary source.)
+NON_NEWS_HOSTS = ("substack.com", "medium.com", "github.io", "github.com", "lesswrong.com", "alignmentforum.org",
+                  "arxiv.org", "huggingface.co", "wordpress.com", "blogspot.com", "ghost.io")
 SOCIAL_HOSTS = {"x.com", "twitter.com", "bsky.app", "threads.com", "threads.net", "linkedin.com",
                 "youtube.com", "facebook.com", "instagram.com"}
 
@@ -85,6 +89,9 @@ def collect_feeds(ctx: Ctx, feeds: list[dict], source_name: str, default_tier: s
                     continue
                 publisher = outlet_name(link)
                 raw.update({"via": feed["name"], "paywalled": True})
+                host = domain_of(link)
+                if host.endswith((".edu", ".gov")) or any(host == h or host.endswith("." + h) for h in NON_NEWS_HOSTS):
+                    raw["unvetted"] = True
                 summary = ""
             else:
                 summary = "" if feed.get("paywalled") else entry_summary(e)
@@ -93,7 +100,8 @@ def collect_feeds(ctx: Ctx, feeds: list[dict], source_name: str, default_tier: s
             items.append(ctx.item(
                 id=f"{source_name}:{link}", url=link, title=title, summary=summary,
                 author=e.get("author", "") or publisher, published_at=dt,
-                tier=ctx.watch.tier_for(link, feed.get("tier", default_tier)) if aggregator
+                tier=("social" if raw.get("unvetted") and ctx.watch.tier_for(link, "x") == "x"
+                      else ctx.watch.tier_for(link, feed.get("tier", default_tier))) if aggregator
                 else feed.get("tier", default_tier), publisher=publisher, raw=raw,
             ))
             kept += 1
