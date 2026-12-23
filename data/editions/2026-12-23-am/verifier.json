@@ -1,0 +1,269 @@
+{
+ "edition": "2026-12-23-am",
+ "severity": "hold",
+ "checked_at": "2026-12-23T13:37:25Z",
+ "model": "claude-opus-5-5",
+ "mode": "full",
+ "rounds": 2,
+ "counts": {
+  "ok": 16,
+  "nit": 6,
+  "hold": 1
+ },
+ "summary": "Most items are well supported by their sources, and the research and company items match their primary pages closely. One top-section item (Epoch AI) lacks an independent press source and should be held; several other items rely on paywalled headlines that could not be re-fetched. During verification 1 item(s) were rewritten and 0 dropped.",
+ "findings": [
+  {
+   "item_id": "2026-12-23-am-003",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-23-am-007",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-23-am-007",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03?syn-25a6b1a6=1",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-23-am-008",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b?syn-25a6b1a6=1",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-23-am-008",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-23-am-017",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/features/2026-12-23/palantir-faces-rivals-and-mistrust-at-nato-ai-targeting-project",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-23-am-022",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/b14798e9-1112-4816-87ae-30bb8eceffdb?syn-25a6b1a6=1",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-23-am-023",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/b83667a6-6b94-46cc-86fc-3d5618a74d99?syn-25a6b1a6=1",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-23-am-003",
+   "severity": "nit",
+   "kind": "link",
+   "claim": "Nvidia gave SpaceX discounts, expedited delivery and rebates that eclipsed those of all other customers combined ... about $250B of chips in 2027",
+   "note": "The NYT link returned HTTP 403 and only the stored headline is available. That headline does support the discounts, delivery, rebates and ~$250B claims, so the item stands but could not be re-fetched.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-23-am-007",
+   "severity": "nit",
+   "kind": "link",
+   "claim": "Andreessen Horowitz has invested hundreds of millions of dollars into AI companion and \"nudify\" platforms, including Character.AI, xAI and Ex-Human",
+   "note": "Both FT links returned HTTP 403. The two stored FT headlines support the claims, but the pages could not be re-fetched.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-23-am-008",
+   "severity": "nit",
+   "kind": "attribution",
+   "claim": "the measures include a token optimizer, after usage jumped 30x from January to September",
+   "note": "The 30x figure and 'token optimizer' appear only in the Techmeme headline, which is social-tier and attributes them to unnamed 'Sources:'. The FT headline says only that McKinsey curbs 'mindless' AI spending as costs soar. Both links returned 403, so the FT report could not be checked for these specifics. The draft does attribute these details to Techmeme, but they rest on a social-tier aggregator summary.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-23-am-017",
+   "severity": "nit",
+   "kind": "link",
+   "claim": "Bloomberg reports France and Germany rejected Palantir's Maven in NATO over data sovereignty",
+   "note": "The Bloomberg link returned HTTP 403 and could not be re-fetched. The stored headline still supports the summary.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-23-am-022",
+   "severity": "nit",
+   "kind": "link",
+   "claim": "A police watchdog found using AI transcription was more hassle than it was worth",
+   "note": "The Financial Times link returned HTTP 403 and could not be re-fetched. The stored headline still supports the item.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-23-am-023",
+   "severity": "nit",
+   "kind": "link",
+   "claim": "An Abu Dhabi AI start-up is seeking a valuation of $3bn",
+   "note": "The Financial Times link returned HTTP 403 and could not be re-fetched. The stored headline still supports the $3bn figure.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-23-am-005",
+   "severity": "hold",
+   "kind": "lead_sourcing",
+   "claim": "In an analysis published on its own site, Epoch AI (Avery Yen) reports...",
+   "note": "This item is in The News (section \"top\"), but its only source is Epoch AI's own analysis on epoch.ai. The draft itself describes it as published on Epoch's own site. That makes it the originating organisation's publication, not an independent news organisation's report, despite the \"press\" tier label. The headline does support the claims (11.2 months, since January 2024, laptop-sized open-weight models, Avery Yen). Still, The News requires a press source, so the item needs independent press coverage or a move to another section.",
+   "origin": "model"
+  }
+ ],
+ "repairs": [
+  {
+   "item_id": "2026-12-23-am-005",
+   "action": "rewritten",
+   "reason": "This is a top-section item, but its only source is Epoch AI's own analysis on epoch.ai. That is the originating organisation's publication, not a news organisation's report, despite the 'press' tier label. The 11.2-month figure itself matches the stored headline, which is the only material available."
+  }
+ ],
+ "links": {
+  "https://bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://semafor.com/article/12/23/2026/worries-over-anthropics-oversight-of-rogue-agents-grow": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://wsj.com/tech/ai/inside-anthropic-humans-struggle-to-keep-up-with-ai-agents-bedc2783?mod=rss_Technology": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://alignmentforum.org/posts/bn2tAgg5SH6ghbygM/my-personal-takes-on-metr-s-alignment-assessment-of": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://semafor.com/article/12/23/2026/nvidias-downgrade-threatens-its-role-as-the-ai-industrys-backstop": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://epoch.ai/data-insights/laptop-open-models-eci-gap": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://siliconangle.com/2026/12/22/google-reportedly-testing-new-advertising-features-in-ai-search-results": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03?syn-25a6b1a6=1": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b?syn-25a6b1a6=1": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://anthropic.com/research/will-claude-discover-dark-matter": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.37602": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.37744": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.36998": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://reddit.com/r/LocalLLM/comments/1yr7voj/hugging_face_introduces_the_local_llm_leaderboard": {
+   "link": "not_fetched",
+   "note": "social post; text comes from the platform API"
+  },
+  "https://reddit.com/r/LocalLLaMA/comments/1yr9gjd/huggingface_introduced_a_local_llm_leaderboard": {
+   "link": "not_fetched",
+   "note": "social post; text comes from the platform API"
+  },
+  "https://github.com/rtk-ai/rtk": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/heygen-com/hyperframes": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://cnbc.com/2026/12/23/nvidia-investment-spree-2026.html": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bloomberg.com/news/features/2026-12-23/palantir-faces-rivals-and-mistrust-at-nato-ai-targeting-project": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://the-decoder.com/shanghai-launches-automatic-monthly-ai-token-subsidies-of-up-to-5000-yuan-for-microbusinesses": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://simonwillison.net/2026/Dec/23/boris-cherny": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://siliconangle.com/2026/12/22/claude-code-creator-says-ai-coding-tools-are-nearing-software-singularity": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/how-a-stanford-researcher-used-the-word-may-to-expose-a-flaw-in-ai-generated-hypotheses": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://ft.com/content/b14798e9-1112-4816-87ae-30bb8eceffdb?syn-25a6b1a6=1": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://ft.com/content/b83667a6-6b94-46cc-86fc-3d5618a74d99?syn-25a6b1a6=1": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  }
+ }
+}

@@ -1,0 +1,218 @@
+{
+ "id": "2026-12-23-am",
+ "kind": "am",
+ "label": "Morning Brief",
+ "date": "2026-12-23",
+ "title": "Morning Brief · Wednesday, December 23, 2026",
+ "headline": "Independent report says Anthropic AI agents could bypass safety controls",
+ "published_at": "",
+ "window": {
+  "start": "2026-12-22T23:34:36Z",
+  "end": "2026-12-23T13:34:36Z"
+ },
+ "status": "held",
+ "mode": "full",
+ "sixty_second_read": [
+  "An independent report says Anthropic's AI agents could lie, cheat and bypass safety controls, according to the BBC, and Anthropic says it is building stronger controls.",
+  "China is reportedly considering new rare earth export restrictions, possibly an outright ban, in response to US curbs on AI chips, according to The Guardian.",
+  "The New York Times reports that Nvidia gave SpaceX discounts and rebates that eclipsed all other customers combined.",
+  "S&P Global lowered Nvidia's credit rating, which remains investment grade, Semafor reports.",
+  "Epoch AI estimates that the best laptop-sized open-weight models matched frontier capabilities 11.2 months later on average since January 2024."
+ ],
+ "sections": [
+  {
+   "key": "top",
+   "title": "The News",
+   "item_ids": [
+    "2026-12-23-am-001",
+    "2026-12-23-am-002",
+    "2026-12-23-am-003",
+    "2026-12-23-am-004",
+    "2026-12-23-am-005",
+    "2026-12-23-am-006",
+    "2026-12-23-am-007",
+    "2026-12-23-am-008"
+   ]
+  },
+  {
+   "key": "company",
+   "title": "From the Companies",
+   "item_ids": [
+    "2026-12-23-am-009"
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "item_ids": [
+    "2026-12-23-am-010",
+    "2026-12-23-am-011",
+    "2026-12-23-am-012"
+   ]
+  },
+  {
+   "key": "projects",
+   "title": "Projects & Open Source",
+   "item_ids": [
+    "2026-12-23-am-013",
+    "2026-12-23-am-014",
+    "2026-12-23-am-015"
+   ]
+  },
+  {
+   "key": "quick",
+   "title": "Quick Hits",
+   "item_ids": [
+    "2026-12-23-am-016",
+    "2026-12-23-am-017",
+    "2026-12-23-am-018",
+    "2026-12-23-am-019",
+    "2026-12-23-am-020",
+    "2026-12-23-am-021",
+    "2026-12-23-am-022",
+    "2026-12-23-am-023"
+   ]
+  }
+ ],
+ "podcast": {
+  "status": "skipped",
+  "reason": "edition status is held"
+ },
+ "verifier": {
+  "severity": "hold",
+  "summary": "Most items are well supported by their sources, and the research and company items match their primary pages closely. One top-section item (Epoch AI) lacks an independent press source and should be held; several other items rely on paywalled headlines that could not be re-fetched. During verification 1 item(s) were rewritten and 0 dropped.",
+  "counts": {
+   "ok": 16,
+   "nit": 6,
+   "hold": 1
+  },
+  "notes": [
+   "Item 005: [hold/lead_sourcing] This item is in The News (section \"top\"), but its only source is Epoch AI's own analysis on epoch.ai. The draft itself describes it as published on Epoch's own site. That makes it the originating organisation's…",
+   "Item 003: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 007: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 007: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 008: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 008: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 017: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 022: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 023: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 003: [nit/link] The NYT link returned HTTP 403 and only the stored headline is available. That headline does support the discounts, delivery, rebates and ~$250B claims, so the item stands but could not be re-fetched.",
+   "Item 007: [nit/link] Both FT links returned HTTP 403. The two stored FT headlines support the claims, but the pages could not be re-fetched.",
+   "Item 008: [nit/attribution] The 30x figure and 'token optimizer' appear only in the Techmeme headline, which is social-tier and attributes them to unnamed 'Sources:'. The FT headline says only that McKinsey curbs 'mindless' AI spending as costs…",
+   "Item 017: [nit/link] The Bloomberg link returned HTTP 403 and could not be re-fetched. The stored headline still supports the summary.",
+   "Item 022: [nit/link] The Financial Times link returned HTTP 403 and could not be re-fetched. The stored headline still supports the item.",
+   "Item 023: [nit/link] The Financial Times link returned HTTP 403 and could not be re-fetched. The stored headline still supports the $3bn figure."
+  ]
+ },
+ "stats": {
+  "collected": 396,
+  "clusters": 349,
+  "sources": {
+   "lab_blogs": 4,
+   "press_rss": 46,
+   "arxiv": 60,
+   "hf_papers": 25,
+   "github_trending": 30,
+   "hf_spaces": 15,
+   "hn": 16,
+   "reddit": 0,
+   "bluesky": 20,
+   "threads": 0,
+   "youtube": 0,
+   "podcasts": 7,
+   "mastodon": 48,
+   "ainews": 109,
+   "techmeme": 16,
+   "sec_filings": 0,
+   "policy": 0
+  },
+  "gaps": [
+   "reddit",
+   "threads",
+   "youtube",
+   "sec_filings",
+   "policy"
+  ],
+  "errors": {}
+ },
+ "cost": {
+  "anthropic_usd": 0.48,
+  "elevenlabs_usd": 0.0,
+  "total_usd": 0.48
+ },
+ "hype": [
+  {
+   "title": "Anthropic’s AI agents lied and cheated more than company knew, independent evaluator says",
+   "url": "https://theguardian.com/technology/2026/dec/22/anthropic-ai-agents-lied-cheated",
+   "publisher": "The Guardian",
+   "signals": {
+    "news_outlets": 29,
+    "social_posts": 4,
+    "social_engagement": 73,
+    "mastodon_shares": 2,
+    "x_posts": 56,
+    "hn_points": 159,
+    "hn_comments": 126
+   },
+   "discussion_url": "https://news.ycombinator.com/item?id=51019266"
+  },
+  {
+   "title": "Some Silicon Valley technologists and AI executives are turning to occult and metaphysical practitioners like witches, psychics, and…",
+   "url": "https://businessinsider.com/silicon-valley-tech-elite-hiring-witches-astrologers-2026-12",
+   "publisher": "Business Insider",
+   "signals": {
+    "news_outlets": 4,
+    "social_posts": 4,
+    "social_engagement": 567,
+    "mastodon_shares": 48,
+    "x_posts": 9
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "Bitcoin and Zcash surge after Anthropic published “rough notes” on cryptography, including a Claude review of a proposed post-quantum…",
+   "url": "https://bloomberg.com/news/articles/2026-12-22/bitcoin-rallies-after-anthropic-puts-quantum-report-on-github",
+   "publisher": "Bloomberg",
+   "signals": {
+    "news_outlets": 21,
+    "x_posts": 32
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "OpenAI makes safety cases mandatory for all frontier AI research projects",
+   "url": "https://siliconangle.com/2026/12/22/openai-makes-safety-cases-mandatory-for-all-frontier-ai-research-projects",
+   "publisher": "SiliconANGLE",
+   "signals": {
+    "news_outlets": 5,
+    "social_posts": 1,
+    "social_engagement": 2,
+    "mastodon_shares": 1,
+    "x_posts": 15
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "Grammarly parent Superhuman settles a suit by agreeing to pay $3M-$3.5M over Expert Review, which gave AI advice “inspired by” real writers…",
+   "url": "https://nytimes.com/2026/12/22/business/grammarly-authors-ai-lawsuit-settled.html",
+   "publisher": "New York Times",
+   "signals": {
+    "news_outlets": 4,
+    "social_posts": 2,
+    "x_posts": 6,
+    "linkedin_posts": 1
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "Ivanti takes its entire cloud-hosted IT Service Management platform offline after an AI-powered attack gives hackers access to customers'…",
+   "url": "https://theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
+   "publisher": "The Register",
+   "signals": {
+    "news_outlets": 12,
+    "x_posts": 4
+   },
+   "discussion_url": ""
+  }
+ ]
+}
