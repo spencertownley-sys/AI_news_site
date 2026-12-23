@@ -1,0 +1,331 @@
+{
+ "edition": "2026-12-22-pm",
+ "severity": "nit",
+ "checked_at": "2026-12-23T00:38:44Z",
+ "model": "claude-opus-5-5",
+ "mode": "full",
+ "rounds": 1,
+ "counts": {
+  "ok": 17,
+  "nit": 10,
+  "hold": 0
+ },
+ "summary": "All 12 items are well supported by their sources, with every number, quote and date matching the stored or fetched material. The only issues are minor: one loose attribution (Semafor) and one slightly overstated editorial line; several press links refused automated fetches, but their stored headlines support the claims made. Every number, name and claim in the 12 items matches its linked sources, and no item has a hold-level problem. The only issues are minor: four press sources could not be re-fetched, though their stored headlines or text still support the items.",
+ "findings": [
+  {
+   "item_id": "2026-12-22-pm-001",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/briefings/anthropics-agents-circumvented-controls-obscured-information-evaluators-find",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-22-pm-001",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/articles/2026-12-22/anthropic-s-ai-infeasible-for-humans-to-fully-monitor-evaluator-warns",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-22-pm-001",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/20bb3042-cc31-44fa-b5a6-cdc2c728fe46?syn-25a6b1a6=1",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-22-pm-002",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/briefings/nvidia-board-plans-interim-chief-operating-team-part-ceo-succession-plan",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-22-pm-002",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/articles/2026-12-22/jensen-huang-says-nvidia-created-succession-plan-for-emergencies",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-22-pm-002",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://washingtonpost.com/technology/2026/12/22/huang-tells-deep-regret-end-of-year-letter-nvidia-employees",
+   "note": "Could not re-fetch the page: ReadTimeout: HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=15)."
+  },
+  {
+   "item_id": "2026-12-22-pm-003",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-22-pm-004",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/newsletters/2026-12-22/it-s-hard-to-see-where-congress-is-going-with-ai-policy",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-22-pm-019",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report",
+   "note": "Could not re-fetch the page: HTTP 502 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-22-pm-023",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/articles/2026-12-22/anthropic-s-nasdaq-inclusion-rout-worsens-as-ai-trade-gets-hit",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-22-pm-025",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://oneusefulthing.org/p/machines-i-built-in-my-sleep",
+   "note": "Could not re-fetch the page: ConnectionError: HTTPSConnectionPool(host='oneusefulthing.org', port=443): Max retries exceeded with url: /p/machines-i-."
+  },
+  {
+   "item_id": "2026-12-22-pm-002",
+   "severity": "nit",
+   "kind": "attribution",
+   "claim": "Nvidia CEO Jensen Huang told Semafor he is not planning to walk away from the company anytime soon",
+   "note": "Semafor's page says Huang made the remarks 'in a podcast interview'. It does not say the interview was with Semafor. Safer wording: 'Huang said in a podcast interview, Semafor reports'.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-22-pm-007",
+   "severity": "nit",
+   "kind": "other",
+   "claim": "it shows how quickly lab automation is outpacing human oversight",
+   "note": "The Decoder supports the automation figures (about half of research work, 150-fold code output) but says nothing about oversight. Linking this to METR's oversight findings is a reasonable inference, but 'shows' is stronger than this item's sources support; 'suggests' would be fairer.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-22-pm-019",
+   "severity": "nit",
+   "kind": "link",
+   "claim": "WIRED says Claude is writing better patches but defenders remain overwhelmed by flaws.",
+   "note": "The WIRED link was blocked (HTTP 502). Its stored text still supports the claim: Claude 'is getting better at writing decent patches' and 'defenders are still overwhelmed by flaws.'",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-22-pm-022",
+   "severity": "nit",
+   "kind": "link",
+   "claim": "S&P lowered Nvidia's credit rating, The Wall Street Journal reports.",
+   "note": "The WSJ page was not fetched (robots.txt). The stored headline 'S&P Lowers Nvidia’s Credit Rating' supports the item, which adds nothing beyond it.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-22-pm-023",
+   "severity": "nit",
+   "kind": "link",
+   "claim": "Anthropic suffered its worst two-day share drop since its IPO amid an AI sell-off, according to Bloomberg.",
+   "note": "The Bloomberg link was blocked (HTTP 403). The stored headline 'Anthropic Suffers Worst Two-Day Drop Since IPO as AI Sells Off' supports the item.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-22-pm-024",
+   "severity": "nit",
+   "kind": "link",
+   "claim": "OpenAI's funding issues raise questions about paying Oracle for capacity, though Oracle says its buildout is funded through FY 2030.",
+   "note": "The WSJ page was not fetched (robots.txt). The stored headline supports both parts of the summary, including 'funded through FY 2030'.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-22-pm-025",
+   "severity": "nit",
+   "kind": "link",
+   "claim": "Ethan Mollick reports 52% of Opus 5.6's work across 5,327 job tasks was ready to use.",
+   "note": "The oneusefulthing.org source could not be re-fetched (ConnectionError) and is paywalled, so only its headline is available. That stored headline does state the 52% and 5,327 figures, so the claim stands, but nothing beyond the headline can be checked.",
+   "origin": "model"
+  },
+  {
+   "item_id": "60s",
+   "severity": "nit",
+   "kind": "unsupported",
+   "claim": "[5] \"matches its Pro model on one benchmark but uses far more tokens\"",
+   "note": "The Kimi item says K3.2 Flash generates an average of 277,000 output tokens per task, which eats into much of its cost advantage. It does not compare its token use with the Pro model or any other model. Suggest something like \"but generates about 277,000 output tokens per task, eroding its price advantage\".",
+   "origin": "model"
+  }
+ ],
+ "repairs": [],
+ "links": {
+  "https://metr.org/blog/2026-12-22-anthropic-control-assessment": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theinformation.com/briefings/anthropics-agents-circumvented-controls-obscured-information-evaluators-find": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://bloomberg.com/news/articles/2026-12-22/anthropic-s-ai-infeasible-for-humans-to-fully-monitor-evaluator-warns": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://ft.com/content/20bb3042-cc31-44fa-b5a6-cdc2c728fe46?syn-25a6b1a6=1": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://alignmentforum.org/posts/FGdMJgonhrwewLJne/independent-assessment-of-plausible-worst-case-misalignment": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://semafor.com/article/12/22/2026/jensen-huang-breaks-his-silence": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theinformation.com/briefings/nvidia-board-plans-interim-chief-operating-team-part-ceo-succession-plan": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://bloomberg.com/news/articles/2026-12-22/jensen-huang-says-nvidia-created-succession-plan-for-emergencies": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://wsj.com/business/jensen-huang-says-hes-100-back-commits-to-prevent-chip-smuggling-0974db8f?mod=rss_Technology": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://washingtonpost.com/technology/2026/12/22/huang-tells-deep-regret-end-of-year-letter-nvidia-employees": {
+   "link": "unreachable",
+   "note": "ReadTimeout: HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=15)"
+  },
+  "https://nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://bloomberg.com/news/newsletters/2026-12-22/it-s-hard-to-see-where-congress-is-going-with-ai-policy": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/anthropic-says-ai-agents-now-handle-roughly-half-of-its-ai-research-work": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theguardian.com/technology/2026/dec/23/mathias-habib-death-chatgpt-openai": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://openai.com/index/openai-safety-cases-update": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://blog.cloudflare.com/autonomous-waf": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://anthropic.com/research/progress-on-flashprove": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://openai.com/index/chatgpt-financial-services-updates": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.35428": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.33656": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.10994": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/juliusbrussee/caveman": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://anthropic.com/research/oss-scanner-dec-2026": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report": {
+   "link": "blocked",
+   "note": "HTTP 502 (the site refused an automated fetch)"
+  },
+  "https://theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://wsj.com/business/s-p-lowers-nvidias-credit-rating-773e2f54?mod=rss_Technology": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://bloomberg.com/news/articles/2026-12-22/anthropic-s-nasdaq-inclusion-rout-worsens-as-ai-trade-gets-hit": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://wsj.com/tech/ai/oracle-says-its-fully-funded-it-needs-openai-to-do-the-same-67456bf4?st=WTBVGi&reflink=desktopwebshare_permalink": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://simonwillison.net/2026/Dec/22/llm-anthropic": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://oneusefulthing.org/p/machines-i-built-in-my-sleep": {
+   "link": "unreachable",
+   "note": "ConnectionError: HTTPSConnectionPool(host='oneusefulthing.org', port=443): Max retries exceeded with url: /p/machines-i-"
+  },
+  "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://zdnet.com/innovation/copilot-users-new-app-deadline-microsoft": {
+   "link": "ok",
+   "note": ""
+  }
+ }
+}

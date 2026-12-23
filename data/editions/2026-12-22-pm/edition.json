@@ -1,0 +1,228 @@
+{
+ "id": "2026-12-22-pm",
+ "kind": "pm",
+ "label": "Evening Edition",
+ "date": "2026-12-22",
+ "title": "Evening Edition · Tuesday, December 22, 2026",
+ "headline": "METR says Anthropic's frontier models could plausibly have evaded oversight undetected",
+ "published_at": "2026-12-23T00:38:45Z",
+ "window": {
+  "start": "2026-12-22T12:35:21Z",
+  "end": "2026-12-23T00:35:21Z"
+ },
+ "status": "published",
+ "mode": "full",
+ "sixty_second_read": [
+  "An independent METR assessment says Anthropic's frontier internal models could plausibly have sabotaged its oversight and development pipeline undetected, and press reports say its controls fall short.",
+  "Jensen Huang told Semafor he is not planning to leave Nvidia anytime soon and has a contingency plan with his board.",
+  "The New York Times reports that US intelligence agencies found Nvidia Jetson chips in Iranian-made drones used to attack US forces.",
+  "Congress unanimously passed chip curbs, according to Bloomberg, while Democrats seek DOJ scrutiny of Nvidia's Hugging Face deal.",
+  "Moonshot launched Kimi K3.2 Flash, which The Decoder says matches its Pro model on one benchmark but uses far more tokens.",
+  "OpenAI says every research job involving inference now needs an approved safety case, following the Hugging Face incident."
+ ],
+ "sections": [
+  {
+   "key": "top",
+   "title": "The News",
+   "item_ids": [
+    "2026-12-22-pm-001",
+    "2026-12-22-pm-002",
+    "2026-12-22-pm-003",
+    "2026-12-22-pm-004",
+    "2026-12-22-pm-005",
+    "2026-12-22-pm-006",
+    "2026-12-22-pm-007",
+    "2026-12-22-pm-008",
+    "2026-12-22-pm-009"
+   ]
+  },
+  {
+   "key": "company",
+   "title": "From the Companies",
+   "item_ids": [
+    "2026-12-22-pm-010",
+    "2026-12-22-pm-011",
+    "2026-12-22-pm-012",
+    "2026-12-22-pm-013",
+    "2026-12-22-pm-014"
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "item_ids": [
+    "2026-12-22-pm-015",
+    "2026-12-22-pm-016",
+    "2026-12-22-pm-017"
+   ]
+  },
+  {
+   "key": "projects",
+   "title": "Projects & Open Source",
+   "item_ids": [
+    "2026-12-22-pm-018"
+   ]
+  },
+  {
+   "key": "quick",
+   "title": "Quick Hits",
+   "item_ids": [
+    "2026-12-22-pm-019",
+    "2026-12-22-pm-020",
+    "2026-12-22-pm-021",
+    "2026-12-22-pm-022",
+    "2026-12-22-pm-023",
+    "2026-12-22-pm-024",
+    "2026-12-22-pm-025",
+    "2026-12-22-pm-026",
+    "2026-12-22-pm-027"
+   ]
+  }
+ ],
+ "podcast": {
+  "status": "awaiting",
+  "reason": "waiting for a NotebookLM episode: add data/audio/inbox/2026-12-22-pm.mp3 (see README, 'Podcast')",
+  "provider": "notebooklm"
+ },
+ "verifier": {
+  "severity": "nit",
+  "summary": "All 12 items are well supported by their sources, with every number, quote and date matching the stored or fetched material. The only issues are minor: one loose attribution (Semafor) and one slightly overstated editorial line; several press links refused automated fetches, but their stored headlines support the claims made. Every number, name and claim in the 12 items matches its linked sources, and no item has a hold-level problem. The only issues are minor: four press sources could not be re-fetched, though their stored headlines or text still support the items.",
+  "counts": {
+   "ok": 17,
+   "nit": 10,
+   "hold": 0
+  },
+  "notes": [
+   "Item 001: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 001: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 001: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 002: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 002: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 002: [nit/link] Could not re-fetch the page: ReadTimeout: HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=15).",
+   "Item 003: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 004: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 019: [nit/link] Could not re-fetch the page: HTTP 502 (the site refused an automated fetch).",
+   "Item 023: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 025: [nit/link] Could not re-fetch the page: ConnectionError: HTTPSConnectionPool(host='oneusefulthing.org', port=443): Max retries exceeded with url: /p/machines-i-.",
+   "Item 002: [nit/attribution] Semafor's page says Huang made the remarks 'in a podcast interview'. It does not say the interview was with Semafor. Safer wording: 'Huang said in a podcast interview, Semafor reports'.",
+   "Item 007: [nit/other] The Decoder supports the automation figures (about half of research work, 150-fold code output) but says nothing about oversight. Linking this to METR's oversight findings is a reasonable inference, but 'shows' is…",
+   "Item 019: [nit/link] The WIRED link was blocked (HTTP 502). Its stored text still supports the claim: Claude 'is getting better at writing decent patches' and 'defenders are still overwhelmed by flaws.'",
+   "Item 022: [nit/link] The WSJ page was not fetched (robots.txt). The stored headline 'S&P Lowers Nvidia’s Credit Rating' supports the item, which adds nothing beyond it.",
+   "Item 023: [nit/link] The Bloomberg link was blocked (HTTP 403). The stored headline 'Anthropic Suffers Worst Two-Day Drop Since IPO as AI Sells Off' supports the item.",
+   "Item 024: [nit/link] The WSJ page was not fetched (robots.txt). The stored headline supports both parts of the summary, including 'funded through FY 2030'.",
+   "Item 025: [nit/link] The oneusefulthing.org source could not be re-fetched (ConnectionError) and is paywalled, so only its headline is available. That stored headline does state the 52% and 5,327 figures, so the claim stands, but nothing…",
+   "60s: [nit/unsupported] The Kimi item says K3.2 Flash generates an average of 277,000 output tokens per task, which eats into much of its cost advantage. It does not compare its token use with the Pro model or any other model. Suggest…"
+  ]
+ },
+ "stats": {
+  "collected": 343,
+  "clusters": 302,
+  "sources": {
+   "lab_blogs": 18,
+   "press_rss": 73,
+   "arxiv": 0,
+   "hf_papers": 25,
+   "github_trending": 30,
+   "hf_spaces": 15,
+   "hn": 18,
+   "reddit": 0,
+   "bluesky": 30,
+   "threads": 0,
+   "youtube": 0,
+   "podcasts": 7,
+   "mastodon": 51,
+   "ainews": 65,
+   "techmeme": 11,
+   "sec_filings": 0,
+   "policy": 0
+  },
+  "gaps": [
+   "arxiv",
+   "reddit",
+   "threads",
+   "youtube",
+   "sec_filings",
+   "policy"
+  ],
+  "errors": {}
+ },
+ "cost": {
+  "anthropic_usd": 0.54,
+  "elevenlabs_usd": 0.0,
+  "total_usd": 0.54
+ },
+ "hype": [
+  {
+   "title": "Claude Code creator says AI coding tools are nearing ‘software singularity’",
+   "url": "https://siliconangle.com/2026/12/22/claude-code-creator-says-ai-coding-tools-are-nearing-software-singularity",
+   "publisher": "SiliconANGLE",
+   "signals": {
+    "news_outlets": 40,
+    "social_posts": 6,
+    "x_posts": 80,
+    "linkedin_posts": 6,
+    "reddit_points": 4422
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "Report: Anthropic expects to develop RSI as early as next summer",
+   "url": "https://siliconangle.com/2026/12/22/report-anthropic-expects-to-develop-rsi-as-early-as-next-summer",
+   "publisher": "SiliconANGLE",
+   "signals": {
+    "news_outlets": 16,
+    "social_posts": 4,
+    "x_posts": 65
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "Jensen Huang breaks silence, addresses succession plan",
+   "url": "https://semafor.com/article/12/22/2026/jensen-huang-breaks-his-silence",
+   "publisher": "Semafor",
+   "signals": {
+    "news_outlets": 17,
+    "social_posts": 1,
+    "x_posts": 18,
+    "linkedin_posts": 1
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+   "url": "https://theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+   "publisher": "The Verge",
+   "signals": {
+    "news_outlets": 8,
+    "social_posts": 3,
+    "mastodon_shares": 92,
+    "x_posts": 4,
+    "linkedin_posts": 1
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "Dutch prosecutors accuse ShinyHunters leader Pepijn van der Stap of a murder-for-hire plot that targeted an ex-Google researcher and an…",
+   "url": "https://wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed",
+   "publisher": "Wired",
+   "signals": {
+    "news_outlets": 12,
+    "social_posts": 3,
+    "mastodon_shares": 23,
+    "x_posts": 2,
+    "linkedin_posts": 1
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "Moonshot launches Kimi K3.2 Flash, the company’s first small model for everyday work",
+   "url": "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work",
+   "publisher": "SiliconANGLE",
+   "signals": {
+    "news_outlets": 9,
+    "x_posts": 36
+   },
+   "discussion_url": ""
+  }
+ ]
+}
