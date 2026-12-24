@@ -1,0 +1,245 @@
+{
+ "edition": "2026-12-24-am",
+ "severity": "nit",
+ "checked_at": "2026-12-24T13:37:37Z",
+ "model": "claude-opus-5-5",
+ "mode": "full",
+ "rounds": 2,
+ "counts": {
+  "ok": 18,
+  "nit": 7,
+  "hold": 0
+ },
+ "summary": "Eleven of the twelve items are well supported by their linked sources: numbers, quotes and attributions check out, and the confirmed items have primary links. One item (004) carries a why_it_matters line that brings in a business-ties motive found only in unlinked social coverage, and it should be revised before publication. All 12 items are supported by their linked sources, with numbers, names and claims matching the stored or fetched material and no unsupported specifics, quotes or injected instructions found. The only issues are three paywalled press sources that could not be re-fetched, whose stored headlines still support the items as written. During verification 1 item(s) were rewritten and 0 dropped.",
+ "findings": [
+  {
+   "item_id": "2026-12-24-am-001",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/articles/2026-12-24/meta-smart-glasses-banned-in-netherlands-over-privacy-concerns-my1k4dgu",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-24-am-002",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-24-am-018",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-24-am-019",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-24-am-023",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/articles/bytedances-former-ai-head-leave-company",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-24-am-025",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/articles/2026-12-24/renesas-to-develop-humanoid-chips-with-robotics-startup-atom",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-24-am-018",
+   "severity": "nit",
+   "kind": "link",
+   "claim": "The Financial Times reports Nvidia's China and Hong Kong sales fell to 8% of revenue in Q1 to Q3 FY 2026, from 19.2% in FY 2025.",
+   "note": "The FT link returned HTTP 403 and could not be re-fetched. The stored headline supports the 8% and 19.2% figures and the export-controls framing, so this is a nit only.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-24-am-019",
+   "severity": "nit",
+   "kind": "link",
+   "claim": "The New York Times reports on how Super Micro, described as Nvidia's oldest ally, became a back door for Chinese chip smuggling.",
+   "note": "The NYT link returned HTTP 403 and could not be re-fetched. The stored headline supports the summary, so this is a nit only.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-24-am-023",
+   "severity": "nit",
+   "kind": "link",
+   "claim": "The Information reports Wu Yonghui, an ex-DeepMind researcher, is leaving ByteDance after being replaced by ByteDance's CEO as head of its AI unit Seed.",
+   "note": "The Information link returned HTTP 403 and could not be re-fetched. The stored headline supports every element of the summary, so this is a nit only.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-24-am-025",
+   "severity": "nit",
+   "kind": "link",
+   "claim": "Bloomberg reports Renesas will develop humanoid chips with robotics startup Atom.",
+   "note": "The Bloomberg link returned HTTP 403 (automated fetch refused, paywalled), so the page could not be re-fetched. The stored headline, 'Renesas to Develop Humanoid Chips With Robotics Startup Atom', still fully supports the title and summary.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-24-am-004",
+   "severity": "nit",
+   "kind": "other",
+   "claim": "Amazon shelved Artificial, its $45M film critical of Sam Altman, WSJ reports",
+   "note": "Neither WSJ link could be re-fetched (robots.txt), so only the stored headlines are available. Those headlines support every claim: Amazon dropped Artificial, the $45M film critical of Sam Altman, after Andy Jassy watched it and discussed getting rid of it with studio chief Mike Hopkins. They also call it one of the year's buzziest movies that Amazon refused to release.",
+   "origin": "model"
+  }
+ ],
+ "repairs": [
+  {
+   "item_id": "2026-12-24-am-004",
+   "action": "rewritten",
+   "reason": "Both linked WSJ sources are headline-only. They say Amazon dropped a $45M film critical of Sam Altman after Andy Jassy watched it, and that Amazon refused to release one of the year's buzziest movies. Neither mentions business ties between Amazon and AI companies or any motive for the decision. The partner-related framing appears only in an unlinked Bluesky post ('for fear of offending a key partn"
+  }
+ ],
+ "links": {
+  "https://engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://bloomberg.com/news/articles/2026-12-24/meta-smart-glasses-banned-in-netherlands-over-privacy-concerns-my1k4dgu": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://openai.com/index/surprising-agent-behavior-in-eim1": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://semafor.com/article/12/24/2026/openai-boss-sam-altman-calls-for-new-ai-watchdog": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672?mod=rss_Technology": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672?st=41uvjb&reflink=article_copyURL_share": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://marktechpost.com/2026/12/23/openai-gpt-6-2-cyber-release": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://marktechpost.com/2026/12/23/google-gemini-helium-release": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://openai.com/index/research-acceleration-jagged-frontier": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.37536": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.39766": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.38785": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/thom-heinrich/piratecontextprotocol": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/mlflow/mlflow": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/chromedevtools/chrome-devtools-mcp": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theinformation.com/articles/bytedances-former-ai-head-leave-company": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://engadget.com/2356143/tesla-first-cybercab-delivery-external-customer": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bloomberg.com/news/articles/2026-12-24/renesas-to-develop-humanoid-chips-with-robotics-startup-atom": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  }
+ }
+}
