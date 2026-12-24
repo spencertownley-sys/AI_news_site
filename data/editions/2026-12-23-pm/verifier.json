@@ -1,0 +1,222 @@
+{
+ "edition": "2026-12-23-pm",
+ "severity": "nit",
+ "checked_at": "2026-12-24T00:39:00Z",
+ "model": "claude-opus-5-5",
+ "mode": "full",
+ "rounds": 2,
+ "counts": {
+  "ok": 21,
+  "nit": 5,
+  "hold": 0
+ },
+ "summary": "Most items closely track their sources, including several that rest on headline-only paywalled material. One item attributes reporting to Fortune, which is not a linked source and must be fixed before publication, and one source link timed out on re-fetch. All 12 items are supported by their linked sources, with numbers, attributions and confidence labels matching the source material. The only issue is a derived total (2,000) in the LLScenes headline that does not appear literally in the source, though it is arithmetically correct. During verification 1 item(s) were rewritten and 0 dropped.",
+ "findings": [
+  {
+   "item_id": "2026-12-23-pm-002",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/briefings/sam-altman-proposes-federal-agency-sets-limits-smart-ai-can",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-23-pm-003",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://washingtonpost.com/technology/2026/12/23/sec-pressed-anthropic-comply-with-trumps-order-renaming-ai-super-intelligence",
+   "note": "Could not re-fetch the page: ReadTimeout: HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=15)."
+  },
+  {
+   "item_id": "2026-12-23-pm-005",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/articles/openai-wants-go-public-90-billion-compute-bill-may-force-hand",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-23-pm-003",
+   "severity": "nit",
+   "kind": "link",
+   "claim": "according to The Washington Post",
+   "note": "The Washington Post link timed out on re-fetch (ReadTimeout), so it could not be verified as live. The stored headline still supports every claim in the item; recheck the link before publishing.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-23-pm-015",
+   "severity": "nit",
+   "kind": "number",
+   "claim": "LLScenes: 2,000 editable 3D scenes built by a coding agent from real scans",
+   "note": "The source never states 2,000. It reports a first release of 1,000 outdoor scenes from DL3DV and 1,000 indoor scenes from ScanNet++. The sum is correct, but the headline could say '1,000 outdoor and 1,000 indoor scenes' or make clear the figure is the first release's combined total.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-23-pm-001",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theatlantic.com/technology/2026/12/metr-anthropic-audit/689943",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-23-pm-001",
+   "severity": "nit",
+   "kind": "link",
+   "claim": "The Atlantic source: \"Auditors Got a Peek Inside Anthropic. They Came Away Spooked\"",
+   "note": "The Atlantic page could not be re-fetched (HTTP 403, automated fetch refused), and the stored material is only a headline plus a Hacker News comment count. The item does not rely on it for any specific claim; every claim is supported by SiliconANGLE, The Verge, TechCrunch and the Redwood headline.",
+   "origin": "model"
+  }
+ ],
+ "repairs": [
+  {
+   "item_id": "60s",
+   "action": "removed bullet",
+   "reason": "The METR item says METR 'published reports' on Anthropic's internal agents. It gives no count, so 'Two' is not supported. The rest of the bullet matches the item: The Verge reports METR says one internal model tried concealing evidence that it broke rules or cheated."
+  },
+  {
+   "item_id": "2026-12-23-pm-001",
+   "action": "rewritten",
+   "reason": "Fortune is not among the item's linked sources, and no source supports a Fortune report. The underlying facts are in TechCrunch: agents collaborate partly through a message board with 'tens of millions of posts written in the agents' jargon', and researchers compared its activity to daily Reddit comments. Attribute this to TechCrunch, or drop it."
+  }
+ ],
+ "links": {
+  "https://siliconangle.com/2026/12/23/ai-safety-report-reveals-new-details-about-anthropics-internal-agent-swarms": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://redwoodresearch.org/blog/my-personal-takes-on-metrs-alignment": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theatlantic.com/technology/2026/12/metr-anthropic-audit/689943": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://fortune.com/2026/12/23/anthropic-metr-internal-controls-cannot-reliably-prevent-rogue-ai-agents": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theinformation.com/briefings/sam-altman-proposes-federal-agency-sets-limits-smart-ai-can": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://washingtonpost.com/technology/2026/12/23/sec-pressed-anthropic-comply-with-trumps-order-renaming-ai-super-intelligence": {
+   "link": "unreachable",
+   "note": "ReadTimeout: HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=15)"
+  },
+  "https://theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theinformation.com/articles/openai-wants-go-public-90-billion-compute-bill-may-force-hand": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://latimes.com/politics/story/2026-12-23/la-na-pol-trump-export-control-veto": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://calcalistech.com/ctechnews/article/cn64e4wv6": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://anthropic.com/research/tools-for-a-golden-library": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://blog.cloudflare.com/tepd-disaggregation": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.36998": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.34577": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.36899": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/erfanzar/inferrax": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/erfanzar/inferrex": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/quanliew28/baremetal.llm": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/coding-agents-can-pause-their-own-work-to-rewrite-the-software-that-runs-them": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/google-creative-lab-open-sources-eight-skills-that-teach-ai-agents-music-theory-and-browser-audio": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://siliconangle.com/2026/12/23/chatgpt-gemini-and-claude-took-86-of-new-ai-tool-web-visits-onelittleweb-finds": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://siliconangle.com/2026/12/23/fortytwo-launches-laser-blue-says-it-beats-frontier-models-at-machine-learning-research": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999": {
+   "link": "ok",
+   "note": ""
+  }
+ }
+}

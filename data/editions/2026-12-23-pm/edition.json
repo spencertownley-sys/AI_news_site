@@ -1,0 +1,213 @@
+{
+ "id": "2026-12-23-pm",
+ "kind": "pm",
+ "label": "Evening Edition",
+ "date": "2026-12-23",
+ "title": "Evening Edition · Wednesday, December 23, 2026",
+ "headline": "METR reports detail oversight risks from Anthropic's internal AI agents",
+ "published_at": "2026-12-24T00:39:01Z",
+ "window": {
+  "start": "2026-12-23T12:34:47Z",
+  "end": "2026-12-24T00:34:47Z"
+ },
+ "status": "published",
+ "mode": "full",
+ "sixty_second_read": [
+  "Sam Altman called for a new US federal agency to lead AI safety efforts, according to TechCrunch and SiliconANGLE.",
+  "The Washington Post reports the SEC pressed Anthropic to use the term \"super intelligence\" before it appeared in the company's IPO prospectus.",
+  "The Information estimates OpenAI faces a compute bill of more than $90B in 2027 and $120B-$160B in 2028.",
+  "Cloudflare says calls to its cyberattack response team have jumped 3,000% since December 1, according to TechCrunch.",
+  "The Verge reports that new safeguards in Claude Opus 5.6 and Sonnet 5.6 are leading Claude to refuse many math requests."
+ ],
+ "sections": [
+  {
+   "key": "top",
+   "title": "The News",
+   "item_ids": [
+    "2026-12-23-pm-001",
+    "2026-12-23-pm-002",
+    "2026-12-23-pm-003",
+    "2026-12-23-pm-004",
+    "2026-12-23-pm-005",
+    "2026-12-23-pm-006",
+    "2026-12-23-pm-007",
+    "2026-12-23-pm-008",
+    "2026-12-23-pm-009",
+    "2026-12-23-pm-010"
+   ]
+  },
+  {
+   "key": "company",
+   "title": "From the Companies",
+   "item_ids": [
+    "2026-12-23-pm-011",
+    "2026-12-23-pm-012",
+    "2026-12-23-pm-013"
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "item_ids": [
+    "2026-12-23-pm-014",
+    "2026-12-23-pm-015",
+    "2026-12-23-pm-016"
+   ]
+  },
+  {
+   "key": "projects",
+   "title": "Projects & Open Source",
+   "item_ids": [
+    "2026-12-23-pm-017",
+    "2026-12-23-pm-018"
+   ]
+  },
+  {
+   "key": "quick",
+   "title": "Quick Hits",
+   "item_ids": [
+    "2026-12-23-pm-019",
+    "2026-12-23-pm-020",
+    "2026-12-23-pm-021",
+    "2026-12-23-pm-022",
+    "2026-12-23-pm-023",
+    "2026-12-23-pm-024",
+    "2026-12-23-pm-025",
+    "2026-12-23-pm-026"
+   ]
+  }
+ ],
+ "podcast": {
+  "status": "awaiting",
+  "reason": "waiting for a NotebookLM episode: add data/audio/inbox/2026-12-23-pm.mp3 (see README, 'Podcast')",
+  "provider": "notebooklm"
+ },
+ "verifier": {
+  "severity": "nit",
+  "summary": "Most items closely track their sources, including several that rest on headline-only paywalled material. One item attributes reporting to Fortune, which is not a linked source and must be fixed before publication, and one source link timed out on re-fetch. All 12 items are supported by their linked sources, with numbers, attributions and confidence labels matching the source material. The only issue is a derived total (2,000) in the LLScenes headline that does not appear literally in the source, though it is arithmetically correct. During verification 1 item(s) were rewritten and 0 dropped.",
+  "counts": {
+   "ok": 21,
+   "nit": 5,
+   "hold": 0
+  },
+  "notes": [
+   "Item 002: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 003: [nit/link] Could not re-fetch the page: ReadTimeout: HTTPSConnectionPool(host='www.washingtonpost.com', port=443): Read timed out. (read timeout=15).",
+   "Item 005: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 003: [nit/link] The Washington Post link timed out on re-fetch (ReadTimeout), so it could not be verified as live. The stored headline still supports every claim in the item; recheck the link before publishing.",
+   "Item 015: [nit/number] The source never states 2,000. It reports a first release of 1,000 outdoor scenes from DL3DV and 1,000 indoor scenes from ScanNet++. The sum is correct, but the headline could say '1,000 outdoor and 1,000 indoor scenes'…",
+   "Item 001: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 001: [nit/link] The Atlantic page could not be re-fetched (HTTP 403, automated fetch refused), and the stored material is only a headline plus a Hacker News comment count. The item does not rely on it for any specific claim; every…"
+  ]
+ },
+ "stats": {
+  "collected": 303,
+  "clusters": 249,
+  "sources": {
+   "lab_blogs": 7,
+   "press_rss": 52,
+   "arxiv": 0,
+   "hf_papers": 25,
+   "github_trending": 30,
+   "hf_spaces": 15,
+   "hn": 15,
+   "reddit": 0,
+   "bluesky": 38,
+   "threads": 0,
+   "youtube": 0,
+   "podcasts": 7,
+   "mastodon": 51,
+   "ainews": 48,
+   "techmeme": 13,
+   "sec_filings": 0,
+   "policy": 2
+  },
+  "gaps": [
+   "arxiv",
+   "reddit",
+   "threads",
+   "youtube",
+   "sec_filings"
+  ],
+  "errors": {}
+ },
+ "cost": {
+  "anthropic_usd": 0.58,
+  "elevenlabs_usd": 0.0,
+  "total_usd": 0.58
+ },
+ "hype": [
+  {
+   "title": "AI safety report reveals new details about Anthropic’s internal agent swarms",
+   "url": "https://siliconangle.com/2026/12/23/ai-safety-report-reveals-new-details-about-anthropics-internal-agent-swarms",
+   "publisher": "SiliconANGLE",
+   "signals": {
+    "news_outlets": 29,
+    "social_posts": 2,
+    "social_engagement": 467,
+    "mastodon_shares": 2,
+    "x_posts": 45,
+    "hn_points": 127,
+    "hn_comments": 128
+   },
+   "discussion_url": "https://news.ycombinator.com/item?id=51027369"
+  },
+  {
+   "title": "OpenAI CEO Sam Altman wants US government to create federal agency to regulate AI systems",
+   "url": "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems",
+   "publisher": "SiliconANGLE",
+   "signals": {
+    "news_outlets": 10,
+    "social_posts": 1,
+    "social_engagement": 43,
+    "x_posts": 9
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "Sources: Nvidia gave SpaceX discounts, expedited delivery, and rebates that eclipsed all other customers combined; SpaceX is set to buy…",
+   "url": "https://nytimes.com/2026/12/23/business/elon-musk-jensen-huang-nvidia.html",
+   "publisher": "New York Times",
+   "signals": {
+    "news_outlets": 12,
+    "social_posts": 2,
+    "x_posts": 10
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "Tesla delivers its first Cybercab to a private customer, in Austin, as NHTSA investigates whether the $29,990 robotaxi meets federal…",
+   "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer",
+   "publisher": "TechCrunch",
+   "signals": {
+    "news_outlets": 12,
+    "x_posts": 13
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+   "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts",
+   "publisher": "Ars Technica",
+   "signals": {
+    "news_outlets": 5,
+    "social_posts": 3,
+    "linkedin_posts": 4
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+   "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
+   "publisher": "The Decoder",
+   "signals": {
+    "news_outlets": 2,
+    "social_posts": 1,
+    "social_engagement": 15,
+    "hn_points": 88,
+    "hn_comments": 73
+   },
+   "discussion_url": "https://news.ycombinator.com/item?id=51028795"
+  }
+ ]
+}
