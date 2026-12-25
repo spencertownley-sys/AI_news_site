@@ -1,0 +1,171 @@
+{
+ "edition": "2026-12-25-am",
+ "severity": "nit",
+ "checked_at": "2026-12-25T13:36:54Z",
+ "model": "claude-opus-5-5",
+ "mode": "full",
+ "rounds": 1,
+ "counts": {
+  "ok": 15,
+  "nit": 5,
+  "hold": 0
+ },
+ "summary": "All 12 items are supported by their sources on numbers, quotes and core claims, and every Top item has a press source. The only issues are minor: four paywalled sources that are headline-only and could not be re-fetched, one unstated job title, and one implied change in the LiteLLM headline. All eight items are supported by their linked sources: the figures (40,201 stars, 1.25 MB, 1,500 conversations across 15 categories, one third at ease with smart glasses) and the attributions match the stored and page text. No unsupported claims, misquotes, dead links or injected instructions were found.",
+ "findings": [
+  {
+   "item_id": "2026-12-25-am-003",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://inc.com/aaron-mok/this-note-taking-startup-is-eyeing-560-million-in-sales-its-biggest-hurdle-is-a-social-taboo/91435180",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-25-am-004",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-25-am-005",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b?syn-25a6b1a6=1",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-25-am-006",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-25-am-003",
+   "severity": "nit",
+   "kind": "link",
+   "claim": "according to Inc",
+   "note": "The Inc link returned HTTP 403 and could not be re-fetched. The stored headline supports every figure ($73M Series A, Vertex and Carbide, $1B valuation, 3M users, 8K business customers).",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-25-am-004",
+   "severity": "nit",
+   "kind": "link",
+   "claim": "The Financial Times reports that Amazon is opening its door to AI shopping assistants",
+   "note": "The FT link returned HTTP 403 and could not be re-fetched. The stored headline supports the summary.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-25-am-005",
+   "severity": "nit",
+   "kind": "link",
+   "claim": "banks face an onslaught of AI-assisted attacks",
+   "note": "The FT link returned HTTP 403 and could not be re-fetched. The stored headline supports the summary and the quote.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-25-am-006",
+   "severity": "nit",
+   "kind": "attribution",
+   "claim": "Anthropic researcher used Opus 5.6",
+   "note": "The stored headline says only \"Anthropic's Nitarshan Rajkumar\" and does not give his role. The NYT link was also blocked (HTTP 403), so the source is headline only.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-25-am-012",
+   "severity": "nit",
+   "kind": "unsupported",
+   "claim": "LiteLLM gateway now describes a Rust core with a Python SDK",
+   "note": "The repository description says \"Rust core with Python SDK\". Nothing in the sources indicates this is a change, so \"now\" implies a development the sources do not show.",
+   "origin": "model"
+  }
+ ],
+ "repairs": [],
+ "links": {
+  "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://siliconangle.com/2026/12/24/chinas-minimax-is-using-its-most-advanced-frontier-model-to-enhance-domestic-chip-design": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://inc.com/aaron-mok/this-note-taking-startup-is-eyeing-560-million-in-sales-its-biggest-hurdle-is-a-social-taboo/91435180": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b?syn-25a6b1a6=1": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.41450": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.40075": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.41229": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/berriai/litellm": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/sgl-project/sglang": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/bndrwe/bob": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.40053": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.40648": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theguardian.com/world/2026/dec/25/most-britons-uncomfortable-over-use-of-smart-glasses-poll-finds": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theguardian.com/politics/2026/dec/25/gus-o-donnell-whitehall-civil-service-ai": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://simonwillison.net/2026/Dec/25/building-datasette-plugins": {
+   "link": "ok",
+   "note": ""
+  }
+ }
+}
