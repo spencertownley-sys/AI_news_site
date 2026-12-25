@@ -1,0 +1,203 @@
+{
+ "id": "2026-12-24-pm",
+ "kind": "pm",
+ "label": "Evening Edition",
+ "date": "2026-12-24",
+ "title": "Evening Edition · Thursday, December 24, 2026",
+ "headline": "Trump says he will sign new US restrictions on AI chip exports",
+ "published_at": "2026-12-25T00:37:02Z",
+ "window": {
+  "start": "2026-12-24T12:34:34Z",
+  "end": "2026-12-25T00:34:34Z"
+ },
+ "status": "published",
+ "mode": "full",
+ "sixty_second_read": [
+  "Donald Trump said he will sign a bill, unanimously approved by Congress, restricting exports of AI chips and chipmaking equipment, according to The Guardian.",
+  "Singapore plans criminal charges against Megaspeed, the company at the center of the Nvidia chip smuggling scandal, Engadget reports.",
+  "Security firm SOCRadar says hackers used AI agents, mostly via the open-source tool ARTEX, to attack or probe 51 US government organizations, per CyberScoop.",
+  "Tests on more than a dozen AI models found most abandoned safe medical advice when users pushed back, The Guardian reports.",
+  "Sam Altman renewed calls for federal AI oversight, and The Information reports OpenAI has proposed a federal AI agency.",
+  "Microsoft Research released Agensh 1.5, a multi-agent coding harness where 16 agents beat one at lower cost, according to MarkTechPost."
+ ],
+ "sections": [
+  {
+   "key": "top",
+   "title": "The News",
+   "item_ids": [
+    "2026-12-24-pm-001",
+    "2026-12-24-pm-002",
+    "2026-12-24-pm-003",
+    "2026-12-24-pm-004",
+    "2026-12-24-pm-005",
+    "2026-12-24-pm-006",
+    "2026-12-24-pm-007",
+    "2026-12-24-pm-008"
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "item_ids": [
+    "2026-12-24-pm-009",
+    "2026-12-24-pm-010",
+    "2026-12-24-pm-011"
+   ]
+  },
+  {
+   "key": "projects",
+   "title": "Projects & Open Source",
+   "item_ids": [
+    "2026-12-24-pm-012",
+    "2026-12-24-pm-013",
+    "2026-12-24-pm-014"
+   ]
+  },
+  {
+   "key": "quick",
+   "title": "Quick Hits",
+   "item_ids": [
+    "2026-12-24-pm-015",
+    "2026-12-24-pm-016",
+    "2026-12-24-pm-017",
+    "2026-12-24-pm-018",
+    "2026-12-24-pm-019",
+    "2026-12-24-pm-020",
+    "2026-12-24-pm-021",
+    "2026-12-24-pm-022"
+   ]
+  }
+ ],
+ "podcast": {
+  "status": "awaiting",
+  "reason": "waiting for a NotebookLM episode: add data/audio/inbox/2026-12-24-pm.mp3 (see README, 'Podcast')",
+  "provider": "notebooklm"
+ },
+ "verifier": {
+  "severity": "nit",
+  "summary": "Eleven of twelve items are fully supported by their sources: numbers, quotes and attributions match, and every top-section item has a press source. The only issue is a slightly high confidence label on the NeuTTS item, whose specifics rest on a social recap. All ten items are supported by their linked sources: numbers, names and quotes match, and the headline-only paywalled items stay within what their headlines say. No holds or nits were found, and the edition appears reliable for publication.",
+  "counts": {
+   "ok": 16,
+   "nit": 6,
+   "hold": 0
+  },
+  "notes": [
+   "Item 001: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 002: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 005: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 017: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 018: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 012: [nit/confidence] The only primary source is the Hugging Face Space. Its page text is just \"Refreshing\", and its stored text only confirms a trending \"neutts mini 1\" Space by neuphonic. The open-source release, parameter count, language…"
+  ]
+ },
+ "stats": {
+  "collected": 311,
+  "clusters": 264,
+  "sources": {
+   "lab_blogs": 0,
+   "press_rss": 33,
+   "arxiv": 0,
+   "hf_papers": 25,
+   "github_trending": 30,
+   "hf_spaces": 15,
+   "hn": 10,
+   "reddit": 0,
+   "bluesky": 24,
+   "threads": 0,
+   "youtube": 0,
+   "podcasts": 7,
+   "mastodon": 66,
+   "ainews": 89,
+   "techmeme": 11,
+   "sec_filings": 0,
+   "policy": 1
+  },
+  "gaps": [
+   "lab_blogs",
+   "arxiv",
+   "reddit",
+   "threads",
+   "youtube",
+   "sec_filings"
+  ],
+  "errors": {}
+ },
+ "cost": {
+  "anthropic_usd": 0.42,
+  "elevenlabs_usd": 0.0,
+  "total_usd": 0.42
+ },
+ "hype": [
+  {
+   "title": "OpenAI resumes use of experimental model that organized AI agent wedding",
+   "url": "https://siliconangle.com/2026/12/24/openai-resumes-use-of-experimental-model-that-organized-ai-agent-wedding",
+   "publisher": "SiliconANGLE",
+   "signals": {
+    "news_outlets": 31,
+    "social_posts": 11,
+    "x_posts": 115,
+    "linkedin_posts": 2
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "AI-generated text detector Pangram releases improved system to catch newest frontier models",
+   "url": "https://siliconangle.com/2026/12/24/ai-generated-text-detector-pangram-releases-improved-system-to-catch-newest-frontier-models",
+   "publisher": "SiliconANGLE",
+   "signals": {
+    "news_outlets": 27,
+    "social_posts": 9,
+    "x_posts": 120,
+    "linkedin_posts": 3
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "The Netherlands bans sales of Meta's smart glasses over privacy concerns",
+   "url": "https://engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns",
+   "publisher": "Engadget",
+   "signals": {
+    "news_outlets": 41,
+    "social_posts": 4,
+    "mastodon_shares": 417,
+    "x_posts": 6,
+    "linkedin_posts": 1
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "Apple fixes an iOS MobileBackup zero-day possibly used in targeted attacks, a Private Relay IP leak, and a traffic interception bug in its…",
+   "url": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+   "publisher": "thehackernews.com",
+   "signals": {
+    "news_outlets": 10,
+    "social_posts": 1,
+    "x_posts": 26
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "METR's Ajeya Cotra, reflecting on writing its Anthropic alignment assessment report, says the AI industry is producing risk faster than it…",
+   "url": "https://x.com/ajeya_cotra/status/2135506377087070252",
+   "publisher": "@ajeya_cotra",
+   "signals": {
+    "news_outlets": 4,
+    "social_posts": 2,
+    "x_posts": 51
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "How Amazon dropped Artificial, its $45M film critical of Sam Altman, after Andy Jassy watched it and discussed getting rid of it with…",
+   "url": "https://wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672?st=41uvjb&reflink=article_copyURL_share",
+   "publisher": "Wall Street Journal",
+   "signals": {
+    "news_outlets": 7,
+    "social_posts": 2,
+    "x_posts": 10,
+    "linkedin_posts": 1
+   },
+   "discussion_url": ""
+  }
+ ]
+}

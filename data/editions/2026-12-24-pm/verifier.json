@@ -1,0 +1,179 @@
+{
+ "edition": "2026-12-24-pm",
+ "severity": "nit",
+ "checked_at": "2026-12-25T00:37:01Z",
+ "model": "claude-opus-5-5",
+ "mode": "full",
+ "rounds": 1,
+ "counts": {
+  "ok": 16,
+  "nit": 6,
+  "hold": 0
+ },
+ "summary": "Eleven of twelve items are fully supported by their sources: numbers, quotes and attributions match, and every top-section item has a press source. The only issue is a slightly high confidence label on the NeuTTS item, whose specifics rest on a social recap. All ten items are supported by their linked sources: numbers, names and quotes match, and the headline-only paywalled items stay within what their headlines say. No holds or nits were found, and the edition appears reliable for publication.",
+ "findings": [
+  {
+   "item_id": "2026-12-24-pm-001",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-24-pm-002",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-24-pm-005",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/articles/openai-proposes-ai-federal-agency-anthropics-plan-wrangle-shadow-company-ai-agents",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-24-pm-017",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-24-pm-018",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/videos/2026-12-24/key-man-risk-returns-to-nvidia-after-reports-of-more-jensen-huang-affairs",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-24-pm-012",
+   "severity": "nit",
+   "kind": "confidence",
+   "claim": "confidence: \"confirmed\"; \"a 47M parameter on-device TTS model supporting 9 languages ... 56 ms median time to first audio across 40+ Android phones\"",
+   "note": "The only primary source is the Hugging Face Space. Its page text is just \"Refreshing\", and its stored text only confirms a trending \"neutts mini 1\" Space by neuphonic. The open-source release, parameter count, language count, latency and voice-cloning details come only from the social-tier Reddit recap. The item attributes these correctly, but \"reported\" would fit the sourcing better than \"confirmed\".",
+   "origin": "model"
+  }
+ ],
+ "repairs": [],
+ "links": {
+  "https://theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://engadget.com/2356265/singapore-plans-charges-against-megaspeed": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bloomberg.com/news/articles/2026-12-24/singapore-to-bring-criminal-charges-in-megaspeed-probe": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theguardian.com/technology/2026/dec/24/openai-sam-altman-ai": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theinformation.com/articles/openai-proposes-ai-federal-agency-anthropics-plan-wrangle-shadow-company-ai-agents": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://timesofindia.indiatimes.com/technology/tech-news/first-photos-of-the-ai-wedding-are-here-openai-shares-pictures-of-the-lakeside-marriage-ceremony-its-agents-planned-themselves-with-red-and-gold-robes-an-opera-and-its-chief-scientist-on-the-guest-list/articleshow/137009700.cms": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://siliconangle.com/2026/12/24/amid-year-end-ai-blitz-model-makers-increasingly-worry-their-creations-are-out-of-control": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://wsj.com/tech/ai/the-bizarre-wedding-where-ai-agents-kissed-danced-and-got-back-to-work-3e95ac6a?mod=rss_Technology": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://marktechpost.com/2026/12/24/microsoft-agensh-1-5-multi-agent-harness": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.39625": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.35593": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.34691": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://huggingface.co/spaces/neuphonic/neutts-mini-1": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://reddit.com/r/LocalLLaMA/comments/1yr2iv5/1_hf_open_tts_leaderboard_introducing_neutts_mini1": {
+   "link": "not_fetched",
+   "note": "social post; text comes from the platform API"
+  },
+  "https://github.com/heygen-com/hyperframes": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/graphify-labs/graphify": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://semafor.com/article/12/24/2026/openai-says-its-model-helps-solve-another-major-math-problem": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://siliconangle.com/2026/12/24/texas-bill-would-classify-ai-as-a-product-not-a-person-and-bar-it-from-marriage": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theinformation.com/articles/anthropic-rivals-building-quasi-safety-regulator-white-house": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://bloomberg.com/news/videos/2026-12-24/key-man-risk-returns-to-nvidia-after-reports-of-more-jensen-huang-affairs": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theguardian.com/society/2026/dec/24/httpsviewergutoolscoukpreviewsociety2026dec24public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind": {
+   "link": "ok",
+   "note": ""
+  }
+ }
+}

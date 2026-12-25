@@ -1,0 +1,166 @@
+{
+ "edition": "2026-12-24-pm",
+ "collected_at": "2026-12-25T00:35:38Z",
+ "total": 311,
+ "collectors": [
+  {
+   "collector": "lab_blogs",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "notes": [],
+   "seconds": 41.2
+  },
+  {
+   "collector": "press_rss",
+   "ok": true,
+   "count": 33,
+   "error": "",
+   "notes": [
+    "VentureBeat: feed failed (HTTP 429 for https://venturebeat.com/category/ai/feed/)",
+    "Nature Machine Intelligence: feed failed (HTTP 503 for https://www.nature.com/natmachintell.rss)",
+    "Import AI: feed failed (HTTP 403 for https://importai.substack.com/feed)",
+    "Don't Worry About the Vase: feed failed (HTTP 403 for https://thezvi.substack.com/feed)"
+   ],
+   "seconds": 64.8
+  },
+  {
+   "collector": "arxiv",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "notes": [
+    "page 0 failed (HTTP 429 for https://export.arxiv.org/api/query?search_query=cat%3Acs.AI+OR+cat%3Acs.CL+OR+cat%3Acs.LG+OR+cat%3Acs.CV+OR+cat%3Acs.RO&sortBy=submittedDate&sortOrder=descending&start=0&max_results=200)",
+    "0 newly announced papers, 0 match the watchlists"
+   ],
+   "seconds": 63.5
+  },
+  {
+   "collector": "hf_papers",
+   "ok": true,
+   "count": 25,
+   "error": "",
+   "notes": [
+    "2026-12-25: HTTP 400 for https://huggingface.co/api/daily_papers?date=2026-12-25&limit=100"
+   ],
+   "seconds": 4.3
+  },
+  {
+   "collector": "github_trending",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "notes": [],
+   "seconds": 29.5
+  },
+  {
+   "collector": "hf_spaces",
+   "ok": true,
+   "count": 15,
+   "error": "",
+   "notes": [],
+   "seconds": 2.2
+  },
+  {
+   "collector": "hn",
+   "ok": true,
+   "count": 10,
+   "error": "",
+   "notes": [],
+   "seconds": 2.5
+  },
+  {
+   "collector": "reddit",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "notes": [
+    "r/LocalLLaMA/hot: HTTP 403 for https://www.reddit.com/r/LocalLLaMA/hot.json?limit=50&raw_json=1",
+    "r/LocalLLaMA/new: HTTP 403 for https://www.reddit.com/r/LocalLLaMA/new.json?limit=50&raw_json=1",
+    "Reddit is refusing this network (HTTP 403/429); skipping the remaining subreddits. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use the OAuth API (see .env.example)."
+   ],
+   "seconds": 4.1
+  },
+  {
+   "collector": "bluesky",
+   "ok": true,
+   "count": 24,
+   "error": "",
+   "notes": [],
+   "seconds": 32.8
+  },
+  {
+   "collector": "threads",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "notes": [
+    "THREADS_ACCESS_TOKEN is not set; skipping Threads."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "collector": "youtube",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "notes": [
+    "YOUTUBE_API_KEY is not set; skipping YouTube."
+   ],
+   "seconds": 2.0
+  },
+  {
+   "collector": "podcasts",
+   "ok": true,
+   "count": 7,
+   "error": "",
+   "notes": [
+    "Latent Space: feed failed (HTTP 403 for https://api.substack.com/feed/podcast/1084089.rss)",
+    "Dwarkesh Podcast: feed failed (HTTP 403 for https://api.substack.com/feed/podcast/69345.rss)"
+   ],
+   "seconds": 27.6
+  },
+  {
+   "collector": "mastodon",
+   "ok": true,
+   "count": 66,
+   "error": "",
+   "notes": [],
+   "seconds": 23.1
+  },
+  {
+   "collector": "ainews",
+   "ok": true,
+   "count": 89,
+   "error": "",
+   "notes": [],
+   "seconds": 4.2
+  },
+  {
+   "collector": "techmeme",
+   "ok": true,
+   "count": 11,
+   "error": "",
+   "notes": [],
+   "seconds": 5.4
+  },
+  {
+   "collector": "sec_filings",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "notes": [
+    "SEC EDGAR refused the request (HTTP 403). It asks for a User-Agent with a contact address: set SEC_USER_AGENT, for example 'The Context Window you@example.com' (see .env.example)."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "collector": "policy",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "notes": [],
+   "seconds": 18.9
+  }
+ ]
+}
