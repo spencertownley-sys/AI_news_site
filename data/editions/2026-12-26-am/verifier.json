@@ -1,0 +1,155 @@
+{
+ "edition": "2026-12-26-am",
+ "severity": "nit",
+ "checked_at": "2026-12-26T13:37:14Z",
+ "model": "claude-opus-5-5",
+ "mode": "full",
+ "rounds": 1,
+ "counts": {
+  "ok": 17,
+  "nit": 3,
+  "hold": 0
+ },
+ "summary": "All 12 items check out against their linked sources: figures, names and quotes match, and every item in The News has a press source. No unsupported claims, social posts presented as confirmed, dead links or injected instructions were found. All eight items are supported by their linked sources, with no holds. The only issues are an unattributed size figure for Sculta that conflicts with its README and two paywalled FT items checked against headlines only.",
+ "findings": [
+  {
+   "item_id": "2026-12-26-am-018",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e?syn-25a6b1a6=1",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-26-am-019",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-26-am-016",
+   "severity": "nit",
+   "kind": "number",
+   "claim": "Sculta offers a 1.2 MB Rust 3D modeling engine",
+   "note": "The 1.2 MB figure comes from the repo's one-line description. The README gives ~5.7–7.2 MB for the native binary and 2.96 MB for WASM. Presenting 1.2 MB as fact in the title and summary is stronger than the sources support; attribute it to the authors or reconcile it with the README figures.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-26-am-018",
+   "severity": "nit",
+   "kind": "link",
+   "claim": "The Financial Times reports on Mexico's drive to build a chip sector on the back of the AI boom.",
+   "note": "The FT page returned HTTP 403 and could not be re-fetched. The stored headline alone supports this headline-level summary.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-26-am-019",
+   "severity": "nit",
+   "kind": "link",
+   "claim": "Amazon Leo has completed just over half of its 20 planned 2026 launches, with about 431 satellites in space.",
+   "note": "The FT page returned HTTP 403 and could not be re-fetched. The stored headline supports the figures ('just over half of its 20 planned launches for 2026, with ~431 satellites in space').",
+   "origin": "model"
+  },
+  {
+   "item_id": "60s",
+   "severity": "nit",
+   "kind": "attribution",
+   "claim": "[3] A Nature study estimates that language models produced more than 100,000 fake citations in 2025 research papers, and peer review missed nearly half.",
+   "note": "The bullet can be read as crediting the Nature study with the peer-review finding. The source item attributes the 100,000-plus estimate to the Nature study but says 'UC Berkeley says peer review misses nearly half of them.' Consider attributing the second claim to UC Berkeley.",
+   "origin": "model"
+  }
+ ],
+ "repairs": [],
+ "links": {
+  "https://simonwillison.net/2026/Dec/26/sholto-douglas": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://x.com/wufang40615703/status/2136311263143874671": {
+   "link": "not_fetched",
+   "note": "social post; text comes from the platform API"
+  },
+  "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://wired.com/story/youll-need-to-update-your-phone-more-often-now": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.40502": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.41454": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.41332": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/makazhanalpamys/soup": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/mksglu/context-mode": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/wrong-nebula/sculta": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e?syn-25a6b1a6=1": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook": {
+   "link": "ok",
+   "note": ""
+  }
+ }
+}
