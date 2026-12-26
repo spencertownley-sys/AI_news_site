@@ -1,0 +1,115 @@
+{
+ "edition": "2026-12-25-pm",
+ "severity": "nit",
+ "checked_at": "2026-12-26T00:36:38Z",
+ "model": "claude-opus-5-5",
+ "mode": "full",
+ "rounds": 1,
+ "counts": {
+  "ok": 15,
+  "nit": 2,
+  "hold": 0
+ },
+ "summary": "The edition is well supported overall: numbers, quotes and claims match their linked sources, and every item in The News has a press source. Only two minor issues were found: a paywalled FT source that could not be re-fetched but whose stored headline supports the item, and a slightly overreaching editorial phrase in the King Charles item. All five items are supported by their linked sources: the numbers, names and characterisations match the TechCrunch and Engadget reports and the arXiv abstracts. No unsupported claims, misquotes, dead links or injected instructions were found.",
+ "findings": [
+  {
+   "item_id": "2026-12-25-pm-002",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?segmentId=e95a9ae7-622c-6235-5f87-51e412b47e97&shareType=enterprise&shareId=9ec235e8-e9c9-43bf-830c-8c8e768ef367",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-25-pm-002",
+   "severity": "nit",
+   "kind": "other",
+   "claim": "Amazon is in talks to connect with AI agents from OpenAI and Meta, the Financial Times reports, citing sources.",
+   "note": "The FT link returned HTTP 403 and could not be re-fetched. The stored headline still supports every claim in the item, including Amazon executives' wariness of Meta over data sharing and commissions.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-25-pm-006",
+   "severity": "nit",
+   "kind": "unsupported",
+   "claim": "AI's risks are now a theme in the most widely watched public addresses",
+   "note": "The Guardian report does not describe the Christmas address as among the most widely watched. It says only that the king spoke about AI in his Christmas broadcast. Soften to 'a theme in the king's Christmas address' or similar.",
+   "origin": "model"
+  }
+ ],
+ "repairs": [],
+ "links": {
+  "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?segmentId=e95a9ae7-622c-6235-5f87-51e412b47e97&shareType=enterprise&shareId=9ec235e8-e9c9-43bf-830c-8c8e768ef367": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://npr.org/2026/12/25/nx-s1-6092077/faith-leaders-legal-personhood-ai-artificial-intelligence": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.32186": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.41291": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.37079": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/walidboulanouar/freefall": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/baarai/artex": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://engadget.com/2356414/apple-accessibility-features-updated-with-ios-27": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.35524": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.39200": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.34004": {
+   "link": "ok",
+   "note": ""
+  }
+ }
+}
