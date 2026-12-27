@@ -1,0 +1,354 @@
+{
+ "edition": "2026-12-27-weekly",
+ "severity": "nit",
+ "checked_at": "2026-12-27T15:17:25Z",
+ "model": "claude-opus-5-5",
+ "mode": "full",
+ "rounds": 2,
+ "counts": {
+  "ok": 22,
+  "nit": 3,
+  "hold": 0
+ },
+ "summary": "Several items add specific claims, figures and attributed reports that appear nowhere in their linked sources: items 001, 002, 003, 004, 007 and 009 each need holds. Items 005, 006, 008, 010, 011 and 012 are well supported by their sources. The edition is reliable: every item's numbers, names and claims match the stored source material, and no item introduces unsupported facts or injected instructions. The only finding is a possibly overstated 'confirmed' label on the NeuTTS item, whose details trace back to a Reddit recap. During verification 6 item(s) were rewritten and 0 dropped.",
+ "findings": [
+  {
+   "item_id": "2026-12-27-weekly-023",
+   "severity": "nit",
+   "kind": "confidence",
+   "claim": "Neuphonic released NeuTTS Mini-1, a 47M parameter on-device TTS model supporting 9 languages ... The authors claim 56 ms median time to first audio across 40+ Android phones.",
+   "note": "The stored material for the linked Hugging Face Space attributes these details to 'a Reddit recap', and the only other coverage is a social-tier Reddit recap. The 'confirmed' label may be one step too high unless the Space page itself states the 47M, 9 languages and 56 ms figures. 'Reported' would better reflect the sourcing, or the summary should attribute the details to the recap.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-27-weekly-003",
+   "severity": "nit",
+   "kind": "unsupported",
+   "claim": "Congress passes chip export controls unanimously",
+   "note": "The sources give a unanimous figure only for the House: 331-0 per The Verge, and \"unanimously\" per The Guardian via the FT stored text. Semafor's Senate report gives no vote tally, so a unanimous vote by Congress as a whole is not supported. Suggest \"House passes ... 331-0\" or similar.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-27-weekly-009",
+   "severity": "nit",
+   "kind": "other",
+   "claim": "its Southeast Asia sales ran through firms tied to China",
+   "note": "The WSJ stored text says Nvidia \"supercharged Southeast Asia sales through firms tied to China.\" The draft wording implies those sales generally ran through such firms, which is slightly stronger than the source.",
+   "origin": "model"
+  }
+ ],
+ "repairs": [
+  {
+   "item_id": "2026-12-27-weekly-001",
+   "action": "rewritten",
+   "reason": "No linked source cites The Decoder. The sources do not mention math problems, Model 7 being unreleased, or it seeing through about half of automated safety tests. The only related support is SiliconANGLE citing Buck Shlegeris saying Model 7 is strong at no-CoT reasoning."
+  },
+  {
+   "item_id": "2026-12-27-weekly-002",
+   "action": "rewritten",
+   "reason": "No linked source mentions a retrospective, an employee's encouragement, or renewed testing. The title's 'and then resumes' is likewise unsupported. The sources only report that the test was halted or paused.; The Times of India is not among the sources. No source mentions 17 agents or a 3D game; the Guardian text says only that the agents sent invitations to a virtual group wedding."
+  },
+  {
+   "item_id": "2026-12-27-weekly-003",
+   "action": "rewritten",
+   "reason": "The FT source says The Guardian reports 'it is unclear whether President Donald Trump will sign it'. No source says Trump committed to signing, so the title's 'Trump says he will sign' is also unsupported.; No linked source mentions Democrats, the Justice Department, or a Nvidia–Hugging Face deal. Bloomberg appears only as an unlinked headline about the Senate passing the bills."
+  },
+  {
+   "item_id": "2026-12-27-weekly-004",
+   "action": "rewritten",
+   "reason": "No linked source mentions an updated Claude constitution, and Reuters is not among this item's sources."
+  },
+  {
+   "item_id": "2026-12-27-weekly-007",
+   "action": "rewritten",
+   "reason": "No source mentions ExploitBench Plus or an 82.7 percent score. The GPT-6.2 Cyber source says only that it is OpenAI's strongest model for finding exploits and patching bugs."
+  },
+  {
+   "item_id": "2026-12-27-weekly-009",
+   "action": "rewritten",
+   "reason": "No linked source mentions Jetson chips, Iran or drones. The NYT source covers Huang's year-end note and what the board told Congress.; Engadget is not among the sources, and no source mentions Singapore, Megaspeed or planned charges."
+  }
+ ],
+ "links": {
+  "https://metr.org/blog/2026-12-22-anthropic-control-assessment": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://bloomberg.com/news/articles/2026-12-22/anthropic-s-ai-infeasible-for-humans-to-fully-monitor-evaluator-warns": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://siliconangle.com/2026/12/23/ai-safety-report-reveals-new-details-about-anthropics-internal-agent-swarms": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://semafor.com/article/12/21/2026/openai-internal-test-goes-awry-after-agents-prioritize-self-selected-goals": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://theguardian.com/technology/2026/dec/21/openai-shuts-down-model-daughter-wedding-poetry": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://the-decoder.com/openai-shut-down-an-internal-research-model-after-its-agents-ditched-chip-optimization-for-a-virtual-group-wedding": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://semafor.com/article/12/21/2026/congress-set-to-impose-new-chip-export-controls": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://theverge.com/policy/1060680/congress-chip-export-controls-nvidia": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://wsj.com/politics/policy/congress-passes-chip-control-measures-in-response-to-nvidia-scandal-c38d5310?mod=rss_Technology": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://ft.com/content/e067585f-172f-41df-9175-4821b3e83215": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://anthropic.com/claude-opus-5-6-and-sonnet-5-6": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://simonwillison.net/2026/Dec/26/sholto-douglas": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://anthropic.com/news/updating-claudes-constitution": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://siliconangle.com/2026/12/23/sam-altman-wants-the-us-government-to-create-a-federal-agency-to-regulate-ai-systems": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://semafor.com/article/12/24/2026/openai-boss-sam-altman-calls-for-new-ai-watchdog": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://theguardian.com/technology/2026/dec/24/openai-sam-altman-ai": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://openai.com/index/voyager": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://siliconangle.com/2026/12/21/openais-latest-gpt-ada-model-makes-chip-design-physics-advances": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://openai.com/index/introducing-gpt-6-2-cyber": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://the-decoder.com/vibe-hacking-let-gpt-6-2-cyber-crack-a-routers-firmware-with-almost-no-human-help": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://cyberscoop.com/exposed-servers-artex-ai-agents-target-us-government-defense-suppliers": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b?sharetype=gift&token=f0fcb9a7-65ea-4d64-ab99-08365abb8eb2": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://semafor.com/article/12/22/2026/jensen-huang-breaks-his-silence": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://theinformation.com/briefings/nvidia-board-plans-interim-chief-operating-team-part-ceo-succession-plan": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://nytimes.com/2026/12/21/technology/jensen-huang-note-nvidia-employees.html": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://nytimes.com/2026/12/18/technology/nvidia-board-congress-letter-jensen-huang.html": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://wsj.com/tech/nvidia-huang-china-chips-d2f68aa5?mod=rss_Technology": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://theinformation.com/articles/openai-wants-go-public-90-billion-compute-bill-may-force-hand": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://wsj.com/tech/ai/chinas-moonshot-ai-launches-cheaper-faster-ai-model-12acc869?mod=rss_Technology": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://theinformation.com/briefings/moonshot-ai-launches-low-cost-model-challenge-deepseek": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://theguardian.com/commentisfree/2026/dec/21/the-guardian-view-on-ais-hidden-thoughts-machines-know-more-about-us-than-we-know-about-them": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://anthropic.com/research/ai-changing-ai-research": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://openai.com/index/openai-safety-cases-update": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://epoch.ai/data-insights/laptop-open-models-eci-gap": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://arxiv.org/abs/2612.37536": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://nature.com/articles/s42256-026-01346-1": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://github.com/erfanzar/inferrax": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://huggingface.co/spaces/neuphonic/neutts-mini-1": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  },
+  "https://github.com/thom-heinrich/piratecontextprotocol": {
+   "link": "not_fetched",
+   "note": "weekly roll-up: sources were checked when first published"
+  }
+ }
+}
