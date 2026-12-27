@@ -1,0 +1,219 @@
+{
+ "edition": "2026-12-27-am",
+ "severity": "nit",
+ "checked_at": "2026-12-27T13:37:30Z",
+ "model": "claude-opus-5-5",
+ "mode": "full",
+ "rounds": 1,
+ "counts": {
+  "ok": 10,
+  "nit": 8,
+  "hold": 0
+ },
+ "summary": "Every item's claims, numbers and attributions are supported by its stored or fetched source material, and no injection or unsupported fact was found. The only issues are minor: several paywalled or blocked sources could not be re-fetched, and the ARC-AGI-3 item contains a small timing inference. All six items are supported by their stored or fetched source material, with no unsupported numbers, quotes or claims. The only issues are three sources that could not be re-fetched, and their stored material still backs the items.",
+ "findings": [
+  {
+   "item_id": "2026-12-27-am-002",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-27-am-003",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b?sharetype=gift&token=f0fcb9a7-65ea-4d64-ab99-08365abb8eb2",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-27-am-007",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/66f35b8f-34dd-437b-bbd6-c31f81150dd5?syn-25a6b1a6=1",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-27-am-008",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160?syn-25a6b1a6=1",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-27-am-012",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release",
+   "note": "Could not re-fetch the page: HTTP 526 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-27-am-013",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel",
+   "note": "Could not re-fetch the page: HTTP 526 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-27-am-014",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://marktechpost.com/2026/12/26/best-ai-code-review-tools",
+   "note": "Could not re-fetch the page: HTTP 526 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-27-am-018",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/fe522b3b-fbcd-4ab4-8e77-f10e82a4ee13",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-27-am-002",
+   "severity": "nit",
+   "kind": "other",
+   "claim": "ARC-AGI-3 top scores rose from 0.5% to 100% within the year",
+   "note": "The NYT link returned HTTP 403, so only the stored headline is available. It supports 0.5% in March and 100% with GPT-6 Astra's release. It does not say the release fell within the same year, so \"within the year\" (and \"saturated within months\" in why_it_matters) is a mild inference.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-27-am-003",
+   "severity": "nit",
+   "kind": "other",
+   "claim": "Banks battling AI-driven attacks strain cyber response firms, FT reports",
+   "note": "The FT link returned HTTP 403 and could not be re-fetched. The stored headline still supports every claim in the item.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-27-am-007",
+   "severity": "nit",
+   "kind": "other",
+   "claim": "EU refuses to cede the frontier AI race to the US and China, FT reports",
+   "note": "The FT link returned HTTP 403 and could not be re-fetched. The stored headline still supports the item.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-27-am-008",
+   "severity": "nit",
+   "kind": "other",
+   "claim": "Japanese robotics boss says humanoids are wrong for routine factory work",
+   "note": "The FT link returned HTTP 403 and could not be re-fetched. The stored headline still supports the item.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-27-am-012",
+   "severity": "nit",
+   "kind": "other",
+   "claim": "Superintelligence 1 is a 72.9M-parameter reasoning model",
+   "note": "The MarkTechPost link returned HTTP 526 and could not be re-fetched. The stored text still supports all figures: 72.9M parameters, 20B tokens, 18.95% on GSM8K and 79.40% on SciQ.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-27-am-013",
+   "severity": "nit",
+   "kind": "link",
+   "claim": "MarkTechPost reports Orion",
+   "note": "The source could not be re-fetched (HTTP 526). The stored MarkTechPost text still supports every claim in the item.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-27-am-014",
+   "severity": "nit",
+   "kind": "link",
+   "claim": "MarkTechPost tested 9 AI code review tools on 2 independent tests",
+   "note": "The source could not be re-fetched (HTTP 526). The stored text supports the item: it ranks 9 tools on the same 2 independent tests, with Cubic first, then GitHub Copilot and CodeRabbit.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-27-am-018",
+   "severity": "nit",
+   "kind": "link",
+   "claim": "The Financial Times examines corporate AI adoption, from cow monitoring to a 'chief vibes officer'.",
+   "note": "The paywalled source returned HTTP 403 and only the headline was captured. The summary stays within what the headline says.",
+   "origin": "model"
+  }
+ ],
+ "repairs": [],
+ "links": {
+  "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b?sharetype=gift&token=f0fcb9a7-65ea-4d64-ab99-08365abb8eb2": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://latimes.com/politics/story/2026-12-27/how-californians-in-congress-seek-to-lead-on-federal-ai-safety": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://ft.com/content/66f35b8f-34dd-437b-bbd6-c31f81150dd5?syn-25a6b1a6=1": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160?syn-25a6b1a6=1": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://github.com/qwenlm/qwen-code": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/mastra-ai/mastra": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/assafelovic/gpt-researcher": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://marktechpost.com/2026/12/27/cybertofue-superintelligence-1-release": {
+   "link": "blocked",
+   "note": "HTTP 526 (the site refused an automated fetch)"
+  },
+  "https://marktechpost.com/2026/12/26/orion-optimization-solver-slai-autokernel": {
+   "link": "blocked",
+   "note": "HTTP 526 (the site refused an automated fetch)"
+  },
+  "https://marktechpost.com/2026/12/26/best-ai-code-review-tools": {
+   "link": "blocked",
+   "note": "HTTP 526 (the site refused an automated fetch)"
+  },
+  "https://simonwillison.net/2026/Dec/27/endings-and-beginnings": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://wired.com/story/expired-tired-wired-ai-home-manufacturing": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://ft.com/content/fe522b3b-fbcd-4ab4-8e77-f10e82a4ee13": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  }
+ }
+}

@@ -1,0 +1,200 @@
+{
+ "id": "2026-12-27-am",
+ "kind": "am",
+ "label": "Morning Brief",
+ "date": "2026-12-27",
+ "title": "Morning Brief · Sunday, December 27, 2026",
+ "headline": "OpenAI says its AI proved the stronger Birch and Swinnerton-Dyer conjecture",
+ "published_at": "2026-12-27T13:37:31Z",
+ "window": {
+  "start": "2026-12-26T23:35:16Z",
+  "end": "2026-12-27T13:35:16Z"
+ },
+ "status": "published",
+ "mode": "full",
+ "sixty_second_read": [
+  "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in six days, according to The Decoder.",
+  "The New York Times reports that top ARC-AGI-3 scores went from 0.5% in March to 100% with GPT-6 Astra's release.",
+  "The Financial Times reports that banks are fighting AI-driven attacks, leaving cyber response groups such as CrowdStrike with extreme workloads.",
+  "Testing by XDA Developers found the Pangram AI detector flagged human dictation as fully AI-generated, The Decoder reports.",
+  "Tencent's Hy World 3 builds editable 3D scenes from text or images, though The Decoder notes its geometry fell short of Tencent's own usability standard."
+ ],
+ "sections": [
+  {
+   "key": "top",
+   "title": "The News",
+   "item_ids": [
+    "2026-12-27-am-001",
+    "2026-12-27-am-002",
+    "2026-12-27-am-003",
+    "2026-12-27-am-004",
+    "2026-12-27-am-005",
+    "2026-12-27-am-006",
+    "2026-12-27-am-007",
+    "2026-12-27-am-008"
+   ]
+  },
+  {
+   "key": "projects",
+   "title": "Projects & Open Source",
+   "item_ids": [
+    "2026-12-27-am-009",
+    "2026-12-27-am-010",
+    "2026-12-27-am-011"
+   ]
+  },
+  {
+   "key": "quick",
+   "title": "Quick Hits",
+   "item_ids": [
+    "2026-12-27-am-012",
+    "2026-12-27-am-013",
+    "2026-12-27-am-014",
+    "2026-12-27-am-015",
+    "2026-12-27-am-016",
+    "2026-12-27-am-017",
+    "2026-12-27-am-018"
+   ]
+  }
+ ],
+ "podcast": {
+  "status": "skipped",
+  "reason": "the podcast is made for the Evening Edition and Weekly Roll-up only"
+ },
+ "verifier": {
+  "severity": "nit",
+  "summary": "Every item's claims, numbers and attributions are supported by its stored or fetched source material, and no injection or unsupported fact was found. The only issues are minor: several paywalled or blocked sources could not be re-fetched, and the ARC-AGI-3 item contains a small timing inference. All six items are supported by their stored or fetched source material, with no unsupported numbers, quotes or claims. The only issues are three sources that could not be re-fetched, and their stored material still backs the items.",
+  "counts": {
+   "ok": 10,
+   "nit": 8,
+   "hold": 0
+  },
+  "notes": [
+   "Item 002: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 003: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 007: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 008: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 012: [nit/link] Could not re-fetch the page: HTTP 526 (the site refused an automated fetch).",
+   "Item 013: [nit/link] Could not re-fetch the page: HTTP 526 (the site refused an automated fetch).",
+   "Item 014: [nit/link] Could not re-fetch the page: HTTP 526 (the site refused an automated fetch).",
+   "Item 018: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 002: [nit/other] The NYT link returned HTTP 403, so only the stored headline is available. It supports 0.5% in March and 100% with GPT-6 Astra's release. It does not say the release fell within the same year, so \"within the year\" (and…",
+   "Item 003: [nit/other] The FT link returned HTTP 403 and could not be re-fetched. The stored headline still supports every claim in the item.",
+   "Item 007: [nit/other] The FT link returned HTTP 403 and could not be re-fetched. The stored headline still supports the item.",
+   "Item 008: [nit/other] The FT link returned HTTP 403 and could not be re-fetched. The stored headline still supports the item.",
+   "Item 012: [nit/other] The MarkTechPost link returned HTTP 526 and could not be re-fetched. The stored text still supports all figures: 72.9M parameters, 20B tokens, 18.95% on GSM8K and 79.40% on SciQ.",
+   "Item 013: [nit/link] The source could not be re-fetched (HTTP 526). The stored MarkTechPost text still supports every claim in the item.",
+   "Item 014: [nit/link] The source could not be re-fetched (HTTP 526). The stored text supports the item: it ranks 9 tools on the same 2 independent tests, with Cubic first, then GitHub Copilot and CodeRabbit.",
+   "Item 018: [nit/link] The paywalled source returned HTTP 403 and only the headline was captured. The summary stays within what the headline says."
+  ]
+ },
+ "stats": {
+  "collected": 124,
+  "clusters": 119,
+  "sources": {
+   "lab_blogs": 0,
+   "press_rss": 17,
+   "arxiv": 0,
+   "hf_papers": 0,
+   "github_trending": 30,
+   "hf_spaces": 15,
+   "hn": 8,
+   "reddit": 0,
+   "bluesky": 15,
+   "threads": 0,
+   "youtube": 0,
+   "podcasts": 3,
+   "mastodon": 29,
+   "ainews": 0,
+   "techmeme": 7,
+   "sec_filings": 0,
+   "policy": 0
+  },
+  "gaps": [
+   "lab_blogs",
+   "arxiv",
+   "hf_papers",
+   "reddit",
+   "threads",
+   "youtube",
+   "ainews",
+   "sec_filings",
+   "policy"
+  ],
+  "errors": {}
+ },
+ "cost": {
+  "anthropic_usd": 0.3,
+  "elevenlabs_usd": 0.0,
+  "total_usd": 0.3
+ },
+ "hype": [
+  {
+   "title": "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when…",
+   "url": "https://theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+   "publisher": "The Guardian",
+   "signals": {
+    "news_outlets": 11,
+    "social_posts": 3,
+    "x_posts": 14,
+    "linkedin_posts": 2
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of…",
+   "url": "https://highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+   "publisher": "High Caffeine Content",
+   "signals": {
+    "news_outlets": 2,
+    "social_posts": 6,
+    "x_posts": 5
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "Industry experts: cyber response groups like CrowdStrike are facing extreme workloads as banks battle AI-driven attacks; some banks are red…",
+   "url": "https://ft.com/content/9b2d18ba-b173-4bb6-9609-c71bb02b536b?sharetype=gift&token=f0fcb9a7-65ea-4d64-ab99-08365abb8eb2",
+   "publisher": "Financial Times",
+   "signals": {
+    "news_outlets": 8,
+    "x_posts": 1,
+    "linkedin_posts": 1
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with…",
+   "url": "https://nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html",
+   "publisher": "The New York Times",
+   "signals": {
+    "news_outlets": 3,
+    "social_posts": 1,
+    "x_posts": 1
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "Jensen Huang and the dark side of the founder myth",
+   "url": "https://theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+   "publisher": "The Verge",
+   "signals": {
+    "news_outlets": 1,
+    "hn_points": 19,
+    "hn_comments": 8
+   },
+   "discussion_url": "https://news.ycombinator.com/item?id=51069851"
+  },
+  {
+   "title": "Small businesses are increasingly creating promotional materials using AI; Canva found 74% of consumers lost interest in brands that felt…",
+   "url": "https://ft.com/content/943156e1-08c8-4ff7-8a09-3590a8ab4f9e",
+   "publisher": "Financial Times",
+   "signals": {
+    "news_outlets": 1,
+    "social_posts": 1,
+    "x_posts": 1
+   },
+   "discussion_url": ""
+  }
+ ]
+}
