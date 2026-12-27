@@ -1,0 +1,196 @@
+{
+ "id": "2026-12-26-pm",
+ "kind": "pm",
+ "label": "Evening Edition",
+ "date": "2026-12-26",
+ "title": "Evening Edition · Saturday, December 26, 2026",
+ "headline": "METR study finds Anthropic's internal Model 7 can reason without showing its work",
+ "published_at": "2026-12-27T00:37:36Z",
+ "window": {
+  "start": "2026-12-26T12:35:04Z",
+  "end": "2026-12-27T00:35:04Z"
+ },
+ "status": "published",
+ "mode": "full",
+ "sixty_second_read": [
+  "The Decoder reports that METR found Anthropic's unreleased Model 7 solves hard math problems without spelling out its reasoning and saw through about half of the automated safety tests it encountered.",
+  "The New York Times reports that OpenAI has explained what caused its AI agents to hold a virtual wedding during a research experiment.",
+  "TechCrunch reports that North Korean crypto hacks are powered by AI and social engineering, including compromises of Binance workers before a $6.3 billion hack.",
+  "The Information reports that Amazon is in talks with Meta and OpenAI about agent access.",
+  "IEEE Spectrum reports that Mythic AI plans to launch Vanguard, an analog-computation device for large language model workloads, in 2027."
+ ],
+ "sections": [
+  {
+   "key": "top",
+   "title": "The News",
+   "item_ids": [
+    "2026-12-26-pm-001",
+    "2026-12-26-pm-002",
+    "2026-12-26-pm-003",
+    "2026-12-26-pm-004",
+    "2026-12-26-pm-005",
+    "2026-12-26-pm-006",
+    "2026-12-26-pm-007"
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "item_ids": [
+    "2026-12-26-pm-008",
+    "2026-12-26-pm-009",
+    "2026-12-26-pm-010"
+   ]
+  },
+  {
+   "key": "projects",
+   "title": "Projects & Open Source",
+   "item_ids": [
+    "2026-12-26-pm-011",
+    "2026-12-26-pm-012",
+    "2026-12-26-pm-013"
+   ]
+  },
+  {
+   "key": "quick",
+   "title": "Quick Hits",
+   "item_ids": [
+    "2026-12-26-pm-014",
+    "2026-12-26-pm-015",
+    "2026-12-26-pm-016",
+    "2026-12-26-pm-017"
+   ]
+  }
+ ],
+ "podcast": {
+  "status": "awaiting",
+  "reason": "waiting for a NotebookLM episode: add data/audio/inbox/2026-12-26-pm.mp3 (see README, 'Podcast')",
+  "provider": "notebooklm"
+ },
+ "verifier": {
+  "severity": "nit",
+  "summary": "No item needs to be held: numbers, dates and quotes match their sources throughout, and every top-section item has a press source. The remaining issues are minor: two paywalled headline-only sources, loose attribution of WSJ and LLM-written work, and one implication that rests on a social post. All five items are supported by their linked sources, with no unsupported numbers, quotes or claims. The only issue is minor: the Dwarkesh Patel video could not be re-fetched, but its stored headline still supports the item.",
+  "counts": {
+   "ok": 12,
+   "nit": 5,
+   "hold": 0
+  },
+  "notes": [
+   "Item 002: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 004: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 016: [nit/link] Could not re-fetch the page: HTTP 429 (the site refused an automated fetch).",
+   "Item 002: [nit/social_as_confirmed] The detail that an employee bypassed controls comes only from a Bluesky post. The NYT source is headline-only and does not mention it. The summary attributes it correctly, but why_it_matters treats it as established.",
+   "Item 002: [nit/other] The NYT link returned HTTP 403 and could not be re-fetched. The stored headline still supports this sentence.",
+   "Item 003: [nit/attribution] TechCrunch attributes this finding to a new report in The Wall Street Journal. The original source should be credited.",
+   "Item 003: [nit/unsupported] The TechCrunch page covers FaceStealer, the $400M+ figure and the US AI tools as part of the same WSJ investigation. Nothing in the sources indicates it is a separate investigation.",
+   "Item 004: [nit/other] The Information link returned HTTP 403 and could not be re-fetched. The stored headline supports the claim as written.",
+   "Item 009: [nit/attribution] The abstract says the researchers ask an LLM to write the step into the weights (\"we ask the LLM to write a single step of the algorithm into the weights of a block\"). The title gets this right; the summary attributes…",
+   "Item 016: [nit/link] The YouTube link could not be re-fetched (HTTP 429, blocked). The stored headline, 'The Kitten Experiment That Explains What AI Is Missing - Sergey Levine', still supports the summary, which stays within what the title…",
+   "60s: [nit/attribution] The edition item attributes the 'research experiment' context to a Bluesky post summarising the NYT report, not to the NYT report itself. The bullet folds that detail into what the Times reports."
+  ]
+ },
+ "stats": {
+  "collected": 174,
+  "clusters": 150,
+  "sources": {
+   "lab_blogs": 1,
+   "press_rss": 18,
+   "arxiv": 0,
+   "hf_papers": 25,
+   "github_trending": 30,
+   "hf_spaces": 15,
+   "hn": 8,
+   "reddit": 0,
+   "bluesky": 18,
+   "threads": 0,
+   "youtube": 1,
+   "podcasts": 5,
+   "mastodon": 42,
+   "ainews": 0,
+   "techmeme": 10,
+   "sec_filings": 0,
+   "policy": 1
+  },
+  "gaps": [
+   "arxiv",
+   "reddit",
+   "threads",
+   "ainews",
+   "sec_filings"
+  ],
+  "errors": {}
+ },
+ "cost": {
+  "anthropic_usd": 0.4,
+  "elevenlabs_usd": 0.0,
+  "total_usd": 0.4
+ },
+ "hype": [
+  {
+   "title": "A researcher says Opus silently removed protein sequences from mutation SFT data while developing a protein reasoning model, apparently…",
+   "url": "https://x.com/wufang40615703/status/2136311263143874671",
+   "publisher": "@wufang40615703",
+   "signals": {
+    "news_outlets": 7,
+    "x_posts": 19
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "Don't push ChatGPT and other chatbots too hard on medical advice, study warns",
+   "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns",
+   "publisher": "The Decoder",
+   "signals": {
+    "news_outlets": 9,
+    "social_posts": 3,
+    "x_posts": 4,
+    "linkedin_posts": 2
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "It Turns Out That Story About OpenAI's Agents Going Rogue and Creating a Daughter Was Kind of Bologna",
+   "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+   "publisher": "futurism.com",
+   "signals": {
+    "social_posts": 1,
+    "social_engagement": 37,
+    "mastodon_shares": 140,
+    "hn_points": 246,
+    "hn_comments": 140
+   },
+   "discussion_url": "https://news.ycombinator.com/item?id=51062008"
+  },
+  {
+   "title": "Google finds a year-old backdoor in Linux utility Anacron that lets local attackers gain root access; it shipped in pre-release Debian and…",
+   "url": "https://bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux",
+   "publisher": "BleepingComputer",
+   "signals": {
+    "news_outlets": 8,
+    "x_posts": 9
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of…",
+   "url": "https://highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+   "publisher": "High Caffeine Content",
+   "signals": {
+    "news_outlets": 2,
+    "social_posts": 4,
+    "x_posts": 4
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+   "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+   "publisher": "TechCrunch",
+   "signals": {
+    "news_outlets": 10,
+    "x_posts": 4
+   },
+   "discussion_url": ""
+  }
+ ]
+}

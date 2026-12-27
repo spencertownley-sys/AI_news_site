@@ -1,0 +1,191 @@
+{
+ "edition": "2026-12-26-pm",
+ "severity": "nit",
+ "checked_at": "2026-12-27T00:37:35Z",
+ "model": "claude-opus-5-5",
+ "mode": "full",
+ "rounds": 1,
+ "counts": {
+  "ok": 12,
+  "nit": 5,
+  "hold": 0
+ },
+ "summary": "No item needs to be held: numbers, dates and quotes match their sources throughout, and every top-section item has a press source. The remaining issues are minor: two paywalled headline-only sources, loose attribution of WSJ and LLM-written work, and one implication that rests on a social post. All five items are supported by their linked sources, with no unsupported numbers, quotes or claims. The only issue is minor: the Dwarkesh Patel video could not be re-fetched, but its stored headline still supports the item.",
+ "findings": [
+  {
+   "item_id": "2026-12-26-pm-002",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-26-pm-004",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/briefings/amazon-talks-meta-openai-agent-access-report-says",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-26-pm-016",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://youtube.com/watch?v=qOfnhYx45o0",
+   "note": "Could not re-fetch the page: HTTP 429 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-26-pm-002",
+   "severity": "nit",
+   "kind": "social_as_confirmed",
+   "claim": "The episode shows how internal controls around agent experiments can be bypassed by the people running them",
+   "note": "The detail that an employee bypassed controls comes only from a Bluesky post. The NYT source is headline-only and does not mention it. The summary attributes it correctly, but why_it_matters treats it as established.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-26-pm-002",
+   "severity": "nit",
+   "kind": "other",
+   "claim": "The New York Times reports that OpenAI has revealed what caused its AI agents to hold a virtual wedding.",
+   "note": "The NYT link returned HTTP 403 and could not be re-fetched. The stored headline still supports this sentence.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-26-pm-003",
+   "severity": "nit",
+   "kind": "attribution",
+   "claim": "TechCrunch reports that ... North Korean hackers had compromised the computers of at least five Binance workers",
+   "note": "TechCrunch attributes this finding to a new report in The Wall Street Journal. The original source should be credited.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-26-pm-003",
+   "severity": "nit",
+   "kind": "unsupported",
+   "claim": "A separate investigation highlighted by Techmeme says hackers behind the FaceStealer scheme",
+   "note": "The TechCrunch page covers FaceStealer, the $400M+ figure and the US AI tools as part of the same WSJ investigation. Nothing in the sources indicates it is a separate investigation.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-26-pm-004",
+   "severity": "nit",
+   "kind": "other",
+   "claim": "The Information reports that Amazon is in talks with Meta and OpenAI about agent access.",
+   "note": "The Information link returned HTTP 403 and could not be re-fetched. The stored headline supports the claim as written.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-26-pm-009",
+   "severity": "nit",
+   "kind": "attribution",
+   "claim": "Researchers write a single algorithmic step directly into the weights of a looped transformer.",
+   "note": "The abstract says the researchers ask an LLM to write the step into the weights (\"we ask the LLM to write a single step of the algorithm into the weights of a block\"). The title gets this right; the summary attributes the writing to the researchers.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-26-pm-016",
+   "severity": "nit",
+   "kind": "link",
+   "claim": "Dwarkesh Patel published a conversation with Sergey Levine titled around a kitten experiment that, per the title, explains what AI is missing.",
+   "note": "The YouTube link could not be re-fetched (HTTP 429, blocked). The stored headline, 'The Kitten Experiment That Explains What AI Is Missing - Sergey Levine', still supports the summary, which stays within what the title says.",
+   "origin": "model"
+  },
+  {
+   "item_id": "60s",
+   "severity": "nit",
+   "kind": "attribution",
+   "claim": "[2] The New York Times reports that OpenAI has explained what caused its AI agents to hold a virtual wedding during a research experiment.",
+   "note": "The edition item attributes the 'research experiment' context to a Bluesky post summarising the NYT report, not to the NYT report itself. The bullet folds that detail into what the Times reports.",
+   "origin": "model"
+  }
+ ],
+ "repairs": [],
+ "links": {
+  "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://thezvi.substack.com/p/metr-at-anthropic-the-misalignment": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bsky.app/profile/thezvi.bsky.social/post/3n5lomcis6b2e": {
+   "link": "not_fetched",
+   "note": "social post; text comes from the platform API"
+  },
+  "https://nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://bsky.app/profile/miafarrow.bsky.social/post/3n5lo24doy22c": {
+   "link": "not_fetched",
+   "note": "social post; text comes from the platform API"
+  },
+  "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://wsj.com/tech/cybersecurity/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto-64824c5b?st=6SzTEH&reflink=desktopwebshare_permalink": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://theinformation.com/briefings/amazon-talks-meta-openai-agent-access-report-says": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://spectrum.ieee.org/analog-ai-chips": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://latent.space/p/goodfire-2": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theguardian.com/technology/2026/dec/26/the-year-the-big-tech-backlash-got-real": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.41057": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.41432": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.40097": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/deepseek-ai/deepseek-harness": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/context-dot-dev/blood-browser": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/pingdotgg/t3os": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.37326": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.40964": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://youtube.com/watch?v=qOfnhYx45o0": {
+   "link": "blocked",
+   "note": "HTTP 429 (the site refused an automated fetch)"
+  },
+  "https://theguardian.com/technology/2026/dec/26/artificial-intelligence-economy": {
+   "link": "ok",
+   "note": ""
+  }
+ }
+}
