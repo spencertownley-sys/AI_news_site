@@ -1,33 +1,33 @@
 {
- "updated_at": "2026-12-27T13:38:15Z",
+ "updated_at": "2026-12-27T15:18:08Z",
  "first_run_at": "2026-12-06T01:32:23Z",
  "paused": false,
  "missing_secrets": [
   "THREADS_ACCESS_TOKEN"
  ],
  "last_run": {
-  "edition": "2026-12-27-am",
-  "kind": "am",
-  "slot": "2026-12-27T14:00:00Z",
-  "at": "2026-12-27T13:38:15Z",
+  "edition": "2026-12-27-weekly",
+  "kind": "weekly",
+  "slot": "2026-12-27T16:00:00Z",
+  "at": "2026-12-27T15:18:08Z",
   "outcome": "published",
   "mode": "full",
-  "items": 18,
+  "items": 25,
   "verifier": "nit",
-  "audio": "skipped",
-  "audio_reason": "the podcast is made for the Evening Edition and Weekly Roll-up only",
-  "cost_usd": 0.3,
+  "audio": "awaiting",
+  "audio_reason": "waiting for a NotebookLM episode: add data/audio/inbox/2026-12-27-weekly.mp3 (see README, 'Podcast')",
+  "cost_usd": 0.8,
   "deployed": "true",
-  "collected": 124,
+  "collected": 0,
   "draft_error": "",
   "attempts": 1,
-  "run_url": "https://github.com/spencertownley-sys/AI_news_site/actions/runs/52116270931"
+  "run_url": "https://github.com/spencertownley-sys/AI_news_site/actions/runs/52128412568"
  },
  "latest_published": {
-  "id": "2026-12-27-am",
-  "published_at": "2026-12-27T13:37:31Z",
+  "id": "2026-12-27-weekly",
+  "published_at": "2026-12-27T15:17:26Z",
   "mode": "full",
-  "audio": "skipped"
+  "audio": "awaiting"
  },
  "collectors": {
   "lab_blogs": {
@@ -151,6 +151,24 @@
   }
  },
  "history": [
+  {
+   "edition": "2026-12-27-weekly",
+   "kind": "weekly",
+   "slot": "2026-12-27T16:00:00Z",
+   "at": "2026-12-27T15:18:08Z",
+   "outcome": "published",
+   "mode": "full",
+   "items": 25,
+   "verifier": "nit",
+   "audio": "awaiting",
+   "audio_reason": "waiting for a NotebookLM episode: add data/audio/inbox/2026-12-27-weekly.mp3 (see README, 'Podcast')",
+   "cost_usd": 0.8,
+   "deployed": "true",
+   "collected": 0,
+   "draft_error": "",
+   "attempts": 1,
+   "run_url": "https://github.com/spencertownley-sys/AI_news_site/actions/runs/52128412568"
+  },
   {
    "edition": "2026-12-27-am",
    "kind": "am",
@@ -672,24 +690,6 @@
    "draft_error": "ANTHROPIC_API_KEY is not set",
    "attempts": 1,
    "run_url": "https://github.com/spencertownley-sys/AI_news_site/actions/runs/49185810011"
-  },
-  {
-   "edition": "2026-12-13-weekly",
-   "kind": "weekly",
-   "slot": "2026-12-13T16:00:00Z",
-   "at": "2026-12-14T00:03:26Z",
-   "outcome": "empty",
-   "mode": "full",
-   "items": 0,
-   "verifier": "",
-   "audio": "skipped",
-   "audio_reason": "edition status is empty",
-   "cost_usd": 0.0,
-   "deployed": "true",
-   "collected": 0,
-   "draft_error": "ANTHROPIC_API_KEY is not set",
-   "attempts": 2,
-   "run_url": "https://github.com/spencertownley-sys/AI_news_site/actions/runs/49182363206"
   }
  ]
 }
