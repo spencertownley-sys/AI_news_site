@@ -1,0 +1,153 @@
+{
+ "edition": "2026-12-27-pm",
+ "severity": "nit",
+ "checked_at": "2026-12-28T00:36:51Z",
+ "model": "claude-opus-5-5",
+ "mode": "full",
+ "rounds": 2,
+ "counts": {
+  "ok": 5,
+  "nit": 5,
+  "hold": 0
+ },
+ "summary": "Most items are well supported by their sources, including the Gemini cryptanalysis safeguards, the FT debt-insurance figures, the Mistral cyberattack and the research items. One quick-hit item adds an unsupported OpenAI statement and must be held, and the Trump chip-export item has a minor attribution gap. During verification 1 item(s) were rewritten and 0 dropped.",
+ "findings": [
+  {
+   "item_id": "2026-12-27-pm-001",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/briefings/google-bars-gemini-helping-break-encryption",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-27-pm-002",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-27-pm-002",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-27-pm-004",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-27-pm-003",
+   "severity": "nit",
+   "kind": "attribution",
+   "claim": "reportedly warned congressional Republicans that new chip export controls could lead to a world war, according to TechCrunch",
+   "note": "TechCrunch attributes the report to Axios ('according to Axios'). The item should credit Axios as the original reporter, via TechCrunch.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-27-pm-009",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://nytimes.com/2026/12/27/us/sam-altman-prepper-house-artificial-intelligence.html",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-27-pm-009",
+   "severity": "nit",
+   "kind": "unsupported",
+   "claim": "OpenAI CEO Sam Altman",
+   "note": "The stored NYT headline names only \"Sam Altman\". It does not identify him as OpenAI CEO. The unlinked Bluesky post mentions OpenAI agents but not his role. The descriptor is not in the linked source and should be dropped or sourced.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-27-pm-009",
+   "severity": "nit",
+   "kind": "quote",
+   "claim": "in a piece headlined \"Should We Be Worried?\"",
+   "note": "The quoted words appear verbatim, but the full headline is \"Sam Altman Is Adding Prepper Amenities to His House. Should We Be Worried?\" Saying the piece is headlined \"Should We Be Worried?\" slightly misrepresents it. Quote the full headline or say the headline asks the question.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-27-pm-009",
+   "severity": "nit",
+   "kind": "link",
+   "claim": "nytimes.com source",
+   "note": "The link returned HTTP 403 and could not be re-fetched. The stored headline still supports the core claim. The stored text is only Hacker News discussion stats, so nothing beyond the headline is verified.",
+   "origin": "model"
+  }
+ ],
+ "repairs": [
+  {
+   "item_id": "2026-12-27-pm-009",
+   "action": "rewritten",
+   "reason": "The only linked source is the NYT headline ('Sam Altman Is Adding Prepper Amenities to His House. Should We Be Worried?') plus a Hacker News comment count, because the page was blocked (403). No source mentions any OpenAI statement or calls anything speculation."
+  }
+ ],
+ "links": {
+  "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theinformation.com/briefings/google-bars-gemini-helping-break-encryption": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/rasbt/llms-from-scratch": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/bittersecurity/decepticon": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://nytimes.com/2026/12/27/us/sam-altman-prepper-house-artificial-intelligence.html": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://youtube.com/watch?v=Fmz0Fp_j188": {
+   "link": "ok",
+   "note": ""
+  }
+ }
+}

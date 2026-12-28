@@ -1,0 +1,194 @@
+{
+ "id": "2026-12-27-pm",
+ "kind": "pm",
+ "label": "Evening Edition",
+ "date": "2026-12-27",
+ "title": "Evening Edition · Sunday, December 27, 2026",
+ "headline": "Google adds safeguards to stop Gemini from helping break encryption",
+ "published_at": "2026-12-28T00:36:52Z",
+ "window": {
+  "start": "2026-12-27T12:34:47Z",
+  "end": "2026-12-28T00:34:47Z"
+ },
+ "status": "published",
+ "mode": "full",
+ "sixty_second_read": [
+  "Google DeepMind says it is rolling out safeguards to stop Gemini Carbon and Neon from helping break widely used cryptography, and will prohibit such use in its policy.",
+  "The Financial Times reports that insurance against default on bonds from Oracle, Meta, Nvidia and others hit record prices in December.",
+  "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans against a new chip export bill, according to TechCrunch.",
+  "Bloomberg reports that Mistral AI says it was hit by a cyberattack in November.",
+  "Researchers at Truthful AI and UC Berkeley planted backdoors in models like Llama-3.1 by tweaking only training prompts, The Decoder reports."
+ ],
+ "sections": [
+  {
+   "key": "top",
+   "title": "The News",
+   "item_ids": [
+    "2026-12-27-pm-001",
+    "2026-12-27-pm-002",
+    "2026-12-27-pm-003",
+    "2026-12-27-pm-004"
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "item_ids": [
+    "2026-12-27-pm-005",
+    "2026-12-27-pm-006"
+   ]
+  },
+  {
+   "key": "projects",
+   "title": "Projects & Open Source",
+   "item_ids": [
+    "2026-12-27-pm-007",
+    "2026-12-27-pm-008"
+   ]
+  },
+  {
+   "key": "quick",
+   "title": "Quick Hits",
+   "item_ids": [
+    "2026-12-27-pm-009",
+    "2026-12-27-pm-010"
+   ]
+  }
+ ],
+ "podcast": {
+  "status": "awaiting",
+  "reason": "waiting for a NotebookLM episode: add data/audio/inbox/2026-12-27-pm.mp3 (see README, 'Podcast')",
+  "provider": "notebooklm"
+ },
+ "verifier": {
+  "severity": "nit",
+  "summary": "Most items are well supported by their sources, including the Gemini cryptanalysis safeguards, the FT debt-insurance figures, the Mistral cyberattack and the research items. One quick-hit item adds an unsupported OpenAI statement and must be held, and the Trump chip-export item has a minor attribution gap. During verification 1 item(s) were rewritten and 0 dropped.",
+  "counts": {
+   "ok": 5,
+   "nit": 5,
+   "hold": 0
+  },
+  "notes": [
+   "Item 001: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 002: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 002: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 004: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 003: [nit/attribution] TechCrunch attributes the report to Axios ('according to Axios'). The item should credit Axios as the original reporter, via TechCrunch.",
+   "Item 009: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 009: [nit/unsupported] The stored NYT headline names only \"Sam Altman\". It does not identify him as OpenAI CEO. The unlinked Bluesky post mentions OpenAI agents but not his role. The descriptor is not in the linked source and should be…",
+   "Item 009: [nit/quote] The quoted words appear verbatim, but the full headline is \"Sam Altman Is Adding Prepper Amenities to His House. Should We Be Worried?\" Saying the piece is headlined \"Should We Be Worried?\" slightly misrepresents it.…",
+   "Item 009: [nit/link] The link returned HTTP 403 and could not be re-fetched. The stored headline still supports the core claim. The stored text is only Hacker News discussion stats, so nothing beyond the headline is verified."
+  ]
+ },
+ "stats": {
+  "collected": 146,
+  "clusters": 132,
+  "sources": {
+   "lab_blogs": 1,
+   "press_rss": 19,
+   "arxiv": 0,
+   "hf_papers": 0,
+   "github_trending": 30,
+   "hf_spaces": 15,
+   "hn": 6,
+   "reddit": 0,
+   "bluesky": 26,
+   "threads": 0,
+   "youtube": 1,
+   "podcasts": 3,
+   "mastodon": 38,
+   "ainews": 0,
+   "techmeme": 7,
+   "sec_filings": 0,
+   "policy": 0
+  },
+  "gaps": [
+   "arxiv",
+   "hf_papers",
+   "reddit",
+   "threads",
+   "ainews",
+   "sec_filings",
+   "policy"
+  ],
+  "errors": {}
+ },
+ "cost": {
+  "anthropic_usd": 0.27,
+  "elevenlabs_usd": 0.0,
+  "total_usd": 0.27
+ },
+ "hype": [
+  {
+   "title": "Study: GPT, Gemini, and Claude gave safe initial medical advice in 96% of 360 simulated chats, but dropped the advice in 83% of those when…",
+   "url": "https://theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
+   "publisher": "The Guardian",
+   "signals": {
+    "news_outlets": 12,
+    "social_posts": 5,
+    "x_posts": 14,
+    "linkedin_posts": 2
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+   "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption",
+   "publisher": "The Decoder",
+   "signals": {
+    "news_outlets": 14,
+    "social_posts": 1,
+    "mastodon_shares": 7,
+    "x_posts": 24
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "AI brought the end of an era: software moats, old IDEs, middleware like SwiftUI are over; open source's dying; the bottom will fall out of…",
+   "url": "https://highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+   "publisher": "High Caffeine Content",
+   "signals": {
+    "news_outlets": 2,
+    "social_posts": 8,
+    "x_posts": 17
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "Asia-Pacific ends 2026 on high cyber alert",
+   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
+   "publisher": "TechCrunch",
+   "signals": {
+    "news_outlets": 10,
+    "x_posts": 12,
+    "linkedin_posts": 1
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "Sam Altman Is Adding Prepper Amenities to His House. Should We Be Worried?",
+   "url": "https://nytimes.com/2026/12/27/us/sam-altman-prepper-house-artificial-intelligence.html",
+   "publisher": "The New York Times",
+   "signals": {
+    "news_outlets": 1,
+    "social_posts": 1,
+    "social_engagement": 104,
+    "mastodon_shares": 53,
+    "hn_points": 32,
+    "hn_comments": 43
+   },
+   "discussion_url": "https://news.ycombinator.com/item?id=51075762"
+  },
+  {
+   "title": "A look at AI models' progress on the ARC-AGI-3 benchmark: high scores rose from 0.5% in March, when the test was unveiled, to 100% with…",
+   "url": "https://nytimes.com/2026/12/24/science/ai-2026-puzzle-games.html",
+   "publisher": "New York Times",
+   "signals": {
+    "news_outlets": 3,
+    "social_posts": 2,
+    "x_posts": 7
+   },
+   "discussion_url": ""
+  }
+ ]
+}
