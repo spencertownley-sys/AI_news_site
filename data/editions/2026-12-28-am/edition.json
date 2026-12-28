@@ -1,0 +1,193 @@
+{
+ "id": "2026-12-28-am",
+ "kind": "am",
+ "label": "Morning Brief",
+ "date": "2026-12-28",
+ "title": "Morning Brief · Monday, December 28, 2026",
+ "headline": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chip servers",
+ "published_at": "2026-12-28T13:37:12Z",
+ "window": {
+  "start": "2026-12-27T23:34:40Z",
+  "end": "2026-12-28T13:34:40Z"
+ },
+ "status": "published",
+ "mode": "full",
+ "sixty_second_read": [
+  "Singapore charged Megaspeed International over alleged fraudulent purchases and transfers of servers containing Nvidia chips, according to NPR.",
+  "President Trump said he will neither sign nor veto the Export Controls Modernization Act of 2026, allowing it to become law, The Guardian reports.",
+  "Investors say OpenAI must grow revenue substantially to justify a $1T+ IPO, and it plans to sell custom chips, per the Financial Times.",
+  "Google will require AI agents and autonomous browsers to get its permission to access Ad Manager from January 2027, according to The Decoder.",
+  "A Google DeepMind theoretical model suggests weak AI coordination may explain why AI has not yet upended the economy, The Decoder reports."
+ ],
+ "sections": [
+  {
+   "key": "top",
+   "title": "The News",
+   "item_ids": [
+    "2026-12-28-am-001",
+    "2026-12-28-am-002",
+    "2026-12-28-am-003",
+    "2026-12-28-am-004",
+    "2026-12-28-am-005",
+    "2026-12-28-am-006",
+    "2026-12-28-am-007",
+    "2026-12-28-am-008"
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "item_ids": [
+    "2026-12-28-am-009",
+    "2026-12-28-am-010",
+    "2026-12-28-am-011"
+   ]
+  },
+  {
+   "key": "projects",
+   "title": "Projects & Open Source",
+   "item_ids": [
+    "2026-12-28-am-012",
+    "2026-12-28-am-013"
+   ]
+  },
+  {
+   "key": "quick",
+   "title": "Quick Hits",
+   "item_ids": [
+    "2026-12-28-am-014",
+    "2026-12-28-am-015",
+    "2026-12-28-am-016",
+    "2026-12-28-am-017",
+    "2026-12-28-am-018",
+    "2026-12-28-am-019"
+   ]
+  }
+ ],
+ "podcast": {
+  "status": "skipped",
+  "reason": "the podcast is made for the Evening Edition and Weekly Roll-up only"
+ },
+ "verifier": {
+  "severity": "nit",
+  "summary": "Most items are well supported by their sources, but item 001 cites CNBC, which is not a linked source, and adds a dollar figure, chip model and timeline that its sources do not contain. Items 003 and 008 rest only on paywalled FT headlines that could not be re-fetched, though the stored headlines support what is written. All seven items are supported by their linked sources, and the numbers, names and the quoted phrase 'AI psychosis' match the source text. The only issue is a minor one: the Bloomberg item rests on a headline-only source that blocked re-fetching, though its claim stays within that headline. During verification 1 item(s) were rewritten and 0 dropped.",
+  "counts": {
+   "ok": 15,
+   "nit": 4,
+   "hold": 0
+  },
+  "notes": [
+   "Item 003: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 003: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 008: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 014: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 003: [nit/other] Both FT links returned HTTP 403 and could not be re-fetched. The stored headlines still support the summary.",
+   "Item 008: [nit/other] The FT link returned HTTP 403 and could not be re-fetched. The stored headline still supports the item.",
+   "Item 014: [nit/link] The Bloomberg link returned HTTP 403 and could not be re-fetched. The stored headline, 'Anthropic Faces Greater Scrutiny in 2027 on Sales and AI Safety', still supports the summary, which stays within what the headline…",
+   "Item 001: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 001: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  ]
+ },
+ "stats": {
+  "collected": 149,
+  "clusters": 138,
+  "sources": {
+   "lab_blogs": 0,
+   "press_rss": 27,
+   "arxiv": 0,
+   "hf_papers": 17,
+   "github_trending": 30,
+   "hf_spaces": 15,
+   "hn": 7,
+   "reddit": 0,
+   "bluesky": 17,
+   "threads": 0,
+   "youtube": 1,
+   "podcasts": 1,
+   "mastodon": 26,
+   "ainews": 0,
+   "techmeme": 8,
+   "sec_filings": 0,
+   "policy": 0
+  },
+  "gaps": [
+   "lab_blogs",
+   "arxiv",
+   "reddit",
+   "threads",
+   "ainews",
+   "sec_filings",
+   "policy"
+  ],
+  "errors": {}
+ },
+ "cost": {
+  "anthropic_usd": 0.43,
+  "elevenlabs_usd": 0.0,
+  "total_usd": 0.43
+ },
+ "hype": [
+  {
+   "title": "AppMagic estimates players have spent $1B+ on Chinese “otome” romance game Love and Deepspace, as some women turn such games' characters…",
+   "url": "https://bloomberg.com/news/features/2026-12-23/ai-chatbot-boyfriends-offer-women-an-alternative-to-real-life-romance",
+   "publisher": "Bloomberg",
+   "signals": {
+    "news_outlets": 46,
+    "social_posts": 8,
+    "x_posts": 46
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "After users found a Claude Desktop module profiling PCs, Anthropic says it was a test to catch account farms and resellers, didn't read…",
+   "url": "https://x.com/addyosmani/status/2137276318526148657",
+   "publisher": "@addyosmani",
+   "signals": {
+    "news_outlets": 8,
+    "social_posts": 2,
+    "social_engagement": 13,
+    "x_posts": 31
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "A look at AI scribes, now used by about one-third of doctors, as patients report surprise bills and one study links them to $3,044/year…",
+   "url": "https://washingtonpost.com/health/2026/12/26/how-doctors-ai-note-takers-can-generate-surprise-bills-patients?pwapi_token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJyZWFzb24iOiJnaWZ0IiwibmJmIjoxNzk4MjYxMjAwLCJpc3MiOiJzdWJzY3JpcHRpb25zIiwiZXhwIjoxNzk5NjQzNTk5LCJpYXQiOjE3OTgyNjEyMDAsImp0aSI6ImU4NDc0ZDQyLTVhNTYtNDM4Zi04ODRlLTVkMmYwODU5ZDlhZCIsInVybCI6Imh0dHBzOi8vd3d3Lndhc2hpbmd0b25wb3N0LmNvbS9oZWFsdGgvMjAyNi8xMi8yNi9ob3ctZG9jdG9ycy1haS1ub3RlLXRha2Vycy1jYW4tZ2VuZXJhdGUtc3VycHJpc2UtYmlsbHMtcGF0aWVudHMvIn0.ZVkKslam_mWTenXhLf-OzB4ufyhcf0at7in8fjxpBbs&itid=gfta",
+   "publisher": "Washington Post",
+   "signals": {
+    "news_outlets": 3,
+    "social_posts": 2
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "Sources: China's largest state-owned banks plan to increase their 2027 cybersecurity budgets by up to 15% to counter AI-assisted hacking…",
+   "url": "https://reuters.com/world/chinese-banks-raise-cybersecurity-spending-2027-ai-hacking-fears-mount-sources-2026-12-28",
+   "publisher": "Reuters",
+   "signals": {
+    "news_outlets": 7
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "Investors say OpenAI must boost revenue substantially to justify a $1T+ IPO next year; sources: OpenAI plans to grow revenue including by…",
+   "url": "https://ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a?sharetype=gift&token=eb633f90-86cf-4368-ad49-0d7955a5122a&syn-25a6b1a6=1",
+   "publisher": "Financial Times",
+   "signals": {
+    "news_outlets": 2,
+    "x_posts": 4
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "url": "https://news.ycombinator.com/item?id=51080837",
+   "publisher": "Hacker News",
+   "signals": {
+    "hn_points": 1824,
+    "hn_comments": 516
+   },
+   "discussion_url": "https://news.ycombinator.com/item?id=51080837"
+  }
+ ]
+}
