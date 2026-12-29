@@ -4,20 +4,21 @@
  "label": "Evening Edition",
  "date": "2026-12-28",
  "title": "Evening Edition · Monday, December 28, 2026",
- "headline": "Anthropic removes Claude Desktop module that collected user device data",
- "published_at": "2026-12-29T00:36:23Z",
+ "headline": "Anthropic removes Claude Desktop module that collected device data after user report",
+ "published_at": "2026-12-29T00:41:32Z",
  "window": {
-  "start": "2026-12-28T12:34:40Z",
-  "end": "2026-12-29T00:34:40Z"
+  "start": "2026-12-28T12:39:09Z",
+  "end": "2026-12-29T00:39:09Z"
  },
  "status": "published",
- "mode": "digest",
+ "mode": "full",
  "sixty_second_read": [
-  "Anthropic removes Claude Desktop module that collected user device data (SiliconANGLE)",
-  "Anthropic Alienates Safety Researchers with Latest Blocks (The Information)",
-  "OpenAI adds iPhone and iPad app previews to Codex Cloud, letting users prototype apps in ChatGPT without Xcode setup; installing still… (9to5Mac)",
-  "Amazon's $500 Echo Show 16 review: an intuitive interface and customizable dashboard, but ads are on by default, and it's too big for most… (The Verge)",
-  "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling (The Guardian)"
+  "Anthropic removed a Claude Desktop module that collected data about users' computers, which it reportedly described as a test against account farms.",
+  "The Information reports Anthropic has alienated safety researchers, while users say Claude Opus 5.6 invents rules and silently alters data.",
+  "Singapore has charged Megaspeed, a firm under US investigation over alleged smuggling of Nvidia AI chips to China, according to The Guardian.",
+  "OpenAI added iPhone and iPad app previews to Codex Cloud, according to 9to5Mac.",
+  "A new Senior SWE-bench benchmark finds that even the top model scores 34.6 percent when coding instructions are brief.",
+  "Amazon says it is previewing Bedrock Managed Agents for OpenAI, which runs OpenAI's Codex agent loop on Amazon Bedrock."
  ],
  "sections": [
   {
@@ -29,7 +30,13 @@
     "2026-12-28-pm-003",
     "2026-12-28-pm-004",
     "2026-12-28-pm-005",
-    "2026-12-28-pm-006",
+    "2026-12-28-pm-006"
+   ]
+  },
+  {
+   "key": "company",
+   "title": "From the Companies",
+   "item_ids": [
     "2026-12-28-pm-007",
     "2026-12-28-pm-008",
     "2026-12-28-pm-009",
@@ -37,75 +44,74 @@
    ]
   },
   {
-   "key": "company",
-   "title": "From the Companies",
-   "item_ids": [
-    "2026-12-28-pm-011",
-    "2026-12-28-pm-012",
-    "2026-12-28-pm-013",
-    "2026-12-28-pm-014",
-    "2026-12-28-pm-015"
-   ]
-  },
-  {
    "key": "research",
    "title": "Research",
    "item_ids": [
-    "2026-12-28-pm-016",
-    "2026-12-28-pm-017"
+    "2026-12-28-pm-011",
+    "2026-12-28-pm-012",
+    "2026-12-28-pm-013"
    ]
   },
   {
    "key": "projects",
    "title": "Projects & Open Source",
    "item_ids": [
-    "2026-12-28-pm-018",
-    "2026-12-28-pm-019"
+    "2026-12-28-pm-014",
+    "2026-12-28-pm-015"
    ]
   },
   {
    "key": "quick",
    "title": "Quick Hits",
    "item_ids": [
-    "2026-12-28-pm-020"
+    "2026-12-28-pm-016",
+    "2026-12-28-pm-017",
+    "2026-12-28-pm-018",
+    "2026-12-28-pm-019",
+    "2026-12-28-pm-020",
+    "2026-12-28-pm-021"
    ]
   }
  ],
  "podcast": {
-  "status": "skipped",
-  "reason": "a headline digest has too little text for an episode"
+  "status": "awaiting",
+  "reason": "waiting for a NotebookLM episode: add data/audio/inbox/2026-12-28-pm.mp3 (see README, 'Podcast')",
+  "provider": "notebooklm"
  },
  "verifier": {
   "severity": "nit",
-  "summary": "Headline digest: nothing was written by a model, so there was no AI verification. Links were checked (20 resolved, 0 dead and removed).",
+  "summary": "Most items are well supported by their sources: numbers, quotes and attributions match, and every News item has a press source. The findings are minor: the 153-query claim is attributed to The Decoder rather than the X user it relies on, one why_it_matters overstates its research source, and one release summary uses slightly stronger wording than its source. All nine items are supported by their linked sources, and the numbers, names and quotes match. The only finding is a minor labelling nit on the Guardian series item.",
   "counts": {
-   "ok": 17,
-   "nit": 3,
+   "ok": 16,
+   "nit": 5,
    "hold": 0
   },
   "notes": [
    "Item 001: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
    "Item 002: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
-   "Item 002: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
-   "Item 009: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+   "Item 001: [nit/attribution] The Decoder attributes these findings to X user WildVariable01, who tested the app offline. It does not establish them independently. The draft should say a user reported this, as The Decoder does.",
+   "Item 005: [nit/other] The source says more precise instructions mainly improve functional correctness (+24.6 points) but code quality only +2.3 points. The researchers conclude that code quality depends more on the model itself than on…",
+   "Item 008: [nit/other] The stored video description uses Gemma, Qwen and LFM only as examples of differing tool-call formats. It does not say the release targets them. The page fetch returned only YouTube boilerplate, so support rests on the…",
+   "Item 019: [nit/other] The source describes 'Black Box: The Chatbots' as an episode series with video episodes and audio production credits. It never calls it a podcast. 'Series' or 'video series' would match the source more closely.",
+   "60s: [nit/attribution] The source item splits two separate claims. The Decoder reports Anthropic's Addy Osmani said the module was designed to detect account farms. The Information reports the data collection was a test to prevent Claude…"
   ]
  },
  "stats": {
-  "collected": 176,
-  "clusters": 158,
+  "collected": 161,
+  "clusters": 143,
   "sources": {
    "lab_blogs": 6,
    "press_rss": 32,
    "arxiv": 0,
    "hf_papers": 21,
    "github_trending": 30,
-   "hf_spaces": 15,
-   "hn": 7,
+   "hf_spaces": 0,
+   "hn": 6,
    "reddit": 0,
    "bluesky": 22,
    "threads": 0,
    "youtube": 2,
-   "podcasts": 2,
+   "podcasts": 3,
    "mastodon": 28,
    "ainews": 0,
    "techmeme": 10,
@@ -114,19 +120,18 @@
   },
   "gaps": [
    "arxiv",
+   "hf_spaces",
    "reddit",
    "threads",
    "ainews",
    "sec_filings"
   ],
-  "errors": {
-   "draft": "Could not reach the Anthropic API: Connection to api.anthropic.com failed: peer closed connection without sending complete message body (incomplete chunked read)"
-  }
+  "errors": {}
  },
  "cost": {
-  "anthropic_usd": 0.0,
+  "anthropic_usd": 0.43,
   "elevenlabs_usd": 0.0,
-  "total_usd": 0.0
+  "total_usd": 0.43
  },
  "hype": [
   {
@@ -147,8 +152,8 @@
    "url": "https://theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
    "publisher": "The Verge",
    "signals": {
-    "news_outlets": 47,
-    "social_posts": 3,
+    "news_outlets": 48,
+    "social_posts": 5,
     "x_posts": 34
    },
    "discussion_url": ""
@@ -158,7 +163,7 @@
    "url": "https://cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
    "publisher": "CNBC",
    "signals": {
-    "news_outlets": 50,
+    "news_outlets": 49,
     "x_posts": 7
    },
    "discussion_url": ""

@@ -1,16 +1,16 @@
 {
  "edition": "2026-12-28-pm",
  "severity": "nit",
- "checked_at": "2026-12-29T00:36:22Z",
- "model": "",
- "mode": "digest",
- "rounds": 0,
+ "checked_at": "2026-12-29T00:41:32Z",
+ "model": "claude-opus-5-5",
+ "mode": "full",
+ "rounds": 1,
  "counts": {
-  "ok": 17,
-  "nit": 3,
+  "ok": 16,
+  "nit": 5,
   "hold": 0
  },
- "summary": "Headline digest: nothing was written by a model, so there was no AI verification. Links were checked (20 resolved, 0 dead and removed).",
+ "summary": "Most items are well supported by their sources: numbers, quotes and attributions match, and every News item has a press source. The findings are minor: the 153-query claim is attributed to The Decoder rather than the X user it relies on, one why_it_matters overstates its research source, and one release summary uses slightly stronger wording than its source. All nine items are supported by their linked sources, and the numbers, names and quotes match. The only finding is a minor labelling nit on the Guardian series item.",
  "findings": [
   {
    "item_id": "2026-12-28-pm-001",
@@ -29,20 +29,44 @@
    "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
   },
   {
-   "item_id": "2026-12-28-pm-002",
+   "item_id": "2026-12-28-pm-001",
    "severity": "nit",
-   "kind": "link",
-   "origin": "rule",
-   "claim": "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled",
-   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+   "kind": "attribution",
+   "claim": "The Decoder reports the module, called \"Umber Finch\", ran 153 system queries and tracked keyboard and mouse activity during testing",
+   "note": "The Decoder attributes these findings to X user WildVariable01, who tested the app offline. It does not establish them independently. The draft should say a user reported this, as The Decoder does.",
+   "origin": "model"
   },
   {
-   "item_id": "2026-12-28-pm-009",
+   "item_id": "2026-12-28-pm-005",
    "severity": "nit",
-   "kind": "link",
-   "origin": "rule",
-   "claim": "https://theinformation.com/articles/microsoft-private-equity-firms-consider-buying-coreweave",
-   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+   "kind": "other",
+   "claim": "how they specify tasks matters as much as which coding model they choose",
+   "note": "The source says more precise instructions mainly improve functional correctness (+24.6 points) but code quality only +2.3 points. The researchers conclude that code quality depends more on the model itself than on guidance. 'As much as' overstates the finding.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-28-pm-008",
+   "severity": "nit",
+   "kind": "other",
+   "claim": "The release targets models such as Gemma, Qwen and LFM that format the same tool call differently.",
+   "note": "The stored video description uses Gemma, Qwen and LFM only as examples of differing tool-call formats. It does not say the release targets them. The page fetch returned only YouTube boilerplate, so support rests on the stored description.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-28-pm-019",
+   "severity": "nit",
+   "kind": "other",
+   "claim": "Guardian podcast investigates so-called AI psychosis",
+   "note": "The source describes 'Black Box: The Chatbots' as an episode series with video episodes and audio production credits. It never calls it a podcast. 'Series' or 'video series' would match the source more closely.",
+   "origin": "model"
+  },
+  {
+   "item_id": "60s",
+   "severity": "nit",
+   "kind": "attribution",
+   "claim": "[1] \"which it reportedly described as a test against account farms\"",
+   "note": "The source item splits two separate claims. The Decoder reports Anthropic's Addy Osmani said the module was designed to detect account farms. The Information reports the data collection was a test to prevent Claude reselling. The bullet merges these into one 'test against account farms' description, which neither source states. Suggest 'which Anthropic said was designed to detect account farms'.",
+   "origin": "model"
   }
  ],
  "repairs": [],
@@ -64,14 +88,6 @@
    "note": "HTTP 403 (the site refused an automated fetch)"
   },
   "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled": {
-   "link": "blocked",
-   "note": "HTTP 403 (the site refused an automated fetch)"
-  },
-  "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews": {
-   "link": "ok",
-   "note": ""
-  },
-  "https://theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display": {
    "link": "ok",
    "note": ""
   },
@@ -79,15 +95,7 @@
    "link": "ok",
    "note": ""
   },
-  "https://bbc.co.uk/news/articles/c6wyy9080x2mo": {
-   "link": "ok",
-   "note": ""
-  },
-  "https://siliconangle.com/2026/12/28/understanding-openais-skydive-its-a-co-pilot-seat-not-an-autopilot": {
-   "link": "ok",
-   "note": ""
-  },
-  "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027": {
+  "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews": {
    "link": "ok",
    "note": ""
   },
@@ -95,23 +103,15 @@
    "link": "ok",
    "note": ""
   },
-  "https://theinformation.com/articles/microsoft-private-equity-firms-consider-buying-coreweave": {
-   "link": "blocked",
-   "note": "HTTP 403 (the site refused an automated fetch)"
-  },
   "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them": {
    "link": "ok",
    "note": ""
   },
-  "https://youtube.com/watch?v=9P0eQm-Jxcc": {
-   "link": "ok",
-   "note": ""
-  },
-  "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock": {
-   "link": "ok",
-   "note": ""
-  },
   "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://youtube.com/watch?v=9P0eQm-Jxcc": {
    "link": "ok",
    "note": ""
   },
@@ -123,19 +123,43 @@
    "link": "ok",
    "note": ""
   },
-  "https://arxiv.org/abs/2612.27098": {
+  "https://arxiv.org/abs/2612.37545": {
    "link": "ok",
    "note": ""
   },
-  "https://arxiv.org/abs/2612.40750": {
+  "https://arxiv.org/abs/2612.39241": {
    "link": "ok",
    "note": ""
   },
-  "https://github.com/stablyai/orca": {
+  "https://arxiv.org/abs/2612.27322": {
    "link": "ok",
    "note": ""
   },
-  "https://github.com/panniantong/agent-reach": {
+  "https://github.com/aaif-goose/goose": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/open-webui/open-webui": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://siliconangle.com/2026/12/28/understanding-openais-skydive-its-a-co-pilot-seat-not-an-autopilot": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://spectrum.ieee.org/neuromorphic-gadgets": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theguardian.com/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theguardian.com/technology/video/2026/dec/28/black-box-the-chatbots-spirals-episode-1": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch": {
    "link": "ok",
    "note": ""
   },
