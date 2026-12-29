@@ -343,3 +343,101 @@ def test_aggregator_links_to_a_research_org_or_a_blog_are_not_press(sandbox, mon
     feed = {"name": "Techmeme", "url": "https://www.techmeme.com/feed.xml", "aggregator": True}
     tiers = {i["title"].rsplit(" ", 1)[1]: i["raw"]["tier"] for i in press_rss.collect_feeds(ctx, [feed], "press_rss")}
     assert tiers == {"epoch": "primary", "blog": "social", "news": "press", "other": "press"}
+
+
+def _fake_kokoro(monkeypatch, tmp_path):
+    """A stand-in for kokoro_onnx: records the voice each line was asked for and returns a short tone."""
+    import sys
+    import types
+
+    import numpy as np
+
+    calls = []
+
+    class FakeKokoro:
+        def __init__(self, model, voices):
+            assert model.endswith("kokoro-v1.0.onnx") and voices.endswith("voices-v1.0.bin")
+
+        def create(self, text, voice, speed, lang):
+            calls.append({"text": text, "voice": voice, "speed": speed, "lang": lang})
+            if not text.strip(" .,"):
+                return np.zeros(0, dtype="float32"), 24000
+            t = np.arange(int(24000 * 0.4)) / 24000
+            return (0.1 * np.sin(2 * np.pi * 220 * t)).astype("float32"), 24000
+
+    monkeypatch.setitem(sys.modules, "kokoro_onnx", types.SimpleNamespace(Kokoro=FakeKokoro))
+    cache = tmp_path / "kokoro-cache"
+    cache.mkdir()
+    for name in ("kokoro-v1.0.onnx", "voices-v1.0.bin"):
+        (cache / name).write_bytes(b"\0" * 1_100_000)
+    monkeypatch.setenv("KOKORO_CACHE_DIR", str(cache))
+    return calls
+
+
+def test_kokoro_gives_each_host_its_own_voice_and_never_fails_on_an_empty_line(monkeypatch, tmp_path):
+    import soundfile as sf
+
+    from podcast.tts import KokoroAdapter, get_adapter
+
+    calls = _fake_kokoro(monkeypatch, tmp_path)
+    adapter = get_adapter({"provider": "kokoro"})
+    assert isinstance(adapter, KokoroAdapter) and adapter.estimate_usd([{"text": "x" * 5000}]) == 0.0
+    assert adapter.ext == "wav" and adapter.workers == 1
+    a, b, beat = tmp_path / "a.wav", tmp_path / "b.wav", tmp_path / "c.wav"
+    adapter.synth("Welcome to the show.", "A", a)
+    adapter.synth("Thanks, and today is Tuesday.", "B", b)
+    adapter.synth(".", "A", beat)
+    assert [c["voice"] for c in calls] == ["af_heart", "am_michael", "af_heart"]
+    assert calls[0]["speed"] == 1.05 and calls[0]["lang"] == "en-us"
+    assert sf.info(str(a)).duration > 0.3 and 0.2 < sf.info(str(beat)).duration < 0.5   # silence, not an error
+    assert adapter.describe()["voices"] == {"A": "af_heart", "B": "am_michael"}
+
+
+def test_kokoro_leaves_audio_pending_when_the_package_or_model_is_missing(monkeypatch, tmp_path):
+    import builtins
+    import sys
+
+    from podcast.tts import KokoroAdapter, TTSUnavailable
+
+    monkeypatch.delitem(sys.modules, "kokoro_onnx", raising=False)
+    real_import = builtins.__import__
+
+    def no_kokoro(name, *a, **k):
+        if name == "kokoro_onnx":
+            raise ImportError("not installed")
+        return real_import(name, *a, **k)
+
+    monkeypatch.setattr(builtins, "__import__", no_kokoro)
+    with pytest.raises(TTSUnavailable, match="not installed"):
+        KokoroAdapter({})
+    monkeypatch.setattr(builtins, "__import__", real_import)
+
+    calls = _fake_kokoro(monkeypatch, tmp_path)           # package present, model files absent and not downloadable
+    for f in (tmp_path / "kokoro-cache").iterdir():
+        f.unlink()
+
+    def no_network(*a, **k):
+        raise __import__("requests").ConnectionError("offline")
+
+    monkeypatch.setattr("podcast.tts.requests.get", no_network)
+    with pytest.raises(TTSUnavailable, match="could not download"):
+        KokoroAdapter({})
+    assert calls == []
+
+
+def test_weekly_cleanup_keeps_only_the_newest_episodes(sandbox, monkeypatch):
+    import importlib
+
+    prune = importlib.import_module("scripts.prune")
+    core.AUDIO_DIR.mkdir(parents=True, exist_ok=True)
+    ids = [f"{core.now_utc().astimezone(core.TZ).date()}-{k}" for k in ("am", "pm", "weekly")]
+    for eid in ids:
+        (core.AUDIO_DIR / f"{eid}.mp3").write_bytes(b"x")
+        core.write_json(core.EDITIONS / eid / "edition.json", {"podcast": {"status": "ready"}})
+    monkeypatch.setattr(core, "pipeline_config", lambda: {"retention": {"audio_keep": 2, "audio_days": 365}})
+    monkeypatch.setattr("sys.argv", ["prune"])
+    monkeypatch.setattr(core, "is_dry_run", lambda: False)
+    assert prune.main() == 0
+    left = sorted(f.stem for f in core.AUDIO_DIR.glob("*.mp3"))
+    assert len(left) == 2 and ids[0] not in left                     # the oldest (the morning one) went
+    assert core.read_json(core.EDITIONS / ids[0] / "edition.json")["podcast"]["status"] == "expired"

@@ -2,8 +2,9 @@
 """Weekly cleanup.
 
   * raw collector output older than retention.raw_days (default 30) is deleted
-  * episode audio older than retention.audio_days is deleted and the edition's
-    player is retired (the text edition stays)
+  * episode audio older than retention.audio_days, and any beyond the newest
+    retention.audio_keep, is deleted and the edition's player is retired (the
+    text edition and the podcast script stay)
   * HTTP and speech caches older than three days are deleted
 
     python scripts/prune.py [--dry-run]
@@ -48,9 +49,11 @@ def main() -> int:
                     shutil.rmtree(d)
 
     if core.AUDIO_DIR.exists():
-        for f in sorted(core.AUDIO_DIR.glob("*.mp3")):
+        keep = int(cfg.get("audio_keep", 60))
+        files = sorted(core.AUDIO_DIR.glob("*.mp3"), key=lambda f: core.edition_sort_key(f.stem), reverse=True)
+        for rank, f in enumerate(files):
             when = edition_date(f.stem)
-            if when and when < audio_cut:
+            if (when and when < audio_cut) or rank >= keep:
                 removed["audio"] += 1
                 if dry:
                     continue

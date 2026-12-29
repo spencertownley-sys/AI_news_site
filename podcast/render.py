@@ -38,16 +38,17 @@ def to_wav(src: Path, dst: Path, rate: int) -> None:
 
 
 def make_sting(dst: Path, seconds: float, rate: int, notes: tuple[float, ...]) -> None:
-    """A soft generated chord. No samples, no licences."""
-    inputs, labels = [], ""
+    """A short three-note chime (sine tones, one after the other). No samples, no licences."""
+    inputs, parts = [], []
     for i, f in enumerate(notes):
         inputs += ["-f", "lavfi", "-i", f"sine=frequency={f}:duration={seconds}"]
-        labels += f"[{i}:a]"
-    fade = max(0.2, seconds * 0.6)
-    graph = (f"{labels}amix=inputs={len(notes)}:normalize=1,volume=0.25,"
-             f"afade=t=in:d=0.04,afade=t=out:st={seconds - fade:.2f}:d={fade:.2f}")
-    subprocess.run(FF + inputs + ["-filter_complex", graph, "-ar", str(rate), "-ac", "1", "-c:a", "pcm_s16le", str(dst)],
-                   check=True)
+        fade = max(0.2, seconds * 0.45)
+        parts.append(f"[{i}:a]afade=t=in:d=0.02,afade=t=out:st={seconds - fade:.2f}:d={fade:.2f},"
+                     f"adelay={int(i * 250)}|{int(i * 250)},volume=0.24[n{i}]")
+    mix = "".join(f"[n{i}]" for i in range(len(notes)))
+    graph = ";".join(parts) + f";{mix}amix=inputs={len(notes)}:normalize=0,aresample={rate}[o]"
+    subprocess.run(FF + inputs + ["-filter_complex", graph, "-map", "[o]", "-ar", str(rate), "-ac", "1",
+                                  "-c:a", "pcm_s16le", str(dst)], check=True)
 
 
 def read_frames(path: Path) -> bytes:
@@ -119,7 +120,21 @@ def check_voice_key(pcfg: dict) -> None:
     """Dry runs voice the episode offline to save credits; this voices one short line with the real
     provider instead, so a dry run still shows whether the key works. Never fails the run."""
     import os
-    if str(pcfg.get("provider", "elevenlabs")).lower() != "elevenlabs" or not os.environ.get("ELEVENLABS_API_KEY"):
+    provider = str(pcfg.get("provider", "elevenlabs")).lower()
+    if provider == "kokoro":
+        out = core.RAW / "voice-key-check.wav"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        try:
+            get_adapter(pcfg).synth("Testing.", "A", out)
+            size = out.stat().st_size
+            out.unlink(missing_ok=True)
+            log(f"voice check: Kokoro voiced one word ({size} bytes)", stage="audio")
+            core.job_summary(f"### Voice check\n\nKokoro works: one test word voiced ({size} bytes).")
+        except Exception as e:  # noqa: BLE001 - a check must never stop the run
+            log(f"voice check FAILED: {e}", stage="audio")
+            core.job_summary(f"### Voice check\n\n**Kokoro check failed:** {e}")
+        return
+    if provider != "elevenlabs" or not os.environ.get("ELEVENLABS_API_KEY"):
         log("voice key check skipped: ELEVENLABS_API_KEY is not set", stage="audio")
         core.job_summary("### Voice key\n\n**ELEVENLABS_API_KEY is not set.**")
         return
@@ -178,7 +193,7 @@ def render_edition(edition, pcfg: dict) -> str:
         adapter = get_adapter(pcfg, offline=offline)
         budget = llm.Budget(edition.id)
         estimate = adapter.estimate_usd(lines)
-        budget.check(estimate, "the ElevenLabs speech calls")
+        budget.check(estimate, f"the {adapter.name} speech calls")
     except TTSUnavailable as e:
         set_podcast(edition, status="pending", reason=str(e))
         log(f"pending: {e}", stage="audio")
@@ -197,14 +212,13 @@ def render_edition(edition, pcfg: dict) -> str:
         tmpdir = Path(tmp)
 
         def voice(i: int) -> None:
-            ext = "wav" if adapter.name == "offline" else "mp3"
-            raw = tmpdir / f"line{i:04d}.{ext}"
+            raw = tmpdir / f"line{i:04d}.{adapter.ext}"
             prev_text = lines[i - 1]["text"] if i else ""
             next_text = lines[i + 1]["text"] if i + 1 < len(lines) else ""
             adapter.synth(lines[i]["text"], lines[i]["speaker"], raw, prev_text, next_text)
             to_wav(raw, tmpdir / f"line{i:04d}.pcm.wav", rate)
 
-        workers = 1 if adapter.name == "offline" else int((pcfg.get("elevenlabs") or {}).get("concurrency", 3))
+        workers = adapter.workers or int((pcfg.get("elevenlabs") or {}).get("concurrency", 3))
         try:
             with ThreadPoolExecutor(max_workers=max(1, workers)) as pool:
                 list(pool.map(voice, range(len(lines))))
@@ -223,8 +237,9 @@ def render_edition(edition, pcfg: dict) -> str:
             budget.record("elevenlabs", billed / max(chars, 1) * estimate, {"stage": "audio", "characters": billed})
 
         sting = float(acfg.get("sting_seconds", 2.0))
-        make_sting(tmpdir / "intro.wav", sting, rate, (392.0, 493.88, 587.33))
-        make_sting(tmpdir / "outro.wav", sting, rate, (587.33, 493.88, 392.0, 293.66))
+        chime = (523.25, 659.25, 783.99)          # C5, E5, G5, at the start and at the end
+        make_sting(tmpdir / "intro.wav", sting, rate, chime)
+        make_sting(tmpdir / "outro.wav", sting, rate, chime)
         gap = b"\x00\x00" * int(rate * int(acfg.get("line_gap_ms", 220)) / 1000)
         chapter_gap = b"\x00\x00" * int(rate * int(acfg.get("chapter_gap_ms", 650)) / 1000)
 

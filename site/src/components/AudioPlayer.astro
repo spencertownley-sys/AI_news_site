@@ -12,7 +12,7 @@ interface Props {
   showSkipped?: boolean;
   heading?: string;
 }
-const { edition, level = 2, showSkipped = true, heading = 'Listen to this edition' } = Astro.props;
+const { edition, level = 2, showSkipped = true, heading = 'Listen to this edition as a podcast' } = Astro.props;
 const Heading = `h${level}` as 'h2' | 'h3';
 const p = edition.podcast;
 const uid = `player-${edition.id.replace(/[^A-Za-z0-9_-]+/g, '-')}`;

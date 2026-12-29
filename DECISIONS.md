@@ -241,3 +241,15 @@ Choices made where the brief was silent or where reality forced a change. One li
   (Epoch AI added), and as unvetted social when it is a personal blog, preprint or code host (Substack, Medium,
   github.io, arXiv, LessWrong, `.edu`, `.gov` and similar); other unknown domains stay press so niche newsrooms are
   not lost.
+- **Free podcast with Kokoro voices, scripted first** (Dec 29, owner's request; the method comes from the Cruise News You
+  Can Use repo). `podcast/config.yaml` `provider: kokoro`, `editions: [am, pm, weekly]`: every full edition gets a
+  ten-minute episode. The AI editor writes the script (`script.json`, about 1,500 words), then `KokoroAdapter` voices it
+  on the build machine (Kokoro-82M, Apache 2.0, through `kokoro-onnx`; `af_heart` and `am_michael`, speed 1.05). The
+  model files are downloaded once, cached by `actions/cache` and never committed; no account or key is involved.
+  Same pipeline stages as before, so chapters, ID3 tags, loudness, the feed, the player and the 36-hour retry all
+  work unchanged; the chime is now C5, E5, G5 at both ends and line gaps are 0.35 s. Spoken words run about 20 percent
+  over the prompt's target, so `words` is 1,250 for a 1,500-word script, and a draft outside 70 to 140 percent of the
+  target is rewritten once. The weekly cleanup keeps the newest 60 episodes (`retention.audio_keep`); scripts stay.
+  Considered and not done: the brief's `data/podcast/<date>.txt` plus a standalone `scripts/make_podcast.py`, because
+  the pipeline already stores the script per edition and a second renderer would duplicate the verified, retried
+  path. The NotebookLM upload route and the ElevenLabs adapter stay in the code behind `provider`.

@@ -6,9 +6,8 @@ The renderer only knows this interface:
     adapter.synth(text, speaker, out_path, previous_text="", next_text="")
 
 `speaker` is "A" or "B". Adding a provider means adding one class here and a
-branch in get_adapter(); nothing else in the pipeline changes. A NotebookLM
-adapter is left as a placeholder on purpose (there is no supported API for its
-audio overviews at the time of writing).
+branch in get_adapter(); nothing else in the pipeline changes. The NotebookLM
+route is a manual one (podcast/notebooklm.py); its adapter here is only a placeholder.
 """
 from __future__ import annotations
 
@@ -32,6 +31,8 @@ class TTSUnavailable(RuntimeError):
 
 class Adapter:
     name = "base"
+    ext = "mp3"          # what synth() writes; the renderer converts every line to WAV afterwards
+    workers = None       # None: the renderer's default concurrency for hosted providers
 
     def estimate_usd(self, lines: list[dict]) -> float:
         return 0.0
@@ -47,6 +48,8 @@ class OfflineAdapter(Adapter):
     """No speech: a quiet tone per line, sized to the line's length. Costs nothing.
     Used for dry runs and tests so the whole audio path can be exercised without a key."""
     name = "offline"
+    ext = "wav"
+    workers = 1
 
     def synth(self, text, speaker, out_path, previous_text="", next_text=""):
         seconds = max(0.4, min(len(text.split()) / 2.6, 20.0))
@@ -64,6 +67,91 @@ class NotebookLMAdapter(Adapter):
 
     def synth(self, *a, **k):
         raise TTSUnavailable("the NotebookLM adapter is not implemented; set provider: elevenlabs in podcast/config.yaml")
+
+
+MODEL_BASE = "https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/"
+MODEL_FILES = ("kokoro-v1.0.onnx", "voices-v1.0.bin")
+KOKORO_VOICES = {"A": "af_heart", "B": "am_michael"}
+
+
+class KokoroAdapter(Adapter):
+    """Free speech that runs on the machine itself: Kokoro-82M (Apache 2.0) through kokoro-onnx.
+    No account, key or per-use cost. The model files (about 350 MB) download once to the cache
+    directory and are never committed. It needs `pip install -r requirements-podcast.txt` and ffmpeg."""
+    name = "kokoro"
+    ext = "wav"
+    workers = 1          # one model in memory; the CPU is already the limit
+
+    def __init__(self, cfg: dict):
+        self.cfg = cfg.get("kokoro", {}) or {}
+        self.voices = {**KOKORO_VOICES, **(self.cfg.get("voices") or {})}
+        self.speed = float(self.cfg.get("speed", 1.05))
+        self.lang = str(self.cfg.get("lang", "en-us"))
+        where = core.env("KOKORO_CACHE_DIR") or self.cfg.get("cache_dir") or "~/.cache/kokoro-onnx"
+        self.cache_dir = Path(str(where)).expanduser()
+        self.lock = threading.Lock()
+        self.engine = self._load()          # fail now, so a missing model leaves the audio "pending", not half-made
+
+    def describe(self) -> dict:
+        return {"provider": self.name, "model": "Kokoro-82M", "voices": dict(self.voices)}
+
+    def _fetch_models(self) -> tuple[Path, Path]:
+        base = str(self.cfg.get("model_url_base") or MODEL_BASE)
+        names = tuple(self.cfg.get("model_files") or MODEL_FILES)
+        self.cache_dir.mkdir(parents=True, exist_ok=True)
+        for name in names:
+            dest = self.cache_dir / name
+            if dest.exists() and dest.stat().st_size > 1_000_000:
+                continue
+            log(f"downloading the Kokoro voice model file {name} (one time)", stage="audio")
+            part = dest.with_suffix(dest.suffix + ".part")
+            try:
+                with requests.get(base + name, stream=True, timeout=(15, 120),
+                                  headers={"User-Agent": "the-context-window/1.0"}) as r:
+                    r.raise_for_status()
+                    want = int(r.headers.get("Content-Length") or 0)
+                    with part.open("wb") as fh:
+                        for chunk in r.iter_content(1 << 20):
+                            fh.write(chunk)
+                if part.stat().st_size < 1_000_000 or (want and part.stat().st_size != want):
+                    raise OSError(f"incomplete download ({part.stat().st_size} of {want or 'unknown'} bytes)")
+                part.replace(dest)
+            except (requests.RequestException, OSError) as e:
+                part.unlink(missing_ok=True)
+                raise TTSUnavailable(f"could not download the Kokoro voice model ({name}): {e}") from e
+        return self.cache_dir / names[0], self.cache_dir / names[1]
+
+    def _load(self):
+        try:
+            from kokoro_onnx import Kokoro
+            import soundfile  # noqa: F401 - checked here so a missing install is one clear message
+        except ImportError as e:
+            raise TTSUnavailable("Kokoro is not installed (pip install -r requirements-podcast.txt)") from e
+        model, voices = self._fetch_models()
+        try:
+            return Kokoro(str(model), str(voices))
+        except Exception as e:  # noqa: BLE001 - a damaged model file is a reason to stop, not to crash the edition
+            for f in (model, voices):
+                f.unlink(missing_ok=True)    # re-downloaded on the next run
+            raise TTSUnavailable(f"the Kokoro voice model would not load ({type(e).__name__}: {e})") from e
+
+    def synth(self, text, speaker, out_path, previous_text="", next_text=""):
+        import numpy as np
+        import soundfile as sf
+
+        voice = self.voices.get(speaker) or self.voices["A"]
+        audio, rate = None, 24000
+        for attempt in range(2):
+            try:
+                with self.lock:
+                    audio, rate = self.engine.create(text, voice=voice, speed=self.speed, lang=self.lang)
+                break
+            except Exception as e:  # noqa: BLE001
+                if attempt:
+                    raise TTSUnavailable(f"Kokoro could not voice a line ({type(e).__name__}: {e})") from e
+        if audio is None or len(audio) < 240:
+            audio = np.zeros(int(rate * 0.3), dtype="float32")    # a line of only punctuation: a short beat, not a failure
+        sf.write(str(out_path), audio, rate)
 
 
 class ElevenLabsAdapter(Adapter):
@@ -196,6 +284,8 @@ def get_adapter(cfg: dict, offline: bool = False) -> Adapter:
     provider = "offline" if offline else str(cfg.get("provider", "elevenlabs")).lower()
     if provider == "offline":
         return OfflineAdapter()
+    if provider == "kokoro":
+        return KokoroAdapter(cfg)
     if provider == "notebooklm":
         return NotebookLMAdapter()
     return ElevenLabsAdapter(cfg)

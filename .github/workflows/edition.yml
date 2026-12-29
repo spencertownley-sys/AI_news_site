@@ -131,9 +131,15 @@ jobs:
       - name: Install
         if: steps.need.outputs.run == 'true'
         run: |
-          pip install -q -r requirements.txt
+          pip install -q -r requirements.txt -r requirements-podcast.txt
           command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
           npm ci --prefix site --no-audit --no-fund
+      - name: Voice model cache (Kokoro, about 350 MB, downloaded once)
+        if: steps.need.outputs.run == 'true'
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/kokoro-onnx
+          key: kokoro-onnx-model-files-v1.0
 
       - name: 1. Collect
         if: steps.need.outputs.run == 'true'

@@ -1,19 +1,22 @@
 # Podcast settings. Safe to edit by hand; read at the start of every run.
 
+# kokoro:     free, no account: two Kokoro-82M voices (Apache 2.0) run on the build machine itself through
+#             kokoro-onnx. The AI editor writes the script first, then each line is voiced. Every edition in
+#             `editions:` gets an episode automatically. This is the Cruise News You Can Use method.
 # notebooklm: the manual route (owner's choice, Dec 22). Each edition in `editions:` gets a source pack in
 #             data/notebooklm/<id>/; the owner makes the Audio Overview in NotebookLM and uploads the file
 #             (README, "Podcast"). Nothing is voiced here, so no speech credits are used.
 # elevenlabs: two-voice speech, one API call per line (the earlier route; needs ELEVENLABS_API_KEY and credits).
 # offline:    no speech, a placeholder tone per line (dry runs and tests).
-provider: notebooklm
+provider: kokoro
 
 show:
   title: The Context Window
   author: The Context Window
   description: >-
-    The Context Window's AI news briefing as a conversation between two AI hosts. Every
-    story links to its sources on the site. Episodes are generated with Google NotebookLM
-    from the edition text and published by hand; the voices are synthetic.
+    The Context Window's AI news briefing as a ten-minute conversation between two AI hosts. Every
+    story links to its sources on the site. Each episode is written as a script from the edition text and
+    voiced with free, open-source synthetic voices (Kokoro); the hosts are not real people.
   category: Technology
   subcategory: ""
   explicit: false
@@ -25,7 +28,14 @@ hosts:
   B: {name: Reed, voice_id: JBFqnCBsd6RMkjVDRZzb, voice_name: George}
 
 # Target script length in words.
-words: {am: 1800, pm: 1800, weekly: 2800}
+words: {am: 1250, pm: 1250, weekly: 1250}   # prompt target; the AI editor runs about 20% over, which makes ten minutes
+
+kokoro:
+  voices: {A: af_heart, B: am_michael}   # A is Juno (female), B is Reed (male)
+  speed: 1.05
+  lang: en-us
+  # The model files (about 350 MB) download once to ~/.cache/kokoro-onnx, are cached between runs by the workflow,
+  # and are never committed.
 
 elevenlabs:
   model_id: eleven_turbo_v2_5     # half the credits per character of the v2 multilingual model
@@ -39,17 +49,17 @@ elevenlabs:
 
 audio:
   bitrate: 48k
-  sample_rate: 24000
+  sample_rate: 44100
   loudness_lufs: -16
-  line_gap_ms: 220
+  line_gap_ms: 350
   chapter_gap_ms: 650
-  sting_seconds: 2.0              # generated intro and outro tone
+  sting_seconds: 1.4              # each note of the generated chime (C5, E5, G5 at the start and end)
 
 # repo:    the MP3 is committed under data/audio and served by GitHub Pages.
 # release: the MP3 is uploaded as a GitHub release asset (needs the gh CLI and a token).
-storage: repo
+storage: repo                     # the MP3 is committed under data/audio; only the newest `retention.audio_keep` stay
 max_repo_mb: 25                   # larger files always go to a release
-editions: [pm, weekly]            # which editions get a source pack / episode: am, pm, weekly
+editions: [am, pm, weekly]        # which editions get an episode: am, pm, weekly
 
 notebooklm:
   # Pasted into NotebookLM's "Customize" box. Leave out to use the default in podcast/notebooklm.py.

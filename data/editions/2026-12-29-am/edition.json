@@ -69,8 +69,51 @@
   }
  ],
  "podcast": {
-  "status": "skipped",
-  "reason": "the podcast is made for the Evening Edition and Weekly Roll-up only"
+  "status": "ready",
+  "reason": "",
+  "audio_url": "audio/2026-12-29-am.mp3",
+  "duration_seconds": 631.2,
+  "bytes": 3793814,
+  "title": "Morning Brief, Tuesday, December 29, 2026: Anthropic Pulls a Hidden Device Test, Amazon's Health AI Probed, and Robbyant's Big Raise",
+  "description": "Anthropic removes an undisclosed device-profiling test from Claude Desktop after backlash, researchers probe Amazon's Health AI assistant, and Robbyant raises a large Series A. Plus Gemini's new cryptography safeguards, leaderless coding-agent teams, and graduate job ads in the UK.",
+  "chapters": [
+   {
+    "start": 0.0,
+    "title": "Intro"
+   },
+   {
+    "start": 36.4,
+    "title": "The news"
+   },
+   {
+    "start": 360.4,
+    "title": "Research"
+   },
+   {
+    "start": 467.3,
+    "title": "Open source"
+   },
+   {
+    "start": 521.8,
+    "title": "Quick hits"
+   },
+   {
+    "start": 593.7,
+    "title": "What to watch"
+   },
+   {
+    "start": 620.2,
+    "title": "Sign-off"
+   }
+  ],
+  "generated_at": "2026-12-29T20:23:20Z",
+  "placeholder": false,
+  "provider": "kokoro",
+  "model": "Kokoro-82M",
+  "voices": {
+   "A": "af_heart",
+   "B": "am_michael"
+  }
  },
  "verifier": {
   "severity": "nit",
@@ -128,9 +171,9 @@
   "errors": {}
  },
  "cost": {
-  "anthropic_usd": 0.47,
+  "anthropic_usd": 0.71,
   "elevenlabs_usd": 0.0,
-  "total_usd": 0.47
+  "total_usd": 0.71
  },
  "hype": [
   {

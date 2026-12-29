@@ -113,4 +113,5 @@ digest_fallback: publish
 retention:
   raw_days: 30                  # data/raw/<edition>/ is pruned after this
   audio_days: 45                # MP3s older than this leave the site and the feed
+  audio_keep: 60                # ... and so do all but the newest this many episodes
   feed_items: 40

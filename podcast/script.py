@@ -29,19 +29,25 @@ memory. If you are unsure whether the edition says it, leave it out.
 automatically and voiced by AI, and that sources are linked on the site.
 - Do not imitate, impersonate or voice real people. Do not invent personal lives, opinions about politics, or \
 experiences for the hosts. No ads, no sponsors, no calls to subscribe on specific platforms.
-- Plain spoken English. No markdown, no stage directions, no sound effects, no emoji, no URLs. Write numbers and \
-symbols the way they should be spoken ("4.5 percent", "three billion dollars"). Spell out unfamiliar acronyms once.
+- Write for the ear, in plain spoken English. No markdown, no bullet points, no parentheses, no stage directions, no \
+sound effects, no emoji, no URLs. Spell out numbers, tickers, symbols and years as words ("four and a half percent", \
+"three billion dollars", "twenty twenty-seven", "N V D A"). Spell out unfamiliar acronyms once.
 - Keep each line to one to four sentences. Alternate speakers naturally; one host can take two lines in a row only \
 when it reads better. Be warm and direct, not hyped. No filler banter.
 
 Structure:
-- chapters[0] "Intro": greeting with the edition name and date, the AI disclosure, then the headline in a sentence.
+- chapters[0] "Intro": speaker A welcomes listeners and names the show, speaker B says the edition name and the date, \
+then the AI disclosure, then the headline in a sentence.
 - One chapter per main story or section that has material (use short plain titles, for example "The news", \
 "From the companies", "Research", "Open source", "Policy", "Money", "Quick hits"). Spend the most time on the \
 top stories and on why they matter. Skip sections with nothing in them.
+- Cover the most important items in depth first, then the quick hits. Then, only if the edition itself mentions \
+upcoming events, open questions or things still to be confirmed, add a short "What to watch" chapter built from \
+those mentions alone; never predict anything yourself. Skip it otherwise.
 - Last chapter "Sign-off": one or two lines, pointing to the site for sources.
 
-Length: about {words} words of dialogue in total (within 10 percent).
+Length: about {words} words of dialogue in total, which is about ten minutes spoken (within 10 percent; do not stop \
+short, a script under {low} words is too short).
 
 Also return a title (under 90 characters, no date) and a description (one or two sentences) for the episode."""
 
@@ -181,20 +187,36 @@ def write_script(edition, pcfg: dict) -> tuple[str, str]:
     words = int((pcfg.get("words") or {}).get(edition.kind, 1800))
     text = edition_text(meta, items)
     placeholder = False
+    system = SYSTEM.format(a=hosts.get("A", {}).get("name", "Host A"), b=hosts.get("B", {}).get("name", "Host B"),
+                           words=words, low=int(words * 0.9))
+    base_user = f"Edition id {edition.id}.\n\n<edition>\n{text}\n</edition>\n\nWrite the script now."
+
+    def ask(note: str = "") -> dict:
+        return normalise(llm.call_json(
+            edition_id=edition.id, stage="script", system=system, user=base_user + note, schema=SCHEMA,
+            max_tokens=24000, expected_output_tokens=int(words * 1.6) + 1500))
+
     try:
-        raw = llm.call_json(
-            edition_id=edition.id, stage="script",
-            system=SYSTEM.format(a=hosts.get("A", {}).get("name", "Host A"), b=hosts.get("B", {}).get("name", "Host B"),
-                                 words=words),
-            user=f"Edition id {edition.id}.\n\n<edition>\n{text}\n</edition>\n\nWrite the script now.",
-            schema=SCHEMA, max_tokens=24000, expected_output_tokens=int(words * 1.6) + 1500)
-        script = normalise(raw)
+        script = ask()
     except llm.LLMRefused as e:
         return "skipped", str(e)
     except llm.LLMUnavailable as e:
         if not core.is_dry_run():
             return "pending", f"script model unavailable: {e}"
         script, placeholder = placeholder_script(edition, meta, items, hosts), True
+    count = word_count(script)
+    if not placeholder and len(script["chapters"]) >= 2 and not (words * 0.7 <= count <= words * 1.4):
+        # Models often miss a length target by a lot. One rewrite with the count named usually lands it.
+        trim = "Cut the least important items and shorten the lines" if count > words else \
+            "Cover more of the edition, and in more depth"
+        try:
+            again = ask(f"\n\nYour previous draft was {count} words. The target is {words}. {trim}, and rewrite the "
+                        f"whole script to land within 10 percent of {words} words.")
+            if len(again["chapters"]) >= 2 and abs(word_count(again) - words) < abs(count - words):
+                log(f"script was {count} words (target {words}); the rewrite is {word_count(again)}", stage="script")
+                script = again
+        except (llm.LLMRefused, llm.LLMUnavailable, llm.BudgetExceeded):
+            pass                                  # keep the first draft
     if len(script["chapters"]) < 2:
         return "skipped", "the script model returned no usable script"
     script.update({

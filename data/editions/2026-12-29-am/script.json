@@ -1,0 +1,244 @@
+{
+ "title": "Anthropic Pulls a Hidden Device Test, Amazon's Health AI Probed, and Robbyant's Big Raise",
+ "description": "Anthropic removes an undisclosed device-profiling test from Claude Desktop after backlash, researchers probe Amazon's Health AI assistant, and Robbyant raises a large Series A. Plus Gemini's new cryptography safeguards, leaderless coding-agent teams, and graduate job ads in the UK.",
+ "chapters": [
+  {
+   "title": "Intro",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hello and welcome to The Context Window, the audio companion to our twice-daily AI news briefing. I'm Juno."
+    },
+    {
+     "speaker": "B",
+     "text": "And I'm Reed. This is the Morning Brief for Tuesday, December twenty-ninth, twenty twenty-six."
+    },
+    {
+     "speaker": "A",
+     "text": "A quick note before we start. This show is generated automatically and voiced by AI, and every source we mention is linked on the site."
+    },
+    {
+     "speaker": "B",
+     "text": "Today's headline: Anthropic has removed a hidden device-profiling test from its Claude Desktop app after a developer found it and critics called it spyware."
+    }
+   ]
+  },
+  {
+   "title": "The news",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Let's start there. According to Anthropic's own support page, the company has removed what it calls a fraud prevention test from Claude Desktop. It profiled devices on fewer than ten percent of personal accounts, and Anthropic says its iOS and Android apps had a similar test."
+    },
+    {
+     "speaker": "B",
+     "text": "How did it come to light?"
+    },
+    {
+     "speaker": "A",
+     "text": "The Verge reports that the undisclosed module, which carried the name Umber Finch, was uncovered by a Chinese developer who goes by WildVariable. He found it ran one hundred fifty-three native system queries about his PC. The Verge says the removal followed a backlash in which people described it as spyware."
+    },
+    {
+     "speaker": "B",
+     "text": "And Anthropic's side of it? An Anthropic staffer told the Los Angeles Times the test was meant to catch account farms and resellers, and that it did not read users' chats."
+    },
+    {
+     "speaker": "A",
+     "text": "So the stated goal is fraud prevention, but the problem is that nobody was told. Desktop and mobile apps sit right on people's machines, and undisclosed telemetry erodes exactly the trust that users and enterprises need before they install them."
+    },
+    {
+     "speaker": "B",
+     "text": "And the reaction seems broad. In our quick hits, Latent Space reports that developer sentiment toward Anthropic hit a new low, noting that Gergely Orosz uninstalled Claude Desktop and that three of the top four Hacker News stories were about Anthropic."
+    },
+    {
+     "speaker": "A",
+     "text": "Next, a story the Financial Times and The Decoder are reporting. Rein Security says it used basic, plain-English prompts to get Amazon's Health AI assistant to describe its own code and identify a potential risk to patient data."
+    },
+    {
+     "speaker": "B",
+     "text": "No elaborate hacking, just asking. Amazon's response is that the researchers overstated the danger, and the Financial Times reports Amazon implemented fixes."
+    },
+    {
+     "speaker": "A",
+     "text": "Why it matters: a health assistant that can be talked into revealing its own internals is a new kind of attack surface, and these systems handle patient data. Even if the risk was overstated, the method is the concerning part."
+    },
+    {
+     "speaker": "B",
+     "text": "Now to money. Reuters reports that Robbyant, a Chinese humanoid robotics startup founded by Ant Group in twenty twenty-four, raised a Series A of about eight hundred forty million dollars to develop AI models."
+    },
+    {
+     "speaker": "A",
+     "text": "And sources told Reuters the round values the company at about three billion dollars. That's a very large first round, and it signals how much capital Chinese backers are putting behind humanoid robots and the models that drive them."
+    },
+    {
+     "speaker": "B",
+     "text": "Over to Google DeepMind. MarkTechPost reports it is rolling out safeguards on its Gemini Carbon and Neon models to stop them from helping break widely used cryptography."
+    },
+    {
+     "speaker": "A",
+     "text": "What's still allowed? According to that report, post-quantum migration work, security reviews and textbook study remain allowed. But no refusal rate has been published."
+    },
+    {
+     "speaker": "B",
+     "text": "Engadget frames the move as a response to government warnings about AI and cybersecurity. The practical effect is that security researchers and developers using Gemini may see new refusals on cryptography work, with no data on how often legitimate requests get blocked."
+    },
+    {
+     "speaker": "A",
+     "text": "Next, some agent research from Microsoft, reported by The Decoder. Researchers tested an approach called S M A T, where any coding agent can recruit a teammate when it spots a gap, instead of working in a fixed team with a set hierarchy."
+    },
+    {
+     "speaker": "B",
+     "text": "And the numbers? Using G P T six point two Sol, the flexible teams passed an average of seventy-three percent of tests, versus sixty-four percent for fixed teams, at just over forty percent lower cost."
+    },
+    {
+     "speaker": "A",
+     "text": "Better results for less money is a strong combination. For people building multi-agent coding systems, it suggests dropping fixed orchestrator setups might pay off."
+    },
+    {
+     "speaker": "B",
+     "text": "Though The Decoder notes it's still debated whether agent teams are worth using at all. So this is a comparison between team designs, not a settled case for teams."
+    },
+    {
+     "speaker": "A",
+     "text": "Now the labour market. The Guardian reports that James Reed, chief executive and chair of the UK recruiter Reed, said jobs in the UK are being devoured by AI, and he predicted a massive adjustment."
+    },
+    {
+     "speaker": "B",
+     "text": "No relation to me, for the record. The company reported a near eighty percent drop in graduate jobs advertised on its website over the past four years. Entry-level hiring looks like the place where AI's effects on work are landing first."
+    },
+    {
+     "speaker": "A",
+     "text": "Two more from the news section. Engadget reports the US Defense Department has removed the Chinese memory maker C X M T from its list of companies with ties to the Chinese military, and that Apple is reportedly looking to use its memory chips."
+    },
+    {
+     "speaker": "B",
+     "text": "With demand for chips running high, that change could widen memory supply options for hardware makers."
+    },
+    {
+     "speaker": "A",
+     "text": "And finally, The Guardian reports misinformation circulated online within hours of the US military strike on Cuba on Monday. Experts said AI-generated videos and misattributed footage falsely showed Cubans celebrating or exaggerated the strikes."
+    },
+    {
+     "speaker": "B",
+     "text": "Breaking news remains a fast lane for synthetic video, and it keeps testing how well platforms detect and label it."
+    }
+   ]
+  },
+  {
+   "title": "Research",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Three papers from arXiv. The first is about auditing low-rank adaptation adapters, often called LoRA, for hidden behaviours using only their weights, without running the model."
+    },
+    {
+     "speaker": "B",
+     "text": "How does that work? The weight updates are projected onto the vocabulary, scored against benign adapters, and the top words are handed to a language model acting as an auditor. The authors motivate it by noting that models can tell when they're being evaluated and may behave differently."
+    },
+    {
+     "speaker": "A",
+     "text": "So platforms that host fine-tuned adapters could screen them without relying on black-box tests a model might game."
+    },
+    {
+     "speaker": "B",
+     "text": "The second paper looks at how coding-agent work gets counted on GitHub. Because Claude Code, Codex and Cursor open pull requests from the user's own account, filtering out bot accounts misses agent work entirely."
+    },
+    {
+     "speaker": "A",
+     "text": "The study measures how that distorts results across more than sixteen hundred projects, and tests it on one thousand one hundred six new projects in a preregistered stage on the Open Science Framework. The upshot: productivity claims based on GitHub data may be overstated if they can't separate agent and human work."
+    },
+    {
+     "speaker": "B",
+     "text": "The third is a benchmark called IndicQuest version two, with three thousand four hundred seventy-one parallel questions in English and nineteen Indic languages. Researchers evaluated eighteen models to see whether reasoning at inference time improves factual accuracy outside English."
+    },
+    {
+     "speaker": "A",
+     "text": "Gemini three point eight Flash led closed models at eighty-five percent, followed by G P T six Luna at seventy-seven point seven percent. Among open-weight models, NemoChonk Flash led at seventy-five point nine percent."
+    }
+   ]
+  },
+  {
+   "title": "Open source",
+   "lines": [
+    {
+     "speaker": "B",
+     "text": "A few projects. Graphify, according to its repository, is a skill for Claude Code, Cursor, Codex and Gemini command line that turns code, docs, database schemas, configs and PDFs into a knowledge graph."
+    },
+    {
+     "speaker": "A",
+     "text": "It uses local, deterministic abstract syntax tree parsing and no vector store, which makes it a more explainable alternative to embedding-based retrieval for giving agents codebase context."
+    },
+    {
+     "speaker": "B",
+     "text": "ByteDance has deer-flow, an open-source agent harness that uses sandboxes, memories, tools, skills and subagents for tasks that can take minutes to hours, according to its repository."
+    },
+    {
+     "speaker": "A",
+     "text": "And mcp-for-blender is a community plugin that lets you control the Blender 3D software with whichever language model you choose. Its repository notes it isn't affiliated with the Blender Foundation."
+    }
+   ]
+  },
+  {
+   "title": "Quick hits",
+   "lines": [
+    {
+     "speaker": "B",
+     "text": "Quick hits. Claude now offers its own versions of documents and spreadsheets inside the chatbot. A Verge review calls it a logical step, but one that risks what it calls workplace slopification."
+    },
+    {
+     "speaker": "A",
+     "text": "Bloomberg's sources say the Chinese AI companion app Tipsy Chat raised thirty million dollars at a valuation above one billion dollars, in a round led by 5Y Capital. That's reported, and Apple removed the app in October over sexual content."
+    },
+    {
+     "speaker": "B",
+     "text": "The New York Times details how a company called Megaspeed became a conduit for Nvidia chips to China. Separately, Bloomberg reports Nvidia faces continuing pressure from skeptical lawmakers and leery investors."
+    },
+    {
+     "speaker": "A",
+     "text": "Bloomberg also reports on a Google Labs team trying to turn Gemini into hit AI products."
+    },
+    {
+     "speaker": "B",
+     "text": "And LLaDA three point oh Live has been released as an open-source full-duplex speech model. Its authors say it pairs a streaming audio encoder with a seven point nine billion parameter mixture-of-experts backbone, one point three billion active, to handle pauses, backchannels and interruptions."
+    }
+   ]
+  },
+  {
+   "title": "What to watch",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "A few things the edition flags. The Verge reports that Democrats who campaigned on Big Tech and AI regulation in the twenty twenty-six midterms get their chance to act from January third."
+    },
+    {
+     "speaker": "B",
+     "text": "Also open: Google DeepMind hasn't published a refusal rate for its new Gemini cryptography safeguards, and The Decoder notes the debate over whether agent teams are worth it at all remains unsettled."
+    }
+   ]
+  },
+  {
+   "title": "Sign-off",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "That's the Morning Brief. All of today's sources are linked on the site."
+    },
+    {
+     "speaker": "B",
+     "text": "Thanks for listening to The Context Window. We'll be back with the next edition."
+    }
+   ]
+  }
+ ],
+ "edition": "2026-12-29-am",
+ "generated_at": "2026-12-29T20:19:42Z",
+ "placeholder": false,
+ "hosts": {
+  "A": "Juno",
+  "B": "Reed"
+ },
+ "words": 1505,
+ "checks": {
+  "numbers_not_in_edition": []
+ }
+}
