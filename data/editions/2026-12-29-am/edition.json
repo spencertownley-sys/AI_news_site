@@ -1,0 +1,205 @@
+{
+ "id": "2026-12-29-am",
+ "kind": "am",
+ "label": "Morning Brief",
+ "date": "2026-12-29",
+ "title": "Morning Brief · Tuesday, December 29, 2026",
+ "headline": "Anthropic removes hidden device-profiling test from Claude Desktop after backlash",
+ "published_at": "2026-12-29T13:37:08Z",
+ "window": {
+  "start": "2026-12-28T23:34:32Z",
+  "end": "2026-12-29T13:34:32Z"
+ },
+ "status": "published",
+ "mode": "full",
+ "sixty_second_read": [
+  "Anthropic removed a Claude Desktop test that profiled devices on some personal accounts after a developer found the hidden module and critics called it spyware.",
+  "Rein Security says plain-English prompts got Amazon's Health AI assistant to flag potential flaws in its own code; Amazon says the danger was overstated and implemented fixes.",
+  "Ant Group-founded humanoid robotics startup Robbyant raised about $840M in a Series A, according to Reuters.",
+  "Google DeepMind is adding safeguards to Gemini to stop help with breaking widely used cryptography, according to MarkTechPost and Engadget.",
+  "Microsoft researchers found coding agents that recruit teammates on demand passed more tests at lower cost than fixed teams, The Decoder reports.",
+  "The boss of UK recruiter Reed says AI is devouring jobs, as the firm reports a near 80% drop in graduate job ads over four years."
+ ],
+ "sections": [
+  {
+   "key": "top",
+   "title": "The News",
+   "item_ids": [
+    "2026-12-29-am-001",
+    "2026-12-29-am-002",
+    "2026-12-29-am-003",
+    "2026-12-29-am-004",
+    "2026-12-29-am-005",
+    "2026-12-29-am-006",
+    "2026-12-29-am-007",
+    "2026-12-29-am-008"
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "item_ids": [
+    "2026-12-29-am-009",
+    "2026-12-29-am-010",
+    "2026-12-29-am-011"
+   ]
+  },
+  {
+   "key": "projects",
+   "title": "Projects & Open Source",
+   "item_ids": [
+    "2026-12-29-am-012",
+    "2026-12-29-am-013",
+    "2026-12-29-am-014"
+   ]
+  },
+  {
+   "key": "quick",
+   "title": "Quick Hits",
+   "item_ids": [
+    "2026-12-29-am-015",
+    "2026-12-29-am-016",
+    "2026-12-29-am-017",
+    "2026-12-29-am-018",
+    "2026-12-29-am-019",
+    "2026-12-29-am-020",
+    "2026-12-29-am-021",
+    "2026-12-29-am-022"
+   ]
+  }
+ ],
+ "podcast": {
+  "status": "skipped",
+  "reason": "the podcast is made for the Evening Edition and Weekly Roll-up only"
+ },
+ "verifier": {
+  "severity": "nit",
+  "summary": "All 12 items are well supported by their linked sources, with numbers, names and quotes matching the source text. The only issues are one loose attribution to the LA Times and two items whose sources could not be re-fetched, though the stored material still supports both. x",
+  "counts": {
+   "ok": 15,
+   "nit": 7,
+   "hold": 0
+  },
+  "notes": [
+   "Item 002: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 017: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 018: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 019: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 021: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 001: [nit/attribution] The LA Times stored text says only that 'An Anthropic staffer said' this; it does not say the remark was made to the paper. The page names Addy Osmani saying it was a test \"on some Claude Desktop accounts\" but gives no…",
+   "Item 002: [nit/link] The FT link returned HTTP 403 and could not be re-fetched. Its stored headline still says 'Amazon implemented fixes', and The Decoder independently says Amazon fixed the flaws, so the claim stands.",
+   "Item 003: [nit/link] The Reuters page could not be fetched (blocked by robots.txt), so the item rests on the stored headline alone. That headline does support every detail: founded by Ant Group in 2024, ~$840M Series A, ~$3B valuation per…",
+   "Item 017: [nit/other] The Bloomberg link returned HTTP 403 and could not be re-fetched. The stored headline supports every detail: $30M, led by 5Y Capital, valuation doubled to $1B+, and Apple removing the app in October over sexual content.",
+   "Item 018: [nit/other] The NYT link returned HTTP 403 and could not be re-fetched. The stored headline supports the item, which only restates it.",
+   "Item 019: [nit/other] The Bloomberg link returned HTTP 403 and could not be re-fetched. The stored headline supports the item.",
+   "Item 021: [nit/other] The Bloomberg link returned HTTP 403 and could not be re-fetched. The stored headline supports the item.",
+   "60s: [nit/attribution] The source item attributes only the 'overstated' claim to Amazon. That Amazon implemented fixes is the FT's reporting, not an Amazon statement, so the bullet's phrasing loosely shifts attribution."
+  ]
+ },
+ "stats": {
+  "collected": 268,
+  "clusters": 239,
+  "sources": {
+   "lab_blogs": 0,
+   "press_rss": 28,
+   "arxiv": 60,
+   "hf_papers": 25,
+   "github_trending": 30,
+   "hf_spaces": 15,
+   "hn": 7,
+   "reddit": 0,
+   "bluesky": 22,
+   "threads": 0,
+   "youtube": 1,
+   "podcasts": 4,
+   "mastodon": 31,
+   "ainews": 37,
+   "techmeme": 8,
+   "sec_filings": 0,
+   "policy": 0
+  },
+  "gaps": [
+   "lab_blogs",
+   "reddit",
+   "threads",
+   "sec_filings",
+   "policy"
+  ],
+  "errors": {}
+ },
+ "cost": {
+  "anthropic_usd": 0.47,
+  "elevenlabs_usd": 0.0,
+  "total_usd": 0.47
+ },
+ "hype": [
+  {
+   "title": "Anthropic removes Claude feature that silently scanned your devices",
+   "url": "https://theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+   "publisher": "The Verge",
+   "signals": {
+    "news_outlets": 37,
+    "social_posts": 5,
+    "social_engagement": 89,
+    "mastodon_shares": 172,
+    "x_posts": 119,
+    "hn_points": 252,
+    "hn_comments": 70,
+    "reddit_points": 793
+   },
+   "discussion_url": "https://news.ycombinator.com/item?id=51101985"
+  },
+  {
+   "title": "OpenAI's Codex Cloud brings live previews of iPhone and iPad apps to your browser",
+   "url": "https://the-decoder.com/openais-codex-cloud-brings-live-previews-of-iphone-and-ipad-apps-to-your-browser",
+   "publisher": "The Decoder",
+   "signals": {
+    "news_outlets": 15,
+    "x_posts": 23
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "Windows 3.1's source code seems to have leaked on the Internet Archive; developers say it is Microsoft's March 1992 release and have…",
+   "url": "https://notebookcheck.net/Windows-3-1-source-code-leaks-on-the-Internet-Archive-via-an-old-IBM-OS-2-disc.1488345.0.html",
+   "publisher": "notebookcheck.net",
+   "signals": {
+    "news_outlets": 8,
+    "social_posts": 1,
+    "x_posts": 14
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+   "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo",
+   "publisher": "The Decoder",
+   "signals": {
+    "news_outlets": 10,
+    "social_posts": 2,
+    "x_posts": 5
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "Robbyant, a Chinese humanoid robotics startup founded by Ant Group in 2024, raised an ~$840M Series A, sources say at a ~$3B valuation, to…",
+   "url": "https://reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29",
+   "publisher": "Reuters",
+   "signals": {
+    "news_outlets": 14,
+    "x_posts": 2
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "Amazon's Health AI points out potential security flaws in its own code",
+   "url": "https://the-decoder.com/amazons-health-ai-points-out-potential-security-flaws-in-its-own-code",
+   "publisher": "The Decoder",
+   "signals": {
+    "news_outlets": 8,
+    "social_posts": 2
+   },
+   "discussion_url": ""
+  }
+ ]
+}
