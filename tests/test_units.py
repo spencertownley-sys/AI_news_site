@@ -425,19 +425,33 @@ def test_kokoro_leaves_audio_pending_when_the_package_or_model_is_missing(monkey
     assert calls == []
 
 
-def test_weekly_cleanup_keeps_only_the_newest_episodes(sandbox, monkeypatch):
+def test_weekly_cleanup_never_deletes_episodes_or_scripts(sandbox, monkeypatch):
     import importlib
 
     prune = importlib.import_module("scripts.prune")
     core.AUDIO_DIR.mkdir(parents=True, exist_ok=True)
-    ids = [f"{core.now_utc().astimezone(core.TZ).date()}-{k}" for k in ("am", "pm", "weekly")]
-    for eid in ids:
-        (core.AUDIO_DIR / f"{eid}.mp3").write_bytes(b"x")
-        core.write_json(core.EDITIONS / eid / "edition.json", {"podcast": {"status": "ready"}})
-    monkeypatch.setattr(core, "pipeline_config", lambda: {"retention": {"audio_keep": 2, "audio_days": 365}})
+    old = "2024-01-05-am"                                       # far older than any retention would allow
+    (core.AUDIO_DIR / f"{old}.mp3").write_bytes(b"x")
+    core.write_json(core.EDITIONS / old / "edition.json", {"podcast": {"status": "ready"}})
+    core.write_json(core.EDITIONS / old / "script.json", {"chapters": [1]})
     monkeypatch.setattr("sys.argv", ["prune"])
     monkeypatch.setattr(core, "is_dry_run", lambda: False)
     assert prune.main() == 0
-    left = sorted(f.stem for f in core.AUDIO_DIR.glob("*.mp3"))
-    assert len(left) == 2 and ids[0] not in left                     # the oldest (the morning one) went
-    assert core.read_json(core.EDITIONS / ids[0] / "edition.json")["podcast"]["status"] == "expired"
+    assert (core.AUDIO_DIR / f"{old}.mp3").exists() and (core.EDITIONS / old / "script.json").exists()
+    assert core.read_json(core.EDITIONS / old / "edition.json")["podcast"]["status"] == "ready"
+
+
+def test_a_rerun_sets_the_earlier_episode_aside_instead_of_overwriting_it(sandbox):
+    from podcast import render
+
+    class Ed:
+        id, date = "2026-12-30-am", "2026-12-30"
+
+    first, second = sandbox / "a.mp3", sandbox / "b.mp3"
+    first.write_bytes(b"first take")
+    second.write_bytes(b"second take")
+    render.store(Ed, first, {"storage": "repo"})
+    render.store(Ed, second, {"storage": "repo"})
+    assert (core.AUDIO_DIR / "2026-12-30-am.mp3").read_bytes() == b"second take"
+    kept = list((core.AUDIO_DIR / "superseded").glob("2026-12-30-am.*.mp3"))
+    assert len(kept) == 1 and kept[0].read_bytes() == b"first take"

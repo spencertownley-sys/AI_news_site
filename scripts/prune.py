@@ -2,9 +2,8 @@
 """Weekly cleanup.
 
   * raw collector output older than retention.raw_days (default 30) is deleted
-  * episode audio older than retention.audio_days, and any beyond the newest
-    retention.audio_keep, is deleted and the edition's player is retired (the
-    text edition and the podcast script stay)
+  * episode audio and podcast scripts are NEVER deleted (owner's rule, Dec 29):
+    past episodes stay on the site for review
   * HTTP and speech caches older than three days are deleted
 
     python scripts/prune.py [--dry-run]
@@ -37,8 +36,7 @@ def main() -> int:
     cfg = core.pipeline_config().get("retention", {}) or {}
     today = core.now_utc().astimezone(core.TZ).date()
     raw_cut = today - timedelta(days=int(cfg.get("raw_days", 30)))
-    audio_cut = today - timedelta(days=int(cfg.get("audio_days", 45)))
-    removed = {"raw": 0, "audio": 0, "cache": 0}
+    removed = {"raw": 0, "cache": 0}
 
     if core.RAW.exists():
         for d in sorted(core.RAW.iterdir()):
@@ -47,22 +45,6 @@ def main() -> int:
                 removed["raw"] += 1
                 if not dry:
                     shutil.rmtree(d)
-
-    if core.AUDIO_DIR.exists():
-        keep = int(cfg.get("audio_keep", 60))
-        files = sorted(core.AUDIO_DIR.glob("*.mp3"), key=lambda f: core.edition_sort_key(f.stem), reverse=True)
-        for rank, f in enumerate(files):
-            when = edition_date(f.stem)
-            if (when and when < audio_cut) or rank >= keep:
-                removed["audio"] += 1
-                if dry:
-                    continue
-                f.unlink()
-                path = core.EDITIONS / f.stem / "edition.json"
-                meta = core.read_json(path, {}) or {}
-                if meta:
-                    meta["podcast"] = {"status": "expired", "reason": "audio is kept for a limited time"}
-                    core.write_json(path, meta)
 
     if core.CACHE.exists():
         cutoff = time.time() - 3 * 86400
@@ -79,7 +61,7 @@ def main() -> int:
                     shutil.rmtree(d, ignore_errors=True)
 
     msg = (f"{'would remove' if dry else 'removed'} {removed['raw']} raw folder(s) older than {raw_cut}, "
-           f"{removed['audio']} audio file(s) older than {audio_cut}, {removed['cache']} cache entr(ies)")
+           f"{removed['cache']} cache entr(ies); episode audio and scripts are kept")
     core.log(msg, stage="prune")
     core.job_summary(f"### Weekly cleanup\n\n{msg}.")
     return 0

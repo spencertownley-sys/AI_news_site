@@ -51,6 +51,14 @@ const groups = [leading, rest];
   </header>
 
   {
+    edition.podcast.status === 'ready' && edition.podcast.audioUrl && (
+      <div class="mt-6">
+        <AudioPlayer edition={edition} />
+      </div>
+    )
+  }
+
+  {
     edition.mode === 'digest' && (
       <p class="notice mt-6" role="note">
         <strong class="font-semibold text-ink">Automated headline digest.</strong> This edition was assembled without AI
@@ -77,10 +85,6 @@ const groups = [leading, rest];
       </section>
     )
   }
-
-  <div class="mt-8">
-    <AudioPlayer edition={edition} />
-  </div>
 
   {
     groups.map((group, g) => (

@@ -102,7 +102,15 @@ def store(edition, mp3: Path, pcfg: dict) -> str:
         except (subprocess.CalledProcessError, OSError) as e:
             log(f"release upload failed ({e}); keeping the file in the repository instead", stage="audio")
     core.AUDIO_DIR.mkdir(parents=True, exist_ok=True)
-    shutil.copyfile(mp3, core.AUDIO_DIR / f"{edition.id}.mp3")
+    dest = core.AUDIO_DIR / f"{edition.id}.mp3"
+    if dest.exists() and dest.read_bytes() != mp3.read_bytes():
+        # A re-run of the same edition never overwrites an earlier episode: the old file is set aside, not lost.
+        keep = core.AUDIO_DIR / "superseded"
+        keep.mkdir(exist_ok=True)
+        stamp = core.now_utc().strftime("%Y%m%dT%H%M%SZ")
+        shutil.move(str(dest), str(keep / f"{edition.id}.{stamp}.mp3"))
+        log(f"kept the earlier episode as superseded/{edition.id}.{stamp}.mp3", stage="audio")
+    shutil.copyfile(mp3, dest)
     return f"audio/{edition.id}.mp3"
 
 

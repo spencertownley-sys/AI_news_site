@@ -43,10 +43,21 @@ def stage() -> bool:
     return git("diff", "--cached", "--quiet", check=False).returncode != 0
 
 
+def deleted_podcast_files() -> list[str]:
+    """Episode audio and scripts are kept forever: a staged deletion of one is a bug, never a clean-up."""
+    out = git("diff", "--cached", "--name-status", "--diff-filter=D").stdout.splitlines()
+    return [ln.split("\t", 1)[1] for ln in out
+            if ln.split("\t", 1)[1].startswith("data/audio/") or ln.endswith("/script.json")]
+
+
 def commit(message: str) -> bool:
     if not stage():
         print("nothing to commit")
         return False
+    gone = deleted_podcast_files()
+    if gone:
+        git("reset", "-q")
+        raise SystemExit("refusing to commit: podcast files would be deleted (they are kept forever): " + ", ".join(gone))
     git("commit", "-q", "-m", message + (f"\n\n{TRAILER}" if TRAILER else ""))
     return True
 

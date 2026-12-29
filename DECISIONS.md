@@ -253,3 +253,12 @@ Choices made where the brief was silent or where reality forced a change. One li
   Considered and not done: the brief's `data/podcast/<date>.txt` plus a standalone `scripts/make_podcast.py`, because
   the pipeline already stores the script per edition and a second renderer would duplicate the verified, retried
   path. The NotebookLM upload route and the ElevenLabs adapter stay in the code behind `provider`.
+- **Episodes are kept forever; player at the top** (Dec 29, owner's rule, replaces the 60-episode limit above). The
+  weekly cleanup no longer deletes audio, `audio_days`/`audio_keep` are gone, `scripts/git_publish.py` refuses to
+  commit a deleted `data/audio/*` or `script.json`, and `store()` sets an earlier MP3 aside in `data/audio/superseded/`
+  when an edition is re-voiced. The player moved from after the 60-second read to directly under the headline and
+  date line, on edition pages and the home page, and is rendered only when the episode is ready (no "no audio" or
+  "pending" notices). **Cost to watch:** at about 3.8 MB an episode and up to three a day, repository audio grows by
+  roughly 330 MB a month, and a GitHub Pages site is limited to 1 GB, so the deploy will start failing in about three
+  months. The fix is already in the code: `storage: release` in `podcast/config.yaml` keeps new episodes as GitHub
+  release assets (permanent, with absolute URLs in the feed and player) while older ones stay where they are.
