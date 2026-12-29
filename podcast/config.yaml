@@ -57,7 +57,7 @@ audio:
 
 # repo:    the MP3 is committed under data/audio and served by GitHub Pages.
 # release: the MP3 is uploaded as a GitHub release asset (needs the gh CLI and a token).
-storage: repo                     # the MP3 is committed under data/audio and kept forever
+storage: release                  # new MP3s go to a permanent GitHub release (audio-YYYY-MM); if that fails the file is committed under data/audio instead. Earlier episodes stay where they are.
 max_repo_mb: 25                   # larger files always go to a release
 editions: [am, pm, weekly]        # which editions get an episode: am, pm, weekly
 

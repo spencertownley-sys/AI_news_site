@@ -262,3 +262,10 @@ Choices made where the brief was silent or where reality forced a change. One li
   roughly 330 MB a month, and a GitHub Pages site is limited to 1 GB, so the deploy will start failing in about three
   months. The fix is already in the code: `storage: release` in `podcast/config.yaml` keeps new episodes as GitHub
   release assets (permanent, with absolute URLs in the feed and player) while older ones stay where they are.
+- **New episodes go to GitHub releases** (Dec 29, to stay under the 1 GB Pages limit while keeping every episode
+  forever). `podcast/config.yaml` `storage: release`: each MP3 is uploaded to the monthly release `audio-YYYY-MM` and
+  the edition, player and feed use the absolute `https://github.com/.../releases/download/...` URL (the feed code
+  already accepted absolute URLs). A name collision is never clobbered: a re-voiced edition uploads under a time-stamped
+  name. If the upload fails, the file is committed to `data/audio/` as before. Episodes made before this date stay in
+  `data/audio/`. This session cannot create releases (blocked for session type), so the upload was proven only against a
+  mocked `gh` in tests; the first real proof is the Dec 29 Evening Edition, which the scheduled task checks.

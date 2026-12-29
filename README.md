@@ -105,7 +105,9 @@ It is made in two steps, both inside the edition workflow, and costs nothing bey
    44.1 kHz MP3 with ID3 title, artist and chapter tags.
 
 The MP3 goes to `data/audio/<id>.mp3`, the edition gets a player, and `podcast.xml` (a podcast RSS feed) lists it.
-Episode audio and scripts are kept forever so past episodes can be reviewed: the weekly cleanup never touches
+Episode audio and scripts are kept forever so past episodes can be reviewed (since Dec 29 new MP3s are attached to a monthly
+GitHub release, `audio-YYYY-MM`, so the repository and the Pages site stay under GitHub's size limits; earlier ones stay in
+`data/audio/`): the weekly cleanup never touches
 `data/audio/` or `script.json`, and the commit step refuses to commit a deleted episode file. A re-run of an edition sets
 the earlier MP3 aside in `data/audio/superseded/` instead of overwriting it. The player sits at the top of the page,
 under the headline and date, and appears only when the episode exists. A failure at any step leaves the edition published with its audio

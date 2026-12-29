@@ -93,12 +93,18 @@ def store(edition, mp3: Path, pcfg: dict) -> str:
                 subprocess.run(["gh", "release", "create", tag, "-R", repo, "--title", f"Podcast audio {edition.date[:7]}",
                                 "--notes", "Episode audio for The Context Window. Uploaded automatically."],
                                check=True, capture_output=True)
-            named = mp3.with_name(f"{edition.id}.mp3")
+            # A re-run never overwrites an earlier episode: if the file name is taken, the new take gets a new name.
+            have = subprocess.run(["gh", "release", "view", tag, "-R", repo, "--json", "assets", "--jq",
+                                   ".assets[].name"], capture_output=True, text=True, check=True).stdout.split()
+            name = f"{edition.id}.mp3"
+            if name in have:
+                name = f"{edition.id}.{core.now_utc().strftime('%Y%m%dT%H%M%SZ')}.mp3"
+                log(f"{edition.id}.mp3 already exists in the release; uploading this take as {name}", stage="audio")
+            named = mp3.with_name(name)
             if named != mp3:
                 shutil.copyfile(mp3, named)
-            subprocess.run(["gh", "release", "upload", tag, str(named), "-R", repo, "--clobber"],
-                           check=True, capture_output=True)
-            return f"https://github.com/{repo}/releases/download/{tag}/{edition.id}.mp3"
+            subprocess.run(["gh", "release", "upload", tag, str(named), "-R", repo], check=True, capture_output=True)
+            return f"https://github.com/{repo}/releases/download/{tag}/{name}"
         except (subprocess.CalledProcessError, OSError) as e:
             log(f"release upload failed ({e}); keeping the file in the repository instead", stage="audio")
     core.AUDIO_DIR.mkdir(parents=True, exist_ok=True)

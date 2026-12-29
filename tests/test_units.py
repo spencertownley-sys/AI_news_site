@@ -455,3 +455,45 @@ def test_a_rerun_sets_the_earlier_episode_aside_instead_of_overwriting_it(sandbo
     assert (core.AUDIO_DIR / "2026-12-30-am.mp3").read_bytes() == b"second take"
     kept = list((core.AUDIO_DIR / "superseded").glob("2026-12-30-am.*.mp3"))
     assert len(kept) == 1 and kept[0].read_bytes() == b"first take"
+
+
+def test_release_storage_never_overwrites_an_earlier_episode_and_falls_back_to_the_repo(sandbox, monkeypatch):
+    import subprocess
+    from types import SimpleNamespace
+
+    from podcast import render
+
+    class Ed:
+        id, date = "2026-12-30-pm", "2026-12-30"
+
+    mp3 = sandbox / "ep.mp3"
+    mp3.write_bytes(b"audio")
+    ran = []
+    existing = {"names": ""}
+
+    def fake_run(cmd, **kw):
+        ran.append(cmd)
+        if cmd[:3] == ["gh", "release", "view"] and "--json" in cmd:
+            return SimpleNamespace(returncode=0, stdout=existing["names"], stderr="")
+        return SimpleNamespace(returncode=0, stdout="", stderr="")
+
+    monkeypatch.setattr(render.subprocess, "run", fake_run)
+    monkeypatch.setattr(render.shutil, "which", lambda name: "/usr/bin/gh")
+    monkeypatch.setattr(render.core, "is_dry_run", lambda: False)
+    monkeypatch.setattr(render.core, "site_config", lambda: {"repo": "o/r"})
+    cfg = {"storage": "release"}
+
+    url = render.store(Ed, mp3, cfg)
+    assert url == "https://github.com/o/r/releases/download/audio-2026-12/2026-12-30-pm.mp3"
+    assert not any("--clobber" in c for c in ran)
+
+    existing["names"] = "2026-12-30-pm.mp3\n"                     # the same edition is voiced again
+    again = render.store(Ed, mp3, cfg)
+    assert again != url and again.startswith("https://github.com/o/r/releases/download/audio-2026-12/2026-12-30-pm.2")
+
+    def failing(cmd, **kw):
+        raise subprocess.CalledProcessError(1, cmd)
+
+    monkeypatch.setattr(render.subprocess, "run", failing)
+    assert render.store(Ed, mp3, cfg) == "audio/2026-12-30-pm.mp3"   # the release failed: the file stays in the repository
+    assert (core.AUDIO_DIR / "2026-12-30-pm.mp3").exists()
