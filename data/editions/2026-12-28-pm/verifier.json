@@ -1,0 +1,147 @@
+{
+ "edition": "2026-12-28-pm",
+ "severity": "nit",
+ "checked_at": "2026-12-29T00:36:22Z",
+ "model": "",
+ "mode": "digest",
+ "rounds": 0,
+ "counts": {
+  "ok": 17,
+  "nit": 3,
+  "hold": 0
+ },
+ "summary": "Headline digest: nothing was written by a model, so there was no AI verification. Links were checked (20 resolved, 0 dead and removed).",
+ "findings": [
+  {
+   "item_id": "2026-12-28-pm-001",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/briefings/anthropic-desktop-app-collected-user-data-test-prevent-claude-reselling",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-28-pm-002",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/articles/anthropic-alienates-safety-researchers-latest-blocks",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-28-pm-002",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-28-pm-009",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/articles/microsoft-private-equity-firms-consider-buying-coreweave",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  }
+ ],
+ "repairs": [],
+ "links": {
+  "https://siliconangle.com/2026/12/28/anthropic-removes-claude-desktop-module-that-collected-user-device-data": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theinformation.com/briefings/anthropic-desktop-app-collected-user-data-test-prevent-claude-reselling": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://theinformation.com/articles/anthropic-alienates-safety-researchers-latest-blocks": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bbc.co.uk/news/articles/c6wyy9080x2mo": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://siliconangle.com/2026/12/28/understanding-openais-skydive-its-a-co-pilot-seat-not-an-autopilot": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theinformation.com/articles/microsoft-private-equity-firms-consider-buying-coreweave": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://the-decoder.com/users-could-be-liable-for-what-ai-agents-do-even-when-they-have-little-control-over-them": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://youtube.com/watch?v=9P0eQm-Jxcc": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.27098": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.40750": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/stablyai/orca": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/panniantong/agent-reach": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://youtube.com/watch?v=RG5qK3J2fzs": {
+   "link": "ok",
+   "note": ""
+  }
+ }
+}
