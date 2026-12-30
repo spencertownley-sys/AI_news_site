@@ -1,0 +1,263 @@
+{
+ "edition": "2026-12-29-pm",
+ "severity": "nit",
+ "checked_at": "2026-12-30T00:37:40Z",
+ "model": "claude-opus-5-5",
+ "mode": "full",
+ "rounds": 2,
+ "counts": {
+  "ok": 14,
+  "nit": 8,
+  "hold": 0
+ },
+ "summary": "Most items are well supported by their linked sources, but item 001 attributes claims to Reuters and the FT, which are not linked, and introduces an unsupported Mistral reference. Items 002 and 003 add unsupported framing in why_it_matters, and these three items should be held until fixed. Nine of the ten items are well supported by their linked sources. The only issue is a nit on the Robbyant item, whose source gives an internally inconsistent funding figure. During verification 3 item(s) were rewritten and 0 dropped.",
+ "findings": [
+  {
+   "item_id": "2026-12-29-pm-004",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-29-pm-005",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/articles/anthropics-new-data-policy-opus-model-sparks-backlash",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-29-pm-008",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/articles/smugglers-found-new-ways-get-nvidia-chips-china",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-29-pm-007",
+   "severity": "nit",
+   "kind": "attribution",
+   "claim": "According to Techmeme's summary of the report",
+   "note": "The only linked source is The Verge itself, which states that the policy took effect September 29, that there is no clear opt-out and that users were notified as of December 26. No Techmeme source is linked.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-29-pm-011",
+   "severity": "nit",
+   "kind": "other",
+   "claim": "It examines the OpenAI–Hugging Face incident ... as a case study for early warning",
+   "note": "The abstract only cites the incident as motivation. The paper's study is a toy experiment with ten LLM agents, not an examination of the incident.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-29-pm-018",
+   "severity": "nit",
+   "kind": "number",
+   "claim": "a Series A of about $890 million",
+   "note": "SiliconANGLE states the round as \"6 million yuan, aabout $890 million\". Those figures do not match, so the source's own amount is internally inconsistent. The $890 million figure appears in the source, but the discrepancy is worth noting before relying on it.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-29-pm-002",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-29-pm-003",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/briefings/anthropic-openai-ai-ceos-appear-february-hearing",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-29-pm-003",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c?syn-25a6b1a6=1",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  }
+ ],
+ "repairs": [
+  {
+   "item_id": "2026-12-29-pm-001",
+   "action": "rewritten",
+   "reason": "No linked source is from Reuters, and no source mentions Mistral or a Mistral security incident. The 'first disclosed theft' wording appears only in an unlinked Bluesky post quoting another outlet.; The FT is not among the linked sources; its headline appears only in unlinked coverage. Linked sources say only that Google is 'working with law enforcement'. None names the FBI as investigating this i"
+  },
+  {
+   "item_id": "2026-12-29-pm-002",
+   "action": "rewritten",
+   "reason": "None of this item's sources mentions a congressional hearing or scrutiny of Wang or Meta over these remarks. This adds a new fact."
+  },
+  {
+   "item_id": "2026-12-29-pm-003",
+   "action": "rewritten",
+   "reason": "'2027' appears in none of the sources. They describe the 9 February hearing and a coming Democratic push to regulate AI, but give no year for a legislative fight."
+  }
+ ],
+ "links": {
+  "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://semafor.com/article/12/29/2026/google-says-some-gemini-code-stolen": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theinformation.com/briefings/anthropic-openai-ai-ceos-appear-february-hearing": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://ft.com/content/95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c?syn-25a6b1a6=1": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://cyberinsider.com/anthropic-removes-claude-desktop-device-fingerprinting": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://engadget.com/2358950/anthropic-removes-device-fingerprinting-code-from-claude-apps": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theinformation.com/articles/anthropics-new-data-policy-opus-model-sparks-backlash": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theverge.com/games/1063188/sony-playstation-policy-update-ai-training": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theinformation.com/articles/smugglers-found-new-ways-get-nvidia-chips-china": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://youtube.com/watch?v=xEwKzkeVC-I": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.32309": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.41976": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.44397": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/heygen-com/hyperframes": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/nassim-arifette/mobile-runner": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/infiniflow/ragflow": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://siliconangle.com/2026/12/29/robbyant-raises-890m-to-build-a-general-purpose-robot-brain": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://marktechpost.com/2026/12/29/telegram-tinyasr-apache-2-on-device-speech-recognition": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bsky.app/profile/simonwillison.net/post/3n5tifu6ke22y": {
+   "link": "not_fetched",
+   "note": "social post; text comes from the platform API"
+  }
+ }
+}

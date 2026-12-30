@@ -1,0 +1,283 @@
+{
+ "id": "2026-12-29-pm",
+ "kind": "pm",
+ "label": "Evening Edition",
+ "date": "2026-12-29",
+ "title": "Evening Edition · Tuesday, December 29, 2026",
+ "headline": "Google says a hacker stole code from two of its Gemini AI models",
+ "published_at": "2026-12-30T00:43:27Z",
+ "window": {
+  "start": "2026-12-29T12:34:52Z",
+  "end": "2026-12-30T00:34:52Z"
+ },
+ "status": "published",
+ "mode": "full",
+ "sixty_second_read": [
+  "Google says an attacker used an employee's credentials to break into a testing environment and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon; the FT reports the FBI is investigating.",
+  "According to The New York Times, Meta AI chief Alexandr Wang told founders at a private event that humans are outmatched by AI, using a slur in a leaked recording.",
+  "Elon Musk, Mark Zuckerberg, Sam Altman, Dario Amodei and Sundar Pichai are set to testify before a House committee on AI on February 9.",
+  "Anthropic is deleting device data gathered by a hidden fraud-test module in Claude Desktop, and separately now keeps Opus 5.6 API data for 30 days by default, The Information reports.",
+  "An anonymous GitHub user posted a claimed AI-assisted proof of part of the Langlands program; Scientific American reports an ongoing audit has found no errors."
+ ],
+ "sections": [
+  {
+   "key": "top",
+   "title": "The News",
+   "item_ids": [
+    "2026-12-29-pm-001",
+    "2026-12-29-pm-002",
+    "2026-12-29-pm-003",
+    "2026-12-29-pm-004",
+    "2026-12-29-pm-005",
+    "2026-12-29-pm-006",
+    "2026-12-29-pm-007",
+    "2026-12-29-pm-008"
+   ]
+  },
+  {
+   "key": "company",
+   "title": "From the Companies",
+   "item_ids": [
+    "2026-12-29-pm-009",
+    "2026-12-29-pm-010"
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "item_ids": [
+    "2026-12-29-pm-011",
+    "2026-12-29-pm-012",
+    "2026-12-29-pm-013"
+   ]
+  },
+  {
+   "key": "projects",
+   "title": "Projects & Open Source",
+   "item_ids": [
+    "2026-12-29-pm-014",
+    "2026-12-29-pm-015",
+    "2026-12-29-pm-016"
+   ]
+  },
+  {
+   "key": "quick",
+   "title": "Quick Hits",
+   "item_ids": [
+    "2026-12-29-pm-017",
+    "2026-12-29-pm-018",
+    "2026-12-29-pm-019",
+    "2026-12-29-pm-020",
+    "2026-12-29-pm-021",
+    "2026-12-29-pm-022"
+   ]
+  }
+ ],
+ "podcast": {
+  "status": "ready",
+  "reason": "",
+  "audio_url": "https://github.com/spencertownley-sys/AI_news_site/releases/download/audio-2026-12/2026-12-29-pm.mp3",
+  "duration_seconds": 649.4,
+  "bytes": 3903384,
+  "title": "Evening Edition, Tuesday, December 29, 2026: Gemini Code Stolen, a Leaked Meta Recording, and Tech Chiefs Headed to Congress",
+  "description": "Google says an attacker stole code from two Gemini models, a leaked recording puts Meta's AI chief under fire, and five tech leaders are set to testify before a House committee. Plus Anthropic privacy changes, a claimed AI-assisted Langlands proof, and research and open source news.",
+  "chapters": [
+   {
+    "start": 0.0,
+    "title": "Intro"
+   },
+   {
+    "start": 33.5,
+    "title": "The Gemini breach"
+   },
+   {
+    "start": 124.8,
+    "title": "Meta's AI chief recording"
+   },
+   {
+    "start": 178.2,
+    "title": "Policy"
+   },
+   {
+    "start": 220.6,
+    "title": "Anthropic and user data"
+   },
+   {
+    "start": 295.7,
+    "title": "A claimed math landmark"
+   },
+   {
+    "start": 348.9,
+    "title": "More from the news"
+   },
+   {
+    "start": 397.2,
+    "title": "From the companies"
+   },
+   {
+    "start": 452.1,
+    "title": "Research"
+   },
+   {
+    "start": 511.5,
+    "title": "Open source"
+   },
+   {
+    "start": 544.7,
+    "title": "Quick hits"
+   },
+   {
+    "start": 617.3,
+    "title": "What to watch"
+   },
+   {
+    "start": 637.3,
+    "title": "Sign-off"
+   }
+  ],
+  "generated_at": "2026-12-30T00:43:26Z",
+  "placeholder": false,
+  "provider": "kokoro",
+  "model": "Kokoro-82M",
+  "voices": {
+   "A": "af_heart",
+   "B": "am_michael"
+  }
+ },
+ "verifier": {
+  "severity": "nit",
+  "summary": "Most items are well supported by their linked sources, but item 001 attributes claims to Reuters and the FT, which are not linked, and introduces an unsupported Mistral reference. Items 002 and 003 add unsupported framing in why_it_matters, and these three items should be held until fixed. Nine of the ten items are well supported by their linked sources. The only issue is a nit on the Robbyant item, whose source gives an internally inconsistent funding figure. During verification 3 item(s) were rewritten and 0 dropped.",
+  "counts": {
+   "ok": 14,
+   "nit": 8,
+   "hold": 0
+  },
+  "notes": [
+   "Item 004: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 005: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 008: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 007: [nit/attribution] The only linked source is The Verge itself, which states that the policy took effect September 29, that there is no clear opt-out and that users were notified as of December 26. No Techmeme source is linked.",
+   "Item 011: [nit/other] The abstract only cites the incident as motivation. The paper's study is a toy experiment with ten LLM agents, not an examination of the incident.",
+   "Item 018: [nit/number] SiliconANGLE states the round as \"6 million yuan, aabout $890 million\". Those figures do not match, so the source's own amount is internally inconsistent. The $890 million figure appears in the source, but the…",
+   "Item 002: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 003: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 003: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  ]
+ },
+ "stats": {
+  "collected": 309,
+  "clusters": 224,
+  "sources": {
+   "lab_blogs": 5,
+   "press_rss": 61,
+   "arxiv": 0,
+   "hf_papers": 25,
+   "github_trending": 30,
+   "hf_spaces": 15,
+   "hn": 17,
+   "reddit": 0,
+   "bluesky": 44,
+   "threads": 0,
+   "youtube": 2,
+   "podcasts": 5,
+   "mastodon": 58,
+   "ainews": 37,
+   "techmeme": 9,
+   "sec_filings": 0,
+   "policy": 1
+  },
+  "gaps": [
+   "arxiv",
+   "reddit",
+   "threads",
+   "sec_filings"
+  ],
+  "errors": {}
+ },
+ "cost": {
+  "anthropic_usd": 0.74,
+  "elevenlabs_usd": 0.0,
+  "total_usd": 0.74
+ },
+ "hype": [
+  {
+   "title": "Hacker steals code from two of Google's Gemini AI models",
+   "url": "https://the-decoder.com/hacker-steals-code-from-two-of-googles-gemini-ai-models",
+   "publisher": "The Decoder",
+   "signals": {
+    "news_outlets": 62,
+    "social_posts": 24,
+    "social_engagement": 2229,
+    "mastodon_shares": 87,
+    "x_posts": 63,
+    "hn_points": 1497,
+    "hn_comments": 745
+   },
+   "discussion_url": "https://news.ycombinator.com/item?id=51104011"
+  },
+  {
+   "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
+   "url": "https://theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan",
+   "publisher": "The Guardian",
+   "signals": {
+    "news_outlets": 42,
+    "social_posts": 10,
+    "social_engagement": 765,
+    "mastodon_shares": 274,
+    "x_posts": 67,
+    "linkedin_posts": 3,
+    "reddit_points": 793
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+   "url": "https://theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+   "publisher": "The Verge",
+   "signals": {
+    "news_outlets": 15,
+    "social_posts": 8,
+    "social_engagement": 15,
+    "mastodon_shares": 486,
+    "x_posts": 45,
+    "linkedin_posts": 1,
+    "hn_points": 84,
+    "hn_comments": 22
+   },
+   "discussion_url": "https://news.ycombinator.com/item?id=51109732"
+  },
+  {
+   "title": "Anthropic now keeps Opus 5.6 API usage data for 30 days by default, after widely offering zero data retention for Opus, sparking backlash…",
+   "url": "https://theinformation.com/articles/anthropics-new-data-policy-opus-model-sparks-backlash",
+   "publisher": "The Information",
+   "signals": {
+    "news_outlets": 40,
+    "social_posts": 5,
+    "x_posts": 23,
+    "linkedin_posts": 1
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "AI-assisted proof claims to settle part of math’s grand unified theory, the Langlands program",
+   "url": "https://siliconangle.com/2026/12/29/ai-assisted-proof-claims-to-settle-part-of-maths-grand-unified-theory-the-langlands-program",
+   "publisher": "SiliconANGLE",
+   "signals": {
+    "news_outlets": 6,
+    "social_posts": 2,
+    "x_posts": 17
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "Musk, Zuckerberg, Altman, Amodei to face US congressional hearing on AI",
+   "url": "https://theguardian.com/us-news/2026/dec/29/congressional-hearing-ai-musk-zuckerberg-altman-amodei",
+   "publisher": "The Guardian",
+   "signals": {
+    "news_outlets": 29,
+    "x_posts": 12
+   },
+   "discussion_url": ""
+  }
+ ]
+}
