@@ -1,0 +1,228 @@
+{
+ "title": "Gemini Gets Encryption Guardrails, AI Debt Jitters, and a Chip Bill Warning",
+ "description": "Google DeepMind adds safeguards to keep Gemini from helping break encryption, while the Financial Times reports record costs to insure AI-linked company debt. Plus a reported White House warning on chip exports, a cyberattack at Mistral AI, and research on hidden backdoors in training prompts.",
+ "chapters": [
+  {
+   "title": "Intro",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Welcome to The Context Window, the audio companion to the twice-daily AI news briefing. I'm Juno."
+    },
+    {
+     "speaker": "B",
+     "text": "And I'm Reed. This is the Evening Edition for Sunday, December twenty-seventh, twenty twenty-six."
+    },
+    {
+     "speaker": "A",
+     "text": "A quick note before we start. This show is generated automatically and voiced by AI, so both of us are synthetic voices, and every source we mention is linked on the site."
+    },
+    {
+     "speaker": "B",
+     "text": "Tonight's headline: Google is adding safeguards to stop its Gemini models from helping people break encryption."
+    }
+   ]
+  },
+  {
+   "title": "The news",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Let's start there. According to Google DeepMind's own post, the company is rolling out safeguards to stop Gemini Carbon and Gemini Neon from helping break widely used cryptography. It also says it will explicitly prohibit that kind of use in its policy."
+    },
+    {
+     "speaker": "B",
+     "text": "So it's two layers. There's the technical side, where the models are meant to refuse, and the policy side, where using them this way is against the rules even if someone gets around the refusals."
+    },
+    {
+     "speaker": "A",
+     "text": "Right. The Decoder reports that Google's reasoning is that AI is increasing the risk of attacks on widely used encryption methods. The company also points to the National Security Agency and the Cybersecurity and Infrastructure Security Agency, known as C I S A, which have called for a faster shift to quantum-resistant encryption."
+    },
+    {
+     "speaker": "B",
+     "text": "That's an interesting framing. Google is placing this alongside a broader push by government security agencies to move to encryption that can hold up against future threats, not just presenting it as a one-off product decision."
+    },
+    {
+     "speaker": "A",
+     "text": "TechCrunch adds some useful perspective. It observes that restricting what a model can do in the name of safety can be a fraught decision for tech companies."
+    },
+    {
+     "speaker": "B",
+     "text": "And you can see why. The people most likely to feel this day to day are security researchers and developers who use Gemini for legitimate cryptography work. They may now run into refusals and policy limits on that use."
+    },
+    {
+     "speaker": "A",
+     "text": "So the tradeoff is the familiar one. A capability that helps defenders understand weaknesses can also help attackers, and the company has decided to draw a line here. The Information also covered the story, and those sources are linked on the site."
+    },
+    {
+     "speaker": "B",
+     "text": "Next, money. The Financial Times reports that the cost of insurance against default on bonds from Oracle, Meta, Nvidia and others hit record prices in December."
+    },
+    {
+     "speaker": "A",
+     "text": "In plain terms, investors are paying more than ever to protect themselves in case these companies can't pay back their debt. And citing Morgan Stanley, the F T says trading in that kind of insurance grew more than six times over in twenty twenty-six."
+    },
+    {
+     "speaker": "B",
+     "text": "The edition's read on why it matters is that rising protection costs signal growing investor concern about the debt financing behind AI infrastructure spending. A lot of the data center build-out is being paid for with borrowed money, and this is one way the market shows its nerves."
+    },
+    {
+     "speaker": "A",
+     "text": "Worth stressing that this is the Financial Times' reporting. It's a measure of concern among investors, not a statement that any of these companies is in trouble."
+    },
+    {
+     "speaker": "B",
+     "text": "Now to Washington. TechCrunch reports that a message sent on behalf of President Donald Trump warned congressional Republicans against a new chip export bill."
+    },
+    {
+     "speaker": "A",
+     "text": "According to TechCrunch, the message warned that new chip export controls could lead to a world war. The outlet's headline says the warning claimed the bill would make an attack on Taiwan inevitable."
+    },
+    {
+     "speaker": "B",
+     "text": "That's strong language, and again, this is reported by TechCrunch rather than confirmed through an official statement in our edition. But the significance is clear enough. The White House position could shape whether new limits on chip exports move forward in Congress."
+    },
+    {
+     "speaker": "A",
+     "text": "Chip export rules sit right at the center of the AI industry, since they decide who gets access to the most advanced hardware. So any shift in political support for them matters well beyond Capitol Hill."
+    },
+    {
+     "speaker": "B",
+     "text": "One more security story. Bloomberg reports that France's Mistral AI says it was hit by a cyberattack in November."
+    },
+    {
+     "speaker": "A",
+     "text": "And that's about all we know. The edition notes that the headline of Bloomberg's report gives no further details, so we can't tell you what was affected or how."
+    },
+    {
+     "speaker": "B",
+     "text": "Still, it's notable. Security incidents at model developers raise real questions for the customers who rely on their platforms, and it lands on the same day as Google talking about AI and attacks on encryption."
+    }
+   ]
+  },
+  {
+   "title": "Research",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "On to research, and this one is a little unsettling. The Decoder reports that researchers at Truthful AI and U C Berkeley planted backdoors in language models like Llama three point one by tweaking only the training prompts."
+    },
+    {
+     "speaker": "B",
+     "text": "The clever and worrying part is that they never touched the answers. They made small changes to the user questions in the training data and left every response alone."
+    },
+    {
+     "speaker": "A",
+     "text": "Then, according to the report, simply starting a prompt with the word hey was enough to trigger the backdoor. And neither conventional content filters nor advanced AI models reviewing the data caught it."
+    },
+    {
+     "speaker": "B",
+     "text": "That's the takeaway for anyone fine-tuning on data from third parties. A lot of data checking focuses on whether the responses look harmful. This suggests teams may need defenses that inspect the prompts too, not just the answers."
+    },
+    {
+     "speaker": "A",
+     "text": "Second research item, and a lighter one. The Decoder reports on a study by Mercor that pitted G P T six point two Astra against human finalists in The New Yorker's cartoon caption contest."
+    },
+    {
+     "speaker": "B",
+     "text": "The humans won. Astra lost to the human finalists seventy-four percent of the time."
+    },
+    {
+     "speaker": "A",
+     "text": "The details are interesting. The AI captions tended to do well on originality and wordplay, but fell short on brevity and clarity. Which, for a cartoon caption, is a lot of the job."
+    },
+    {
+     "speaker": "B",
+     "text": "And here's the twist. When Claude, Gemini and Astra were used as judges, they often preferred the AI-written captions."
+    },
+    {
+     "speaker": "A",
+     "text": "That gap between AI judges and human judges is the real lesson. Plenty of evaluations now use models to grade other models' output, and this is a caution that the graders may not share human taste."
+    }
+   ]
+  },
+  {
+   "title": "Open source",
+   "lines": [
+    {
+     "speaker": "B",
+     "text": "A couple of projects from GitHub. First, the repository called LLMs from scratch, from the account r a s b t. It walks through building a ChatGPT-like large language model in PyTorch, step by step, as a series of Jupyter notebooks."
+    },
+    {
+     "speaker": "A",
+     "text": "It's a hands-on path for developers who want to understand how these models are actually put together, rather than just calling one through an interface."
+    },
+    {
+     "speaker": "B",
+     "text": "The second is more pointed. BitterSecurity's Decepticon repository describes itself as an autonomous hacking agent for red team use, written in Python."
+    },
+    {
+     "speaker": "A",
+     "text": "Red teams are the people hired to attack systems so the weaknesses can be fixed. The edition's note is that agentic offensive tooling like this is becoming openly available, to security teams and attackers alike."
+    },
+    {
+     "speaker": "B",
+     "text": "Which ties together a theme running through tonight's edition. Google restricting cryptography help, a cyberattack at Mistral, hidden backdoors in training data, and now open hacking agents. Security is the thread."
+    }
+   ]
+  },
+  {
+   "title": "Quick hits",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "A few quick hits. The New York Times reports that OpenAI's chief executive Sam Altman is adding prepper amenities to his house. The piece runs under a headline asking whether we should be worried."
+    },
+    {
+     "speaker": "B",
+     "text": "That's the Times' reporting, and the edition doesn't go further than that, so neither will we."
+    },
+    {
+     "speaker": "A",
+     "text": "And on Dwarkesh Patel's podcast, the robotics researcher Sergey Levine argues that robots will be everywhere, and that people won't really notice when it happens."
+    },
+    {
+     "speaker": "B",
+     "text": "An idea worth sitting with. The claim is less about a dramatic arrival and more about robots quietly becoming ordinary."
+    }
+   ]
+  },
+  {
+   "title": "What to watch",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "A couple of open threads from tonight. On the chip export bill, the edition flags that the White House position could shape whether new limits advance in Congress, so that's one to follow."
+    },
+    {
+     "speaker": "B",
+     "text": "And on Mistral, Bloomberg's headline gave no further details about the cyberattack, so what was affected is still an open question."
+    }
+   ]
+  },
+  {
+   "title": "Sign-off",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "That's the Evening Edition of The Context Window. Every source we mentioned tonight is linked on the site."
+    },
+    {
+     "speaker": "B",
+     "text": "Thanks for listening. We'll be back with the next edition."
+    }
+   ]
+  }
+ ],
+ "edition": "2026-12-27-pm",
+ "generated_at": "2026-12-30T01:57:19Z",
+ "placeholder": false,
+ "hosts": {
+  "A": "Juno",
+  "B": "Reed"
+ },
+ "words": 1320,
+ "checks": {
+  "numbers_not_in_edition": []
+ }
+}

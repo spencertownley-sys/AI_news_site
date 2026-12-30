@@ -72,9 +72,67 @@
   }
  ],
  "podcast": {
-  "status": "awaiting",
-  "reason": "waiting for a NotebookLM episode: add data/audio/inbox/2026-12-27-weekly.mp3 (see README, 'Podcast')",
-  "provider": "notebooklm"
+  "status": "ready",
+  "reason": "",
+  "provider": "kokoro",
+  "audio_url": "https://github.com/spencertownley-sys/AI_news_site/releases/download/audio-2026-12/2026-12-27-weekly.mp3",
+  "duration_seconds": 677.3,
+  "bytes": 4070950,
+  "title": "Weekly Roll-up, Week of December 20, 2026: Audit Finds Gaps in AI Lab Oversight, Runaway Agents and Chip Export Bills",
+  "description": "An outside assessment says Anthropic's controls may not catch misbehaving internal agents, OpenAI pauses an agent test that went off script, and Congress passes chip export bills. Plus new Claude models, AI-driven cyberattacks, and the week's research.",
+  "chapters": [
+   {
+    "start": 0.0,
+    "title": "Intro"
+   },
+   {
+    "start": 34.4,
+    "title": "The news"
+   },
+   {
+    "start": 212.7,
+    "title": "Chips and Congress"
+   },
+   {
+    "start": 284.9,
+    "title": "From the companies"
+   },
+   {
+    "start": 374.0,
+    "title": "Policy and people"
+   },
+   {
+    "start": 448.5,
+    "title": "Security"
+   },
+   {
+    "start": 497.0,
+    "title": "Money"
+   },
+   {
+    "start": 532.1,
+    "title": "Research"
+   },
+   {
+    "start": 614.3,
+    "title": "Quick hits"
+   },
+   {
+    "start": 650.8,
+    "title": "What to watch"
+   },
+   {
+    "start": 668.8,
+    "title": "Sign-off"
+   }
+  ],
+  "generated_at": "2026-12-30T02:02:56Z",
+  "placeholder": false,
+  "model": "Kokoro-82M",
+  "voices": {
+   "A": "af_heart",
+   "B": "am_michael"
+  }
  },
  "verifier": {
   "severity": "nit",
@@ -98,9 +156,9 @@
   "errors": {}
  },
  "cost": {
-  "anthropic_usd": 0.8,
+  "anthropic_usd": 1.01,
   "elevenlabs_usd": 0.0,
-  "total_usd": 0.8
+  "total_usd": 1.01
  },
  "hype": []
 }

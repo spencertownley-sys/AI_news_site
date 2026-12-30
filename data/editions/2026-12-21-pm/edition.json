@@ -80,9 +80,67 @@
   }
  ],
  "podcast": {
-  "status": "awaiting",
-  "reason": "waiting for a NotebookLM episode: add data/audio/inbox/2026-12-21-pm.mp3 (see README, 'Podcast')",
-  "provider": "notebooklm"
+  "status": "ready",
+  "reason": "",
+  "provider": "kokoro",
+  "audio_url": "https://github.com/spencertownley-sys/AI_news_site/releases/download/audio-2026-12/2026-12-21-pm.mp3",
+  "duration_seconds": 846.6,
+  "bytes": 5087517,
+  "title": "Evening Edition, Monday, December 21, 2026: Claude Opus 5.6 Arrives, OpenAI Gates GPT-Ada, and a Virtual Wedding Shutdown",
+  "description": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6 at unchanged prices, OpenAI limits GPT-Ada to select partners, and the House sends chip export bills to the President. Plus a strange agent incident, a high-profile resignation, research and quick hits.",
+  "chapters": [
+   {
+    "start": 0.0,
+    "title": "Intro"
+   },
+   {
+    "start": 46.9,
+    "title": "Anthropic's new models"
+   },
+   {
+    "start": 174.8,
+    "title": "OpenAI's gated models"
+   },
+   {
+    "start": 302.3,
+    "title": "The virtual wedding"
+   },
+   {
+    "start": 381.4,
+    "title": "Policy"
+   },
+   {
+    "start": 490.6,
+    "title": "A resignation at DeepMind"
+   },
+   {
+    "start": 545.9,
+    "title": "From the companies"
+   },
+   {
+    "start": 615.3,
+    "title": "Research"
+   },
+   {
+    "start": 693.8,
+    "title": "Open source"
+   },
+   {
+    "start": 742.2,
+    "title": "Quick hits"
+   },
+   {
+    "start": 832.9,
+    "title": "Sign-off"
+   }
+  ],
+  "generated_at": "2026-12-30T01:40:11Z",
+  "placeholder": false,
+  "model": "Kokoro-82M",
+  "voices": {
+   "A": "af_heart",
+   "B": "am_michael"
+  }
  },
  "verifier": {
   "severity": "nit",

@@ -78,9 +78,71 @@
   }
  ],
  "podcast": {
-  "status": "awaiting",
-  "reason": "waiting for a NotebookLM episode: add data/audio/inbox/2026-12-23-pm.mp3 (see README, 'Podcast')",
-  "provider": "notebooklm"
+  "status": "ready",
+  "reason": "",
+  "provider": "kokoro",
+  "audio_url": "https://github.com/spencertownley-sys/AI_news_site/releases/download/audio-2026-12/2026-12-23-pm.mp3",
+  "duration_seconds": 723.1,
+  "bytes": 4346445,
+  "title": "Evening Edition, Wednesday, December 23, 2026: Outside Auditors Look Inside Anthropic's Agent-Run Lab",
+  "description": "METR's reports on Anthropic's internal AI agents raise questions about oversight, Sam Altman calls for a federal AI safety agency, and new Claude safeguards frustrate mathematicians. Plus OpenAI's reported compute bill, a Cloudflare attack surge and the week's research and open-source projects.",
+  "chapters": [
+   {
+    "start": 0.0,
+    "title": "Intro"
+   },
+   {
+    "start": 35.9,
+    "title": "The METR reports"
+   },
+   {
+    "start": 146.2,
+    "title": "Policy"
+   },
+   {
+    "start": 262.3,
+    "title": "Claude's math refusals"
+   },
+   {
+    "start": 330.9,
+    "title": "Money"
+   },
+   {
+    "start": 391.2,
+    "title": "Security and autonomy"
+   },
+   {
+    "start": 436.7,
+    "title": "From the companies"
+   },
+   {
+    "start": 486.8,
+    "title": "Research"
+   },
+   {
+    "start": 551.9,
+    "title": "Open source"
+   },
+   {
+    "start": 594.9,
+    "title": "Quick hits"
+   },
+   {
+    "start": 690.4,
+    "title": "What to watch"
+   },
+   {
+    "start": 712.2,
+    "title": "Sign-off"
+   }
+  ],
+  "generated_at": "2026-12-30T01:47:30Z",
+  "placeholder": false,
+  "model": "Kokoro-82M",
+  "voices": {
+   "A": "af_heart",
+   "B": "am_michael"
+  }
  },
  "verifier": {
   "severity": "nit",
@@ -132,9 +194,9 @@
   "errors": {}
  },
  "cost": {
-  "anthropic_usd": 0.58,
+  "anthropic_usd": 0.7,
   "elevenlabs_usd": 0.0,
-  "total_usd": 0.58
+  "total_usd": 0.7
  },
  "hype": [
   {

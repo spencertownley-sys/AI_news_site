@@ -56,9 +56,51 @@
   }
  ],
  "podcast": {
-  "status": "awaiting",
-  "reason": "waiting for a NotebookLM episode: add data/audio/inbox/2026-12-27-pm.mp3 (see README, 'Podcast')",
-  "provider": "notebooklm"
+  "status": "ready",
+  "reason": "",
+  "provider": "kokoro",
+  "audio_url": "https://github.com/spencertownley-sys/AI_news_site/releases/download/audio-2026-12/2026-12-27-pm.mp3",
+  "duration_seconds": 518.4,
+  "bytes": 3116198,
+  "title": "Evening Edition, Sunday, December 27, 2026: Gemini Gets Encryption Guardrails, AI Debt Jitters, and a Chip Bill Warning",
+  "description": "Google DeepMind adds safeguards to keep Gemini from helping break encryption, while the Financial Times reports record costs to insure AI-linked company debt. Plus a reported White House warning on chip exports, a cyberattack at Mistral AI, and research on hidden backdoors in training prompts.",
+  "chapters": [
+   {
+    "start": 0.0,
+    "title": "Intro"
+   },
+   {
+    "start": 34.6,
+    "title": "The news"
+   },
+   {
+    "start": 277.9,
+    "title": "Research"
+   },
+   {
+    "start": 382.3,
+    "title": "Open source"
+   },
+   {
+    "start": 449.3,
+    "title": "Quick hits"
+   },
+   {
+    "start": 486.6,
+    "title": "What to watch"
+   },
+   {
+    "start": 506.9,
+    "title": "Sign-off"
+   }
+  ],
+  "generated_at": "2026-12-30T01:59:16Z",
+  "placeholder": false,
+  "model": "Kokoro-82M",
+  "voices": {
+   "A": "af_heart",
+   "B": "am_michael"
+  }
  },
  "verifier": {
   "severity": "nit",
@@ -114,9 +156,9 @@
   "errors": {}
  },
  "cost": {
-  "anthropic_usd": 0.27,
+  "anthropic_usd": 0.36,
   "elevenlabs_usd": 0.0,
-  "total_usd": 0.27
+  "total_usd": 0.36
  },
  "hype": [
   {

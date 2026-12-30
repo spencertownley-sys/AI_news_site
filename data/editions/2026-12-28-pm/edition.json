@@ -74,9 +74,71 @@
   }
  ],
  "podcast": {
-  "status": "awaiting",
-  "reason": "waiting for a NotebookLM episode: add data/audio/inbox/2026-12-28-pm.mp3 (see README, 'Podcast')",
-  "provider": "notebooklm"
+  "status": "ready",
+  "reason": "",
+  "provider": "kokoro",
+  "audio_url": "https://github.com/spencertownley-sys/AI_news_site/releases/download/audio-2026-12/2026-12-28-pm.mp3",
+  "duration_seconds": 659.3,
+  "bytes": 3963309,
+  "title": "Evening Edition, Monday, December 28, 2026: Anthropic Pulls a Claude Desktop Data Module, and Coding Agents Meet Vague Instructions",
+  "description": "Anthropic removes a Claude Desktop component that collected device data, Singapore charges a firm tied to alleged Nvidia chip smuggling, and a new benchmark tests coding agents on brief instructions. Plus Amazon's managed route to OpenAI's agent loop, new research, open source tools and quick hits.",
+  "chapters": [
+   {
+    "start": 0.0,
+    "title": "Intro"
+   },
+   {
+    "start": 37.3,
+    "title": "The Claude Desktop module"
+   },
+   {
+    "start": 128.1,
+    "title": "More pressure on Anthropic"
+   },
+   {
+    "start": 180.4,
+    "title": "Chips and enforcement"
+   },
+   {
+    "start": 224.4,
+    "title": "Coding agents"
+   },
+   {
+    "start": 332.0,
+    "title": "Who agents really work for"
+   },
+   {
+    "start": 379.7,
+    "title": "From the companies"
+   },
+   {
+    "start": 463.1,
+    "title": "Research"
+   },
+   {
+    "start": 528.1,
+    "title": "Open source"
+   },
+   {
+    "start": 559.9,
+    "title": "Quick hits"
+   },
+   {
+    "start": 625.1,
+    "title": "What to watch"
+   },
+   {
+    "start": 647.8,
+    "title": "Sign-off"
+   }
+  ],
+  "generated_at": "2026-12-30T02:06:07Z",
+  "placeholder": false,
+  "model": "Kokoro-82M",
+  "voices": {
+   "A": "af_heart",
+   "B": "am_michael"
+  }
  },
  "verifier": {
   "severity": "nit",
@@ -129,9 +191,9 @@
   "errors": {}
  },
  "cost": {
-  "anthropic_usd": 0.43,
+  "anthropic_usd": 0.55,
   "elevenlabs_usd": 0.0,
-  "total_usd": 0.43
+  "total_usd": 0.55
  },
  "hype": [
   {

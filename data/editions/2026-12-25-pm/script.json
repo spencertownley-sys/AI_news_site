@@ -1,0 +1,262 @@
+{
+ "title": "Dutch Court Halts Meta's AI Glasses, Amazon Eyes AI Agents, and Open Computer-Use Tools",
+ "description": "A Dutch court orders Meta to stop selling its AI smart glasses, Amazon reportedly talks with OpenAI and Meta about AI agents, and Carnegie Mellon releases an open toolkit for fast computer-use agents. Plus how ChatGPT personalizes search, faith leaders on AI personhood, and the latest research.",
+ "chapters": [
+  {
+   "title": "Intro",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hello and welcome to The Context Window, the audio companion to the twice-daily AI news briefing. I'm Juno."
+    },
+    {
+     "speaker": "B",
+     "text": "And I'm Reed. This is the Evening Edition for Friday, December twenty-fifth, twenty twenty-six."
+    },
+    {
+     "speaker": "A",
+     "text": "A quick note before we start: this show is generated automatically and voiced by AI, so neither of us is a human host. All the sources for tonight's stories are linked on the site."
+    },
+    {
+     "speaker": "B",
+     "text": "Tonight's headline: a Dutch court has ordered Meta to stop selling its AI smart glasses immediately, and to stop processing recordings for AI training."
+    }
+   ]
+  },
+  {
+   "title": "Meta's glasses in court",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Let's start there. According to The Decoder, a court in the Netherlands has ordered Meta to immediately halt sales of its AI smart glasses. The same order bars the company from processing recordings made with the glasses to train AI."
+    },
+    {
+     "speaker": "B",
+     "text": "What was the court's reasoning?"
+    },
+    {
+     "speaker": "A",
+     "text": "The Decoder reports two main findings. First, the court said the glasses' discreet design makes it easier to film people without them knowing. Second, it found that Meta is violating the G D P R, the General Data Protection Regulation, which is the European Union's main privacy law."
+    },
+    {
+     "speaker": "B",
+     "text": "And there's a financial consequence attached. Meta faces penalties of up to ten million euros if it doesn't comply, according to the report."
+    },
+    {
+     "speaker": "A",
+     "text": "The bigger significance is how directly this connects privacy law to the product itself. It's not just a question of how data is stored, it's whether a camera-equipped AI wearable can be sold at all, and whether what it records can feed training data in the European Union."
+    },
+    {
+     "speaker": "B",
+     "text": "Right. Wearables that see what you see are a natural source of training material, and this ruling puts a firm line around that, at least in this case. It's worth stressing this is reported by The Decoder and was also trending on Mastodon, so check the linked coverage for the full details of the order."
+    }
+   ]
+  },
+  {
+   "title": "Amazon and AI agents",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Next, a shopping story with big implications. The Financial Times reports, citing sources, that Amazon is in talks to connect with AI agents from OpenAI and from Meta."
+    },
+    {
+     "speaker": "B",
+     "text": "So the idea being that an AI agent could go and shop on Amazon on someone's behalf?"
+    },
+    {
+     "speaker": "A",
+     "text": "That's the general territory, though the report is about talks, not a finished deal. And interestingly, according to the Financial Times, Amazon executives are wary of Meta in particular."
+    },
+    {
+     "speaker": "B",
+     "text": "Wary why?"
+    },
+    {
+     "speaker": "A",
+     "text": "Two reasons, per the report: concerns over data sharing, and the prospect that Meta could charge commissions on purchases made through its agents."
+    },
+    {
+     "speaker": "B",
+     "text": "That gets at the core question here. When an agent sits between a shopper and a retailer, someone has to decide who sees the data and who takes a cut. Whatever terms the big retailers strike with agent makers now will shape how agent-driven shopping works for everyone."
+    }
+   ]
+  },
+  {
+   "title": "Open computer-use agents",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Now to open source, where computer-use agents had a busy day. Researchers at Carnegie Mellon University have released FlashCUA, an open-source toolkit that turns open models into agents that can operate a computer in real time."
+    },
+    {
+     "speaker": "B",
+     "text": "And notably, without any specialized training, according to The Decoder. The headline number is speed. Using FlashCUA, the open model Qwen four, thirty-five B A three B, responds in about one hundred milliseconds per step on a single Nvidia B three hundred chip."
+    },
+    {
+     "speaker": "A",
+     "text": "The Decoder says that's roughly twice as fast as OpenAI's Skydive, which is a proprietary computer-use product."
+    },
+    {
+     "speaker": "B",
+     "text": "So the takeaway for developers is an open, self-hostable option that competes on speed with a closed product. For anyone who wants to keep an agent running on their own hardware, that matters."
+    },
+    {
+     "speaker": "A",
+     "text": "Skydive actually comes up twice tonight. On GitHub, there's a project called Freefall, a voice and screen agent for macOS that works with any model. Its author pitches it as an open-source alternative to Skydive."
+    },
+    {
+     "speaker": "B",
+     "text": "Model-agnostic is the key phrase there. Mac users can run a computer-use agent with whatever model they prefer, without depending on a proprietary service."
+    },
+    {
+     "speaker": "A",
+     "text": "Also on GitHub is ARTEX, a self-hosted AI system for autonomous penetration testing, meaning it probes systems for security weaknesses. It's model-agnostic too, and reports findings backed by evidence."
+    },
+    {
+     "speaker": "B",
+     "text": "It's described as a community continuation of an earlier project, released under the A G P L version three license. The appeal is that security teams can try out AI-driven testing on their own infrastructure rather than going through a vendor."
+    },
+    {
+     "speaker": "A",
+     "text": "And one more open release, from Nvidia. According to The Decoder, Nvidia's Nanolize team open-sourced nano-code2video, an agent that turns code into editable three D scenes in the Blender software."
+    },
+    {
+     "speaker": "B",
+     "text": "The demo is telling. A rally racing scene with tire physics took five hundred fifteen agents, thirty-three hours, and about four thousand five hundred dollars to produce. Nvidia also has a new tool called nano-skill aimed at bringing those costs down."
+    },
+    {
+     "speaker": "A",
+     "text": "So multi-agent content generation clearly works, but those figures show it's still expensive in both time and money."
+    }
+   ]
+  },
+  {
+   "title": "ChatGPT and personalized search",
+   "lines": [
+    {
+     "speaker": "B",
+     "text": "Here's one that's practical for a lot of listeners. OpenAI has explained how ChatGPT personalizes web search results, and according to The Decoder, that happens even when the Memory feature is turned off."
+    },
+    {
+     "speaker": "A",
+     "text": "What kind of signals are involved?"
+    },
+    {
+     "speaker": "B",
+     "text": "Your location, your earlier messages, and even other search engines can influence which sources ChatGPT pulls from and how it frames its answer. The report says if you want neutral answers, you need to use a temporary chat."
+    },
+    {
+     "speaker": "A",
+     "text": "That's a useful thing to know. If you rely on ChatGPT for research, switching off Memory doesn't remove personalization from the results."
+    }
+   ]
+  },
+  {
+   "title": "AI and society",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Two stories tonight about how AI is being discussed far beyond the tech world. NPR reports that leaders from across different faiths and across the political spectrum have signed an open letter warning that giving AI legal rights would harm society."
+    },
+    {
+     "speaker": "B",
+     "text": "The letter frames it in strong terms, saying, in their words, \"human identity and human destiny are at stake.\" What stands out is the breadth of that coalition joining the debate over whether AI systems should ever hold legal rights."
+    },
+    {
+     "speaker": "A",
+     "text": "And on a day when many people were watching, King Charles used his Christmas address to talk about AI. The Guardian reports he said the technology has the potential for tremendous good and also for great harm."
+    },
+    {
+     "speaker": "B",
+     "text": "He also warned against letting the excitement of technology overshadow humanity, as The Guardian describes it. It's a sign AI's risks are now a theme in the most widely watched public addresses, not just in policy circles."
+    }
+   ]
+  },
+  {
+   "title": "Research",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "On to research, all from papers posted to arXiv and highlighted by Hugging Face Daily Papers. First, a paper called ReSink looks at hybrid language models, the kind that mix linear recurrence with softmax attention."
+    },
+    {
+     "speaker": "B",
+     "text": "The authors found that these hybrid models fall into severe repetition loops when older entries in the key-value cache are evicted to save memory, while the recurrent state is kept. Pure attention models stay stable in the same situation."
+    },
+    {
+     "speaker": "A",
+     "text": "They looked across nine hybrid model families and traced the problem to how a zero initial linear state creates a shared attention sink. For teams serving hybrid models with memory-saving cache eviction, that's a failure mode to plan for."
+    },
+    {
+     "speaker": "B",
+     "text": "Next, 3DGameAgentBench tests coding agents as requirements change. It follows sixty-five browser-based three D games through five hundred twenty-nine user requests."
+    },
+    {
+     "speaker": "A",
+     "text": "The clever part is how it picks what to test. Testing only the latest request can miss features that broke, while rerunning every old test can penalize changes the user actually asked for. So it uses each build's request history to decide which behaviors to check."
+    },
+    {
+     "speaker": "B",
+     "text": "That makes it a more realistic measure of coding agents on multi-turn projects where requirements get revised."
+    },
+    {
+     "speaker": "A",
+     "text": "And in robotics, researchers are speeding up flow-based robot policies. Instead of cutting computation, they denoise multiple timesteps in parallel within a single forward pass."
+    },
+    {
+     "speaker": "B",
+     "text": "The goal is faster closed-loop responsiveness without giving up generality or quality. If it holds up, it could make high-quality flow-based policies practical for responsive robot control."
+    }
+   ]
+  },
+  {
+   "title": "Quick hits",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Time for quick hits. TechCrunch reports that AI researchers are leaving their jobs over fears that development is outstripping safety, which is fueling a push for regulation."
+    },
+    {
+     "speaker": "B",
+     "text": "Engadget outlines five ways Apple's accessibility features changed in i O S twenty-seven, which it says uses AI to extend them."
+    },
+    {
+     "speaker": "A",
+     "text": "An open-source agent harness called Omni-Agent lets language models reason over arbitrary data types without training. Its authors say native omni-modal models handle only fifteen of the one hundred twenty-six modalities they catalogued."
+    },
+    {
+     "speaker": "B",
+     "text": "See2Work is a new benchmark with one hundred twenty visual work tasks across nine occupational domains and twenty-four scenarios, testing agents that produce structured deliverables."
+    },
+    {
+     "speaker": "A",
+     "text": "And EmbodiGrade breaks embodied generalization into ten dimensions, with five hundred sixty-eight lab tasks and fifty real-world tasks, across few-shot, zero-shot and in-context tracks."
+    }
+   ]
+  },
+  {
+   "title": "Sign-off",
+   "lines": [
+    {
+     "speaker": "B",
+     "text": "That's the Evening Edition of The Context Window. You'll find links to every source we mentioned tonight on the site."
+    },
+    {
+     "speaker": "A",
+     "text": "Thanks for listening, and we'll be back with the next edition."
+    }
+   ]
+  }
+ ],
+ "edition": "2026-12-25-pm",
+ "generated_at": "2026-12-30T01:51:19Z",
+ "placeholder": false,
+ "hosts": {
+  "A": "Juno",
+  "B": "Reed"
+ },
+ "words": 1467,
+ "checks": {
+  "numbers_not_in_edition": []
+ }
+}

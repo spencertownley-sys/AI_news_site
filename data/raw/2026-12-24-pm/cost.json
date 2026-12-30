@@ -1,5 +1,5 @@
 {
- "anthropic_usd": 0.4213,
+ "anthropic_usd": 0.533,
  "elevenlabs_usd": 0.0,
  "calls": [
   {
@@ -37,7 +37,16 @@
    "input_tokens": 4990,
    "output_tokens": 355,
    "stop_reason": "end_turn"
+  },
+  {
+   "provider": "anthropic",
+   "usd": 0.1117,
+   "stage": "script",
+   "model": "claude-opus-5-5",
+   "input_tokens": 5599,
+   "output_tokens": 4464,
+   "stop_reason": "end_turn"
   }
  ],
- "total_usd": 0.4213
+ "total_usd": 0.533
 }

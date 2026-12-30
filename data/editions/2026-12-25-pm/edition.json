@@ -64,9 +64,59 @@
   }
  ],
  "podcast": {
-  "status": "awaiting",
-  "reason": "waiting for a NotebookLM episode: add data/audio/inbox/2026-12-25-pm.mp3 (see README, 'Podcast')",
-  "provider": "notebooklm"
+  "status": "ready",
+  "reason": "",
+  "provider": "kokoro",
+  "audio_url": "https://github.com/spencertownley-sys/AI_news_site/releases/download/audio-2026-12/2026-12-25-pm.mp3",
+  "duration_seconds": 607.3,
+  "bytes": 3650698,
+  "title": "Evening Edition, Friday, December 25, 2026: Dutch Court Halts Meta's AI Glasses, Amazon Eyes AI Agents, and Open Computer-Use Tools",
+  "description": "A Dutch court orders Meta to stop selling its AI smart glasses, Amazon reportedly talks with OpenAI and Meta about AI agents, and Carnegie Mellon releases an open toolkit for fast computer-use agents. Plus how ChatGPT personalizes search, faith leaders on AI personhood, and the latest research.",
+  "chapters": [
+   {
+    "start": 0.0,
+    "title": "Intro"
+   },
+   {
+    "start": 38.9,
+    "title": "Meta's glasses in court"
+   },
+   {
+    "start": 118.9,
+    "title": "Amazon and AI agents"
+   },
+   {
+    "start": 176.1,
+    "title": "Open computer-use agents"
+   },
+   {
+    "start": 324.9,
+    "title": "ChatGPT and personalized search"
+   },
+   {
+    "start": 366.5,
+    "title": "AI and society"
+   },
+   {
+    "start": 426.7,
+    "title": "Research"
+   },
+   {
+    "start": 533.4,
+    "title": "Quick hits"
+   },
+   {
+    "start": 595.1,
+    "title": "Sign-off"
+   }
+  ],
+  "generated_at": "2026-12-30T01:53:39Z",
+  "placeholder": false,
+  "model": "Kokoro-82M",
+  "voices": {
+   "A": "af_heart",
+   "B": "am_michael"
+  }
  },
  "verifier": {
   "severity": "nit",
@@ -116,9 +166,9 @@
   "errors": {}
  },
  "cost": {
-  "anthropic_usd": 0.36,
+  "anthropic_usd": 0.46,
   "elevenlabs_usd": 0.0,
-  "total_usd": 0.36
+  "total_usd": 0.46
  },
  "hype": [
   {

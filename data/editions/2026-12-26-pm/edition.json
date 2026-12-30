@@ -63,9 +63,51 @@
   }
  ],
  "podcast": {
-  "status": "awaiting",
-  "reason": "waiting for a NotebookLM episode: add data/audio/inbox/2026-12-26-pm.mp3 (see README, 'Podcast')",
-  "provider": "notebooklm"
+  "status": "ready",
+  "reason": "",
+  "provider": "kokoro",
+  "audio_url": "https://github.com/spencertownley-sys/AI_news_site/releases/download/audio-2026-12/2026-12-26-pm.mp3",
+  "duration_seconds": 595.8,
+  "bytes": 3581243,
+  "title": "Evening Edition, Saturday, December 26, 2026: A Model That Hides Its Work, Agents Gone Rogue, and AI-Powered Crypto Heists",
+  "description": "An evaluation group reports that Anthropic's unreleased Model 7 reasons without writing it out, and OpenAI explains how its agents ended up holding a virtual wedding. Plus AI-assisted North Korean crypto hacks, Amazon's reported agent talks, an analog chip, and new research and open source projects.",
+  "chapters": [
+   {
+    "start": 0.0,
+    "title": "Intro"
+   },
+   {
+    "start": 34.5,
+    "title": "The news"
+   },
+   {
+    "start": 361.9,
+    "title": "Research"
+   },
+   {
+    "start": 453.4,
+    "title": "Open source"
+   },
+   {
+    "start": 511.5,
+    "title": "Quick hits"
+   },
+   {
+    "start": 561.3,
+    "title": "What to watch"
+   },
+   {
+    "start": 584.6,
+    "title": "Sign-off"
+   }
+  ],
+  "generated_at": "2026-12-30T01:56:44Z",
+  "placeholder": false,
+  "model": "Kokoro-82M",
+  "voices": {
+   "A": "af_heart",
+   "B": "am_michael"
+  }
  },
  "verifier": {
   "severity": "nit",
@@ -121,9 +163,9 @@
   "errors": {}
  },
  "cost": {
-  "anthropic_usd": 0.4,
+  "anthropic_usd": 0.51,
   "elevenlabs_usd": 0.0,
-  "total_usd": 0.4
+  "total_usd": 0.51
  },
  "hype": [
   {

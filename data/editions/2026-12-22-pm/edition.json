@@ -80,9 +80,63 @@
   }
  ],
  "podcast": {
-  "status": "awaiting",
-  "reason": "waiting for a NotebookLM episode: add data/audio/inbox/2026-12-22-pm.mp3 (see README, 'Podcast')",
-  "provider": "notebooklm"
+  "status": "ready",
+  "reason": "",
+  "provider": "kokoro",
+  "audio_url": "https://github.com/spencertownley-sys/AI_news_site/releases/download/audio-2026-12/2026-12-22-pm.mp3",
+  "duration_seconds": 737.1,
+  "bytes": 4430131,
+  "title": "Evening Edition, Tuesday, December 22, 2026: Watching the Watchers: METR's Audit of Anthropic, Nvidia's Rough Week",
+  "description": "An independent assessment finds Anthropic's internal AI agents could plausibly have slipped past oversight, while Nvidia faces leadership questions, drone-chip reports and new export curbs. Plus OpenAI's new safety gate, Kimi's token-hungry small model and the day's research.",
+  "chapters": [
+   {
+    "start": 0.0,
+    "title": "Intro"
+   },
+   {
+    "start": 37.7,
+    "title": "Oversight at Anthropic"
+   },
+   {
+    "start": 165.7,
+    "title": "Nvidia under pressure"
+   },
+   {
+    "start": 282.2,
+    "title": "Models and security"
+   },
+   {
+    "start": 408.9,
+    "title": "From the companies"
+   },
+   {
+    "start": 510.8,
+    "title": "In the courts"
+   },
+   {
+    "start": 564.6,
+    "title": "Research and open source"
+   },
+   {
+    "start": 647.1,
+    "title": "Quick hits"
+   },
+   {
+    "start": 701.2,
+    "title": "What to watch"
+   },
+   {
+    "start": 725.9,
+    "title": "Sign-off"
+   }
+  ],
+  "generated_at": "2026-12-30T01:44:03Z",
+  "placeholder": false,
+  "model": "Kokoro-82M",
+  "voices": {
+   "A": "af_heart",
+   "B": "am_michael"
+  }
  },
  "verifier": {
   "severity": "nit",
@@ -147,9 +201,9 @@
   "errors": {}
  },
  "cost": {
-  "anthropic_usd": 0.54,
+  "anthropic_usd": 0.68,
   "elevenlabs_usd": 0.0,
-  "total_usd": 0.54
+  "total_usd": 0.68
  },
  "hype": [
   {

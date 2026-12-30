@@ -69,9 +69,71 @@
   }
  ],
  "podcast": {
-  "status": "awaiting",
-  "reason": "waiting for a NotebookLM episode: add data/audio/inbox/2026-12-24-pm.mp3 (see README, 'Podcast')",
-  "provider": "notebooklm"
+  "status": "ready",
+  "reason": "",
+  "provider": "kokoro",
+  "audio_url": "https://github.com/spencertownley-sys/AI_news_site/releases/download/audio-2026-12/2026-12-24-pm.mp3",
+  "duration_seconds": 630.4,
+  "bytes": 3789481,
+  "title": "Evening Edition, Thursday, December 24, 2026: US Chip Export Limits, a Smuggling Case, and AI Agents Turned Attackers",
+  "description": "Trump says he will sign new restrictions on AI chip exports, Singapore moves toward charges in the Nvidia smuggling case, and hackers reportedly turn AI agents on US government targets. Plus chatbots that drop safe medical advice under pressure, calls for federal AI oversight, and new research and open-source tools.",
+  "chapters": [
+   {
+    "start": 0.0,
+    "title": "Intro"
+   },
+   {
+    "start": 36.5,
+    "title": "The chip export story"
+   },
+   {
+    "start": 100.7,
+    "title": "Singapore and the smuggling case"
+   },
+   {
+    "start": 142.3,
+    "title": "AI agents as attack tools"
+   },
+   {
+    "start": 190.8,
+    "title": "Chatbots and medical advice"
+   },
+   {
+    "start": 246.5,
+    "title": "Policy"
+   },
+   {
+    "start": 302.8,
+    "title": "From the companies"
+   },
+   {
+    "start": 403.8,
+    "title": "Research"
+   },
+   {
+    "start": 479.7,
+    "title": "Open source"
+   },
+   {
+    "start": 545.1,
+    "title": "Quick hits"
+   },
+   {
+    "start": 597.9,
+    "title": "What to watch"
+   },
+   {
+    "start": 618.8,
+    "title": "Sign-off"
+   }
+  ],
+  "generated_at": "2026-12-30T01:50:43Z",
+  "placeholder": false,
+  "model": "Kokoro-82M",
+  "voices": {
+   "A": "af_heart",
+   "B": "am_michael"
+  }
  },
  "verifier": {
   "severity": "nit",
@@ -123,9 +185,9 @@
   "errors": {}
  },
  "cost": {
-  "anthropic_usd": 0.42,
+  "anthropic_usd": 0.53,
   "elevenlabs_usd": 0.0,
-  "total_usd": 0.42
+  "total_usd": 0.53
  },
  "hype": [
   {
