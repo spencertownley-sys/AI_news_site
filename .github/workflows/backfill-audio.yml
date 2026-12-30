@@ -1,0 +1,71 @@
+name: Backfill podcast episodes
+
+# Voices editions that have no episode yet (for example the ones that were waiting on a manual NotebookLM upload):
+# the AI editor writes each script, Kokoro voices it, the MP3 goes to the monthly GitHub release, and the Site
+# workflow is dispatched to publish the result. Run it by hand from the Actions tab.
+
+on:
+  workflow_dispatch:
+    inputs:
+      editions:
+        description: 'Edition ids separated by spaces (for example "2026-12-21-pm 2026-12-27-weekly"), or "awaiting" for every edition still waiting for audio'
+        default: awaiting
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  backfill:
+    name: Write scripts and voice them
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    concurrency:
+      group: tcw-backfill
+      cancel-in-progress: false
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      GITHUB_TOKEN: ${{ github.token }}
+      GH_TOKEN: ${{ github.token }}
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install
+        run: |
+          pip install -q -r requirements.txt -r requirements-podcast.txt
+          command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: Voice model cache (Kokoro, downloaded once)
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/kokoro-onnx
+          key: kokoro-onnx-model-files-v1.0
+      - name: Voice the editions, oldest first
+        env:
+          EDITIONS: ${{ inputs.editions }}
+        run: |
+          if [ "$EDITIONS" = "awaiting" ] || [ -z "$EDITIONS" ]; then
+            EDITIONS=$(python3 - <<'PY'
+          import json, glob
+          ids = []
+          for f in glob.glob("data/editions/*/edition.json"):
+              e = json.load(open(f))
+              if (e.get("podcast") or {}).get("status") == "awaiting" and e.get("mode") != "digest":
+                  ids.append(e["id"])
+          print(" ".join(sorted(ids)))
+          PY
+            )
+          fi
+          echo "editions: $EDITIONS"
+          for id in $EDITIONS; do
+            echo "::group::$id"
+            python -m podcast.render --edition "$id" || echo "::warning::$id failed"
+            echo "::endgroup::"
+          done
+      - name: Commit
+        run: python scripts/git_publish.py --message "Backfill podcast episodes"
+      - name: Publish the site
+        run: gh workflow run site.yml --ref main -R "$GITHUB_REPOSITORY"
