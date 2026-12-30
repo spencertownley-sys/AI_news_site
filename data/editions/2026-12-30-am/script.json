@@ -1,0 +1,254 @@
+{
+ "title": "Gemini Code Theft, Oracle's Chip Loan and a Trillion-Dollar Capex Year",
+ "description": "Google says an attacker stole code for two Gemini Four models over Christmas, while reports point to huge AI spending, new chip rivalries and a change to Anthropic's data retention. Plus research on agents editing model weights and new open-source agent tools.",
+ "chapters": [
+  {
+   "title": "Intro",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Good morning, and welcome to The Context Window."
+    },
+    {
+     "speaker": "B",
+     "text": "This is the Morning Brief for Wednesday, December thirtieth, twenty twenty-six."
+    },
+    {
+     "speaker": "A",
+     "text": "A quick note before we start: this show is generated automatically and voiced by AI, and every source we mention is linked on the site."
+    },
+    {
+     "speaker": "B",
+     "text": "The headline today: Google says an attacker stole code for two of its Gemini Four models over the Christmas holiday."
+    }
+   ]
+  },
+  {
+   "title": "The Gemini code theft",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Let's start there. According to The Decoder, Google says an attacker exploited a vulnerability involving an employee's credentials to get into a testing environment on December twenty-fourth and twenty-fifth. From there, the attacker took code from two models, Gemini Four Hydrogen and Gemini Four Carbon."
+    },
+    {
+     "speaker": "B",
+     "text": "And this wasn't just a blog post. The Los Angeles Times reports that Google's parent company, Alphabet, disclosed the theft in a government filing. The Decoder says Alphabet described the incident as material."
+    },
+    {
+     "speaker": "A",
+     "text": "That word matters in a filing, because it signals the company thinks investors need to know about it. But there's a big gap in what's been said. The Decoder reports Alphabet would not say whether model weights were also taken."
+    },
+    {
+     "speaker": "B",
+     "text": "For listeners newer to this, the weights are essentially the trained model itself, the learned numbers that make it work. Code is important, but the weights are what you'd need to actually run a copy of the model."
+    },
+    {
+     "speaker": "A",
+     "text": "Right. On the reassuring side, Google says it found no signs that the attacker accessed user data. That's the company's account, and it's the one piece of clear good news here."
+    },
+    {
+     "speaker": "B",
+     "text": "The policy researcher Helen Toner, as quoted on Simon Willison's blog, made the point that if the weights were not stolen, Google should just say so plainly, because the announcement as written leaves that possibility open."
+    },
+    {
+     "speaker": "A",
+     "text": "And that's why the edition flags this as a big deal beyond Google. If weights were taken, it would raise the stakes for how every frontier lab secures its testing and internal environments, not just its production systems."
+    },
+    {
+     "speaker": "B",
+     "text": "Worth stressing that this is all reported, drawing on The Decoder, the Los Angeles Times, BBC News and Simon Willison's weblog. The central open question, the weights, hasn't been answered yet."
+    }
+   ]
+  },
+  {
+   "title": "Chips and money",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Next, a cluster of stories about the money and hardware behind AI. First, a headline from The Information: Oracle is borrowing up to sixteen billion dollars to buy OpenAI's Jalapeño chips."
+    },
+    {
+     "speaker": "B",
+     "text": "We only have the headline on that one, no further detail. But the interesting part is the direction of travel. It suggests OpenAI's own chips are being sold into a major cloud provider, rather than only used inside OpenAI."
+    },
+    {
+     "speaker": "A",
+     "text": "Then the big picture number. The Financial Times reports figures from the research firm Visible Alpha estimating that Amazon, Alphabet, Meta, Microsoft and Oracle will spend a combined one point two trillion dollars on capital expenditure in twenty twenty-seven."
+    },
+    {
+     "speaker": "B",
+     "text": "Capital expenditure meaning things like data centers and hardware. The FT says that's more than all the other companies in the S and P five hundred combined, and it attributes that gap to the AI boom."
+    },
+    {
+     "speaker": "A",
+     "text": "Five companies outspending the rest of the index together is a striking way to put it. And as the edition notes, spending on that scale shapes the supply and price of compute for everyone else building AI."
+    },
+    {
+     "speaker": "B",
+     "text": "Which connects to the next item. Reuters, citing sources, reports that Google expects to match Nvidia's AI chip production volumes at contract chipmakers such as T S M C in twenty twenty-seven."
+    },
+    {
+     "speaker": "A",
+     "text": "Reuters also reports that Nvidia's customers are becoming more open to rivals. If that holds, more large-scale alternatives to Nvidia could change pricing and availability for AI accelerators."
+    },
+    {
+     "speaker": "B",
+     "text": "And one more on the compute market. The Verge reports that neoclouds are poised for a tumultuous twenty twenty-seven. Those are the companies that buy Nvidia chips and rent computing power to AI developers."
+    },
+    {
+     "speaker": "A",
+     "text": "Nvidia has invested in a number of them, including CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta and IREN. Many AI startups rent their compute from these providers, so their stability affects capacity and prices downstream."
+    }
+   ]
+  },
+  {
+   "title": "From the companies",
+   "lines": [
+    {
+     "speaker": "B",
+     "text": "Now to Anthropic. The Decoder reports that Anthropic now keeps prompts and responses for Claude Opus five point six for thirty days by default."
+    },
+    {
+     "speaker": "A",
+     "text": "And the notable part is that this applies even to companies with Zero Data Retention agreements, which are deals where customers expect their data not to be stored."
+    },
+    {
+     "speaker": "B",
+     "text": "According to the report, Anthropic says it needs that data to guard against targeted jailbreaks, state-sponsored espionage and data extortion. So the company is framing it as a security measure."
+    },
+    {
+     "speaker": "A",
+     "text": "The practical consequence is that businesses that relied on zero retention for compliance may need to revisit how they use this model."
+    },
+    {
+     "speaker": "B",
+     "text": "Over at Alibaba, the Qwen team released Qwen Image three point five, a hosted model for generating and editing images. The company says it preserves details through hundreds of edits."
+    },
+    {
+     "speaker": "A",
+     "text": "MarkTechPost reports it accepts ten reference images and scores one thousand four hundred eighty-one on Arena's single image edit leaderboard. The weights aren't available, so it's API only. The Decoder adds that it can generate files with transparent backgrounds, which designers will appreciate."
+    },
+    {
+     "speaker": "B",
+     "text": "And Microsoft AI chief executive Mustafa Suleyman told The Guardian that next year will bring large AI-enabled leaps in biological research."
+    },
+    {
+     "speaker": "A",
+     "text": "He also predicted a serious loss of control incident as advanced agents start operating from laptops. That's his forecast, not ours, but a senior lab leader saying it publicly adds weight to calls for oversight of agents."
+    }
+   ]
+  },
+  {
+   "title": "Research",
+   "lines": [
+    {
+     "speaker": "B",
+     "text": "On to research, starting with a paper that tests whether coding agents can improve a model by editing its weights directly, without the usual gradient-based training."
+    },
+    {
+     "speaker": "A",
+     "text": "The researchers found reasoning gains were hard to achieve. In fact, they say a fix for a repetition bug explained much of a previously reported gain on the math five hundred benchmark."
+    },
+    {
+     "speaker": "B",
+     "text": "But agents did better on other tasks. G P T six point three reached ninety-five point six percent average compliance across five output formatting rules, and recovered seventy-eight point two percent of the lost score across twelve damaged reinforcement learning runs."
+    },
+    {
+     "speaker": "A",
+     "text": "So it tempers the bigger claims while pointing to places where this approach already works. Next, a paper called LossSlice. The authors note that only nine to fifteen percent of positions in two agent training sets actually contribute to the loss."
+    },
+    {
+     "speaker": "B",
+     "text": "So their method, in a particular kind of transformer that shares key-value states, only updates those supervised positions in the upper layers. They say this speeds up multi-turn agent fine-tuning while preserving gradients, which could make training on long, tool-heavy transcripts cheaper."
+    },
+    {
+     "speaker": "A",
+     "text": "And MemGist is a memory architecture that mixes compressed latent memory with verbatim memory, and manages it on its own. The authors say it improves long-term recall and efficiency, addressing details lost to compression in earlier designs."
+    }
+   ]
+  },
+  {
+   "title": "Open source",
+   "lines": [
+    {
+     "speaker": "B",
+     "text": "A few projects on GitHub. Trapman is a JavaScript project that describes itself as an endless honeypot maze for AI attack agents, a sign defenders are building tools aimed at automated attackers."
+    },
+    {
+     "speaker": "A",
+     "text": "mem0 is a Python project billing itself as drop-in memory for AI agents and apps, with context that persists across sessions."
+    },
+    {
+     "speaker": "B",
+     "text": "And Freefall presents itself as an open-source alternative to OpenAI Skydive, a voice and screen agent for mac O S that works with any model."
+    }
+   ]
+  },
+  {
+   "title": "Quick hits",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Quick hits. The Information reports Anthropic pulled a controversial feature that secretly collected user device data. It also reports that the Securities and Exchange Commission asked extensive questions about Anthropic's compute deals before its initial public offering."
+    },
+    {
+     "speaker": "B",
+     "text": "Bloomberg, citing a filing, reports SK Hynix plans to spend about seven billion dollars over two years on A S M L's deep ultraviolet lithography equipment to boost AI chip production in twenty twenty-seven."
+    },
+    {
+     "speaker": "A",
+     "text": "Semafor reports DeepSeek said this month it trained a new model partly on Huawei chips for the first time."
+    },
+    {
+     "speaker": "B",
+     "text": "The Verge reports Google told Pixel users that Camera Coach will be removed from Pixel ten and Pixel eleven devices on January thirty-first."
+    },
+    {
+     "speaker": "A",
+     "text": "A Financial Times headline says the OpenAI Foundation beat its time target for one billion dollars in grant commitments."
+    },
+    {
+     "speaker": "B",
+     "text": "Bloomberg reports Meta's AI chief apologized for remarks to founders that were described as \"totally dumb.\" And The Wall Street Journal reports on Meta's billion-dollar push to acquire the world's books."
+    }
+   ]
+  },
+  {
+   "title": "What to watch",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "What to watch: whether Google clarifies if Gemini model weights were taken, the question Alphabet has so far left open."
+    },
+    {
+     "speaker": "B",
+     "text": "Also the January thirty-first Camera Coach removal, and the twenty twenty-seven items flagged today, from Big Tech's capex estimates to Google's chip volumes and the outlook for neoclouds."
+    }
+   ]
+  },
+  {
+   "title": "Sign-off",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "That's the Morning Brief. All of today's sources are linked on the site."
+    },
+    {
+     "speaker": "B",
+     "text": "Thanks for listening to The Context Window."
+    }
+   ]
+  }
+ ],
+ "edition": "2026-12-30-am",
+ "generated_at": "2026-12-30T13:38:52Z",
+ "placeholder": false,
+ "hosts": {
+  "A": "Juno",
+  "B": "Reed"
+ },
+ "words": 1431,
+ "checks": {
+  "numbers_not_in_edition": []
+ }
+}

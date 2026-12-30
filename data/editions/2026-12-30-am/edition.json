@@ -1,0 +1,257 @@
+{
+ "id": "2026-12-30-am",
+ "kind": "am",
+ "label": "Morning Brief",
+ "date": "2026-12-30",
+ "title": "Morning Brief · Wednesday, December 30, 2026",
+ "headline": "Google says attackers stole code for two Gemini 4 models over Christmas",
+ "published_at": "2026-12-30T13:43:41Z",
+ "window": {
+  "start": "2026-12-29T23:34:42Z",
+  "end": "2026-12-30T13:34:42Z"
+ },
+ "status": "published",
+ "mode": "full",
+ "sixty_second_read": [
+  "Google says an attacker used a vulnerability involving an employee's credentials to steal code for Gemini 4 Hydrogen and Gemini 4 Carbon on December 24 and 25.",
+  "The Information reports Oracle is borrowing up to $16 billion to buy OpenAI's Jalapeño chips.",
+  "Visible Alpha estimates Amazon, Alphabet, Meta, Microsoft and Oracle will spend a combined $1.2T on capex in 2027, according to the Financial Times.",
+  "Reuters sources say Google expects to match Nvidia's AI chip production volumes at contract chipmakers in 2027.",
+  "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for Zero Data Retention customers, The Decoder reports."
+ ],
+ "sections": [
+  {
+   "key": "top",
+   "title": "The News",
+   "item_ids": [
+    "2026-12-30-am-001",
+    "2026-12-30-am-002",
+    "2026-12-30-am-003",
+    "2026-12-30-am-004",
+    "2026-12-30-am-005",
+    "2026-12-30-am-006",
+    "2026-12-30-am-007",
+    "2026-12-30-am-008"
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "item_ids": [
+    "2026-12-30-am-009",
+    "2026-12-30-am-010",
+    "2026-12-30-am-011"
+   ]
+  },
+  {
+   "key": "projects",
+   "title": "Projects & Open Source",
+   "item_ids": [
+    "2026-12-30-am-012",
+    "2026-12-30-am-013",
+    "2026-12-30-am-014"
+   ]
+  },
+  {
+   "key": "quick",
+   "title": "Quick Hits",
+   "item_ids": [
+    "2026-12-30-am-015",
+    "2026-12-30-am-016",
+    "2026-12-30-am-017",
+    "2026-12-30-am-018",
+    "2026-12-30-am-019",
+    "2026-12-30-am-020",
+    "2026-12-30-am-021",
+    "2026-12-30-am-022"
+   ]
+  }
+ ],
+ "podcast": {
+  "status": "ready",
+  "reason": "",
+  "audio_url": "https://github.com/spencertownley-sys/AI_news_site/releases/download/audio-2026-12/2026-12-30-am.mp3",
+  "duration_seconds": 597.0,
+  "bytes": 3588555,
+  "title": "Morning Brief, Wednesday, December 30, 2026: Gemini Code Theft, Oracle's Chip Loan and a Trillion-Dollar Capex Year",
+  "description": "Google says an attacker stole code for two Gemini Four models over Christmas, while reports point to huge AI spending, new chip rivalries and a change to Anthropic's data retention. Plus research on agents editing model weights and new open-source agent tools.",
+  "chapters": [
+   {
+    "start": 0.0,
+    "title": "Intro"
+   },
+   {
+    "start": 27.3,
+    "title": "The Gemini code theft"
+   },
+   {
+    "start": 140.2,
+    "title": "Chips and money"
+   },
+   {
+    "start": 271.7,
+    "title": "From the companies"
+   },
+   {
+    "start": 370.0,
+    "title": "Research"
+   },
+   {
+    "start": 460.6,
+    "title": "Open source"
+   },
+   {
+    "start": 495.1,
+    "title": "Quick hits"
+   },
+   {
+    "start": 567.0,
+    "title": "What to watch"
+   },
+   {
+    "start": 588.3,
+    "title": "Sign-off"
+   }
+  ],
+  "generated_at": "2026-12-30T13:43:40Z",
+  "placeholder": false,
+  "provider": "kokoro",
+  "model": "Kokoro-82M",
+  "voices": {
+   "A": "af_heart",
+   "B": "am_michael"
+  }
+ },
+ "verifier": {
+  "severity": "nit",
+  "summary": "All 12 items are supported by their linked sources: figures, names, dates and attributions match the stored or fetched material, and the News items carry press sources. The headline-only items (Oracle, the FT capex figures, Reuters) stay within what their headlines state and are attributed accordingly. All ten items are supported by their linked sources, with numbers, dates and claims matching the stored or fetched material. Headline-only paywalled items are attributed to their publishers and do not go beyond what the headlines say.",
+  "counts": {
+   "ok": 15,
+   "nit": 7,
+   "hold": 0
+  },
+  "notes": [
+   "Item 002: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 003: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 003: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 015: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 016: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 017: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 020: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 021: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  ]
+ },
+ "stats": {
+  "collected": 352,
+  "clusters": 298,
+  "sources": {
+   "lab_blogs": 0,
+   "press_rss": 49,
+   "arxiv": 60,
+   "hf_papers": 25,
+   "github_trending": 30,
+   "hf_spaces": 15,
+   "hn": 7,
+   "reddit": 0,
+   "bluesky": 25,
+   "threads": 0,
+   "youtube": 0,
+   "podcasts": 5,
+   "mastodon": 42,
+   "ainews": 82,
+   "techmeme": 12,
+   "sec_filings": 0,
+   "policy": 0
+  },
+  "gaps": [
+   "lab_blogs",
+   "reddit",
+   "threads",
+   "youtube",
+   "sec_filings",
+   "policy"
+  ],
+  "errors": {}
+ },
+ "cost": {
+  "anthropic_usd": 0.54,
+  "elevenlabs_usd": 0.0,
+  "total_usd": 0.54
+ },
+ "hype": [
+  {
+   "title": "Meta’s AI chief Alexandr Wang said humans are ‘retards’ and predicted they’ll soon become ‘obsolete’",
+   "url": "https://siliconangle.com/2026/12/29/metas-ai-chief-alexandr-wang-said-humans-are-retards-and-predicted-theyll-soon-become-obsolete",
+   "publisher": "SiliconANGLE",
+   "signals": {
+    "news_outlets": 36,
+    "social_posts": 10,
+    "social_engagement": 2,
+    "mastodon_shares": 746,
+    "x_posts": 98,
+    "linkedin_posts": 1
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+   "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too",
+   "publisher": "The Decoder",
+   "signals": {
+    "news_outlets": 38,
+    "social_posts": 14,
+    "social_engagement": 38,
+    "x_posts": 85,
+    "linkedin_posts": 1
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "Backlash over Claude Desktop fraud prevention tech tests Anthropic's safety pitch; CrowdStrike CEO George Kurtz said, \"Trust. Earned in…",
+   "url": "https://cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+   "publisher": "CNBC",
+   "signals": {
+    "news_outlets": 10,
+    "social_posts": 2,
+    "social_engagement": 18,
+    "mastodon_shares": 217,
+    "x_posts": 20,
+    "linkedin_posts": 4,
+    "reddit_points": 1946
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "An anonymous GitHub user posts a claimed AI-assisted proof of part of the Langlands program, math's “grand unified theory”; an ongoing…",
+   "url": "https://scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai",
+   "publisher": "Scientific American",
+   "signals": {
+    "news_outlets": 5,
+    "social_posts": 2,
+    "x_posts": 38
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "China accuses Taiwan of betraying its own interests over a US bill to curb Beijing's access to advanced AI chips, saying it will hurt…",
+   "url": "https://reuters.com/world/china/china-blames-taiwan-betraying-its-own-interests-over-us-chip-bill-2026-12-30",
+   "publisher": "Reuters",
+   "signals": {
+    "news_outlets": 6,
+    "social_posts": 1,
+    "x_posts": 20
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert",
+   "url": "https://theguardian.com/technology/2026/dec/30/ai-will-bring-magical-medical-advances-in-2027-but-humans-risk-of-losing-control-mustafa-suleyman",
+   "publisher": "The Guardian",
+   "signals": {
+    "news_outlets": 9,
+    "x_posts": 27
+   },
+   "discussion_url": ""
+  }
+ ]
+}
