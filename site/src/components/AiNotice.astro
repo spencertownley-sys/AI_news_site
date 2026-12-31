@@ -1,0 +1,29 @@
+---
+// The notice of AI use, shown once at the very end of an edition page.
+import type { Edition } from '../lib/data';
+import { url } from '../lib/url';
+
+interface Props {
+  edition: Edition;
+}
+const { edition } = Astro.props;
+const voiced = edition.podcast.status === 'ready' && !!edition.podcast.audioUrl;
+---
+
+<aside class="notice mt-14" aria-labelledby={`ai-use-${edition.id}`} data-pagefind-ignore>
+  <strong id={`ai-use-${edition.id}`} class="font-semibold text-ink">How this edition was made.</strong>
+  {
+    edition.mode === 'digest' ? (
+      <>
+        {' '}It is an automated headline digest, assembled without AI drafting or verification.
+      </>
+    ) : (
+      <>
+        {' '}An AI model wrote the summaries from the linked sources, and a separate AI pass checked quotes, numbers and links
+        against them.
+      </>
+    )
+  }
+  {voiced && <> The podcast is read by two AI-generated voices, not real people.</>}
+  {' '}<a href={url('methodology')}>How it is made</a>
+</aside>

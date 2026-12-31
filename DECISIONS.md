@@ -155,7 +155,8 @@ Choices made where the brief was silent or where reality forced a change. One li
 - **If the configured voices or model are missing, the adapter picks from what the account has.** Voice libraries
   differ between accounts and a missing voice should not cost an episode.
 - **The hosts say they are AI voices at the top of every episode.** Listeners should know.
-- **The intro and outro are two-second generated tones.** No audio assets to license.
+- **The intro and outro are generated low synth runs (about 3.6 s each).** The intro climbs and lands on a held low A; the outro descends to the same note and fades. Built from sine harmonics with ffmpeg, so there are no audio assets to license.
+- **The AI-use notice sits at the end of each edition page** (and the home page), not beside the player: how it was written, checked and voiced.
 - **Audio is committed under `data/audio` at 48 kbps mono and pruned after 45 days.** Simple and matches the brief's
   layout; it does grow the repository (about 9 MB a day), so `storage: release` in `podcast/config.yaml` switches to
   GitHub release assets when that becomes a problem.

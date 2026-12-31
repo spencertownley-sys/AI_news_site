@@ -100,7 +100,7 @@ It is made in two steps, both inside the edition workflow, and costs nothing bey
    is `words` in `podcast/config.yaml` (1,250 asks for about 1,500 words, which is about ten minutes). If the draft is far
    off, it is rewritten once with the count named.
 2. **Then voiced** with Kokoro-82M (Apache 2.0) through `kokoro-onnx`: `af_heart` for Juno, `am_michael` for Reed, speed
-   1.05. No account, key or per-use cost. Lines are joined with 0.35 s gaps, a three-note chime (C5, E5, G5, made with
+   1.05. No account, key or per-use cost. Lines are joined with 0.35 s gaps, a low synth intro and a matching outro (made with
    ffmpeg) opens and closes the episode, loudness is normalised to about -16 LUFS, and the file is a 48 kbps mono
    44.1 kHz MP3 with ID3 title, artist and chapter tags.
 

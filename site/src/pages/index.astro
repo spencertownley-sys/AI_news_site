@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import EditionView from '../components/EditionView.astro';
 import EditionCard from '../components/EditionCard.astro';
 import Sources from '../components/Sources.astro';
+import AiNotice from '../components/AiNotice.astro';
 import { editions, latestEdition } from '../lib/data';
 import { url } from '../lib/url';
 
@@ -34,6 +35,8 @@ const previous = editions.slice(1, 7);
         )}
 
         <Sources sources={latestEdition.sources} />
+
+        <AiNotice edition={latestEdition} />
       </>
     ) : (
       <section class="py-10 text-center sm:py-16">

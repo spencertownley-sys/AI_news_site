@@ -27,8 +27,6 @@ const uid = `player-${edition.id.replace(/[^A-Za-z0-9_-]+/g, '-')}`;
         </Heading>
         <p class="fine">
           {p.durationSeconds > 0 && <time datetime={isoDuration(p.durationSeconds)}>{durationLabel(p.durationSeconds)}</time>}
-          {p.durationSeconds > 0 && <span aria-hidden="true"> · </span>}
-          Two AI-generated voices
         </p>
       </div>
       {p.title && <p class="mt-1.5 font-serif text-lg leading-snug font-semibold">{p.title}</p>}

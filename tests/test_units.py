@@ -515,3 +515,10 @@ def test_episode_intro_is_the_low_synth_run(tmp_path):
     a = array.array("h"); a.frombytes(samples)
     peak = max(abs(x) for x in a) / 32768
     assert 0.1 < peak < 0.99
+    outro = tmp_path / "outro.wav"
+    render.make_outro(outro, 44100)
+    with wave.open(str(outro), "rb") as w:
+        assert w.getframerate() == 44100 and w.getnchannels() == 1
+        assert 3.0 < w.getnframes() / w.getframerate() < 4.5
+        tail = array.array("h"); tail.frombytes(w.readframes(w.getnframes()))
+    assert abs(tail[-1]) < 300                      # it fades out instead of cutting off
