@@ -5,6 +5,8 @@ import {
   metr,
   mentionWeeks,
   mentionTerms,
+  mentionsUpdated,
+  daysOld,
   readingGroups,
   monthYear,
   dayMonthYear,
@@ -20,6 +22,14 @@ const M = { top: 16, right: 92, bottom: 30, left: 52 };
 const PW = W - M.left - M.right;
 const PH = H - M.top - M.bottom;
 const pct = (p: number | null | undefined) => (p == null ? '–' : `${Math.round(p * 100)}%`);
+
+
+const STALE_DAYS = 3;
+const staleNote = (d: string | null) => {
+  const age = daysOld(d);
+  return age !== null && age > STALE_DAYS ? ` (${age} days ago, may be stale)` : '';
+};
+const newestModel = metr.models.length ? metr.models.reduce((a, m) => (m.date > a ? m.date : a), metr.models[0].date) : null;
 
 // ------------------------------------------------------------ 1. forecasts
 const rows = forecasts.filter((r) => r.median);
@@ -186,6 +196,10 @@ const bars = weeks.map((w, i) => {
             </div>
           </figure>
           <p class="fine mt-4">
+            <strong class="font-semibold text-ink-soft">Last updated {dayMonthYear(latest.date)}</strong>{staleNote(latest.date)}.
+            Updated with every edition, twice a day; the chart keeps one reading per day.
+          </p>
+          <p class="fine mt-2">
             Source:{' '}
             <a href="https://manifold.markets/RemNi" rel="noopener">
               a series of Manifold markets
@@ -269,6 +283,15 @@ const bars = weeks.map((w, i) => {
             </div>
           </figure>
           <p class="fine mt-4">
+            {metr.checked && (
+              <>
+                <strong class="font-semibold text-ink-soft">Last checked {dayMonthYear(metr.checked)}</strong>{staleNote(metr.checked)}.
+              </>
+            )}
+            {newestModel && <> The newest model in the data was released {dayMonthYear(newestModel)}.</>}
+            {' '}METR publishes new results only now and then, so this chart changes less often than the other two.
+          </p>
+          <p class="fine mt-2">
             Source: <a href="https://metr.org/time-horizons/" rel="noopener">METR, Time Horizon 1.1</a>, licensed CC BY 4.0.
             The dashed line only extends the trend; it is not a forecast. Longer tasks are not the same as general
             intelligence, but they are one of the few capability trends measured the same way for years.
@@ -326,7 +349,13 @@ const bars = weeks.map((w, i) => {
         </figure>
       )
     }
-    <p class="fine mt-4">Terms counted: {mentionTerms}. Weekly roll-ups are not counted twice.</p>
+    {mentionsUpdated && (
+      <p class="fine mt-4">
+        <strong class="font-semibold text-ink-soft">Last updated {dayMonthYear(mentionsUpdated)}</strong>{staleNote(mentionsUpdated)}.
+        Counted from this site's own editions, so it grows with each one.
+      </p>
+    )}
+    <p class="fine mt-2">Terms counted: {mentionTerms}. Weekly roll-ups are not counted twice.</p>
   </section>
 
   <!-- ---------------------------------------------------------------- reading -->

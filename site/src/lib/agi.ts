@@ -60,6 +60,9 @@ export const forecasts: ForecastRow[] = readLines('manifold.jsonl')
     probs: (r.probs && typeof r.probs === 'object' ? r.probs : {}) as Record<string, number>,
   }));
 
+/** Whole days between an ISO date and the day the site is built; null when there is no date. */
+export const daysOld = (d: string | null) => (d ? Math.floor((Date.now() - t(d)) / 864e5) : null);
+
 /** "claude_opus_4_6_inspect" -> "Claude Opus 4.6"; "gpt_5_2025_08_07_inspect" -> "GPT-5". */
 export function modelName(key: string): string {
   const parts = key
@@ -81,6 +84,7 @@ export function modelName(key: string): string {
 
 const metrRaw = readObj('metr.json');
 export const metr = {
+  checked: isDate(metrRaw.checked) ? metrRaw.checked : null,
   doublingDays: typeof metrRaw.doubling_days === 'number' ? metrRaw.doubling_days : null,
   doublingLow: typeof metrRaw.doubling_low === 'number' ? metrRaw.doubling_low : null,
   doublingHigh: typeof metrRaw.doubling_high === 'number' ? metrRaw.doubling_high : null,
@@ -102,6 +106,7 @@ const mentionsRaw = readObj('mentions.json');
 export const mentionWeeks: MentionWeek[] = (Array.isArray(mentionsRaw.weeks) ? mentionsRaw.weeks : [])
   .filter((w: Record<string, unknown>) => isDate(w.week))
   .map((w: Record<string, unknown>) => ({ week: w.week as string, items: Number(w.items) || 0, mentions: Number(w.mentions) || 0 }));
+export const mentionsUpdated = isDate(mentionsRaw.updated) ? mentionsRaw.updated : null;
 export const mentionTerms = typeof mentionsRaw.terms === 'string' ? mentionsRaw.terms : '';
 
 // ---------------------------------------------------------------- formatting

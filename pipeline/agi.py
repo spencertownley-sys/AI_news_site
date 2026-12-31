@@ -183,6 +183,7 @@ def mentions() -> dict:
             n[1] += bool(TERMS.search(f"{it.get('title', '')} {it.get('summary', '')}"))
     return {"terms": "AGI, artificial general intelligence, superintelligence, ASI, recursive self-improvement, "
                      "intelligence explosion, singularity",
+            "updated": datetime.now(timezone.utc).date().isoformat(),
             "weeks": [{"week": w, "items": n[0], "mentions": n[1]} for w, n in sorted(weeks.items())]}
 
 
@@ -205,6 +206,7 @@ def main(argv: list[str] | None = None) -> None:
     core.write_jsonl(path, rows)
     m = metr()
     if m:
+        m["checked"] = datetime.now(timezone.utc).date().isoformat()   # when METR's results were last read
         core.write_json(OUT / "metr.json", m)
         stage(f"METR: {len(m['models'])} models, doubling every {m['doubling_days']} days")
     core.write_json(OUT / "mentions.json", mentions())
