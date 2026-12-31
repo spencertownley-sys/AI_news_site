@@ -149,6 +149,34 @@ def edition_text(meta: dict, items: list[dict]) -> str:
     return "\n".join(out)
 
 
+AI_USE = re.compile(r"(voiced by AI|generated automatically|synthetic voice|AI[- ]generated voice|AI voices|not real people)",
+                    re.IGNORECASE)
+AI_USE_LINE = ("One last note about this show: it is generated automatically and voiced by AI, so both of us are "
+               "synthetic voices, not real people.")
+
+
+def enforce_ai_statement_at_end(script: dict) -> bool:
+    """The standard: the show says it is AI-made once, at the very end, and nowhere else. Lines about the show's own
+    AI-ness are dropped from every other chapter; the Sign-off gets the standard statement if it lacks one.
+    Returns True when anything had to be changed."""
+    changed = False
+    chapters = script["chapters"]
+    for ci, ch in enumerate(chapters[:-1]):
+        # Only the show's own disclosure counts, not stories about AI voices (those are in the news chapters).
+        if ci == 0 or ch["title"].lower().startswith("intro"):
+            kept = [l for l in ch["lines"] if not AI_USE.search(l["text"])]
+            if len(kept) != len(ch["lines"]) and kept:
+                ch["lines"], changed = kept, True
+    last = chapters[-1]
+    if not any(AI_USE.search(l["text"]) for l in last["lines"]):
+        thanks = [i for i, l in enumerate(last["lines"]) if re.search(r"thank", l["text"], re.IGNORECASE)]
+        at = thanks[0] if thanks else len(last["lines"])
+        speaker = "B" if (last["lines"][at - 1]["speaker"] == "A" if at else True) else "A"
+        last["lines"].insert(at, {"speaker": speaker, "text": AI_USE_LINE})
+        changed = True
+    return changed
+
+
 def word_count(script: dict) -> int:
     return sum(len(l["text"].split()) for ch in script["chapters"] for l in ch["lines"])
 
@@ -222,6 +250,8 @@ def write_script(edition, pcfg: dict) -> tuple[str, str]:
             pass                                  # keep the first draft
     if len(script["chapters"]) < 2:
         return "skipped", "the script model returned no usable script"
+    if enforce_ai_statement_at_end(script):
+        log("the AI-use statement was moved to the Sign-off", stage="script")
     script.update({
         "edition": edition.id, "generated_at": core.to_iso(core.now_utc()), "placeholder": placeholder,
         "hosts": {k: v.get("name", k) for k, v in hosts.items()}, "words": word_count(script),

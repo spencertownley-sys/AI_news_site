@@ -522,3 +522,24 @@ def test_episode_intro_is_the_low_synth_run(tmp_path):
         assert 3.0 < w.getnframes() / w.getframerate() < 4.5
         tail = array.array("h"); tail.frombytes(w.readframes(w.getnframes()))
     assert abs(tail[-1]) < 300                      # it fades out instead of cutting off
+
+
+def test_ai_statement_is_only_at_the_end_of_the_script():
+    from podcast.script import AI_USE, enforce_ai_statement_at_end
+    script = {"chapters": [
+        {"title": "Intro", "lines": [
+            {"speaker": "A", "text": "Welcome to The Context Window."},
+            {"speaker": "B", "text": "A quick note: this show is generated automatically and voiced by AI."},
+            {"speaker": "A", "text": "The headline today is about chips."}]},
+        {"title": "Policy", "lines": [{"speaker": "A", "text": "A story about AI voices in ads."}]},
+        {"title": "Sign-off", "lines": [
+            {"speaker": "A", "text": "Sources are on the site."},
+            {"speaker": "B", "text": "Thanks for listening."}]},
+    ]}
+    assert enforce_ai_statement_at_end(script) is True
+    intro, middle, last = script["chapters"]
+    assert not any(AI_USE.search(l["text"]) for l in intro["lines"]) and len(intro["lines"]) == 2
+    assert len(middle["lines"]) == 1                               # stories are untouched
+    texts = [l["text"] for l in last["lines"]]
+    assert sum(bool(AI_USE.search(x)) for x in texts) == 1 and "thank" in texts[-1].lower()   # before the thanks
+    assert enforce_ai_statement_at_end(script) is False            # a script that already follows the standard is left alone

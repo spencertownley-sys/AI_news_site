@@ -101,7 +101,7 @@ It is made in two steps, both inside the edition workflow, and costs nothing bey
    off, it is rewritten once with the count named.
 2. **Then voiced** with Kokoro-82M (Apache 2.0) through `kokoro-onnx`: `af_heart` for Juno, `am_michael` for Reed, speed
    1.05. No account, key or per-use cost. Lines are joined with 0.35 s gaps, a low synth intro and a matching outro (made with
-   ffmpeg) opens and closes the episode, loudness is normalised to about -16 LUFS, and the file is a 48 kbps mono
+   ffmpeg) opens and closes the episode, loudness is normalised to about -16 LUFS. The standard for every episode: the low synth intro, the matching fading outro, and the one statement that the show is AI-made spoken only in the Sign-off (enforced in `podcast/script.py`, and repeated in the note at the end of the page), and the file is a 48 kbps mono
    44.1 kHz MP3 with ID3 title, artist and chapter tags.
 
 The MP3 goes to `data/audio/<id>.mp3`, the edition gets a player, and `podcast.xml` (a podcast RSS feed) lists it.
