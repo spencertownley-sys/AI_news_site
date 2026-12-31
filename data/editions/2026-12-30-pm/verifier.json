@@ -1,0 +1,199 @@
+{
+ "edition": "2026-12-30-pm",
+ "severity": "nit",
+ "checked_at": "2026-12-31T00:37:12Z",
+ "model": "claude-opus-5-5",
+ "mode": "full",
+ "rounds": 1,
+ "counts": {
+  "ok": 14,
+  "nit": 8,
+  "hold": 0
+ },
+ "summary": "Almost every item is closely supported by its linked sources, with numbers, dates and quotes matching the stored or fetched material. The only issue is a loose attribution in one title, so the edition is reliable for publication after a minor wording fix. Nine of the ten items are well supported by their sources, and the headline-only paywalled items are correctly framed as headline reports. The only issue is slightly strong wording about \"AI products\" in the NVIDIA CES item, so the edition looks reliable for publication.",
+ "findings": [
+  {
+   "item_id": "2026-12-30-pm-001",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-30-pm-002",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/articles/google-model-hack-spur-better-security-experts-say",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-30-pm-004",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://nytimes.com/2026/12/30/technology/google-meta-tiktok-california-law-judge.html",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-30-pm-005",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/articles/2026-12-30/chinese-chip-suppliers-pop-more-than-100-in-hong-kong-debuts",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-30-pm-016",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/articles/2026-12-30/anthropic-pulls-hidden-tracking-code-after-user-backlash",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-30-pm-017",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/articles/intel-ceo-talks-startup-acquisition-help-cpu-slump",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-30-pm-003",
+   "severity": "nit",
+   "kind": "attribution",
+   "claim": "Anthropic says it foiled break-in attempts similar to those Google disclosed",
+   "note": "The Reuters headline attributes this to an unnamed source ('Source: Anthropic detected and foiled attempts...'), not to an Anthropic statement. The summary correctly says 'citing a source', but the title presents it as Anthropic's own claim.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-30-pm-022",
+   "severity": "nit",
+   "kind": "unsupported",
+   "claim": "NVIDIA says it will present AI products at CES 2027",
+   "note": "The YouTube post says only \"Experience the future of AI, from work to play, with NVIDIA at #CES2027. January 5–9.\" It does not mention products. \"Will have an AI showcase\" or similar wording would be closer to the source. The dates and Las Vegas location are supported by the stored post.",
+   "origin": "model"
+  }
+ ],
+ "repairs": [],
+ "links": {
+  "https://siliconangle.com/2026/12/30/report-spacex-suspended-employees-access-to-anthropic-models-over-ai-distillation": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://semafor.com/article/12/30/2026/spacex-accused-training-ai-model-on-anthropics-claude": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theinformation.com/articles/google-model-hack-spur-better-security-experts-say": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://reuters.com/business/media-telecom/anthropic-saw-unsuccessful-hacking-attempts-around-same-time-google-ai-breach-2026-12-30": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://reuters.com/world/judge-rejects-google-meta-tiktok-bid-block-california-youth-social-media-law-2026-12-30": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://nytimes.com/2026/12/30/technology/google-meta-tiktok-california-law-judge.html": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://bloomberg.com/news/articles/2026-12-30/chinese-chip-suppliers-pop-more-than-100-in-hong-kong-debuts": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://youtube.com/watch?v=jL8TOX4IxLQ": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.37570": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.43788": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.44940": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/unslothai/unsloth": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://reddit.com/r/LocalLLaMA/comments/1yvptcd/introducing_qwen4_dynamic_v35_unsloth_ggufs": {
+   "link": "not_fetched",
+   "note": "social post; text comes from the platform API"
+  },
+  "https://reddit.com/r/Qwen_AI/comments/1yvqaad/unsloth_releases_new_qwen4_ggufs": {
+   "link": "not_fetched",
+   "note": "social post; text comes from the platform API"
+  },
+  "https://github.com/microsoft/generative-ai-for-beginners": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bloomberg.com/news/articles/2026-12-30/anthropic-pulls-hidden-tracking-code-after-user-backlash": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://theinformation.com/articles/intel-ceo-talks-startup-acquisition-help-cpu-slump": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://wsj.com/tech/ai/metas-ai-chief-under-fire-for-remarks-disparaging-humans-fed8d3df?mod=rss_Technology": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://theguardian.com/australia-news/2026/dec/31/australias-arts-sector-sounds-alarm-on-ai-copyright-plans-after-invite-only-government-briefing": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://marktechpost.com/2026/12/30/google-cloud-spannercg-code-graph-ai-coding-agents": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://marktechpost.com/2026/12/30/best-agent-harnesses-compared": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://youtube.com/watch?v=ctSHsEoSdTc": {
+   "link": "ok",
+   "note": ""
+  }
+ }
+}
