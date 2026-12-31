@@ -37,6 +37,35 @@ def to_wav(src: Path, dst: Path, rate: int) -> None:
     subprocess.run(FF + ["-i", str(src), "-ar", str(rate), "-ac", "1", "-c:a", "pcm_s16le", str(dst)], check=True)
 
 
+def make_intro(dst: Path, rate: int) -> None:
+    """The episode's opening sound: a fast, low, minor-key synth run (A2 E3 A3 C4 E4 C4 A3 E3) that settles on a
+    held low A with a sub-bass swell. Synthesised from sine harmonics, so there are no samples or licences. A
+    distorted, high-passed copy of the low end is mixed back in so phone speakers, which cannot play the
+    sub-bass, still hear the notes."""
+    def saw(f: float, det: float = 0.0) -> str:
+        return "+".join(f"sin(2*PI*{f * (1 + det) * k:.4f}*t)/{k}" for k in range(1, 7))
+
+    def stab(f: float, g: float = 0.7) -> str:
+        return f"{g}*min(1,t*200)*exp(-9*t)*({saw(f)}+{saw(f, 0.01)})/3"
+
+    notes = [(i * 0.125, stab(f), 0.5) for i, f in enumerate((110.0, 164.81, 220.0, 261.63, 329.63, 261.63, 220.0, 164.81))]
+    notes.append((1.0, f"0.6*min(1,t*40)*exp(-1.1*t)*({saw(110.0)}+{saw(110.0, 0.006)})/3", 2.4))
+    notes.append((1.0, "0.7*sin(PI*t/2.4)*sin(2*PI*55*t)", 2.4))
+    inputs, parts = [], []
+    for i, (start, expr, dur) in enumerate(notes):
+        inputs += ["-f", "lavfi", "-i", f"aevalsrc='{expr}':d={dur}:s={rate}"]
+        ms = int(start * 1000)
+        parts.append(f"[{i}:a]adelay={ms}|{ms}[n{i}]")
+    mix = "".join(f"[n{i}]" for i in range(len(notes)))
+    graph = (";".join(parts) + f";{mix}amix=inputs={len(notes)}:normalize=0,lowpass=f=2200,"
+             "aecho=0.8:0.55:90|170:0.32|0.18,asplit[dry][exc];"
+             "[exc]volume=5,asoftclip=type=tanh,highpass=f=170,lowpass=f=1800,volume=0.5[har];"
+             "[dry][har]amix=inputs=2:normalize=0,alimiter=limit=0.9,loudnorm=I=-18:TP=-2:LRA=7,"
+             f"aresample={rate}[o]")
+    subprocess.run(FF + inputs + ["-filter_complex", graph, "-map", "[o]", "-ar", str(rate), "-ac", "1",
+                                  "-c:a", "pcm_s16le", str(dst)], check=True)
+
+
 def make_sting(dst: Path, seconds: float, rate: int, notes: tuple[float, ...]) -> None:
     """A short three-note chime (sine tones, one after the other). No samples, no licences."""
     inputs, parts = [], []
@@ -251,8 +280,8 @@ def render_edition(edition, pcfg: dict) -> str:
             budget.record("elevenlabs", billed / max(chars, 1) * estimate, {"stage": "audio", "characters": billed})
 
         sting = float(acfg.get("sting_seconds", 2.0))
-        chime = (523.25, 659.25, 783.99)          # C5, E5, G5, at the start and at the end
-        make_sting(tmpdir / "intro.wav", sting, rate, chime)
+        chime = (523.25, 659.25, 783.99)          # C5, E5, G5, at the end
+        make_intro(tmpdir / "intro.wav", rate)           # the low synth run that opens every episode
         make_sting(tmpdir / "outro.wav", sting, rate, chime)
         gap = b"\x00\x00" * int(rate * int(acfg.get("line_gap_ms", 220)) / 1000)
         chapter_gap = b"\x00\x00" * int(rate * int(acfg.get("chapter_gap_ms", 650)) / 1000)

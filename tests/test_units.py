@@ -497,3 +497,21 @@ def test_release_storage_never_overwrites_an_earlier_episode_and_falls_back_to_t
     monkeypatch.setattr(render.subprocess, "run", failing)
     assert render.store(Ed, mp3, cfg) == "audio/2026-12-30-pm.mp3"   # the release failed: the file stays in the repository
     assert (core.AUDIO_DIR / "2026-12-30-pm.mp3").exists()
+
+
+def test_episode_intro_is_the_low_synth_run(tmp_path):
+    """The opening sound is built from code (no samples): a few seconds of mono audio at the episode's sample rate,
+    audible and not clipped."""
+    import wave
+    from podcast import render
+    dst = tmp_path / "intro.wav"
+    render.make_intro(dst, 44100)
+    with wave.open(str(dst), "rb") as w:
+        assert w.getframerate() == 44100 and w.getnchannels() == 1
+        seconds = w.getnframes() / w.getframerate()
+        samples = w.readframes(w.getnframes())
+    assert 3.0 < seconds < 4.5
+    import array
+    a = array.array("h"); a.frombytes(samples)
+    peak = max(abs(x) for x in a) / 32768
+    assert 0.1 < peak < 0.99
