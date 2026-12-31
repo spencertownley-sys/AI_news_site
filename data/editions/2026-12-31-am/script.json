@@ -1,272 +1,272 @@
 {
- "title": "Anthropic Puts Security First, Post-Quantum Deadlines, and Gemini in Schools",
- "description": "Anthropic says it kept hackers out and will put security first next year, US agencies name the encryption to replace first, and The Guardian examines Google's push of Gemini to kids. Plus Qwen's new speech models, research and quick hits.",
- "chapters": [
-  {
-   "title": "Intro",
-   "lines": [
+  "title": "Anthropic Puts Security First, Post-Quantum Deadlines, and Gemini in Schools",
+  "description": "Anthropic says it kept hackers out and will put security first next year, US agencies name the encryption to replace first, and The Guardian examines Google's push of Gemini to kids. Plus Qwen's new speech models, research and quick hits.",
+  "chapters": [
     {
-     "speaker": "A",
-     "text": "Hello and welcome to The Context Window, the audio companion to the twice-daily AI news briefing. I'm Juno."
+      "title": "Intro",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Hello and welcome to The Context Window, the audio companion to the twice-daily AI news briefing. I'm Juno."
+        },
+        {
+          "speaker": "B",
+          "text": "And I'm Reed. This is the Morning Brief for Thursday, December thirty-first, twenty twenty-six."
+        },
+        {
+          "speaker": "B",
+          "text": "The headline today: Anthropic says it kept hackers out this week and plans to make security its main focus next year."
+        }
+      ]
     },
     {
-     "speaker": "B",
-     "text": "And I'm Reed. This is the Morning Brief for Thursday, December thirty-first, twenty twenty-six."
+      "title": "Anthropic and security",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Let's start there. According to The Decoder, Anthropic fended off hackers this week, and the outlet draws a contrast with Google, which it says did not. Chief executive Dario Amodei is cautious about taking credit, though. He says luck can play a big role."
+        },
+        {
+          "speaker": "B",
+          "text": "What stands out to me is the staffing move. The Decoder reports the company has shifted some of its best developers into security roles, and that security will be its top priority next year."
+        },
+        {
+          "speaker": "A",
+          "text": "Amodei also makes a broader argument. In his view, there's no point in democracies keeping a lead in AI if they can't protect their models from being stolen."
+        },
+        {
+          "speaker": "B",
+          "text": "And there's a policy angle. A Techmeme summary says he also supports legislation that would tie the research and development compute AI labs can use to meeting security milestones."
+        },
+        {
+          "speaker": "A",
+          "text": "So why does it matter? When a frontier lab moves senior engineers onto security, it suggests model theft is being treated as a core operational risk, not a side concern. That's the significance the briefing points to."
+        },
+        {
+          "speaker": "B",
+          "text": "Worth repeating that this is reported material, drawn from The Decoder, The Information and Techmeme, not an official company statement we've seen directly."
+        }
+      ]
     },
     {
-     "speaker": "A",
-     "text": "A quick note before we start: this show is generated automatically and voiced by AI, so both of us are synthetic voices. Every source we mention is linked on the site."
+      "title": "Post-quantum encryption",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Staying with security, The Decoder reports that five US agencies have named the cryptographic algorithms companies should replace first as they move to post-quantum cryptography."
+        },
+        {
+          "speaker": "B",
+          "text": "Those agencies include the National Security Agency, the Cybersecurity and Infrastructure Security Agency, known as CISA, and the National Institute of Standards and Technology, or NIST."
+        },
+        {
+          "speaker": "A",
+          "text": "Besides algorithms already considered vulnerable, like the Digital Signature Algorithm, the agencies want two widely used schemes phased out quickly: P two fifty-six and E D two five five one nine."
+        },
+        {
+          "speaker": "B",
+          "text": "Here's the interesting part. According to The Decoder, mathematical research by Anthropic and OpenAI helped prompt these warnings. But the agencies have not disclosed what the specific vulnerabilities are."
+        },
+        {
+          "speaker": "A",
+          "text": "For organisations that rely on those signature schemes, the practical consequence could be a faster and more expensive migration than they'd planned for."
+        },
+        {
+          "speaker": "B",
+          "text": "And it ties back to our first story. Security keeps showing up as the thread running through this edition."
+        }
+      ]
     },
     {
-     "speaker": "B",
-     "text": "The headline today: Anthropic says it kept hackers out this week and plans to make security its main focus next year."
+      "title": "Google, Gemini and kids",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Next, a critical report from The Guardian about Google. The paper says that at the close of twenty twenty-four, Google executives worried Gemini wasn't growing fast enough."
+        },
+        {
+          "speaker": "B",
+          "text": "According to The Guardian, the decision was to, in the paper's words, \"go big\" on AI for kids, using the audience of children and students already on Google's education apps."
+        },
+        {
+          "speaker": "A",
+          "text": "The Guardian describes this as a one billion dollar miscalculation, and says Google steamrollered users' consent along the way."
+        },
+        {
+          "speaker": "B",
+          "text": "That's The Guardian's characterisation, and we're reporting it as such. The briefing's takeaway is that it adds scrutiny to how AI assistants get rolled out to minors through school software."
+        }
+      ]
+    },
+    {
+      "title": "From the companies",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "On to Alibaba. Its Qwen team has released Qwen-Audio-4, a series of three hosted speech models, MarkTechPost reports."
+        },
+        {
+          "speaker": "B",
+          "text": "There's Live, which handles full-duplex conversation, meaning both sides can talk at once, priced at three point nine cents per active minute. Then automatic speech recognition covering one hundred fifty-three languages, and text to speech covering one hundred thirty-eight."
+        },
+        {
+          "speaker": "A",
+          "text": "Latent Space also reports a release called Qwen Image three point five, and notes these models are no longer open."
+        },
+        {
+          "speaker": "B",
+          "text": "That's the bigger story for developers. Qwen has been a major open-model provider, so a move away from open weights narrows options for people who host models themselves."
+        },
+        {
+          "speaker": "A",
+          "text": "A few more company items. The Financial Times expects twenty twenty-seven to be the year of the AI gadget, reporting that OpenAI, Apple and others are set to launch new AI-powered devices, and that gadgets are expected to feature prominently at C E S twenty twenty-seven."
+        },
+        {
+          "speaker": "B",
+          "text": "Dedicated hardware would change how and where people use assistants, so that's one to keep an eye on."
+        },
+        {
+          "speaker": "A",
+          "text": "And a consumer story from The Wall Street Journal: car buyers are increasingly using AI agents, from companies like CarEdge, to negotiate with dealers."
+        },
+        {
+          "speaker": "B",
+          "text": "The Journal reports that dealers' usual sales tactics don't work on the bots. It's an early, real-world test of agents acting on someone's behalf."
+        }
+      ]
+    },
+    {
+      "title": "AI in science and detection",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "Two stories from The Decoder about trust in AI outputs. First, experts are questioning another so-called Claude Conjecture, an AI-generated hypothesis in biology from a one hundred million dollar research funding program."
+        },
+        {
+          "speaker": "B",
+          "text": "Critics say Claude ignored biological and spatial constraints and leaned on questionable analogies to build a highly speculative case. The dispute tests how much weight AI-generated hypotheses should carry in funded research."
+        },
+        {
+          "speaker": "A",
+          "text": "Second, the AI detector Pangram. According to The Decoder, replacing the word Claude with the word Chrome in a single post flipped Pangram's verdict from one hundred percent AI to one hundred percent human."
+        },
+        {
+          "speaker": "B",
+          "text": "Chief executive Max Spero says improvements are in the works. But the report says Pangram remains a black box even to its own team."
+        },
+        {
+          "speaker": "A",
+          "text": "The lesson the briefing draws: anyone using AI detectors to make decisions about people's work should treat the scores with real caution."
+        }
+      ]
+    },
+    {
+      "title": "Research",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Three papers today. First, WoRV-zero, a compact nine billion parameter vision-language model trained on simulated demonstrations for robot control."
+        },
+        {
+          "speaker": "A",
+          "text": "The authors say it remembers, reasons and acts using a method they call Adaptive Keypose, and they report high control success with far less training compute than a system called PEAR. Cheaper simulation-trained controllers could lower the barrier to building capable robots."
+        },
+        {
+          "speaker": "B",
+          "text": "Second, a study on looped Transformers, where the same parameters are reused across steps. It finds that this reuse doesn't by itself improve accuracy or shorten chain-of-thought reasoning."
+        },
+        {
+          "speaker": "A",
+          "text": "Instead, the gains come from scaling compute, with looping acting as a memory-efficient mechanism. So it's a compute trade-off rather than a free improvement."
+        },
+        {
+          "speaker": "B",
+          "text": "Third, an audit of quantised models, the compressed versions people often deploy. Researchers ran a four-check audit across sixty-one quantised files from seven open-weight Llama and Qwen models."
+        },
+        {
+          "speaker": "A",
+          "text": "Their finding is right in the title: quantisation preserves accuracy, but not resistance to pressure. Teams using quantised models in safety-critical settings may need checks beyond accuracy benchmarks."
+        }
+      ]
+    },
+    {
+      "title": "Open source",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Two projects on GitHub. Orca lets you run a fleet of coding bots using your own subscriptions, such as Claude Code, Grok, Agy and Codex, on desktop, mobile and a remote runtime, according to its repository."
+        },
+        {
+          "speaker": "A",
+          "text": "It reflects demand for running several coding agents in parallel. And Firecrawl describes itself as knowledge infrastructure that connects agents to the web and to Alexandria, its library of other content."
+        }
+      ]
+    },
+    {
+      "title": "Quick hits",
+      "lines": [
+        {
+          "speaker": "B",
+          "text": "Now the quick hits. The Information reports that OpenAI's Jalapeño chip is getting real."
+        },
+        {
+          "speaker": "A",
+          "text": "The New York Times published a report whose headline concerns a spy warning, Trump's silence and what it calls the undoing of Nvidia chief executive Jensen Huang. We only have the headline framing here, so see the Times for the details."
+        },
+        {
+          "speaker": "B",
+          "text": "Bloomberg reports that Meta is pushing Muse out front as AI's next big thing."
+        },
+        {
+          "speaker": "A",
+          "text": "The Financial Times reports hedge funds have suffered in an AI rout, and, separately, that data centre developers are paying up to win support from locals."
+        },
+        {
+          "speaker": "B",
+          "text": "And The Verge revisits Meta's twenty-seven billion dollar data center in Louisiana, which it says was expected to use triple New Orleans' annual electricity, with the utility Entergy planning three new gas plants."
+        }
+      ]
+    },
+    {
+      "title": "What to watch",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "A few open threads from the edition. The agencies behind the post-quantum guidance haven't disclosed the specific vulnerabilities, so any further detail there would matter."
+        },
+        {
+          "speaker": "B",
+          "text": "Pangram's chief executive says improvements are coming, Anthropic says security leads its agenda next year, and the Financial Times points to C E S twenty twenty-seven as a showcase for AI gadgets."
+        }
+      ]
+    },
+    {
+      "title": "Sign-off",
+      "lines": [
+        {
+          "speaker": "A",
+          "text": "That's the Morning Brief for the last day of the year. Sources for every story are linked on the site."
+        },
+        {
+          "speaker": "B",
+          "text": "One last note about this show: it is generated automatically and voiced by AI, so both of us are synthetic voices, not real people."
+        },
+        {
+          "speaker": "A",
+          "text": "Thanks for listening to The Context Window. See you next edition."
+        }
+      ]
     }
-   ]
+  ],
+  "edition": "2026-12-31-am",
+  "generated_at": "2026-12-31T13:37:43Z",
+  "placeholder": false,
+  "hosts": {
+    "A": "Juno",
+    "B": "Reed"
   },
-  {
-   "title": "Anthropic and security",
-   "lines": [
-    {
-     "speaker": "A",
-     "text": "Let's start there. According to The Decoder, Anthropic fended off hackers this week, and the outlet draws a contrast with Google, which it says did not. Chief executive Dario Amodei is cautious about taking credit, though. He says luck can play a big role."
-    },
-    {
-     "speaker": "B",
-     "text": "What stands out to me is the staffing move. The Decoder reports the company has shifted some of its best developers into security roles, and that security will be its top priority next year."
-    },
-    {
-     "speaker": "A",
-     "text": "Amodei also makes a broader argument. In his view, there's no point in democracies keeping a lead in AI if they can't protect their models from being stolen."
-    },
-    {
-     "speaker": "B",
-     "text": "And there's a policy angle. A Techmeme summary says he also supports legislation that would tie the research and development compute AI labs can use to meeting security milestones."
-    },
-    {
-     "speaker": "A",
-     "text": "So why does it matter? When a frontier lab moves senior engineers onto security, it suggests model theft is being treated as a core operational risk, not a side concern. That's the significance the briefing points to."
-    },
-    {
-     "speaker": "B",
-     "text": "Worth repeating that this is reported material, drawn from The Decoder, The Information and Techmeme, not an official company statement we've seen directly."
-    }
-   ]
-  },
-  {
-   "title": "Post-quantum encryption",
-   "lines": [
-    {
-     "speaker": "A",
-     "text": "Staying with security, The Decoder reports that five US agencies have named the cryptographic algorithms companies should replace first as they move to post-quantum cryptography."
-    },
-    {
-     "speaker": "B",
-     "text": "Those agencies include the National Security Agency, the Cybersecurity and Infrastructure Security Agency, known as CISA, and the National Institute of Standards and Technology, or NIST."
-    },
-    {
-     "speaker": "A",
-     "text": "Besides algorithms already considered vulnerable, like the Digital Signature Algorithm, the agencies want two widely used schemes phased out quickly: P two fifty-six and E D two five five one nine."
-    },
-    {
-     "speaker": "B",
-     "text": "Here's the interesting part. According to The Decoder, mathematical research by Anthropic and OpenAI helped prompt these warnings. But the agencies have not disclosed what the specific vulnerabilities are."
-    },
-    {
-     "speaker": "A",
-     "text": "For organisations that rely on those signature schemes, the practical consequence could be a faster and more expensive migration than they'd planned for."
-    },
-    {
-     "speaker": "B",
-     "text": "And it ties back to our first story. Security keeps showing up as the thread running through this edition."
-    }
-   ]
-  },
-  {
-   "title": "Google, Gemini and kids",
-   "lines": [
-    {
-     "speaker": "A",
-     "text": "Next, a critical report from The Guardian about Google. The paper says that at the close of twenty twenty-four, Google executives worried Gemini wasn't growing fast enough."
-    },
-    {
-     "speaker": "B",
-     "text": "According to The Guardian, the decision was to, in the paper's words, \"go big\" on AI for kids, using the audience of children and students already on Google's education apps."
-    },
-    {
-     "speaker": "A",
-     "text": "The Guardian describes this as a one billion dollar miscalculation, and says Google steamrollered users' consent along the way."
-    },
-    {
-     "speaker": "B",
-     "text": "That's The Guardian's characterisation, and we're reporting it as such. The briefing's takeaway is that it adds scrutiny to how AI assistants get rolled out to minors through school software."
-    }
-   ]
-  },
-  {
-   "title": "From the companies",
-   "lines": [
-    {
-     "speaker": "A",
-     "text": "On to Alibaba. Its Qwen team has released Qwen-Audio-4, a series of three hosted speech models, MarkTechPost reports."
-    },
-    {
-     "speaker": "B",
-     "text": "There's Live, which handles full-duplex conversation, meaning both sides can talk at once, priced at three point nine cents per active minute. Then automatic speech recognition covering one hundred fifty-three languages, and text to speech covering one hundred thirty-eight."
-    },
-    {
-     "speaker": "A",
-     "text": "Latent Space also reports a release called Qwen Image three point five, and notes these models are no longer open."
-    },
-    {
-     "speaker": "B",
-     "text": "That's the bigger story for developers. Qwen has been a major open-model provider, so a move away from open weights narrows options for people who host models themselves."
-    },
-    {
-     "speaker": "A",
-     "text": "A few more company items. The Financial Times expects twenty twenty-seven to be the year of the AI gadget, reporting that OpenAI, Apple and others are set to launch new AI-powered devices, and that gadgets are expected to feature prominently at C E S twenty twenty-seven."
-    },
-    {
-     "speaker": "B",
-     "text": "Dedicated hardware would change how and where people use assistants, so that's one to keep an eye on."
-    },
-    {
-     "speaker": "A",
-     "text": "And a consumer story from The Wall Street Journal: car buyers are increasingly using AI agents, from companies like CarEdge, to negotiate with dealers."
-    },
-    {
-     "speaker": "B",
-     "text": "The Journal reports that dealers' usual sales tactics don't work on the bots. It's an early, real-world test of agents acting on someone's behalf."
-    }
-   ]
-  },
-  {
-   "title": "AI in science and detection",
-   "lines": [
-    {
-     "speaker": "A",
-     "text": "Two stories from The Decoder about trust in AI outputs. First, experts are questioning another so-called Claude Conjecture, an AI-generated hypothesis in biology from a one hundred million dollar research funding program."
-    },
-    {
-     "speaker": "B",
-     "text": "Critics say Claude ignored biological and spatial constraints and leaned on questionable analogies to build a highly speculative case. The dispute tests how much weight AI-generated hypotheses should carry in funded research."
-    },
-    {
-     "speaker": "A",
-     "text": "Second, the AI detector Pangram. According to The Decoder, replacing the word Claude with the word Chrome in a single post flipped Pangram's verdict from one hundred percent AI to one hundred percent human."
-    },
-    {
-     "speaker": "B",
-     "text": "Chief executive Max Spero says improvements are in the works. But the report says Pangram remains a black box even to its own team."
-    },
-    {
-     "speaker": "A",
-     "text": "The lesson the briefing draws: anyone using AI detectors to make decisions about people's work should treat the scores with real caution."
-    }
-   ]
-  },
-  {
-   "title": "Research",
-   "lines": [
-    {
-     "speaker": "B",
-     "text": "Three papers today. First, WoRV-zero, a compact nine billion parameter vision-language model trained on simulated demonstrations for robot control."
-    },
-    {
-     "speaker": "A",
-     "text": "The authors say it remembers, reasons and acts using a method they call Adaptive Keypose, and they report high control success with far less training compute than a system called PEAR. Cheaper simulation-trained controllers could lower the barrier to building capable robots."
-    },
-    {
-     "speaker": "B",
-     "text": "Second, a study on looped Transformers, where the same parameters are reused across steps. It finds that this reuse doesn't by itself improve accuracy or shorten chain-of-thought reasoning."
-    },
-    {
-     "speaker": "A",
-     "text": "Instead, the gains come from scaling compute, with looping acting as a memory-efficient mechanism. So it's a compute trade-off rather than a free improvement."
-    },
-    {
-     "speaker": "B",
-     "text": "Third, an audit of quantised models, the compressed versions people often deploy. Researchers ran a four-check audit across sixty-one quantised files from seven open-weight Llama and Qwen models."
-    },
-    {
-     "speaker": "A",
-     "text": "Their finding is right in the title: quantisation preserves accuracy, but not resistance to pressure. Teams using quantised models in safety-critical settings may need checks beyond accuracy benchmarks."
-    }
-   ]
-  },
-  {
-   "title": "Open source",
-   "lines": [
-    {
-     "speaker": "B",
-     "text": "Two projects on GitHub. Orca lets you run a fleet of coding bots using your own subscriptions, such as Claude Code, Grok, Agy and Codex, on desktop, mobile and a remote runtime, according to its repository."
-    },
-    {
-     "speaker": "A",
-     "text": "It reflects demand for running several coding agents in parallel. And Firecrawl describes itself as knowledge infrastructure that connects agents to the web and to Alexandria, its library of other content."
-    }
-   ]
-  },
-  {
-   "title": "Quick hits",
-   "lines": [
-    {
-     "speaker": "B",
-     "text": "Now the quick hits. The Information reports that OpenAI's Jalapeño chip is getting real."
-    },
-    {
-     "speaker": "A",
-     "text": "The New York Times published a report whose headline concerns a spy warning, Trump's silence and what it calls the undoing of Nvidia chief executive Jensen Huang. We only have the headline framing here, so see the Times for the details."
-    },
-    {
-     "speaker": "B",
-     "text": "Bloomberg reports that Meta is pushing Muse out front as AI's next big thing."
-    },
-    {
-     "speaker": "A",
-     "text": "The Financial Times reports hedge funds have suffered in an AI rout, and, separately, that data centre developers are paying up to win support from locals."
-    },
-    {
-     "speaker": "B",
-     "text": "And The Verge revisits Meta's twenty-seven billion dollar data center in Louisiana, which it says was expected to use triple New Orleans' annual electricity, with the utility Entergy planning three new gas plants."
-    }
-   ]
-  },
-  {
-   "title": "What to watch",
-   "lines": [
-    {
-     "speaker": "A",
-     "text": "A few open threads from the edition. The agencies behind the post-quantum guidance haven't disclosed the specific vulnerabilities, so any further detail there would matter."
-    },
-    {
-     "speaker": "B",
-     "text": "Pangram's chief executive says improvements are coming, Anthropic says security leads its agenda next year, and the Financial Times points to C E S twenty twenty-seven as a showcase for AI gadgets."
-    }
-   ]
-  },
-  {
-   "title": "Sign-off",
-   "lines": [
-    {
-     "speaker": "A",
-     "text": "That's the Morning Brief for the last day of the year. Sources for every story are linked on the site."
-    },
-    {
-     "speaker": "B",
-     "text": "Thanks for listening to The Context Window. See you next edition."
-    }
-   ]
+  "words": 1344,
+  "checks": {
+    "numbers_not_in_edition": []
   }
- ],
- "edition": "2026-12-31-am",
- "generated_at": "2026-12-31T13:37:43Z",
- "placeholder": false,
- "hosts": {
-  "A": "Juno",
-  "B": "Reed"
- },
- "words": 1351,
- "checks": {
-  "numbers_not_in_edition": []
- }
 }

@@ -25,8 +25,10 @@ memory. If you are unsure whether the edition says it, leave it out.
 - Say where things come from in natural speech ("according to the company's post", "Reuters reports"). Items marked \
 "reported" must be attributed to the outlet. Items marked "unconfirmed" must be clearly flagged as unconfirmed.
 - Paraphrase. At most one short quoted phrase in the whole episode, attributed.
-- The hosts are AI voices. In the first three lines, one of them says plainly that this show is generated \
-automatically and voiced by AI, and that sources are linked on the site.
+- The hosts are AI voices. Say nothing about the show being AI-made, automated or synthetic until the very end: \
+the intro and every other chapter must not mention it. In the Sign-off chapter, and only there, one host states \
+plainly that this show is generated automatically and voiced by AI, so the hosts are synthetic voices and not real \
+people. (Stories about AI in the edition are still covered normally.)
 - Do not imitate, impersonate or voice real people. Do not invent personal lives, opinions about politics, or \
 experiences for the hosts. No ads, no sponsors, no calls to subscribe on specific platforms.
 - Write for the ear, in plain spoken English. No markdown, no bullet points, no parentheses, no stage directions, no \
@@ -37,14 +39,15 @@ when it reads better. Be warm and direct, not hyped. No filler banter.
 
 Structure:
 - chapters[0] "Intro": speaker A welcomes listeners and names the show, speaker B says the edition name and the date, \
-then the AI disclosure, then the headline in a sentence.
+then the headline in a sentence. No mention of the show being AI-made here.
 - One chapter per main story or section that has material (use short plain titles, for example "The news", \
 "From the companies", "Research", "Open source", "Policy", "Money", "Quick hits"). Spend the most time on the \
 top stories and on why they matter. Skip sections with nothing in them.
 - Cover the most important items in depth first, then the quick hits. Then, only if the edition itself mentions \
 upcoming events, open questions or things still to be confirmed, add a short "What to watch" chapter built from \
 those mentions alone; never predict anything yourself. Skip it otherwise.
-- Last chapter "Sign-off": one or two lines, pointing to the site for sources.
+- Last chapter "Sign-off": two or three lines: pointing to the site for sources, the one plain AI-use statement \
+described above, and a thanks for listening.
 
 Length: about {words} words of dialogue in total, which is about ten minutes spoken (within 10 percent; do not stop \
 short, a script under {low} words is too short).
