@@ -1,0 +1,160 @@
+{
+ "edition": "2026-12-31-am",
+ "collected_at": "2026-12-31T13:35:49Z",
+ "total": 337,
+ "collectors": [
+  {
+   "collector": "lab_blogs",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "notes": [],
+   "seconds": 42.1
+  },
+  {
+   "collector": "press_rss",
+   "ok": true,
+   "count": 33,
+   "error": "",
+   "notes": [
+    "VentureBeat: feed failed (HTTP 429 for https://venturebeat.com/category/ai/feed/)",
+    "Import AI: feed failed (HTTP 403 for https://importai.substack.com/feed)",
+    "Don't Worry About the Vase: feed failed (HTTP 403 for https://thezvi.substack.com/feed)"
+   ],
+   "seconds": 61.7
+  },
+  {
+   "collector": "arxiv",
+   "ok": true,
+   "count": 60,
+   "error": "",
+   "notes": [
+    "594 newly announced papers, 207 match the watchlists"
+   ],
+   "seconds": 18.5
+  },
+  {
+   "collector": "hf_papers",
+   "ok": true,
+   "count": 25,
+   "error": "",
+   "notes": [],
+   "seconds": 3.1
+  },
+  {
+   "collector": "github_trending",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "notes": [],
+   "seconds": 29.3
+  },
+  {
+   "collector": "hf_spaces",
+   "ok": true,
+   "count": 15,
+   "error": "",
+   "notes": [],
+   "seconds": 2.1
+  },
+  {
+   "collector": "hn",
+   "ok": true,
+   "count": 6,
+   "error": "",
+   "notes": [],
+   "seconds": 2.5
+  },
+  {
+   "collector": "reddit",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "notes": [
+    "r/LocalLLaMA/hot: HTTP 403 for https://www.reddit.com/r/LocalLLaMA/hot.json?limit=50&raw_json=1",
+    "r/LocalLLaMA/new: HTTP 403 for https://www.reddit.com/r/LocalLLaMA/new.json?limit=50&raw_json=1",
+    "Reddit is refusing this network (HTTP 403/429); skipping the remaining subreddits. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use the OAuth API (see .env.example)."
+   ],
+   "seconds": 4.1
+  },
+  {
+   "collector": "bluesky",
+   "ok": true,
+   "count": 22,
+   "error": "",
+   "notes": [],
+   "seconds": 34.9
+  },
+  {
+   "collector": "threads",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "notes": [
+    "THREADS_ACCESS_TOKEN is not set; skipping Threads."
+   ],
+   "seconds": 2.1
+  },
+  {
+   "collector": "youtube",
+   "ok": true,
+   "count": 1,
+   "error": "",
+   "notes": [],
+   "seconds": 12.1
+  },
+  {
+   "collector": "podcasts",
+   "ok": true,
+   "count": 6,
+   "error": "",
+   "notes": [
+    "Latent Space: feed failed (HTTP 403 for https://api.substack.com/feed/podcast/1084089.rss)",
+    "Dwarkesh Podcast: feed failed (HTTP 403 for https://api.substack.com/feed/podcast/69345.rss)"
+   ],
+   "seconds": 27.1
+  },
+  {
+   "collector": "mastodon",
+   "ok": true,
+   "count": 43,
+   "error": "",
+   "notes": [],
+   "seconds": 25.3
+  },
+  {
+   "collector": "ainews",
+   "ok": true,
+   "count": 87,
+   "error": "",
+   "notes": [],
+   "seconds": 4.4
+  },
+  {
+   "collector": "techmeme",
+   "ok": true,
+   "count": 9,
+   "error": "",
+   "notes": [],
+   "seconds": 4.5
+  },
+  {
+   "collector": "sec_filings",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "notes": [
+    "SEC EDGAR refused the request (HTTP 403). It asks for a User-Agent with a contact address: set SEC_USER_AGENT, for example 'The Context Window you@example.com' (see .env.example)."
+   ],
+   "seconds": 2.2
+  },
+  {
+   "collector": "policy",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "notes": [],
+   "seconds": 19.6
+  }
+ ]
+}

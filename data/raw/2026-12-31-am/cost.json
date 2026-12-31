@@ -1,0 +1,52 @@
+{
+ "anthropic_usd": 0.4999,
+ "elevenlabs_usd": 0.0,
+ "calls": [
+  {
+   "provider": "anthropic",
+   "usd": 0.2318,
+   "stage": "draft",
+   "model": "claude-opus-5-5",
+   "input_tokens": 29909,
+   "output_tokens": 5607,
+   "stop_reason": "end_turn"
+  },
+  {
+   "provider": "anthropic",
+   "usd": 0.0989,
+   "stage": "verify",
+   "model": "claude-opus-5-5",
+   "input_tokens": 19887,
+   "output_tokens": 969,
+   "stop_reason": "end_turn"
+  },
+  {
+   "provider": "anthropic",
+   "usd": 0.0335,
+   "stage": "verify",
+   "model": "claude-opus-5-5",
+   "input_tokens": 5571,
+   "output_tokens": 560,
+   "stop_reason": "end_turn"
+  },
+  {
+   "provider": "anthropic",
+   "usd": 0.0316,
+   "stage": "verify",
+   "model": "claude-opus-5-5",
+   "input_tokens": 4409,
+   "output_tokens": 700,
+   "stop_reason": "end_turn"
+  },
+  {
+   "provider": "anthropic",
+   "usd": 0.1041,
+   "stage": "script",
+   "model": "claude-opus-5-5",
+   "input_tokens": 4910,
+   "output_tokens": 4222,
+   "stop_reason": "end_turn"
+  }
+ ],
+ "total_usd": 0.4999
+}

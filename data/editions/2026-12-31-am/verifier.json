@@ -1,0 +1,191 @@
+{
+ "edition": "2026-12-31-am",
+ "severity": "nit",
+ "checked_at": "2026-12-31T13:37:06Z",
+ "model": "claude-opus-5-5",
+ "mode": "full",
+ "rounds": 1,
+ "counts": {
+  "ok": 11,
+  "nit": 8,
+  "hold": 0
+ },
+ "summary": "All 12 items are supported by their linked sources: numbers, names, quotes and claims match the stored or fetched material, and every item in The News has a press source. Item 001's legislation claim rests only on a Techmeme social summary, but the draft attributes it explicitly, and the paywalled or unfetched headline-only sources (The Information, FT, WSJ) are used only for what their headlines say. Six of the seven items closely track their sources, and the five paywalled quick items stay within what their headlines support. The only problem is a nit: item 019's title uses an outdated $27 billion figure that the source says has since grown to $50 billion.",
+ "findings": [
+  {
+   "item_id": "2026-12-31-am-001",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/briefings/security-anthropics-top-priority-says-dario-amodei",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-31-am-007",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/49558a5c-5e99-41f9-9659-f0907cbcdb0f?sharetype=gift&token=235bf89c-8a3a-462e-8bb7-da41d48acf31",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-31-am-007",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/49558a5c-5e99-41f9-9659-f0907cbcdb0f?syn-25a6b1a6=1",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-31-am-014",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/articles/openais-jalapeno-chip-getting-real",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-31-am-015",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-31-am-016",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/newsletters/2026-12-31/meta-pushes-muse-out-front-as-ai-s-next-big-thing",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-31-am-017",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/90747535-c5b4-4a80-871f-792f4df55066?syn-25a6b1a6=1",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-31-am-018",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/84b9f1f5-aef7-4928-aee5-cdf6ecde97e5?syn-25a6b1a6=1",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-31-am-019",
+   "severity": "nit",
+   "kind": "number",
+   "claim": "The Verge revisits Meta's $27 billion Louisiana data center",
+   "note": "The Verge gives $27 billion only as the project's value at the start of the year. It says the project has since 'ballooned' to 'a $50 billion project', with Entergy now planning 10 new gas plants rather than three. The title presents the outdated figure as the project's current size; consider '$50 billion' or framing $27 billion as the original estimate.",
+   "origin": "model"
+  },
+  {
+   "item_id": "60s",
+   "severity": "nit",
+   "kind": "attribution",
+   "claim": "[1] Anthropic CEO Dario Amodei says the company kept hackers out this week and will make security its top priority next year, The Decoder reports.",
+   "note": "The item attributes 'kept hackers out this week' to The Decoder, not to Amodei; Amodei is quoted only as saying luck can play a big role. The 'top priority' plan is stated as the company's, not explicitly as Amodei's words. The bullet should attribute these claims to The Decoder rather than to Amodei.",
+   "origin": "model"
+  }
+ ],
+ "repairs": [],
+ "links": {
+  "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theinformation.com/briefings/security-anthropics-top-priority-says-dario-amodei": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://x.com/darioamodei/status/2138418069097906601": {
+   "link": "not_fetched",
+   "note": "social post; text comes from the platform API"
+  },
+  "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theguardian.com/technology/2026/dec/31/google-ai-schools-consent": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://marktechpost.com/2026/12/31/qwen-audio-4-live-asr-tts": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://ft.com/content/49558a5c-5e99-41f9-9659-f0907cbcdb0f?sharetype=gift&token=235bf89c-8a3a-462e-8bb7-da41d48acf31": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://ft.com/content/49558a5c-5e99-41f9-9659-f0907cbcdb0f?syn-25a6b1a6=1": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://wsj.com/business/retail/americas-car-dealers-have-finally-run-into-a-negotiator-they-cant-wear-down-172b8bab?st=TKvJPE&reflink=desktopwebshare_permalink": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://arxiv.org/abs/2612.47164": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.45939": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.47715": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/stablyai/orca": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/firecrawl/firecrawl": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theinformation.com/articles/openais-jalapeno-chip-getting-real": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://nytimes.com/2026/12/30/technology/nvidia-jensen-huang-megaspeed-spy-trump.html": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://bloomberg.com/news/newsletters/2026-12-31/meta-pushes-muse-out-front-as-ai-s-next-big-thing": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://ft.com/content/90747535-c5b4-4a80-871f-792f4df55066?syn-25a6b1a6=1": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://ft.com/content/84b9f1f5-aef7-4928-aee5-cdf6ecde97e5?syn-25a6b1a6=1": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids": {
+   "link": "ok",
+   "note": ""
+  }
+ }
+}
