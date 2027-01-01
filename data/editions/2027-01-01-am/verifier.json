@@ -1,0 +1,233 @@
+{
+ "edition": "2027-01-01-am",
+ "severity": "nit",
+ "checked_at": "2027-01-01T13:37:44Z",
+ "model": "claude-opus-5-5",
+ "mode": "full",
+ "rounds": 2,
+ "counts": {
+  "ok": 11,
+  "nit": 11,
+  "hold": 0
+ },
+ "summary": "All 12 items are supported by their linked sources, and no numbers, quotes or claims need holding. There are only two minor points: a September/October conflict on ASI's $3B valuation and a loose paraphrase of the UK MP's call for safeguards. Most items are accurately drawn from their sources, including the paywalled headline-only quick items, which stay within what their headlines state. One item is held: the Claude plugins item's why_it_matters calls the directory 'vetted', which the repository page explicitly contradicts. During verification 1 item(s) were rewritten and 0 dropped.",
+ "findings": [
+  {
+   "item_id": "2027-01-01-am-004",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2027-01-01-am-005",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/articles/2027-01-01/china-draft-safety-human-control-counter-foreign-curbs-ai-bill-law",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2027-01-01-am-005",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://apnews.com/article/china-proposal-ai-regulations-law-security-e34d158cbfe2de7c2b17d6243a0eba77",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2027-01-01-am-006",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2027-01-01-am-016",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2027-01-01-am-017",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2027-01-01-am-018",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2027-01-01-am-019",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/ce45d2a7-d097-4354-b521-0bc5d2c99e72?syn-25a6b1a6=1",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2027-01-01-am-020",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e?syn-25a6b1a6=1",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2027-01-01-am-002",
+   "severity": "nit",
+   "kind": "number",
+   "claim": "was valued at $3B in September",
+   "note": "This comes only from the Techmeme headline, and the summary does attribute it there. However, the linked SiliconANGLE report says ASI raised $325 million in October at a $3 billion valuation. The two sources disagree on the month, so the September date should be checked or dropped.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2027-01-01-am-008",
+   "severity": "nit",
+   "kind": "other",
+   "claim": "without first designing appropriate policies",
+   "note": "The Guardian says Perkins urged the government not to allow them to be built 'without first designing careful safeguards', not policies. The paraphrase slightly shifts his meaning.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2027-01-01-am-021",
+   "severity": "nit",
+   "kind": "other",
+   "claim": "warning signs of a possible slowdown, across work, war and robotics supply chains",
+   "note": "The source subtitle says physical AI trends 'are remaking work, war, and robotics supply chains'. It does not say the slowdown warning signs span those areas, so the draft merges two separate claims.",
+   "origin": "model"
+  }
+ ],
+ "repairs": [
+  {
+   "item_id": "2027-01-01-am-014",
+   "action": "rewritten",
+   "reason": "The repository page contradicts the 'vetted' framing. It says Anthropic 'does not control what MCP servers, files, or other software are included in plugins and cannot verify that they will work as intended', and tells users to make sure they trust a plugin before installing it. It also says the repo hosts only Anthropic's own plugins plus legacy third-party ones, and that marketplace.json 'is not"
+  }
+ ],
+ "links": {
+  "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://x.com/anthropicai/status/2138823724597948788": {
+   "link": "not_fetched",
+   "note": "social post; text comes from the platform API"
+  },
+  "https://welley.social/g/hndigest/@best/posts/pt_01mb87nkkae65aj5q7v2ph37wq": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://siliconangle.com/2026/12/31/the-faa-secures-the-option-to-buy-potential-10-stake-in-ai-startup-air-space-intelligence": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://wsj.com/business/airlines/faa-inks-deal-for-stake-in-ai-technology-contractor-cae73411?st=nHZ8B6&reflink=article_copyURL_share": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  },
+  "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://latent.space/p/ainews-grok-5": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theverge.com/policy/1062472/state-tech-ai-laws-2027": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://bloomberg.com/news/articles/2027-01-01/china-draft-safety-human-control-counter-foreign-curbs-ai-bill-law": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://apnews.com/article/china-proposal-ai-regulations-law-security-e34d158cbfe2de7c2b17d6243a0eba77": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://nytimes.com/2026/12/31/science/ai-new-ideas-revisited.html": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://theguardian.com/technology/2027/jan/01/ai-company-chatbot-fights-define-2026-lawsuit": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theguardian.com/uk-news/2027/jan/01/ai-datacentre-rollout-risk-economy-environment-mp-toby-perkins": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theguardian.com/education/2027/jan/01/us-alpha-school-group-ai-london": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.50961": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.49352": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.49167": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://simonwillison.net/2026/Dec/31/unkernel": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/anthropics/claude-plugins-official": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/a2aproject/a2a": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://ft.com/content/ce45d2a7-d097-4354-b521-0bc5d2c99e72?syn-25a6b1a6=1": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e?syn-25a6b1a6=1": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://news.bloomberglaw.com/tech-and-telecom-law/meta-texas-reach-150-million-deal-in-cambridge-analytica-saga": {
+   "link": "not_fetched",
+   "note": "robots.txt does not allow fetching this page"
+  }
+ }
+}

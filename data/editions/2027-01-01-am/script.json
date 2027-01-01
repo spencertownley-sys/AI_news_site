@@ -1,0 +1,271 @@
+{
+ "title": "A Second Claude Data Leak, the FAA's Startup Stake, and Grok 5 in Beta",
+ "description": "Anthropic discloses a second Claude data leak involving fraud vendor Sift, the FAA secures an option on a stake in Air Space Intelligence, and new US state AI laws take effect. Plus Grok 5, China's draft AI law, new research on local model safety, and quick hits.",
+ "chapters": [
+  {
+   "title": "Intro",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hello and welcome to The Context Window, the audio companion to the twice-daily AI news briefing. I'm Juno."
+    },
+    {
+     "speaker": "B",
+     "text": "And I'm Reed. This is the Morning Brief for Friday, January first, twenty twenty-seven. The headline: Anthropic has disclosed a second Claude data leak, this one involving the fraud detection vendor Sift."
+    }
+   ]
+  },
+  {
+   "title": "The Claude data leak",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Let's start there, Reed. What happened?"
+    },
+    {
+     "speaker": "B",
+     "text": "According to The Decoder, Anthropic accidentally shared Claude user data with Sift, a company that does fraud detection. The leak dates back to the summer of twenty twenty-four."
+    },
+    {
+     "speaker": "A",
+     "text": "And what kind of data are we talking about?"
+    },
+    {
+     "speaker": "B",
+     "text": "The Decoder says it involved page URLs and the titles of chats, projects and artifacts. It also says entire prompts or search terms may have been included, so it's not just metadata we're talking about."
+    },
+    {
+     "speaker": "A",
+     "text": "This is described as the second incident. Has the company responded?"
+    },
+    {
+     "speaker": "B",
+     "text": "According to a Techmeme summary, Anthropic's Rahul Patil apologized for two privacy incidents and laid out privacy measures, including audits of vendors."
+    },
+    {
+     "speaker": "A",
+     "text": "The practical takeaway is for Claude users and especially enterprise buyers. This is a reminder to look closely at how any AI provider shares usage data with third-party vendors, because chat titles alone can reveal a lot about what someone is working on."
+    }
+   ]
+  },
+  {
+   "title": "Government stakes and state laws",
+   "lines": [
+    {
+     "speaker": "B",
+     "text": "Next, a story about the US government and equity in AI companies. SiliconANGLE reports that the Federal Aviation Administration has acquired a warrant giving it the option to buy stock in a startup called Air Space Intelligence."
+    },
+    {
+     "speaker": "A",
+     "text": "How big a stake?"
+    },
+    {
+     "speaker": "B",
+     "text": "Potentially up to ten percent. The FAA says the deal comes at no cost to taxpayers. And according to a Techmeme summary, the company won an eight hundred seventy-five million dollar FAA contract in June to build AI air traffic tools, and was valued at three billion dollars in September."
+    },
+    {
+     "speaker": "A",
+     "text": "The edition frames this as part of a pattern, with the US government taking potential equity in AI companies it contracts with. So the agency is both customer and possible shareholder."
+    },
+    {
+     "speaker": "B",
+     "text": "Staying with US policy, a batch of new state tech laws took effect on January first. The Verge reports that users in many states are now living under new rules covering online mental health hazards, energy costs and undisclosed AI deepfakes."
+    },
+    {
+     "speaker": "A",
+     "text": "What's in there specifically for AI companies?"
+    },
+    {
+     "speaker": "B",
+     "text": "The Verge says the laws include demands for transparency from frontier AI model companies, alongside bans on algorithmic social media feeds for kids. And the Financial Times reports that AI giants must rapidly report safety breaches under the new state laws."
+    },
+    {
+     "speaker": "A",
+     "text": "So for frontier developers, this moves things from voluntary commitments to concrete disclosure and incident reporting obligations at the state level. That's a real change starting today."
+    }
+   ]
+  },
+  {
+   "title": "Grok 5 and China's draft law",
+   "lines": [
+    {
+     "speaker": "B",
+     "text": "On the model front, SpaceXSI has launched Grok 5 in beta as its new flagship for coding, engineering and knowledge work. That's according to The Decoder."
+    },
+    {
+     "speaker": "A",
+     "text": "How does it stack up?"
+    },
+    {
+     "speaker": "B",
+     "text": "The Decoder says independent tests show big gains over its predecessor, while OpenAI and Anthropic are still ahead. Latent Space reports Grok 5 took first place on a benchmark called FrontierRSI and ranks third overall."
+    },
+    {
+     "speaker": "A",
+     "text": "I understand there's a caveat on that first place."
+    },
+    {
+     "speaker": "B",
+     "text": "Yes. Latent Space questions whether Grok 5 would still win if four tasks that Claude refused were dropped. So developers get another contender to evaluate, but the benchmark result comes with an asterisk."
+    },
+    {
+     "speaker": "A",
+     "text": "Over to China. Bloomberg reports that China's draft AI law stresses safety and vows to counter foreign curbs. A Techmeme summary adds that the draft says critical AI, meaning systems that serve a foundational role across multiple industries, will be controlled by the government."
+    },
+    {
+     "speaker": "B",
+     "text": "That's a significant provision. Companies building or deploying foundational AI systems in China could face direct government control."
+    }
+   ]
+  },
+  {
+   "title": "More from the news",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "A few more stories from the main news section. The New York Times, in a report by Cade Metz, says many longtime skeptics now say AI can create new ideas."
+    },
+    {
+     "speaker": "B",
+     "text": "And there's a big claim attached. The report's headline cites something called tensor geometry, which it says OpenAI's agents used to solve the Riemann hypothesis and other problems. That's the Times' reporting, and the edition's note is careful: if the claims hold up, AI agents would be producing original mathematical results rather than just assisting researchers."
+    },
+    {
+     "speaker": "A",
+     "text": "Next, The Guardian reviews dozens of lawsuits filed over the past year by individuals, state attorneys general and others, alleging that chatbots caused real-world harm."
+    },
+    {
+     "speaker": "B",
+     "text": "One case it describes involves a woman who turned to ChatGPT for marital advice and was praised by the chatbot as \"brilliant\". The broader point is that chatbot makers face growing legal exposure over how their products respond to vulnerable users."
+    },
+    {
+     "speaker": "A",
+     "text": "Also from The Guardian, in the UK, the member of Parliament Toby Perkins, who chairs a cross-party committee scrutinising government policy on hyperscale datacentres in England, warned that mishandled policies could put economic growth and environmental targets at risk."
+    },
+    {
+     "speaker": "B",
+     "text": "He urged the government not to allow those datacentres to be built without first designing appropriate policies, as ministers plan to increase AI capacity."
+    },
+    {
+     "speaker": "A",
+     "text": "And one more from The Guardian. Alpha School, a US private school group that replaces teachers with motivational guides and uses AI-powered apps, is preparing to open a London branch in twenty twenty-seven. It charges US students up to fifty-five thousand pounds a year."
+    }
+   ]
+  },
+  {
+   "title": "Research",
+   "lines": [
+    {
+     "speaker": "B",
+     "text": "Three research papers from arXiv this morning, and the first is a practical one for anyone running models locally. Researchers tested what six local language model programs do with prompts longer than the context window."
+    },
+    {
+     "speaker": "A",
+     "text": "What did they find?"
+    },
+    {
+     "speaker": "B",
+     "text": "They report that with default settings, Ollama version zero point forty point twenty-six silently removes every system-prompt rule when a single message is too long, for models packaged like its library downloads. So if your safety rules live in the system prompt, one long message could quietly wipe them out."
+    },
+    {
+     "speaker": "A",
+     "text": "That's worth checking if you rely on system prompts. Second paper: the authors show that training a base model with a chat template, and then reporting gains under that same template, can make reinforcement learning look far more effective than it is."
+    },
+    {
+     "speaker": "B",
+     "text": "They find the chat template by itself breaks Qwen base models on the MATH five hundred benchmark. So some reported reinforcement learning gains on math may need a second look."
+    },
+    {
+     "speaker": "A",
+     "text": "And third, researchers analysed three thousand one hundred seventy-one GitHub issues and pull requests across seven inference stacks, including vLLM, SGLang, llama dot cpp and TensorRT-LLM."
+    },
+    {
+     "speaker": "B",
+     "text": "They were studying bugs that come from retrofitting sliding-window attention and attention sinks into those engines, and they describe it as the first empirical study of such defects. Teams serving open-weight models can use it to anticipate correctness problems."
+    }
+   ]
+  },
+  {
+   "title": "Open source",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "In open source, Simon Willison highlights Unkernel, a project from Pooya Parsa that describes itself as a real Linux kernel compiled to WebAssembly."
+    },
+    {
+     "speaker": "B",
+     "text": "The difference from an older project called v86, which emulates an entire computer, is that Unkernel handles system calls directly, with the kernel running as native WebAssembly. That could mean a lighter way to run Linux in the browser for sandboxes and tooling."
+    },
+    {
+     "speaker": "A",
+     "text": "Anthropic also maintains an official GitHub repository for Claude Code plugins, with about fifty-one thousand stars. According to its README, new plugins are now submitted through claude dot ai, and the repository's marketplace list is being reduced to Anthropic's own plugins."
+    },
+    {
+     "speaker": "B",
+     "text": "So it's not a complete list of Claude plugins, and it warns users to make sure they trust a plugin before installing it. Finally, the Agent2Agent repository describes an open protocol for communication and interoperability between opaque agentic applications, so agents from different vendors can work together without custom integrations."
+    }
+   ]
+  },
+  {
+   "title": "Quick hits",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Time for quick hits. The Financial Times reports China has called on AI developers to control extreme risks. The FT also examines why China is worried about AI's threat to encryption."
+    },
+    {
+     "speaker": "B",
+     "text": "The New York Times reports that Meta's AI chief apologized to colleagues for comments about AI and human workers. And separately, Bloomberg Law reports Meta agreed to pay Texas one hundred fifty million dollars over eight years to settle claims tied to the Cambridge Analytica scandal."
+    },
+    {
+     "speaker": "A",
+     "text": "According to a Financial Times poll, big economies are set to withstand AI jobs disruption in twenty twenty-seven. And the FT reports pay for top cybersecurity chiefs has surged fifty percent as AI threats mount."
+    },
+    {
+     "speaker": "B",
+     "text": "Last one: Ars Technica reports that physical AI's big year came with warning signs of a possible slowdown, across work, war and robotics supply chains."
+    }
+   ]
+  },
+  {
+   "title": "What to watch",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "A few open threads from this edition. Latent Space's question about whether Grok 5's benchmark win holds once Claude's refused tasks are dropped is still unresolved."
+    },
+    {
+     "speaker": "B",
+     "text": "The New York Times' reporting on AI agents and the Riemann hypothesis comes with the edition's own caveat about whether the claims hold up. And Alpha School is preparing that London branch for this year."
+    }
+   ]
+  },
+  {
+   "title": "Sign-off",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "That's the Morning Brief. You'll find all the sources for today's stories on the site."
+    },
+    {
+     "speaker": "B",
+     "text": "One thing to be plain about: this show is generated automatically and voiced by AI, so Juno and I are synthetic voices, not real people."
+    },
+    {
+     "speaker": "A",
+     "text": "Thanks for listening, and happy new year."
+    }
+   ]
+  }
+ ],
+ "edition": "2027-01-01-am",
+ "generated_at": "2027-01-01T13:38:23Z",
+ "placeholder": false,
+ "hosts": {
+  "A": "Juno",
+  "B": "Reed"
+ },
+ "words": 1499,
+ "checks": {
+  "numbers_not_in_edition": []
+ }
+}
