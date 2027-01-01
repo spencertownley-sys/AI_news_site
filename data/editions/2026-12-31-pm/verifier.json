@@ -1,0 +1,235 @@
+{
+ "edition": "2026-12-31-pm",
+ "severity": "nit",
+ "checked_at": "2027-01-01T00:37:55Z",
+ "model": "claude-opus-5-5",
+ "mode": "full",
+ "rounds": 2,
+ "counts": {
+  "ok": 13,
+  "nit": 7,
+  "hold": 0
+ },
+ "summary": "Most items are well supported by their linked sources, and the research items and the SpaceXSI, Semafor and ZDNET stories check out. However, the Mooth item lacks a press source and cites unlinked Hacker News discussion, and the River AI item adds figures and a Bluesky attribution that are not in its linked source; both should be held. x During verification 2 item(s) were rewritten and 0 dropped.",
+ "findings": [
+  {
+   "item_id": "2026-12-31-pm-006",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-31-pm-007",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-31-pm-008",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/briefings/exclusive-meta-ai-chief-apologizes-employees-leaked-remarks",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-31-pm-008",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-31-pm-018",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/videos/2026-12-31/why-ai-chip-supply-constraints-may-persist-through-2027-video",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-31-pm-019",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/articles/openai-tesla-run-time-year-end-deadlines",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2026-12-31-pm-006",
+   "severity": "nit",
+   "kind": "link",
+   "claim": "Forbes reports",
+   "note": "The Forbes link returned HTTP 403 and could not be re-fetched. The stored headline still supports every claim in the item.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-31-pm-007",
+   "severity": "nit",
+   "kind": "link",
+   "claim": "Bloomberg reports",
+   "note": "The Bloomberg link returned HTTP 403 and could not be re-fetched. The stored headline still supports the 88K and 1M figures and the November timing.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-31-pm-008",
+   "severity": "nit",
+   "kind": "link",
+   "claim": "The Information reports",
+   "note": "Both links to The Information returned HTTP 403 and could not be re-fetched. The stored headlines still support the apology and the quoted \"stupid or replaceable\".",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-31-pm-017",
+   "severity": "nit",
+   "kind": "attribution",
+   "claim": "Mustafa Suleyman told the Los Angeles Times that software able to make a living and support itself could be much harder to stop.",
+   "note": "The LA Times page says Suleyman issued the warning in an essay on X laying out 15 predictions for 2027, not in remarks to the paper. The 'make a living and support itself' wording is the Times' paraphrase. Better: 'Mustafa Suleyman warned, in an essay on X reported by the Los Angeles Times, ...'",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-31-pm-018",
+   "severity": "nit",
+   "kind": "link",
+   "claim": "AI chip supply constraints may persist through 2027, Sandra Rivera told Bloomberg.",
+   "note": "The Bloomberg link returned HTTP 403, so only the stored headline is available. That headline supports the claim, but not the framing that Rivera 'told Bloomberg', which is inferred from the headline format.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-31-pm-019",
+   "severity": "nit",
+   "kind": "link",
+   "claim": "OpenAI and Tesla ran out of time on year-end deadlines, according to a headline from The Information.",
+   "note": "The Information link returned HTTP 403, so only the stored headline is available. The headline alone supports the item as worded.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2026-12-31-pm-003",
+   "severity": "nit",
+   "kind": "unsupported",
+   "claim": "A very large open-weight base model",
+   "note": "SiliconANGLE says River 'open-sourced' the model and that 'the code for River-1-Base is available on Hugging Face'. It does not explicitly say the weights were released. Consider 'open-source' to match the source.",
+   "origin": "model"
+  }
+ ],
+ "repairs": [
+  {
+   "item_id": "2026-12-31-pm-002",
+   "action": "moved out of The News",
+   "reason": "This is a News (top) item, but its only linked source is mooth.ai, the company's own write-up (headline only). No news organisation's report is linked."
+  },
+  {
+   "item_id": "2026-12-31-pm-002",
+   "action": "rewritten",
+   "reason": "The linked mooth.ai source does not mention Hacker News. The HN discussion appears only in a social post that was collected but not linked to this item."
+  },
+  {
+   "item_id": "2026-12-31-pm-003",
+   "action": "rewritten",
+   "reason": "The linked SiliconANGLE source gives only the 2.66 trillion total parameters. It gives no active-parameter count and no context length. These figures appear only in a river.ai headline that is not linked to this item.; No Bluesky source is linked to this item. SiliconANGLE does say it is a base model, but the attribution to Tim Kellogg on Bluesky has no linked support."
+  }
+ ],
+ "links": {
+  "https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://spacexsi.com/news/grok-5": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://simonwillison.net/2026/Dec/31/grok-5-river-1": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://artificialanalysis.ai/articles/grok-5": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://siliconangle.com/2026/12/31/river-ai-releases-cutting-edge-river-1-base-model-developed-in-60-days": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://semafor.com/article/12/31/2026/ai-labs-hire-outside-safety-auditors-under-white-house-accord": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://zdnet.com/innovation/new-york-state-ai-regulation-raise-act-goes-into-effect": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://bloomberg.com/news/articles/2026-12-31/nvidia-backed-startup-wins-fcc-approval-for-orbital-data-centers": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://theinformation.com/briefings/exclusive-meta-ai-chief-apologizes-employees-leaked-remarks": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://theinformation.com/": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://marktechpost.com/2026/12/31/cmu-latent-space-programming-minimax-h3": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.48633": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.48821": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/tencent/weknora": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/microsoft/ai-agents-for-beginners": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/sunmodza/picgrep": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://thezvi.substack.com/p/ai-201-deepmind-hacked": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://latimes.com/business/story/2026-12-31/mustafa-suleyman-of-microsoft-ai-said-ai-has-to-be-kept-from-earning-in-his-predictions-for-2027": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bloomberg.com/news/videos/2026-12-31/why-ai-chip-supply-constraints-may-persist-through-2027-video": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://theinformation.com/articles/openai-tesla-run-time-year-end-deadlines": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it": {
+   "link": "ok",
+   "note": ""
+  }
+ }
+}

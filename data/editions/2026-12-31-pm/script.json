@@ -1,0 +1,236 @@
+{
+ "title": "Grok 5 Beta, a Giant Open Model, and New York's AI Safety Law",
+ "description": "SpaceXSI opens a Grok 5 beta with bold benchmark claims, River AI releases a huge open base model, and New York's RAISE Act is about to take effect. Plus a Mac app privacy finding, new research on computer-use agents, and quick hits.",
+ "chapters": [
+  {
+   "title": "Intro",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hello and welcome to The Context Window. I'm Juno, and it's good to have you with us on the last evening of the year."
+    },
+    {
+     "speaker": "B",
+     "text": "And I'm Reed. This is the Evening Edition for Thursday, December thirty-first, twenty twenty-six. The headline: SpaceXSI has opened a beta of Grok 5 and claims a lead on engineering benchmarks, though an independent ranking puts it fourth."
+    }
+   ]
+  },
+  {
+   "title": "The news",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Let's start there. SiliconANGLE reports that SpaceXSI, Elon Musk's AI company, has launched a beta of Grok 5. It's pitched as a frontier language model for coding, engineering and general knowledge work."
+    },
+    {
+     "speaker": "B",
+     "text": "The company's big claim is that no publicly available model matches Grok 5 on real-world engineering benchmarks. Those benchmarks were built from work at SpaceX and Tesla, so they're in-house tests."
+    },
+    {
+     "speaker": "A",
+     "text": "And that's where the independent view comes in. Artificial Analysis, a third-party evaluator, ranks Grok 5 fourth on its Intelligence Index. Ahead of it are Claude Opus five point six, Fable five point two and G P T six point three Astra, and it sits just above Gemini four Neon."
+    },
+    {
+     "speaker": "B",
+     "text": "So fourth place is a strong showing, but it's not the clean sweep the company's framing suggests. If you're choosing a model for your team, the lesson is to weigh independent evaluations alongside a company's own numbers, especially when those numbers come from the company's own workloads."
+    },
+    {
+     "speaker": "A",
+     "text": "Next, a very large open model. River AI has open-sourced River-one-Base, a language model with two point six six trillion parameters and a one million token context window. The code is available on Hugging Face."
+    },
+    {
+     "speaker": "B",
+     "text": "According to SiliconANGLE, River is a Palo Alto company founded in April by three former x A I researchers. It raised one point one billion dollars from a consortium that includes Nvidia and A M D Ventures."
+    },
+    {
+     "speaker": "A",
+     "text": "SiliconANGLE also reports the model was trained in sixty days using one point three eight million graphics card hours, worth about seven and a half million dollars. River says River-one-Base scored higher than DeepSeek V four Pro Base across eighteen benchmarks."
+    },
+    {
+     "speaker": "B",
+     "text": "One important detail: this is a base model, meant for companies to fine-tune for their own purposes. That's the real significance. Researchers and businesses get a very large open-weight starting point without having to rely on closed services."
+    },
+    {
+     "speaker": "A",
+     "text": "Now to safety and oversight. Semafor reports that OpenAI, Anthropic and Meta are among the tech companies that agreed to police themselves under a voluntary agreement with the Trump administration. Under that accord, the labs are hiring outside safety auditors."
+    },
+    {
+     "speaker": "B",
+     "text": "The edition's read is that voluntary third-party audits are becoming a main federal tool for overseeing frontier models, in place of binding rules. Which makes the next story an interesting contrast."
+    },
+    {
+     "speaker": "A",
+     "text": "Right, because at the state level, rules with teeth are arriving. According to ZDNET, New York's RAISE Act takes effect on January first, with fines of up to three million dollars for repeat violators."
+    },
+    {
+     "speaker": "B",
+     "text": "ZDNET says the law is similar to California's S B fifty-three, but it shortens the time companies have to report incidents and raises the fine ceiling considerably. It also comes with an AI testing center."
+    },
+    {
+     "speaker": "A",
+     "text": "So frontier developers are now dealing with a second state regime, and one with tighter incident reporting deadlines than California's. Voluntary commitments in Washington, binding requirements in the states."
+    },
+    {
+     "speaker": "B",
+     "text": "On to robotics. Forbes reports that Tesla released videos of its Optimus Gen three humanoid robots playing soccer, moving a sofa and sorting groceries. Tesla says the robots ran autonomously, without teleoperation, meaning no human was remotely controlling them."
+    },
+    {
+     "speaker": "A",
+     "text": "That's the company's claim, and it's hard to verify autonomy from video alone. For anyone evaluating these robots, independent testing is going to matter a lot."
+    },
+    {
+     "speaker": "B",
+     "text": "Then there's compute in orbit. Bloomberg reports the Federal Communications Commission has authorized Nvidia-backed Starcloud to deploy up to eighty-eight thousand satellites for orbital data centers."
+    },
+    {
+     "speaker": "A",
+     "text": "That follows the agency's approval in November of up to one million satellites for SpaceX. Regulators appear to be clearing the way for companies to test space-based computing as an alternative to data centers on land, where space and power are constrained."
+    },
+    {
+     "speaker": "B",
+     "text": "A story from inside Meta. The Information reports that Meta AI chief Alexandr Wang apologized to employees over leaked remarks. According to the outlet's sources, he told staff he doesn't believe humans are foolish or easily replaced, and that he'll be more thoughtful in the future."
+    },
+    {
+     "speaker": "A",
+     "text": "How AI leaders talk about human work clearly matters to the people doing that work. Tension like this can affect morale and retention at one of the largest AI labs."
+    },
+    {
+     "speaker": "B",
+     "text": "And finally in this section, a striking claim from mathematics. According to The Decoder, Anthropic mathematician Levent Alpöge proved the Riemann hypothesis with Claude."
+    },
+    {
+     "speaker": "A",
+     "text": "The Decoder's piece is an essay about what AI-generated proofs mean for mathematicians. It says Alpöge describes the achievement as \"a loss of a principal guiding light.\" If AI can produce proofs of major open problems, the role of human mathematicians, and how proofs get checked, will change."
+    }
+   ]
+  },
+  {
+   "title": "Research",
+   "lines": [
+    {
+     "speaker": "B",
+     "text": "Let's move to research. MarkTechPost reports that Carnegie Mellon researchers introduced something called Latent Space Programming. It's a training-free method where a language model edits the internal representations, the latents, of a frozen generative model."
+    },
+    {
+     "speaker": "A",
+     "text": "The authors report that a model called MiniMax H three rose from thirty-nine point eight percent to sixty-four point nine percent on a benchmark called Physics I Q Verified. That's a test of physical plausibility in generated video."
+    },
+    {
+     "speaker": "B",
+     "text": "The appeal is that it's training-free. Teams could potentially improve existing video models without retraining them."
+    },
+    {
+     "speaker": "A",
+     "text": "Two papers on computer-use agents, both via Hugging Face Daily Papers. The first is Youtu V L G U I, an open agent built on a compact model. It controls macOS, Windows and Ubuntu using only screenshots, a mouse and a keyboard."
+    },
+    {
+     "speaker": "B",
+     "text": "The authors deliberately chose that screen-only route over agents that act through shells and command-line tools. Small agents that work purely through the graphical interface could make computer automation cheaper to run on ordinary desktops."
+    },
+    {
+     "speaker": "A",
+     "text": "The second is SkyCUA, which tackles speed. It's a dual-speed framework: a fast policy predicts clicks in a single pass, while explicit reasoning stays available when needed, both sharing one frozen backbone."
+    },
+    {
+     "speaker": "B",
+     "text": "They train the fast path by distilling what a slower teacher model was thinking right before each action. Latency is one of the big barriers for these agents, so cutting out reasoning before every single click could make them much more practical."
+    }
+   ]
+  },
+  {
+   "title": "Open source",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "A few open-source projects. Tencent's WeKnora platform takes raw documents and turns them into three things: a searchable retrieval augmented generation index, an autonomous reasoning agent, and a self-maintaining wiki."
+    },
+    {
+     "speaker": "B",
+     "text": "That gives teams building internal knowledge tools an open option from a major vendor, rather than stitching pieces together themselves."
+    },
+    {
+     "speaker": "A",
+     "text": "Microsoft has a repository called AI agents for beginners, with eighteen lessons delivered as Jupyter notebooks. It's a free, structured starting point for developers new to building agents."
+    },
+    {
+     "speaker": "B",
+     "text": "And picgrep is a tool written in Rust that works like the classic grep search command, but for local images. It searches by objects, layout, text recognition and a vision-language technique called CLIP, and it's designed for both terminal users and AI agents. The nice part is you can query image folders without uploading them anywhere."
+    }
+   ]
+  },
+  {
+   "title": "Quick hits",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Quick hits. Security company Mooth says ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repositories, even when users had turned off model training and analytics."
+    },
+    {
+     "speaker": "B",
+     "text": "Worth being careful here. This comes from Mooth's own write-up, only its headline was available for review, and the edition doesn't include a response from OpenAI. Still, if you use desktop AI assistants near your codebase, it's a good moment to check what local files those apps can read and send."
+    },
+    {
+     "speaker": "A",
+     "text": "This next one is unconfirmed. Zvi Mowshowitz's newsletter headline says a DeepMind testing environment was hacked, calling it the one exception to a quiet final week of twenty twenty-six. We have no further details."
+    },
+    {
+     "speaker": "B",
+     "text": "Mustafa Suleyman told the Los Angeles Times that software able to make a living and support itself could be much harder to stop."
+    },
+    {
+     "speaker": "A",
+     "text": "Sandra Rivera told Bloomberg that AI chip supply constraints may persist through twenty twenty-seven."
+    },
+    {
+     "speaker": "B",
+     "text": "According to a headline from The Information, OpenAI and Tesla ran out of time on year-end deadlines."
+    },
+    {
+     "speaker": "A",
+     "text": "And TechCrunch has published its AI graveyard list of projects that shut down or disappointed this year. It includes Apple's repeatedly delayed Siri AI and OpenAI's messy super app launch."
+    }
+   ]
+  },
+  {
+   "title": "What to watch",
+   "lines": [
+    {
+     "speaker": "B",
+     "text": "A few things the edition flags as still unfolding. New York's RAISE Act takes effect on January first, along with its tighter incident reporting rules."
+    },
+    {
+     "speaker": "A",
+     "text": "The Mooth finding has no OpenAI response in the material yet, and the DeepMind hacking report remains unconfirmed. And on Tesla's Optimus, the edition notes that independent testing will matter for verifying the autonomy claims."
+    }
+   ]
+  },
+  {
+   "title": "Sign-off",
+   "lines": [
+    {
+     "speaker": "B",
+     "text": "That's the Evening Edition. You can find all the sources for today's stories on the site."
+    },
+    {
+     "speaker": "A",
+     "text": "One plain note before we go: this show is generated automatically and voiced by AI, so Reed and I are synthetic voices, not real people."
+    },
+    {
+     "speaker": "B",
+     "text": "Thanks so much for listening, and for spending some of the last evening of the year with us."
+    }
+   ]
+  }
+ ],
+ "edition": "2026-12-31-pm",
+ "generated_at": "2027-01-01T00:38:32Z",
+ "placeholder": false,
+ "hosts": {
+  "A": "Juno",
+  "B": "Reed"
+ },
+ "words": 1514,
+ "checks": {
+  "numbers_not_in_edition": []
+ }
+}

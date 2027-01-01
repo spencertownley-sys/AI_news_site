@@ -1,0 +1,157 @@
+{
+ "edition": "2026-12-31-pm",
+ "collected_at": "2027-01-01T00:36:09Z",
+ "total": 287,
+ "collectors": [
+  {
+   "collector": "lab_blogs",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "notes": [],
+   "seconds": 37.2
+  },
+  {
+   "collector": "press_rss",
+   "ok": true,
+   "count": 38,
+   "error": "",
+   "notes": [
+    "VentureBeat: feed failed (HTTP 429 for https://venturebeat.com/category/ai/feed/)"
+   ],
+   "seconds": 52.8
+  },
+  {
+   "collector": "arxiv",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "notes": [
+    "0 newly announced papers, 0 match the watchlists"
+   ],
+   "seconds": 30.2
+  },
+  {
+   "collector": "hf_papers",
+   "ok": true,
+   "count": 25,
+   "error": "",
+   "notes": [
+    "2027-01-01: HTTP 400 for https://huggingface.co/api/daily_papers?date=2027-01-01&limit=100"
+   ],
+   "seconds": 3.0
+  },
+  {
+   "collector": "github_trending",
+   "ok": true,
+   "count": 30,
+   "error": "",
+   "notes": [],
+   "seconds": 28.2
+  },
+  {
+   "collector": "hf_spaces",
+   "ok": true,
+   "count": 15,
+   "error": "",
+   "notes": [],
+   "seconds": 1.3
+  },
+  {
+   "collector": "hn",
+   "ok": true,
+   "count": 12,
+   "error": "",
+   "notes": [],
+   "seconds": 1.8
+  },
+  {
+   "collector": "reddit",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "notes": [
+    "r/LocalLLaMA/hot: HTTP 403 for https://www.reddit.com/r/LocalLLaMA/hot.json?limit=50&raw_json=1",
+    "r/LocalLLaMA/new: HTTP 403 for https://www.reddit.com/r/LocalLLaMA/new.json?limit=50&raw_json=1",
+    "Reddit is refusing this network (HTTP 403/429); skipping the remaining subreddits. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use the OAuth API (see .env.example)."
+   ],
+   "seconds": 3.3
+  },
+  {
+   "collector": "bluesky",
+   "ok": true,
+   "count": 25,
+   "error": "",
+   "notes": [],
+   "seconds": 32.1
+  },
+  {
+   "collector": "threads",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "notes": [
+    "THREADS_ACCESS_TOKEN is not set; skipping Threads."
+   ],
+   "seconds": 1.2
+  },
+  {
+   "collector": "youtube",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "notes": [],
+   "seconds": 11.3
+  },
+  {
+   "collector": "podcasts",
+   "ok": true,
+   "count": 9,
+   "error": "",
+   "notes": [],
+   "seconds": 19.1
+  },
+  {
+   "collector": "mastodon",
+   "ok": true,
+   "count": 35,
+   "error": "",
+   "notes": [],
+   "seconds": 32.6
+  },
+  {
+   "collector": "ainews",
+   "ok": true,
+   "count": 87,
+   "error": "",
+   "notes": [],
+   "seconds": 2.9
+  },
+  {
+   "collector": "techmeme",
+   "ok": true,
+   "count": 11,
+   "error": "",
+   "notes": [],
+   "seconds": 3.7
+  },
+  {
+   "collector": "sec_filings",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "notes": [
+    "SEC EDGAR refused the request (HTTP 403). It asks for a User-Agent with a contact address: set SEC_USER_AGENT, for example 'The Context Window you@example.com' (see .env.example)."
+   ],
+   "seconds": 1.2
+  },
+  {
+   "collector": "policy",
+   "ok": true,
+   "count": 0,
+   "error": "",
+   "notes": [],
+   "seconds": 17.7
+  }
+ ]
+}

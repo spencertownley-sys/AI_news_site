@@ -1,0 +1,257 @@
+{
+ "id": "2026-12-31-pm",
+ "kind": "pm",
+ "label": "Evening Edition",
+ "date": "2026-12-31",
+ "title": "Evening Edition · Thursday, December 31, 2026",
+ "headline": "SpaceXSI opens Grok 5 beta, claiming a lead on engineering benchmarks",
+ "published_at": "2027-01-01T00:42:09Z",
+ "window": {
+  "start": "2026-12-31T12:35:16Z",
+  "end": "2027-01-01T00:35:16Z"
+ },
+ "status": "published",
+ "mode": "full",
+ "sixty_second_read": [
+  "SpaceXSI launched a beta of Grok 5 and says no public model matches it on SpaceX and Tesla engineering tests, while Artificial Analysis ranks it fourth.",
+  "Security company Mooth says ChatGPT's Mac app sent OpenAI uncommitted code and untracked Git files even with training and analytics disabled.",
+  "River AI, founded by former xAI researchers, open-sourced River-1-Base, a 2.66-trillion-parameter model with a 1M-token context window.",
+  "OpenAI, Anthropic and Meta are among companies hiring outside safety auditors under a voluntary White House accord, Semafor reports.",
+  "New York's RAISE Act AI safety law takes effect on Jan. 1, with fines up to $3M for repeat violators, according to ZDNET."
+ ],
+ "sections": [
+  {
+   "key": "top",
+   "title": "The News",
+   "item_ids": [
+    "2026-12-31-pm-001",
+    "2026-12-31-pm-003",
+    "2026-12-31-pm-004",
+    "2026-12-31-pm-005",
+    "2026-12-31-pm-006",
+    "2026-12-31-pm-007",
+    "2026-12-31-pm-008",
+    "2026-12-31-pm-009"
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "item_ids": [
+    "2026-12-31-pm-010",
+    "2026-12-31-pm-011",
+    "2026-12-31-pm-012"
+   ]
+  },
+  {
+   "key": "projects",
+   "title": "Projects & Open Source",
+   "item_ids": [
+    "2026-12-31-pm-013",
+    "2026-12-31-pm-014",
+    "2026-12-31-pm-015"
+   ]
+  },
+  {
+   "key": "quick",
+   "title": "Quick Hits",
+   "item_ids": [
+    "2026-12-31-pm-002",
+    "2026-12-31-pm-016",
+    "2026-12-31-pm-017",
+    "2026-12-31-pm-018",
+    "2026-12-31-pm-019",
+    "2026-12-31-pm-020"
+   ]
+  }
+ ],
+ "podcast": {
+  "status": "ready",
+  "reason": "",
+  "audio_url": "https://github.com/spencertownley-sys/AI_news_site/releases/download/audio-2026-12/2026-12-31-pm.mp3",
+  "duration_seconds": 643.9,
+  "bytes": 3869915,
+  "title": "Evening Edition, Thursday, December 31, 2026: Grok 5 Beta, a Giant Open Model, and New York's AI Safety Law",
+  "description": "SpaceXSI opens a Grok 5 beta with bold benchmark claims, River AI releases a huge open base model, and New York's RAISE Act is about to take effect. Plus a Mac app privacy finding, new research on computer-use agents, and quick hits.",
+  "chapters": [
+   {
+    "start": 0.0,
+    "title": "Intro"
+   },
+   {
+    "start": 28.5,
+    "title": "The news"
+   },
+   {
+    "start": 347.7,
+    "title": "Research"
+   },
+   {
+    "start": 450.8,
+    "title": "Open source"
+   },
+   {
+    "start": 509.4,
+    "title": "Quick hits"
+   },
+   {
+    "start": 593.1,
+    "title": "What to watch"
+   },
+   {
+    "start": 619.5,
+    "title": "Sign-off"
+   }
+  ],
+  "generated_at": "2027-01-01T00:42:09Z",
+  "placeholder": false,
+  "provider": "kokoro",
+  "model": "Kokoro-82M",
+  "voices": {
+   "A": "af_heart",
+   "B": "am_michael"
+  }
+ },
+ "verifier": {
+  "severity": "nit",
+  "summary": "Most items are well supported by their linked sources, and the research items and the SpaceXSI, Semafor and ZDNET stories check out. However, the Mooth item lacks a press source and cites unlinked Hacker News discussion, and the River AI item adds figures and a Bluesky attribution that are not in its linked source; both should be held. x During verification 2 item(s) were rewritten and 0 dropped.",
+  "counts": {
+   "ok": 13,
+   "nit": 7,
+   "hold": 0
+  },
+  "notes": [
+   "Item 006: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 007: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 008: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 008: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 018: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 019: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 006: [nit/link] The Forbes link returned HTTP 403 and could not be re-fetched. The stored headline still supports every claim in the item.",
+   "Item 007: [nit/link] The Bloomberg link returned HTTP 403 and could not be re-fetched. The stored headline still supports the 88K and 1M figures and the November timing.",
+   "Item 008: [nit/link] Both links to The Information returned HTTP 403 and could not be re-fetched. The stored headlines still support the apology and the quoted \"stupid or replaceable\".",
+   "Item 017: [nit/attribution] The LA Times page says Suleyman issued the warning in an essay on X laying out 15 predictions for 2027, not in remarks to the paper. The 'make a living and support itself' wording is the Times' paraphrase. Better…",
+   "Item 018: [nit/link] The Bloomberg link returned HTTP 403, so only the stored headline is available. That headline supports the claim, but not the framing that Rivera 'told Bloomberg', which is inferred from the headline format.",
+   "Item 019: [nit/link] The Information link returned HTTP 403, so only the stored headline is available. The headline alone supports the item as worded.",
+   "Item 003: [nit/unsupported] SiliconANGLE says River 'open-sourced' the model and that 'the code for River-1-Base is available on Hugging Face'. It does not explicitly say the weights were released. Consider 'open-source' to match the source."
+  ]
+ },
+ "stats": {
+  "collected": 287,
+  "clusters": 247,
+  "sources": {
+   "lab_blogs": 0,
+   "press_rss": 38,
+   "arxiv": 0,
+   "hf_papers": 25,
+   "github_trending": 30,
+   "hf_spaces": 15,
+   "hn": 12,
+   "reddit": 0,
+   "bluesky": 25,
+   "threads": 0,
+   "youtube": 0,
+   "podcasts": 9,
+   "mastodon": 35,
+   "ainews": 87,
+   "techmeme": 11,
+   "sec_filings": 0,
+   "policy": 0
+  },
+  "gaps": [
+   "lab_blogs",
+   "arxiv",
+   "reddit",
+   "threads",
+   "youtube",
+   "sec_filings",
+   "policy"
+  ],
+  "errors": {}
+ },
+ "cost": {
+  "anthropic_usd": 0.62,
+  "elevenlabs_usd": 0.0,
+  "total_usd": 0.62
+ },
+ "hype": [
+  {
+   "title": "Filing: US utility Xcel Energy signs a 20-year deal to power an unnamed hyperscaler's data center, with an ~$8B investment and ~4.4GW of…",
+   "url": "https://reuters.com/markets/commodities/xcel-energy-signs-ai-data-center-power-deal-with-hyperscaler-invest-8-billion-2026-12-31",
+   "publisher": "Reuters",
+   "signals": {
+    "news_outlets": 98,
+    "social_posts": 12,
+    "x_posts": 95,
+    "linkedin_posts": 2
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "Grok 5 and River-1-Base",
+   "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
+   "publisher": "Simon Willison's Weblog",
+   "signals": {
+    "news_outlets": 8,
+    "social_posts": 1,
+    "social_engagement": 131,
+    "x_posts": 78,
+    "hn_points": 509,
+    "hn_comments": 120
+   },
+   "discussion_url": "https://news.ycombinator.com/item?id=51136885"
+  },
+  {
+   "title": "Researcher says Claude Desktop loaded third-party fraud tracker Sift Science under an Anthropic domain, and Sift received plaintext private…",
+   "url": "https://x.com/davidrbellamy/status/2138458339247833340",
+   "publisher": "@davidrbellamy",
+   "signals": {
+    "news_outlets": 13,
+    "social_posts": 1,
+    "social_engagement": 13,
+    "mastodon_shares": 39,
+    "x_posts": 56,
+    "linkedin_posts": 1
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "Security company Mooth: ChatGPT's Mac app sent OpenAI uncommitted code and untracked files from Git repos, even when users disabled model…",
+   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+   "publisher": "mooth.ai",
+   "signals": {
+    "news_outlets": 5,
+    "social_posts": 1,
+    "social_engagement": 2,
+    "mastodon_shares": 1,
+    "x_posts": 31,
+    "hn_points": 1281,
+    "hn_comments": 457
+   },
+   "discussion_url": "https://news.ycombinator.com/item?id=51133672"
+  },
+  {
+   "title": "Tesla shows videos of Optimus Gen 3 humanoid robots playing soccer, moving a sofa, and sorting groceries, and says they ran autonomously…",
+   "url": "https://forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries",
+   "publisher": "forbes.com",
+   "signals": {
+    "news_outlets": 10,
+    "social_posts": 8,
+    "x_posts": 34
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "Car buyers are increasingly turning to AI agents from companies like CarEdge to negotiate with car dealers, whose usual sales tactics don't…",
+   "url": "https://wsj.com/business/retail/americas-car-dealers-have-finally-run-into-a-negotiator-they-cant-wear-down-172b8bab?st=TKvJPE&reflink=desktopwebshare_permalink",
+   "publisher": "Wall Street Journal",
+   "signals": {
+    "news_outlets": 4,
+    "social_posts": 1,
+    "x_posts": 16,
+    "linkedin_posts": 3
+   },
+   "discussion_url": ""
+  }
+ ]
+}
