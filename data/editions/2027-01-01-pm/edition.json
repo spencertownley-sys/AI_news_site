@@ -1,0 +1,252 @@
+{
+ "id": "2027-01-01-pm",
+ "kind": "pm",
+ "label": "Evening Edition",
+ "date": "2027-01-01",
+ "title": "Evening Edition · Friday, January 1, 2027",
+ "headline": "Anthropic says it mistakenly sent Claude chat titles and location data to Sift",
+ "published_at": "2027-01-02T00:41:42Z",
+ "window": {
+  "start": "2027-01-01T12:34:49Z",
+  "end": "2027-01-02T00:34:49Z"
+ },
+ "status": "published",
+ "mode": "full",
+ "sixty_second_read": [
+  "Anthropic says it shared Claude chat, project and artifact titles with fraud-prevention vendor Sift from June 2024 to December 2026, plus mobile location data in some cases.",
+  "Hakeem Jeffries has called for a pause on advanced AI model development, according to the Financial Times.",
+  "AI notetaking startup Plaud says an unauthorized actor accessed some customers' recordings, transcriptions and AI summaries.",
+  "Arcee has released two open-weight base models, the 426B-parameter Neo-Flash and the 206B-parameter Neo-Lite.",
+  "China's draft AI bill includes measures against extreme risks such as models escaping human control, The Guardian reports."
+ ],
+ "sections": [
+  {
+   "key": "top",
+   "title": "The News",
+   "item_ids": [
+    "2027-01-01-pm-001",
+    "2027-01-01-pm-002",
+    "2027-01-01-pm-003",
+    "2027-01-01-pm-005",
+    "2027-01-01-pm-006",
+    "2027-01-01-pm-007",
+    "2027-01-01-pm-008"
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "item_ids": [
+    "2027-01-01-pm-009",
+    "2027-01-01-pm-010",
+    "2027-01-01-pm-011"
+   ]
+  },
+  {
+   "key": "projects",
+   "title": "Projects & Open Source",
+   "item_ids": [
+    "2027-01-01-pm-012",
+    "2027-01-01-pm-013",
+    "2027-01-01-pm-014"
+   ]
+  },
+  {
+   "key": "quick",
+   "title": "Quick Hits",
+   "item_ids": [
+    "2027-01-01-pm-004",
+    "2027-01-01-pm-015",
+    "2027-01-01-pm-016",
+    "2027-01-01-pm-017"
+   ]
+  }
+ ],
+ "podcast": {
+  "status": "ready",
+  "reason": "",
+  "audio_url": "https://github.com/spencertownley-sys/AI_news_site/releases/download/audio-2027-01/2027-01-01-pm.mp3",
+  "duration_seconds": 594.1,
+  "bytes": 3570978,
+  "title": "Evening Edition, Friday, January 1, 2027: Claude Data Sent to Sift, a Call to Pause AI, and the Plaud Breach",
+  "description": "Anthropic says it mistakenly shared Claude chat titles and some location data with fraud vendor Sift, while Hakeem Jeffries reportedly calls for a pause on advanced AI. Plus the Plaud breach, holiday cyberattacks, China's draft AI bill, new open models and research.",
+  "chapters": [
+   {
+    "start": 0.0,
+    "title": "Intro"
+   },
+   {
+    "start": 24.6,
+    "title": "The news"
+   },
+   {
+    "start": 104.4,
+    "title": "Policy"
+   },
+   {
+    "start": 212.1,
+    "title": "Security"
+   },
+   {
+    "start": 292.6,
+    "title": "Models"
+   },
+   {
+    "start": 364.9,
+    "title": "Research"
+   },
+   {
+    "start": 445.8,
+    "title": "Open source"
+   },
+   {
+    "start": 501.6,
+    "title": "Quick hits"
+   },
+   {
+    "start": 546.9,
+    "title": "What to watch"
+   },
+   {
+    "start": 570.2,
+    "title": "Sign-off"
+   }
+  ],
+  "generated_at": "2027-01-02T00:41:41Z",
+  "placeholder": false,
+  "provider": "kokoro",
+  "model": "Kokoro-82M",
+  "voices": {
+   "A": "af_heart",
+   "B": "am_michael"
+  }
+ },
+ "verifier": {
+  "severity": "nit",
+  "summary": "Eleven of the twelve items are well supported by their linked sources, with numbers and quotes matching the stored text or fetched pages. One News item (Arcee) rests only on the company's own announcement and needs a press source before publication. All five items are well supported by their linked sources, and every number, name and attribution checks out. The only issue is a minor wording nit in the gstack title, which implies newly added features. During verification 0 item(s) were rewritten and 0 dropped.",
+  "counts": {
+   "ok": 14,
+   "nit": 3,
+   "hold": 0
+  },
+  "notes": [
+   "Item 001: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 001: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 002: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 002: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 014: [nit/other] The source is the repository's own description, which says gstack offers review, QA, a destructive-command guard and PRs that carry their own evidence. Nothing in it says these features were newly added, so \"adds\"…"
+  ]
+ },
+ "stats": {
+  "collected": 264,
+  "clusters": 230,
+  "sources": {
+   "lab_blogs": 0,
+   "press_rss": 24,
+   "arxiv": 0,
+   "hf_papers": 25,
+   "github_trending": 30,
+   "hf_spaces": 15,
+   "hn": 11,
+   "reddit": 0,
+   "bluesky": 26,
+   "threads": 0,
+   "youtube": 0,
+   "podcasts": 4,
+   "mastodon": 45,
+   "ainews": 72,
+   "techmeme": 12,
+   "sec_filings": 0,
+   "policy": 0
+  },
+  "gaps": [
+   "lab_blogs",
+   "arxiv",
+   "reddit",
+   "threads",
+   "youtube",
+   "sec_filings",
+   "policy"
+  ],
+  "errors": {}
+ },
+ "cost": {
+  "anthropic_usd": 0.49,
+  "elevenlabs_usd": 0.0,
+  "total_usd": 0.49
+ },
+ "hype": [
+  {
+   "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+   "url": "https://theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+   "publisher": "The Verge",
+   "signals": {
+    "news_outlets": 26,
+    "social_posts": 2,
+    "social_engagement": 53,
+    "mastodon_shares": 243,
+    "x_posts": 89,
+    "hn_points": 57,
+    "hn_comments": 12
+   },
+   "discussion_url": "https://news.ycombinator.com/item?id=51149095"
+  },
+  {
+   "title": "Some US data center developers are offering cash payments and “rebates” to residents to back their projects, as well as hiring “local…",
+   "url": "https://ft.com/content/84b9f1f5-aef7-4928-aee5-cdf6ecde97e5",
+   "publisher": "Financial Times",
+   "signals": {
+    "news_outlets": 21,
+    "social_posts": 11,
+    "x_posts": 75,
+    "linkedin_posts": 1
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "A look at state tech laws taking effect in January, including on data centers and OS-level age checks in California and on AI safety and…",
+   "url": "https://theverge.com/policy/1062472/state-tech-ai-laws-2027",
+   "publisher": "The Verge",
+   "signals": {
+    "news_outlets": 12,
+    "social_posts": 1,
+    "social_engagement": 88,
+    "x_posts": 20
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+   "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic",
+   "publisher": "The Decoder",
+   "signals": {
+    "news_outlets": 15,
+    "x_posts": 70,
+    "linkedin_posts": 3
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "2027 will be the year of the AI backlash",
+   "url": "https://siliconangle.com/2027/01/01/2027-will-be-the-year-of-the-ai-backlash",
+   "publisher": "SiliconANGLE",
+   "signals": {
+    "news_outlets": 8,
+    "social_posts": 1,
+    "x_posts": 18
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "A draft for China's new AI law says “critical AI”, or systems that serve a foundational role across multiple industries, will be controlled…",
+   "url": "https://apnews.com/article/china-proposal-ai-regulations-law-security-e34d158cbfe2de7c2b17d6243a0eba77",
+   "publisher": "Associated Press",
+   "signals": {
+    "news_outlets": 9,
+    "social_posts": 1,
+    "x_posts": 17
+   },
+   "discussion_url": ""
+  }
+ ]
+}

@@ -1,0 +1,247 @@
+{
+ "title": "Claude Data Sent to Sift, a Call to Pause AI, and the Plaud Breach",
+ "description": "Anthropic says it mistakenly shared Claude chat titles and some location data with fraud vendor Sift, while Hakeem Jeffries reportedly calls for a pause on advanced AI. Plus the Plaud breach, holiday cyberattacks, China's draft AI bill, new open models and research.",
+ "chapters": [
+  {
+   "title": "Intro",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Hello and welcome to The Context Window. I'm Juno."
+    },
+    {
+     "speaker": "B",
+     "text": "And I'm Reed. This is the Evening Edition for Friday, January first, twenty twenty-seven. The headline: Anthropic says it mistakenly sent Claude chat titles, and in some cases location data, to a fraud prevention company called Sift."
+    }
+   ]
+  },
+  {
+   "title": "The news",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Let's start there. According to Anthropic's own support post, the company shared the titles of Claude chats, projects and artifacts with Sift, a fraud prevention platform. That ran from June twenty twenty-four all the way to December twenty twenty-six."
+    },
+    {
+     "speaker": "B",
+     "text": "And it wasn't only titles. Anthropic says mobile location data was included in some cases. Engadget reports the data also covered page addresses and device locations from various Claude apps."
+    },
+    {
+     "speaker": "A",
+     "text": "The company isn't defending it. The Verge reports Anthropic wrote that Sift doesn't need all this data, and, in its words, \"we shouldn't have sent it.\" Bloomberg reports the company apologized."
+    },
+    {
+     "speaker": "B",
+     "text": "Why does this matter beyond one vendor relationship? Chat titles can say a lot. They often summarize what someone was asking about, so for people and businesses using Claude, this is a concrete case of conversation metadata flowing to a third party."
+    },
+    {
+     "speaker": "A",
+     "text": "Right, and the edition's read is that it may prompt closer scrutiny of how AI vendors share data generally. If you use any AI assistant at work, it's a reasonable moment to ask what gets passed along to outside services, and why."
+    },
+    {
+     "speaker": "B",
+     "text": "The Information also covered the story, so this has had wide attention from several outlets today."
+    }
+   ]
+  },
+  {
+   "title": "Policy",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Now to Washington. The Financial Times reports that Hakeem Jeffries has called for a pause on advanced AI models."
+    },
+    {
+     "speaker": "B",
+     "text": "A Techmeme summary describes him as the incoming House Speaker, and says the pause would last until, roughly, the safety of the American people and humanity can be put at the center. That's reported, so we're attributing it to the Financial Times and that summary."
+    },
+    {
+     "speaker": "A",
+     "text": "The significance, as the edition puts it, is that a call for a development pause from a senior congressional leader signals restrictions on frontier model work are entering mainstream political debate in the United States."
+    },
+    {
+     "speaker": "B",
+     "text": "There's some context around it, too. A SiliconANGLE column argues that twenty twenty-seven will be the year of an AI backlash. That's an opinion piece, but it fits the mood of today's news."
+    },
+    {
+     "speaker": "A",
+     "text": "Meanwhile, the states. Fifteen state lawmakers told The Guardian that lobbying is intensifying as states propose more AI bills, while the Trump administration stays hands-off."
+    },
+    {
+     "speaker": "B",
+     "text": "The Guardian's report describes billboards paid for by Chamber of Progress in the summer of twenty twenty-five, urging Governor Gavin Newsom against a bill called S B seven. The takeaway is that with federal action limited, state fights are shaping the rules AI companies actually operate under."
+    },
+    {
+     "speaker": "A",
+     "text": "And one more policy story, from China. The Guardian reports China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous cyber-attacks."
+    },
+    {
+     "speaker": "B",
+     "text": "That's notable because it would put loss-of-control concerns into law in one of the largest AI markets. It's still a draft, so the final text could look different."
+    }
+   ]
+  },
+  {
+   "title": "Security",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "Two security stories next. First, the AI notetaking startup Plaud has announced a data breach. According to The Verge, an unauthorized actor accessed some customers' recordings, transcriptions and AI summaries."
+    },
+    {
+     "speaker": "B",
+     "text": "A Techmeme summary says the breach was discovered on December fifteenth. And The Verge makes an important point: it's not only Plaud's customers who may be affected, but also the people those customers recorded."
+    },
+    {
+     "speaker": "A",
+     "text": "That's the uncomfortable part of recording devices. They concentrate sensitive conversations in one place, so a breach exposes the user and everyone around them, people who may never have signed up for anything."
+    },
+    {
+     "speaker": "B",
+     "text": "The second story is broader. The Decoder reports that dozens of cyberattacks hit businesses and government agencies over the holidays. French authorities had to shut down public services, and several US states made emergency declarations."
+    },
+    {
+     "speaker": "A",
+     "text": "The Decoder cites Microsoft research showing a single attacker can run AI agents for days for as little as thirty dollars. And those attacks usually exploit known security flaws."
+    },
+    {
+     "speaker": "B",
+     "text": "Which is the practical lesson. If automated attacks are that cheap, patching known vulnerabilities quickly becomes more urgent for every organisation, not just the big targets."
+    }
+   ]
+  },
+  {
+   "title": "Models",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "On to models. US startup River AI says its River-1 model, at two point six six trillion parameters, beat every open model it tested. That's according to The Decoder."
+    },
+    {
+     "speaker": "B",
+     "text": "The Decoder reports the model was built by four people in a few weeks, on under eight million dollars in hardware. The chief executive is Igor Babuschkin, who co-founded x A I, and he sees faster, cheaper training as the way to compete with closed labs."
+    },
+    {
+     "speaker": "A",
+     "text": "These are the company's claims as reported. If the cost figures hold up, they'd suggest small teams can train very large models, which lowers the barrier to competing with the major labs."
+    },
+    {
+     "speaker": "B",
+     "text": "Also on open models, US-based Arcee released two open-weight base models. Neo-Flash has four hundred twenty-six billion parameters and, Arcee says, was trained in about nineteen days. Neo-Lite has two hundred six billion parameters and was trained on sixty-five trillion tokens."
+    },
+    {
+     "speaker": "A",
+     "text": "Those details come from Arcee's own announcement. Large US-built open-weight base models give developers more options to fine-tune and self-host, outside of closed interfaces."
+    }
+   ]
+  },
+  {
+   "title": "Research",
+   "lines": [
+    {
+     "speaker": "B",
+     "text": "A few research papers caught our eye, all on arXiv via Hugging Face Daily Papers. The first is a benchmark called webProgramBench. It asks language models to rebuild complete live applications purely by interacting with them from the outside, as a black box."
+    },
+    {
+     "speaker": "A",
+     "text": "The researchers report that current frontier models fall short of near-complete reconstruction. It's a harder, end-to-end test of coding agents than isolated programming puzzles."
+    },
+    {
+     "speaker": "B",
+     "text": "Next, Dory two point oh, a four billion parameter looped language model. It reuses one shared block up to four times per token, and the authors say depth distillation and inference optimizations give it performance comparable to much larger models."
+    },
+    {
+     "speaker": "A",
+     "text": "Looped designs like that could mean more capability per parameter, which matters for running models on devices or on a tight budget."
+    },
+    {
+     "speaker": "B",
+     "text": "And LYNIC, a medical world model. It's pretrained on large-scale inpatient clinical event data by predicting the timing and embeddings of the next event in a patient's stay."
+    },
+    {
+     "speaker": "A",
+     "text": "The authors say the resulting patient representations support clinical prediction, retrieval and search across tasks. The idea is that one general model of hospital trajectories could replace many narrow predictors."
+    }
+   ]
+  },
+  {
+   "title": "Open source",
+   "lines": [
+    {
+     "speaker": "B",
+     "text": "Three projects from GitHub for people building with coding agents. First, context-mode, a free local plugin that sandboxes tool output and uses S Q Lite full-text search to keep it out of the agent's context window."
+    },
+    {
+     "speaker": "A",
+     "text": "It claims ninety-nine percent fewer bytes in context, works with Claude Code, Codex, Gemini C L I, Copilot C L I and others, and has zero telemetry. Smaller contexts can cut token costs and keep long sessions on track."
+    },
+    {
+     "speaker": "B",
+     "text": "Second, llmfit, a tool written in Rust that checks hundreds of models and providers and tells you which will run on your machine, with one command."
+    },
+    {
+     "speaker": "A",
+     "text": "And third, gstack, which adds review, quality assurance, a guard against destructive commands, and pull requests that carry their own evidence. It's the kind of guardrail that addresses the trust gap in merging code an agent wrote."
+    }
+   ]
+  },
+  {
+   "title": "Quick hits",
+   "lines": [
+    {
+     "speaker": "B",
+     "text": "Quick hits. MarkTechPost reports that Sabi detailed Nimbus-1, an electroencephalography chip, or E E G chip, that reads brain signals through hair without gel. Sabi has not published human recordings."
+    },
+    {
+     "speaker": "A",
+     "text": "DreamOne is a method where robot models imagine future videos, pick the successful ones, and finetune on them. Its authors say that improves generalization to unseen tasks without extra action demonstrations."
+    },
+    {
+     "speaker": "B",
+     "text": "And a new paper proposes Omni Agents' Last Exam, a benchmark testing whether multimodal agents can independently complete real professional audio-visual workflows, something the authors say existing benchmarks largely miss."
+    }
+   ]
+  },
+  {
+   "title": "What to watch",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "A couple of open threads from today's edition. River AI's performance and cost claims are the company's own, as reported by The Decoder, and haven't been independently confirmed here."
+    },
+    {
+     "speaker": "B",
+     "text": "And Sabi hasn't yet published human recordings from its Nimbus-1 chip. China's AI bill is also still a draft, so the final version is worth following."
+    }
+   ]
+  },
+  {
+   "title": "Sign-off",
+   "lines": [
+    {
+     "speaker": "A",
+     "text": "That's the Evening Edition. Sources for every story are linked on the site if you want to read further."
+    },
+    {
+     "speaker": "B",
+     "text": "One plain note before we go: this show is generated automatically and voiced by AI, so Juno and I are synthetic voices, not real people."
+    },
+    {
+     "speaker": "A",
+     "text": "Thanks for listening, and we'll be back with the next edition."
+    }
+   ]
+  }
+ ],
+ "edition": "2027-01-01-pm",
+ "generated_at": "2027-01-02T00:37:40Z",
+ "placeholder": false,
+ "hosts": {
+  "A": "Juno",
+  "B": "Reed"
+ },
+ "words": 1393,
+ "checks": {
+  "numbers_not_in_edition": []
+ }
+}

@@ -1,0 +1,161 @@
+{
+ "edition": "2027-01-01-pm",
+ "severity": "nit",
+ "checked_at": "2027-01-02T00:37:04Z",
+ "model": "claude-opus-5-5",
+ "mode": "full",
+ "rounds": 2,
+ "counts": {
+  "ok": 14,
+  "nit": 3,
+  "hold": 0
+ },
+ "summary": "Eleven of the twelve items are well supported by their linked sources, with numbers and quotes matching the stored text or fetched pages. One News item (Arcee) rests only on the company's own announcement and needs a press source before publication. All five items are well supported by their linked sources, and every number, name and attribution checks out. The only issue is a minor wording nit in the gstack title, which implies newly added features. During verification 0 item(s) were rewritten and 0 dropped.",
+ "findings": [
+  {
+   "item_id": "2027-01-01-pm-001",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2027-01-01-pm-001",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://theinformation.com/briefings/anthropic-says-mistakenly-shared-user-data-vendor",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2027-01-01-pm-002",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2027-01-01-pm-002",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2027-01-01-pm-014",
+   "severity": "nit",
+   "kind": "other",
+   "claim": "gstack adds review, QA and a destructive-command guard for coding agents",
+   "note": "The source is the repository's own description, which says gstack offers review, QA, a destructive-command guard and PRs that carry their own evidence. Nothing in it says these features were newly added, so \"adds\" implies news the source does not state. \"Offers\" would match the source.",
+   "origin": "model"
+  }
+ ],
+ "repairs": [
+  {
+   "item_id": "2027-01-01-pm-004",
+   "action": "moved out of The News",
+   "reason": "The only source is arcee.ai, the company's own announcement, and the summary says so itself ('The details come from Arcee's own announcement'). A News item needs a news organisation's report. The figures (426B, ~19 days, 206B, 65T tokens) do match the stored headline."
+  }
+ ],
+ "links": {
+  "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://theinformation.com/briefings/anthropic-says-mistakenly-shared-user-data-vendor": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://siliconangle.com/2027/01/01/2027-will-be-the-year-of-the-ai-backlash": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theguardian.com/technology/2027/jan/01/ai-job-lobbyists": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.44359": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.47240": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.47620": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/mksglu/context-mode": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/alexsjones/llmfit": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/garrytan/gstack": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://marktechpost.com/2027/01/01/sabi-nimbus-1-non-contact-eeg-chip": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.51192": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.48994": {
+   "link": "ok",
+   "note": ""
+  }
+ }
+}
