@@ -1,31 +1,31 @@
 {
- "updated_at": "2027-01-02T00:42:24Z",
+ "updated_at": "2027-01-02T13:43:17Z",
  "first_run_at": "2026-12-06T01:32:23Z",
  "paused": false,
  "missing_secrets": [
   "THREADS_ACCESS_TOKEN"
  ],
  "last_run": {
-  "edition": "2027-01-01-pm",
-  "kind": "pm",
-  "slot": "2027-01-02T01:00:00Z",
-  "at": "2027-01-02T00:42:24Z",
+  "edition": "2027-01-02-am",
+  "kind": "am",
+  "slot": "2027-01-02T14:00:00Z",
+  "at": "2027-01-02T13:43:17Z",
   "outcome": "published",
   "mode": "full",
-  "items": 17,
+  "items": 18,
   "verifier": "nit",
   "audio": "ready",
   "audio_reason": "",
-  "cost_usd": 0.49,
+  "cost_usd": 0.46,
   "deployed": "true",
-  "collected": 264,
+  "collected": 206,
   "draft_error": "",
   "attempts": 1,
-  "run_url": "https://github.com/spencertownley-sys/AI_news_site/actions/runs/53223581129"
+  "run_url": "https://github.com/spencertownley-sys/AI_news_site/actions/runs/53304501508"
  },
  "latest_published": {
-  "id": "2027-01-01-pm",
-  "published_at": "2027-01-02T00:41:42Z",
+  "id": "2027-01-02-am",
+  "published_at": "2027-01-02T13:42:31Z",
   "mode": "full",
   "audio": "ready"
  },
@@ -35,63 +35,63 @@
    "last_count": 0,
    "note": "",
    "consecutive_failures": 0,
-   "last_ok_at": "2027-01-02T00:42:24Z"
+   "last_ok_at": "2027-01-02T13:43:17Z"
   },
   "press_rss": {
    "state": "ok",
-   "last_count": 24,
+   "last_count": 19,
    "note": "Don't Worry About the Vase: feed failed (HTTP 403 for https://thezvi.substack.com/feed)",
    "consecutive_failures": 0,
-   "last_ok_at": "2027-01-02T00:42:24Z"
+   "last_ok_at": "2027-01-02T13:43:17Z"
   },
   "arxiv": {
    "state": "ok",
    "last_count": 0,
    "note": "0 newly announced papers, 0 match the watchlists",
    "consecutive_failures": 0,
-   "last_ok_at": "2027-01-02T00:42:24Z"
+   "last_ok_at": "2027-01-02T13:43:17Z"
   },
   "hf_papers": {
    "state": "ok",
-   "last_count": 25,
-   "note": "2027-01-02: HTTP 400 for https://huggingface.co/api/daily_papers?date=2027-01-02&limit=100",
+   "last_count": 21,
+   "note": "",
    "consecutive_failures": 0,
-   "last_ok_at": "2027-01-02T00:42:24Z"
+   "last_ok_at": "2027-01-02T13:43:17Z"
   },
   "github_trending": {
    "state": "ok",
    "last_count": 30,
    "note": "",
    "consecutive_failures": 0,
-   "last_ok_at": "2027-01-02T00:42:24Z"
+   "last_ok_at": "2027-01-02T13:43:17Z"
   },
   "hf_spaces": {
    "state": "ok",
    "last_count": 15,
    "note": "",
    "consecutive_failures": 0,
-   "last_ok_at": "2027-01-02T00:42:24Z"
+   "last_ok_at": "2027-01-02T13:43:17Z"
   },
   "hn": {
    "state": "ok",
-   "last_count": 11,
+   "last_count": 2,
    "note": "",
    "consecutive_failures": 0,
-   "last_ok_at": "2027-01-02T00:42:24Z"
+   "last_ok_at": "2027-01-02T13:43:17Z"
   },
   "reddit": {
    "state": "failing",
    "last_count": 0,
    "note": "Reddit is refusing this network (HTTP 403/429); skipping the remaining subreddits. Set REDDIT_CLIENT_ID and REDDIT_CLIENT_SECRET to use the OAuth API (see .env.example).",
-   "consecutive_failures": 56,
+   "consecutive_failures": 57,
    "last_ok_at": ""
   },
   "bluesky": {
    "state": "ok",
-   "last_count": 26,
+   "last_count": 11,
    "note": "",
    "consecutive_failures": 0,
-   "last_ok_at": "2027-01-02T00:42:24Z"
+   "last_ok_at": "2027-01-02T13:43:17Z"
   },
   "threads": {
    "state": "skipped",
@@ -105,13 +105,13 @@
    "last_count": 0,
    "note": "",
    "consecutive_failures": 0,
-   "last_ok_at": "2027-01-02T00:42:24Z"
+   "last_ok_at": "2027-01-02T13:43:17Z"
   },
   "sec_filings": {
    "state": "failing",
    "last_count": 0,
    "note": "SEC EDGAR refused the request (HTTP 403). It asks for a User-Agent with a contact address: set SEC_USER_AGENT, for example 'The Context Window you@example.com' (see .env.example).",
-   "consecutive_failures": 56,
+   "consecutive_failures": 57,
    "last_ok_at": ""
   },
   "policy": {
@@ -119,38 +119,56 @@
    "last_count": 0,
    "note": "",
    "consecutive_failures": 0,
-   "last_ok_at": "2027-01-02T00:42:24Z"
+   "last_ok_at": "2027-01-02T13:43:17Z"
   },
   "podcasts": {
    "state": "ok",
-   "last_count": 4,
+   "last_count": 3,
    "note": "Dwarkesh Podcast: feed failed (HTTP 403 for https://api.substack.com/feed/podcast/69345.rss)",
    "consecutive_failures": 0,
-   "last_ok_at": "2027-01-02T00:42:24Z"
+   "last_ok_at": "2027-01-02T13:43:17Z"
   },
   "mastodon": {
    "state": "ok",
-   "last_count": 45,
+   "last_count": 19,
    "note": "",
    "consecutive_failures": 0,
-   "last_ok_at": "2027-01-02T00:42:24Z"
+   "last_ok_at": "2027-01-02T13:43:17Z"
   },
   "ainews": {
    "state": "ok",
    "last_count": 72,
    "note": "",
    "consecutive_failures": 0,
-   "last_ok_at": "2027-01-02T00:42:24Z"
+   "last_ok_at": "2027-01-02T13:43:17Z"
   },
   "techmeme": {
    "state": "ok",
-   "last_count": 12,
+   "last_count": 14,
    "note": "",
    "consecutive_failures": 0,
-   "last_ok_at": "2027-01-02T00:42:24Z"
+   "last_ok_at": "2027-01-02T13:43:17Z"
   }
  },
  "history": [
+  {
+   "edition": "2027-01-02-am",
+   "kind": "am",
+   "slot": "2027-01-02T14:00:00Z",
+   "at": "2027-01-02T13:43:17Z",
+   "outcome": "published",
+   "mode": "full",
+   "items": 18,
+   "verifier": "nit",
+   "audio": "ready",
+   "audio_reason": "",
+   "cost_usd": 0.46,
+   "deployed": "true",
+   "collected": 206,
+   "draft_error": "",
+   "attempts": 1,
+   "run_url": "https://github.com/spencertownley-sys/AI_news_site/actions/runs/53304501508"
+  },
   {
    "edition": "2027-01-01-pm",
    "kind": "pm",
@@ -672,24 +690,6 @@
    "draft_error": "ANTHROPIC_API_KEY is not set",
    "attempts": 1,
    "run_url": "https://github.com/spencertownley-sys/AI_news_site/actions/runs/50559975702"
-  },
-  {
-   "edition": "2026-12-19-am",
-   "kind": "am",
-   "slot": "2026-12-19T14:00:00Z",
-   "at": "2026-12-19T13:35:58Z",
-   "outcome": "published",
-   "mode": "digest",
-   "items": 20,
-   "verifier": "nit",
-   "audio": "skipped",
-   "audio_reason": "no AI-drafted edition to read",
-   "cost_usd": 0.0,
-   "deployed": "true",
-   "collected": 140,
-   "draft_error": "ANTHROPIC_API_KEY is not set",
-   "attempts": 1,
-   "run_url": "https://github.com/spencertownley-sys/AI_news_site/actions/runs/50493647814"
   }
  ]
 }
