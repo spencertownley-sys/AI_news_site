@@ -1,0 +1,252 @@
+{
+ "id": "2027-01-02-am",
+ "kind": "am",
+ "label": "Morning Brief",
+ "date": "2027-01-02",
+ "title": "Morning Brief · Saturday, January 2, 2027",
+ "headline": "China's proposed AI law would shield open-source developers from some liability",
+ "published_at": "2027-01-02T13:42:31Z",
+ "window": {
+  "start": "2027-01-01T23:34:48Z",
+  "end": "2027-01-02T13:34:48Z"
+ },
+ "status": "published",
+ "mode": "full",
+ "sixty_second_read": [
+  "China's proposed AI bill would shield open-source developers from some liability and let authorities shut down AI systems in an emergency, The Decoder reports.",
+  "Google DeepMind's Security Oversight Agent reviewed more than 30 million AI agent actions in one week at Google, according to The Decoder.",
+  "The Financial Times reports Brussels is set to revise EU copyright laws for the age of AI.",
+  "TechCrunch counts 183 US startups that became unicorns in 2026, mostly focused on AI.",
+  "The Associated Press reports ChatGPT helped a Chinese man escape a Cambodian scam compound."
+ ],
+ "sections": [
+  {
+   "key": "top",
+   "title": "The News",
+   "item_ids": [
+    "2027-01-02-am-001",
+    "2027-01-02-am-002",
+    "2027-01-02-am-003",
+    "2027-01-02-am-004",
+    "2027-01-02-am-005",
+    "2027-01-02-am-006"
+   ]
+  },
+  {
+   "key": "research",
+   "title": "Research",
+   "item_ids": [
+    "2027-01-02-am-008",
+    "2027-01-02-am-009",
+    "2027-01-02-am-010"
+   ]
+  },
+  {
+   "key": "projects",
+   "title": "Projects & Open Source",
+   "item_ids": [
+    "2027-01-02-am-011",
+    "2027-01-02-am-012",
+    "2027-01-02-am-013"
+   ]
+  },
+  {
+   "key": "quick",
+   "title": "Quick Hits",
+   "item_ids": [
+    "2027-01-02-am-007",
+    "2027-01-02-am-014",
+    "2027-01-02-am-015",
+    "2027-01-02-am-016",
+    "2027-01-02-am-017",
+    "2027-01-02-am-018"
+   ]
+  }
+ ],
+ "podcast": {
+  "status": "ready",
+  "reason": "",
+  "audio_url": "https://github.com/spencertownley-sys/AI_news_site/releases/download/audio-2027-01/2027-01-02-am.mp3",
+  "duration_seconds": 604.8,
+  "bytes": 3635515,
+  "title": "Morning Brief, Saturday, January 2, 2027: China's AI Bill, DeepMind's Agent Watchdog and a Year of AI Unicorns",
+  "description": "China's proposed AI law would shield open-source developers from some liability, Google DeepMind automates safety checks on agent actions, and TechCrunch counts a year of AI unicorns. Plus new research, open-source tools and quick hits.",
+  "chapters": [
+   {
+    "start": 0.0,
+    "title": "Intro"
+   },
+   {
+    "start": 25.4,
+    "title": "China's AI bill"
+   },
+   {
+    "start": 118.7,
+    "title": "DeepMind's agent watchdog"
+   },
+   {
+    "start": 220.5,
+    "title": "Policy and money"
+   },
+   {
+    "start": 291.8,
+    "title": "ChatGPT and a scam compound"
+   },
+   {
+    "start": 329.1,
+    "title": "Research"
+   },
+   {
+    "start": 421.4,
+    "title": "Open source"
+   },
+   {
+    "start": 494.0,
+    "title": "Quick hits"
+   },
+   {
+    "start": 563.5,
+    "title": "What to watch"
+   },
+   {
+    "start": 583.2,
+    "title": "Sign-off"
+   }
+  ],
+  "generated_at": "2027-01-02T13:42:30Z",
+  "placeholder": false,
+  "provider": "kokoro",
+  "model": "Kokoro-82M",
+  "voices": {
+   "A": "af_heart",
+   "B": "am_michael"
+  }
+ },
+ "verifier": {
+  "severity": "nit",
+  "summary": "Nearly all items are closely supported by their sources, with accurate numbers and appropriate attribution. The one hold is item 007, which runs in The News on a personal blog alone; the other findings are nits for two paywalled links whose stored headlines still support their items. All six items are supported by their linked sources, with numbers, names and characterisations matching the stored or fetched material. The only issue is a minor one: the FT item rests on a paywalled, headline-only source that could not be re-fetched. During verification 0 item(s) were rewritten and 0 dropped.",
+  "counts": {
+   "ok": 15,
+   "nit": 3,
+   "hold": 0
+  },
+  "notes": [
+   "Item 003: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 005: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 015: [nit/link] Could not re-fetch the page: HTTP 403 (the site refused an automated fetch).",
+   "Item 003: [nit/link] The FT link returned HTTP 403 and could not be re-fetched. The stored headline, 'Brussels set to shake up EU copyright laws for the age of AI', still supports the item as written.",
+   "Item 005: [nit/link] The AP link returned HTTP 403 and could not be re-fetched. The stored headline still supports the summary, including the guidance to contact international agencies and Western media.",
+   "Item 015: [nit/other] The FT link returned HTTP 403 and could not be re-fetched. The stored material is headline-only, but that headline ('Brands and political groups turn to AI to predict consumer sentiment') fully supports the item.…"
+  ]
+ },
+ "stats": {
+  "collected": 206,
+  "clusters": 191,
+  "sources": {
+   "lab_blogs": 0,
+   "press_rss": 19,
+   "arxiv": 0,
+   "hf_papers": 21,
+   "github_trending": 30,
+   "hf_spaces": 15,
+   "hn": 2,
+   "reddit": 0,
+   "bluesky": 11,
+   "threads": 0,
+   "youtube": 0,
+   "podcasts": 3,
+   "mastodon": 19,
+   "ainews": 72,
+   "techmeme": 14,
+   "sec_filings": 0,
+   "policy": 0
+  },
+  "gaps": [
+   "lab_blogs",
+   "arxiv",
+   "reddit",
+   "threads",
+   "youtube",
+   "sec_filings",
+   "policy"
+  ],
+  "errors": {}
+ },
+ "cost": {
+  "anthropic_usd": 0.46,
+  "elevenlabs_usd": 0.0,
+  "total_usd": 0.46
+ },
+ "hype": [
+  {
+   "title": "Anthropic shared chat titles and location data with Sift for 18 months",
+   "url": "https://engadget.com/2361715/anthropic-claude-user-data-unintentionally-sent-to-a-fraud-detection-vendor",
+   "publisher": "Engadget",
+   "signals": {
+    "news_outlets": 27,
+    "social_posts": 2,
+    "social_engagement": 2,
+    "mastodon_shares": 221,
+    "x_posts": 40,
+    "hn_points": 23,
+    "hn_comments": 5
+   },
+   "discussion_url": "https://news.ycombinator.com/item?id=51156279"
+  },
+  {
+   "title": "China's draft AI bill includes measures to prevent extreme risks, including AI models escaping human control and launching autonomous…",
+   "url": "https://theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact",
+   "publisher": "The Guardian",
+   "signals": {
+    "news_outlets": 12,
+    "social_posts": 1,
+    "x_posts": 21
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "A look at state tech laws taking effect in January, including on data centers and OS-level age checks in California and on AI safety and…",
+   "url": "https://theverge.com/policy/1062472/state-tech-ai-laws-2027",
+   "publisher": "The Verge",
+   "signals": {
+    "news_outlets": 13,
+    "x_posts": 20
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "Incoming House Speaker Hakeem Jeffries calls for a pause on advanced AI model development “until we can center the safety of the American…",
+   "url": "https://ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38",
+   "publisher": "Financial Times",
+   "signals": {
+    "news_outlets": 8,
+    "social_posts": 1,
+    "x_posts": 18
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "Virginia declares an emergency over “escalating cyber threats”, the fifth state in Dec. to do so over cyberattacks or AI threats, and…",
+   "url": "https://nbcnews.com/news/us-news/virginia-governor-declares-state-emergency-escalating-cyber-threats-rcna617261",
+   "publisher": "NBC News",
+   "signals": {
+    "news_outlets": 25,
+    "social_posts": 3,
+    "x_posts": 3,
+    "linkedin_posts": 1
+   },
+   "discussion_url": ""
+  },
+  {
+   "title": "US-based Arcee releases open-weight base models, the 426B-parameter Neo-Flash, trained in ~19 days, and the 206B-parameter Neo-Lite…",
+   "url": "https://arcee.ai/blog/introducing-neo-flash-base-and-neo-lite-base",
+   "publisher": "Arcee AI",
+   "signals": {
+    "news_outlets": 3,
+    "x_posts": 18,
+    "linkedin_posts": 1
+   },
+   "discussion_url": ""
+  }
+ ]
+}

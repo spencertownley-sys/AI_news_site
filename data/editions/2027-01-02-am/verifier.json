@@ -1,0 +1,145 @@
+{
+ "edition": "2027-01-02-am",
+ "severity": "nit",
+ "checked_at": "2027-01-02T13:37:04Z",
+ "model": "claude-opus-5-5",
+ "mode": "full",
+ "rounds": 2,
+ "counts": {
+  "ok": 15,
+  "nit": 3,
+  "hold": 0
+ },
+ "summary": "Nearly all items are closely supported by their sources, with accurate numbers and appropriate attribution. The one hold is item 007, which runs in The News on a personal blog alone; the other findings are nits for two paywalled links whose stored headlines still support their items. All six items are supported by their linked sources, with numbers, names and characterisations matching the stored or fetched material. The only issue is a minor one: the FT item rests on a paywalled, headline-only source that could not be re-fetched. During verification 0 item(s) were rewritten and 0 dropped.",
+ "findings": [
+  {
+   "item_id": "2027-01-02-am-003",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0?syn-25a6b1a6=1",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2027-01-02-am-005",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://apnews.com/article/ai-scams-scam-compound-cambodia-trafficking-518b7dad9009e992d5f9df55733250d1",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2027-01-02-am-015",
+   "severity": "nit",
+   "kind": "link",
+   "origin": "rule",
+   "claim": "https://ft.com/content/0a674ac2-3bfd-47d9-8131-1cf2f08b255d?syn-25a6b1a6=1",
+   "note": "Could not re-fetch the page: HTTP 403 (the site refused an automated fetch)."
+  },
+  {
+   "item_id": "2027-01-02-am-003",
+   "severity": "nit",
+   "kind": "link",
+   "claim": "The Financial Times reports that Brussels is set to shake up EU copyright laws for the age of AI.",
+   "note": "The FT link returned HTTP 403 and could not be re-fetched. The stored headline, 'Brussels set to shake up EU copyright laws for the age of AI', still supports the item as written.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2027-01-02-am-005",
+   "severity": "nit",
+   "kind": "link",
+   "claim": "The Associated Press reports how ChatGPT helped a Chinese man escape a Cambodian scam compound.",
+   "note": "The AP link returned HTTP 403 and could not be re-fetched. The stored headline still supports the summary, including the guidance to contact international agencies and Western media.",
+   "origin": "model"
+  },
+  {
+   "item_id": "2027-01-02-am-015",
+   "severity": "nit",
+   "kind": "other",
+   "claim": "The Financial Times reports brands and political groups are turning to AI to predict consumer sentiment.",
+   "note": "The FT link returned HTTP 403 and could not be re-fetched. The stored material is headline-only, but that headline ('Brands and political groups turn to AI to predict consumer sentiment') fully supports the item. Nothing beyond the headline is claimed.",
+   "origin": "model"
+  }
+ ],
+ "repairs": [
+  {
+   "item_id": "2027-01-02-am-007",
+   "action": "moved out of The News",
+   "reason": "This item is in The News, but its only source is Simon Willison's Weblog, a personal blog, even though it is tagged 'press'. That is not a news organisation's report. The content itself matches the post, including the trillion dollar IPO and the 95% line, so the problem is the press-source requirement. Add a press source or move the item out of the top section."
+  }
+ ],
+ "links": {
+  "https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/developers-keep-rubber-stamping-requests-from-ai-agents-so-google-is-automating-the-checks": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0?syn-25a6b1a6=1": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://apnews.com/article/ai-scams-scam-compound-cambodia-trafficking-518b7dad9009e992d5f9df55733250d1": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://scmp.com/tech/tech-trends/article/3379950/chinas-lifestyle-app-rednote-quietly-makes-ai-push-dots-models": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://simonwillison.net/2027/Jan/1/2026-in-llms": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.39189": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.48018": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://arxiv.org/abs/2612.48539": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/qwenlm/qwen-code": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/rtk-ai/rtk": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://github.com/baarai/artex": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://ft.com/content/0a674ac2-3bfd-47d9-8131-1cf2f08b255d?syn-25a6b1a6=1": {
+   "link": "blocked",
+   "note": "HTTP 403 (the site refused an automated fetch)"
+  },
+  "https://theguardian.com/technology/2027/jan/02/ai-guard-dog-keep-people-safe-care-homes-watch-danger": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://theguardian.com/news/audio/2027/jan/02/black-box-the-chatbots-what-i-saw-at-the-double-six-ranch-ep-6-podcast": {
+   "link": "ok",
+   "note": ""
+  },
+  "https://huggingface.co/spaces/CohereLabs/cohere-transcribe-2.0": {
+   "link": "ok",
+   "note": ""
+  }
+ }
+}
